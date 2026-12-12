@@ -14,6 +14,8 @@ export interface Word {
   sayEn: { word: string; vi: string };
   ink: string;
   inkRatio: number;
+  /** Scan too noisy for a cut-out: shown as a photograph. */
+  inkPhoto?: boolean;
 }
 
 export const WORDS = data as Word[];

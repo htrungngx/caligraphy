@@ -19,10 +19,10 @@ const Tag = href ? 'a' : 'button';
     cursor: pointer;
     transition: transform var(--t-press) var(--ease-out), box-shadow var(--t-press) var(--ease-out);
   }
-  .btn--primary { background: var(--son); border-color: var(--son); color: var(--on-accent); box-shadow: 0 2px 0 var(--line); }
+  .btn--primary { background: var(--son); border-color: var(--line); color: var(--on-accent); }
   .btn--secondary { background: transparent; color: var(--text); }
-  .btn:hover { box-shadow: 0 3px 0 var(--line); transform: translateY(-1px); }
+  .btn:hover { box-shadow: inset 0 0 0 1px var(--line); }
   .btn--secondary:hover { box-shadow: inset 0 0 0 1px var(--line); transform: none; }
-  .btn:active { transform: translateY(1px); box-shadow: 0 0 0 var(--line); }
+  .btn:active { transform: translateY(1px); border-width: var(--rule-heavy); }
   @media (prefers-reduced-motion: reduce) { .btn, .btn:hover, .btn:active { transform: none; } }
 </style>

@@ -1,6 +1,6 @@
 # Design: Xin chữ, the calligrapher's word page
 
-> Status: **plan v1** (2026-12-12), written before the build. After the build, it will be refreshed from the shipped CSS (the tokens in `site/src/styles/tokens.css` are the source of truth). Product facts live in `PRODUCT.md`; the cultural copy and its sources are in `docs/research/tet-calligraphy.md`.
+> Status: **v1.1** (2026-12-12), refreshed after the first build. The tokens in `site/src/styles/tokens.css` are the source of truth; where this file and the CSS disagree, the CSS wins. Product facts live in `PRODUCT.md`; the cultural copy and its sources are in `docs/research/tet-calligraphy.md`.
 
 ## 1. The idea
 
@@ -31,17 +31,16 @@ Rules:
 - **Secondary text** is `--ink` at 72% opacity, never a grey of its own.
 - **Seasons:** `data-season="tet"` puts the hero and the show screen on `--hoe`. `data-season="everyday"` puts them on `--diep`, with `--hoe` only in thin carved rules. Default: Tết from the 15th of the 12th lunar month to the 15th of the 1st, set in `site.config.ts`; it can be overridden.
 - **Dark mode is a night market under lanterns:** the ground is ink-dark and the paper panels are lifted slightly. His ink is inverted to `--ink` dark-mode colour through the transparent cut-out, and `--hoe` stays as the lantern light. By default it follows `prefers-color-scheme`; a toggle stores the choice in `localStorage`.
-- Contrast: all text pairs ≥ 4.5:1. `--son` on `--diep` is 6.3:1, `--ink` on `--hoe` is 9.1:1 and `--cham` on `--diep` is 9.0:1 (checked in the QA ticket).
+- Contrast (measured): ink/điệp 14.8, ink/hòe 8.9, secondary text/hòe 4.9, white/son 6.1, chàm/điệp 8.8; dark: ink/ground 15.3, on-accent/son 5.0, chàm/ground 8.8, Tết field text 12.4. Every text pair is ≥ 4.5:1.
 
 ## 3. Type
 
 | Role | Face | Why this face |
 |---|---|---|
-| Display (titles, readings such as "Phúc") | **Phudu** (Duy Dao, a Vietnamese designer; Google Fonts, OFL) | A condensed grotesque with carved, flat terminals that echoes the cut edges of a woodblock. It was drawn in Vietnam, so Vietnamese diacritics are first-class, not bolted on. |
-| Body and UI | **Be Vietnam Pro** (Lâm Bảo and team; OFL) | A workhorse sans built for Vietnamese stacked diacritics, which stays clear at 16px on a phone in sunlight. |
+| Display and body | **Be Vietnam Pro** (Lâm Bảo and team; OFL): 700 for display, 400/600 for text | Drawn in Vietnam for Vietnamese stacked diacritics. Two display faces were tried and dropped: Phudu is caps-only, and Bricolage Grotesque misplaces the marks on ầ, ề, ồ and ỳ ("ông đô` già"). One family, so personality comes from scale, weight and the print world, not a second face. |
 | Hán and Nôm characters | **Nom Na Tong** (Vietnamese Nôm Preservation Foundation; OFL) | It covers both Hán and Nôm; it is subset at build time to the roughly 300 glyphs we use. |
 
-Scale (fluid, ratio 1.25 on mobile and 1.333 from 48rem): `--step--1` 0.8rem · `--step-0` 1rem (body 17px) · `--step-1` 1.25rem · `--step-2` 1.56rem · `--step-3` 1.95rem · `--step-4` 2.6rem · `--step-5` clamp(3rem, 9vw, 5.6rem) (display, max 6rem).
+Scale: `--step--1` 0.84rem · `--step-0` 1.0625rem (body 17px) · `--step-1` 1.3rem · `--step-2` 1.62rem · `--step-3` 2.03rem · `--step-4` clamp(2.2rem, 6vw, 2.9rem) · `--step-5` clamp(2.8rem, 9vw, 5.6rem). On mobile the home h1 uses step-4, so the wish chips stay in the first viewport.
 
 - Body measure is 60–70ch and line-height 1.6. Vietnamese diacritics need the extra leading, and the display line-height is 1.05.
 - Sentence case everywhere. No all-caps labels, no eyebrow labels above headings, and no single-word colour accents in headlines.

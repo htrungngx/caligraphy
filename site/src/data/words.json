@@ -31,7 +31,7 @@
       "vi": "HÉP-pi-nẹt"
     },
     "ink": "DT-01",
-    "inkRatio": 0.992
+    "inkRatio": 0.99
   },
   {
     "id": "DT-02",
@@ -65,7 +65,7 @@
       "vi": "GÚT LẮC"
     },
     "ink": "DT-02",
-    "inkRatio": 0.952
+    "inkRatio": 0.95
   },
   {
     "id": "DT-03",
@@ -99,7 +99,7 @@
       "vi": "LONG LAI"
     },
     "ink": "DT-03",
-    "inkRatio": 0.772
+    "inkRatio": 0.892
   },
   {
     "id": "DT-04",
@@ -133,7 +133,7 @@
       "vi": "GÚT HEN-thơ"
     },
     "ink": "DT-04",
-    "inkRatio": 0.918
+    "inkRatio": 0.921
   },
   {
     "id": "DT-05",
@@ -167,7 +167,7 @@
       "vi": "XẾP ơn XAO"
     },
     "ink": "DT-05",
-    "inkRatio": 0.969
+    "inkRatio": 0.856
   },
   {
     "id": "DT-06",
@@ -201,7 +201,7 @@
       "vi": "GÚT-nẹt"
     },
     "ink": "DT-06",
-    "inkRatio": 0.938
+    "inkRatio": 0.939
   },
   {
     "id": "DT-07",
@@ -269,7 +269,7 @@
       "vi": "NÔ-bâu"
     },
     "ink": "DT-08",
-    "inkRatio": 0.778
+    "inkRatio": 0.779
   },
   {
     "id": "DT-09",
@@ -303,7 +303,7 @@
       "vi": "PÍT"
     },
     "ink": "DT-09",
-    "inkRatio": 0.913
+    "inkRatio": 0.912
   },
   {
     "id": "DT-10",
@@ -337,7 +337,7 @@
       "vi": "xì-TRONG UY-lơ"
     },
     "ink": "DT-10",
-    "inkRatio": 0.862
+    "inkRatio": 0.861
   },
   {
     "id": "DT-11",
@@ -371,7 +371,7 @@
       "vi": "CƠ-rịch"
     },
     "ink": "DT-11",
-    "inkRatio": 0.602
+    "inkRatio": 0.653
   },
   {
     "id": "DT-12",
@@ -405,7 +405,7 @@
       "vi": "LẮC-ki"
     },
     "ink": "DT-12",
-    "inkRatio": 0.782
+    "inkRatio": 0.783
   },
   {
     "id": "DT-13",
@@ -439,7 +439,7 @@
       "vi": "pơ-LAI-nẹt"
     },
     "ink": "DT-13",
-    "inkRatio": 1.071
+    "inkRatio": 1.16
   },
   {
     "id": "DT-14",
@@ -473,7 +473,7 @@
       "vi": "ĐU-inh RAI"
     },
     "ink": "DT-14",
-    "inkRatio": 0.791
+    "inkRatio": 0.762
   },
   {
     "id": "DT-15",
@@ -507,7 +507,7 @@
       "vi": "CAI-nẹt"
     },
     "ink": "DT-15",
-    "inkRatio": 0.84
+    "inkRatio": 0.903
   },
   {
     "id": "DT-16",
@@ -541,7 +541,7 @@
       "vi": "UY-đơm"
     },
     "ink": "DT-16",
-    "inkRatio": 0.833
+    "inkRatio": 0.832
   },
   {
     "id": "DT-17",
@@ -575,7 +575,7 @@
       "vi": "TRẮT"
     },
     "ink": "DT-17",
-    "inkRatio": 0.76
+    "inkRatio": 0.749
   },
   {
     "id": "DT-18",
@@ -609,7 +609,7 @@
       "vi": "LOI-âu-ti"
     },
     "ink": "DT-18",
-    "inkRatio": 0.8
+    "inkRatio": 0.711
   },
   {
     "id": "DT-19",
@@ -643,7 +643,7 @@
       "vi": "GÚT ơn TE-lơn-tịt"
     },
     "ink": "DT-19",
-    "inkRatio": 0.662
+    "inkRatio": 0.663
   },
   {
     "id": "DT-20",
@@ -677,7 +677,7 @@
       "vi": "GÚT-nẹt"
     },
     "ink": "DT-20",
-    "inkRatio": 0.713
+    "inkRatio": 0.716
   },
   {
     "id": "DT-21",
@@ -711,7 +711,7 @@
       "vi": "ri-xì-PÉC PE-rơn"
     },
     "ink": "DT-21",
-    "inkRatio": 0.854
+    "inkRatio": 0.851
   },
   {
     "id": "DT-22",
@@ -745,7 +745,7 @@
       "vi": "PÂY-sơn"
     },
     "ink": "DT-22",
-    "inkRatio": 0.881
+    "inkRatio": 1.05
   },
   {
     "id": "DT-23",
@@ -779,7 +779,7 @@
       "vi": "HÁT UỚC"
     },
     "ink": "DT-23",
-    "inkRatio": 0.971
+    "inkRatio": 1.05
   },
   {
     "id": "DT-24",
@@ -848,7 +848,7 @@
       "vi": "OEN-thơ"
     },
     "ink": "DT-25",
-    "inkRatio": 0.929
+    "inkRatio": 0.928
   },
   {
     "id": "DT-26",
@@ -883,7 +883,7 @@
       "vi": "TE-lơn"
     },
     "ink": "DT-26",
-    "inkRatio": 0.654
+    "inkRatio": 0.658
   },
   {
     "id": "DT-27",
@@ -917,7 +917,7 @@
       "vi": "xì-MÚT"
     },
     "ink": "DT-27",
-    "inkRatio": 0.857
+    "inkRatio": 0.856
   },
   {
     "id": "DT-28",
@@ -985,7 +985,7 @@
       "vi": "LAI"
     },
     "ink": "DT-29",
-    "inkRatio": 0.755
+    "inkRatio": 0.749
   },
   {
     "id": "DT-30",
@@ -1019,7 +1019,7 @@
       "vi": "thơ-RAI-vinh"
     },
     "ink": "DT-30",
-    "inkRatio": 0.853
+    "inkRatio": 0.855
   },
   {
     "id": "DT-31",
@@ -1087,7 +1087,7 @@
       "vi": "xặc-XÉT"
     },
     "ink": "DT-32",
-    "inkRatio": 0.897
+    "inkRatio": 0.899
   },
   {
     "id": "DT-33",
@@ -1121,7 +1121,7 @@
       "vi": "gơ-RỐT"
     },
     "ink": "DT-33",
-    "inkRatio": 0.992
+    "inkRatio": 0.99
   },
   {
     "id": "DT-34",
@@ -1155,7 +1155,7 @@
       "vi": "thơ-RAI-vinh"
     },
     "ink": "DT-34",
-    "inkRatio": 0.936
+    "inkRatio": 0.935
   },
   {
     "id": "DT-35",
@@ -1189,7 +1189,7 @@
       "vi": "bơ-RAI LAI"
     },
     "ink": "DT-35",
-    "inkRatio": 0.803
+    "inkRatio": 0.807
   },
   {
     "id": "DT-36",
@@ -1223,7 +1223,7 @@
       "vi": "bơ-RAI PHIU-chơ"
     },
     "ink": "DT-36",
-    "inkRatio": 0.917
+    "inkRatio": 0.92
   },
   {
     "id": "DT-37",
@@ -1257,7 +1257,7 @@
       "vi": "HÁT"
     },
     "ink": "DT-37",
-    "inkRatio": 1.486
+    "inkRatio": 1.485
   },
   {
     "id": "DT-38",
@@ -1291,7 +1291,7 @@
       "vi": "GIOI"
     },
     "ink": "DT-38",
-    "inkRatio": 0.768
+    "inkRatio": 0.774
   },
   {
     "id": "DT-39",
@@ -1325,7 +1325,7 @@
       "vi": "LẮP"
     },
     "ink": "DT-39",
-    "inkRatio": 0.831
+    "inkRatio": 0.829
   },
   {
     "id": "DT-40",
@@ -1359,7 +1359,7 @@
       "vi": "ơ-PHÉC-sơn"
     },
     "ink": "DT-40",
-    "inkRatio": 0.832
+    "inkRatio": 0.829
   },
   {
     "id": "DT-41",
@@ -1393,7 +1393,7 @@
       "vi": "A-nịt"
     },
     "ink": "DT-41",
-    "inkRatio": 0.898
+    "inkRatio": 0.9
   },
   {
     "id": "DT-42",
@@ -1427,7 +1427,7 @@
       "vi": "đơ UÂY"
     },
     "ink": "DT-42",
-    "inkRatio": 0.832
+    "inkRatio": 0.878
   },
   {
     "id": "DT-43",
@@ -1461,7 +1461,7 @@
       "vi": "PHẾT"
     },
     "ink": "DT-43",
-    "inkRatio": 0.878
+    "inkRatio": 0.895
   },
   {
     "id": "DT-44",
@@ -1495,7 +1495,7 @@
       "vi": "LẮC-ki"
     },
     "ink": "DT-44",
-    "inkRatio": 0.77
+    "inkRatio": 0.769
   },
   {
     "id": "DT-45",
@@ -1529,7 +1529,7 @@
       "vi": "GÚT Ô-mơn"
     },
     "ink": "DT-45",
-    "inkRatio": 0.832
+    "inkRatio": 0.831
   },
   {
     "id": "DT-46",
@@ -1563,7 +1563,7 @@
       "vi": "QUÍCH MAI"
     },
     "ink": "DT-46",
-    "inkRatio": 0.743
+    "inkRatio": 0.75
   },
   {
     "id": "DT-47",
@@ -1597,7 +1597,7 @@
       "vi": "HA-mơ-ni"
     },
     "ink": "DT-47",
-    "inkRatio": 1.023
+    "inkRatio": 1.021
   },
   {
     "id": "DT-48",
@@ -1631,7 +1631,7 @@
       "vi": "cơ-LI MAI"
     },
     "ink": "DT-48",
-    "inkRatio": 0.939
+    "inkRatio": 0.841
   },
   {
     "id": "DT-49",
@@ -1665,7 +1665,7 @@
       "vi": "BU-đơ"
     },
     "ink": "DT-49",
-    "inkRatio": 0.934
+    "inkRatio": 0.927
   },
   {
     "id": "DT-50",
@@ -1699,7 +1699,7 @@
       "vi": "xì-PI-rợt"
     },
     "ink": "DT-50",
-    "inkRatio": 0.977
+    "inkRatio": 0.938
   },
   {
     "id": "DT-51",
@@ -1733,7 +1733,7 @@
       "vi": "đơ-RE-gơn"
     },
     "ink": "DT-51",
-    "inkRatio": 0.939
+    "inkRatio": 0.938
   },
   {
     "id": "DT-52",
@@ -1767,7 +1767,7 @@
       "vi": "TRE-giơ"
     },
     "ink": "DT-52",
-    "inkRatio": 0.766
+    "inkRatio": 0.762
   },
   {
     "id": "DT-53",
@@ -1801,7 +1801,7 @@
       "vi": "xì-OA-lô"
     },
     "ink": "DT-53",
-    "inkRatio": 0.701
+    "inkRatio": 0.751
   },
   {
     "id": "DT-54",
@@ -1835,7 +1835,7 @@
       "vi": "phơ-LÔ-inh"
     },
     "ink": "DT-54",
-    "inkRatio": 0.881
+    "inkRatio": 0.879
   },
   {
     "id": "DT-55",
@@ -1869,7 +1869,7 @@
       "vi": "xì-TA-đi"
     },
     "ink": "DT-55",
-    "inkRatio": 0.841
+    "inkRatio": 0.847
   },
   {
     "id": "DT-56",
@@ -1937,7 +1937,7 @@
       "vi": "PIU-ơ"
     },
     "ink": "DT-57",
-    "inkRatio": 0.897
+    "inkRatio": 0.898
   },
   {
     "id": "DT-58",
@@ -1971,7 +1971,7 @@
       "vi": "A-nịt"
     },
     "ink": "DT-58",
-    "inkRatio": 1.101
+    "inkRatio": 0.968
   },
   {
     "id": "DT-59",
@@ -2005,7 +2005,7 @@
       "vi": "TRÚT-phâu"
     },
     "ink": "DT-59",
-    "inkRatio": 0.866
+    "inkRatio": 0.874
   },
   {
     "id": "DT-60",
@@ -2039,7 +2039,7 @@
       "vi": "BIU-ti-phâu"
     },
     "ink": "DT-60",
-    "inkRatio": 0.887
+    "inkRatio": 0.801
   },
   {
     "id": "DT-61",
@@ -2073,7 +2073,7 @@
       "vi": "xì-TRONG"
     },
     "ink": "DT-61",
-    "inkRatio": 0.857
+    "inkRatio": 0.855
   },
   {
     "id": "DT-62",
@@ -2107,7 +2107,7 @@
       "vi": "gơ-RẾT PHO-chơn"
     },
     "ink": "DT-62",
-    "inkRatio": 0.95
+    "inkRatio": 0.953
   },
   {
     "id": "DT-63",
@@ -2175,7 +2175,7 @@
       "vi": "CAI-nẹt"
     },
     "ink": "DT-64",
-    "inkRatio": 0.832
+    "inkRatio": 0.835
   },
   {
     "id": "DT-65",
@@ -2209,7 +2209,7 @@
       "vi": "gơ-RẾT"
     },
     "ink": "DT-65",
-    "inkRatio": 0.808
+    "inkRatio": 0.809
   },
   {
     "id": "DT-66",
@@ -2243,7 +2243,7 @@
       "vi": "xì-MÁT"
     },
     "ink": "DT-66",
-    "inkRatio": 1.051
+    "inkRatio": 1.045
   },
   {
     "id": "DT-67",
@@ -2277,7 +2277,7 @@
       "vi": "bơ-LU-minh"
     },
     "ink": "DT-67",
-    "inkRatio": 0.865
+    "inkRatio": 0.856
   },
   {
     "id": "DT-68",
@@ -2311,7 +2311,7 @@
       "vi": "HÉP-pi i-VEN"
     },
     "ink": "DT-68",
-    "inkRatio": 0.859
+    "inkRatio": 0.864
   },
   {
     "id": "DT-69",
@@ -2345,7 +2345,7 @@
       "vi": "GÚT NÊM"
     },
     "ink": "DT-69",
-    "inkRatio": 0.967
+    "inkRatio": 0.962
   },
   {
     "id": "DT-70",
@@ -2379,7 +2379,7 @@
       "vi": "PHỚT pơ-LẾT"
     },
     "ink": "DT-70",
-    "inkRatio": 0.942
+    "inkRatio": 0.826
   },
   {
     "id": "DT-71",
@@ -2447,7 +2447,7 @@
       "vi": "E-lơ-gơn"
     },
     "ink": "DT-72",
-    "inkRatio": 0.934
+    "inkRatio": 0.932
   },
   {
     "id": "A-01",
@@ -2489,7 +2489,7 @@
       "vi": "gơ-RẾT bơ-LE-xinh"
     },
     "ink": "A-01",
-    "inkRatio": 0.502
+    "inkRatio": 0.555
   },
   {
     "id": "A-02",
@@ -2531,7 +2531,7 @@
       "vi": "gơ-RẾT bơ-LE-xinh"
     },
     "ink": "A-02",
-    "inkRatio": 0.557
+    "inkRatio": 0.6
   },
   {
     "id": "A-03",
@@ -2573,7 +2573,7 @@
       "vi": "GÚT LẮC"
     },
     "ink": "A-03",
-    "inkRatio": 0.561
+    "inkRatio": 0.503
   },
   {
     "id": "A-04",
@@ -2615,7 +2615,7 @@
       "vi": "GÚT BÍT-nẹt"
     },
     "ink": "A-04",
-    "inkRatio": 0.47
+    "inkRatio": 0.532
   },
   {
     "id": "A-05",
@@ -2657,7 +2657,7 @@
       "vi": "GÚT LẮC"
     },
     "ink": "A-05",
-    "inkRatio": 0.535
+    "inkRatio": 0.628
   },
   {
     "id": "A-06",
@@ -2699,7 +2699,7 @@
       "vi": "GÚT BÍT-nẹt"
     },
     "ink": "A-06",
-    "inkRatio": 0.508
+    "inkRatio": 0.533
   },
   {
     "id": "A-07",
@@ -2741,7 +2741,7 @@
       "vi": "GÚT BÍT-nẹt"
     },
     "ink": "A-07",
-    "inkRatio": 0.511
+    "inkRatio": 0.472
   },
   {
     "id": "A-08",
@@ -2783,7 +2783,7 @@
       "vi": "gơ-LO-ri"
     },
     "ink": "A-08",
-    "inkRatio": 0.436
+    "inkRatio": 0.41
   },
   {
     "id": "A-09",
@@ -2825,7 +2825,7 @@
       "vi": "OEN-thơ"
     },
     "ink": "A-09",
-    "inkRatio": 0.493
+    "inkRatio": 0.495
   },
   {
     "id": "A-10",
@@ -2993,7 +2993,7 @@
       "vi": "OEN-cơm OEN-thơ"
     },
     "ink": "A-13",
-    "inkRatio": 0.582
+    "inkRatio": 0.581
   },
   {
     "id": "A-14",
@@ -3035,7 +3035,7 @@
       "vi": "OEN-thơ"
     },
     "ink": "A-14",
-    "inkRatio": 0.55
+    "inkRatio": 0.583
   },
   {
     "id": "A-15",
@@ -3077,7 +3077,7 @@
       "vi": "GÚT PHO-chơn"
     },
     "ink": "A-15",
-    "inkRatio": 0.596
+    "inkRatio": 0.536
   },
   {
     "id": "A-16",
@@ -3119,7 +3119,7 @@
       "vi": "MU-vinh PHO-oạt"
     },
     "ink": "A-16",
-    "inkRatio": 0.488
+    "inkRatio": 0.484
   },
   {
     "id": "A-17",
@@ -3161,7 +3161,7 @@
       "vi": "xặc-XÉT"
     },
     "ink": "A-17",
-    "inkRatio": 0.423
+    "inkRatio": 0.421
   },
   {
     "id": "A-18",
@@ -3203,7 +3203,7 @@
       "vi": "xặc-XÉT"
     },
     "ink": "A-18",
-    "inkRatio": 0.498
+    "inkRatio": 0.465
   },
   {
     "id": "A-19",
@@ -3245,7 +3245,8 @@
       "vi": "xì-MÚT XÂY-linh"
     },
     "ink": "A-19",
-    "inkRatio": 0.66
+    "inkRatio": 0.633,
+    "inkPhoto": true
   },
   {
     "id": "A-20",
@@ -3287,7 +3288,8 @@
       "vi": "xì-MÚT XÂY-linh"
     },
     "ink": "A-20",
-    "inkRatio": 0.646
+    "inkRatio": 0.646,
+    "inkPhoto": true
   },
   {
     "id": "A-21",
@@ -3329,7 +3331,8 @@
       "vi": "gơ-LO-ri"
     },
     "ink": "A-21",
-    "inkRatio": 0.632
+    "inkRatio": 0.604,
+    "inkPhoto": true
   },
   {
     "id": "A-22",
@@ -3371,7 +3374,7 @@
       "vi": "GÚT BÍT-nẹt"
     },
     "ink": "A-22",
-    "inkRatio": 0.562
+    "inkRatio": 0.559
   },
   {
     "id": "A-23",
@@ -3413,7 +3416,7 @@
       "vi": "GÚT BÍT-nẹt"
     },
     "ink": "A-23",
-    "inkRatio": 0.492
+    "inkRatio": 0.495
   },
   {
     "id": "A-24",
@@ -3455,7 +3458,7 @@
       "vi": "HÉP-pi UỚC"
     },
     "ink": "A-24",
-    "inkRatio": 0.599
+    "inkRatio": 0.601
   },
   {
     "id": "A-25",
@@ -3497,7 +3500,7 @@
       "vi": "CHEN-xơ"
     },
     "ink": "A-25",
-    "inkRatio": 0.51
+    "inkRatio": 0.49
   },
   {
     "id": "A-26",
@@ -3539,7 +3542,7 @@
       "vi": "NIU xì-TÁT"
     },
     "ink": "A-26",
-    "inkRatio": 0.505
+    "inkRatio": 0.491
   },
   {
     "id": "A-27",
@@ -3581,7 +3584,7 @@
       "vi": "CHEN-xơ"
     },
     "ink": "A-27",
-    "inkRatio": 0.452
+    "inkRatio": 0.448
   },
   {
     "id": "B-01",
@@ -3623,7 +3626,7 @@
       "vi": "I-di LAI"
     },
     "ink": "B-01",
-    "inkRatio": 0.556
+    "inkRatio": 0.74
   },
   {
     "id": "B-02",
@@ -3665,7 +3668,7 @@
       "vi": "PÍT ơn GIOI"
     },
     "ink": "B-02",
-    "inkRatio": 0.67
+    "inkRatio": 0.641
   },
   {
     "id": "B-03",
@@ -3707,7 +3710,7 @@
       "vi": "HEN-thơ ơn PÍT"
     },
     "ink": "B-03",
-    "inkRatio": 0.659
+    "inkRatio": 0.657
   },
   {
     "id": "B-04",
@@ -3749,7 +3752,7 @@
       "vi": "PÍT"
     },
     "ink": "B-04",
-    "inkRatio": 0.629
+    "inkRatio": 0.658
   },
   {
     "id": "B-05",
@@ -3791,7 +3794,7 @@
       "vi": "HÉP-pi-nẹt"
     },
     "ink": "B-05",
-    "inkRatio": 0.485
+    "inkRatio": 0.554
   },
   {
     "id": "B-06",
@@ -3833,7 +3836,7 @@
       "vi": "HEN-thơ ơn GIOI"
     },
     "ink": "B-06",
-    "inkRatio": 0.605
+    "inkRatio": 0.577
   },
   {
     "id": "B-07",
@@ -3875,7 +3878,7 @@
       "vi": "HEN-thi ơn OEN-thi"
     },
     "ink": "B-07",
-    "inkRatio": 0.573
+    "inkRatio": 0.475
   },
   {
     "id": "B-08",
@@ -3959,7 +3962,7 @@
       "vi": "HEN-thơ ơn PÍT"
     },
     "ink": "B-09",
-    "inkRatio": 0.544
+    "inkRatio": 0.486
   },
   {
     "id": "B-10",
@@ -4001,7 +4004,7 @@
       "vi": "GÚT PHO-chơn"
     },
     "ink": "B-10",
-    "inkRatio": 0.602
+    "inkRatio": 0.613
   },
   {
     "id": "B-11",
@@ -4043,7 +4046,7 @@
       "vi": "HÉP-pi HÁT"
     },
     "ink": "B-11",
-    "inkRatio": 0.56
+    "inkRatio": 0.692
   },
   {
     "id": "B-12",
@@ -4085,7 +4088,7 @@
       "vi": "HÉP-pi-nẹt"
     },
     "ink": "B-12",
-    "inkRatio": 0.578
+    "inkRatio": 0.521
   },
   {
     "id": "B-13",
@@ -4127,7 +4130,7 @@
       "vi": "HÉP-pi ME-rịch"
     },
     "ink": "B-13",
-    "inkRatio": 0.588
+    "inkRatio": 0.54
   },
   {
     "id": "B-14",
@@ -4169,7 +4172,7 @@
       "vi": "phơ-LAI HAI"
     },
     "ink": "B-14",
-    "inkRatio": 0.478
+    "inkRatio": 0.538
   },
   {
     "id": "B-15",
@@ -4211,7 +4214,7 @@
       "vi": "gơ-RẾT GHÊN"
     },
     "ink": "B-15",
-    "inkRatio": 0.557
+    "inkRatio": 0.648
   },
   {
     "id": "B-16",
@@ -4253,7 +4256,7 @@
       "vi": "GÚT ĐÍCH"
     },
     "ink": "B-16",
-    "inkRatio": 0.485
+    "inkRatio": 0.51
   },
   {
     "id": "B-17",
@@ -4295,7 +4298,7 @@
       "vi": "GÚT-UY-lơ"
     },
     "ink": "B-17",
-    "inkRatio": 0.457
+    "inkRatio": 0.429
   },
   {
     "id": "B-18",
@@ -4337,7 +4340,7 @@
       "vi": "CAI HÁT"
     },
     "ink": "B-18",
-    "inkRatio": 0.528
+    "inkRatio": 0.474
   },
   {
     "id": "B-19",
@@ -4379,7 +4382,7 @@
       "vi": "HÉP-pi-nẹt"
     },
     "ink": "B-19",
-    "inkRatio": 0.655
+    "inkRatio": 0.657
   },
   {
     "id": "B-20",
@@ -4421,7 +4424,7 @@
       "vi": "MẮT HÉP-pi-nẹt"
     },
     "ink": "B-20",
-    "inkRatio": 0.558
+    "inkRatio": 0.591
   },
   {
     "id": "B-21",
@@ -4463,7 +4466,7 @@
       "vi": "gơ-RẾT HÉP-pi-nẹt"
     },
     "ink": "B-21",
-    "inkRatio": 0.579
+    "inkRatio": 0.535
   },
   {
     "id": "B-22",
@@ -4505,7 +4508,7 @@
       "vi": "CAM MAI"
     },
     "ink": "B-22",
-    "inkRatio": 0.548
+    "inkRatio": 0.545
   },
   {
     "id": "B-23",
@@ -4547,7 +4550,7 @@
       "vi": "UY-đơm"
     },
     "ink": "B-23",
-    "inkRatio": 0.497
+    "inkRatio": 0.461
   },
   {
     "id": "B-24",
@@ -4589,7 +4592,7 @@
       "vi": "A-nịt HÁT"
     },
     "ink": "B-24",
-    "inkRatio": 0.653
+    "inkRatio": 0.496
   },
   {
     "id": "B-25",
@@ -4631,7 +4634,7 @@
       "vi": "ri-xì-PÉC PE-rơn"
     },
     "ink": "B-25",
-    "inkRatio": 0.429
+    "inkRatio": 0.475
   },
   {
     "id": "B-26",
@@ -4673,7 +4676,7 @@
       "vi": "HA-mơ-ni"
     },
     "ink": "B-26",
-    "inkRatio": 0.456
+    "inkRatio": 0.531
   },
   {
     "id": "B-27",
@@ -4757,7 +4760,7 @@
       "vi": "LONG LAI"
     },
     "ink": "C-01",
-    "inkRatio": 0.553
+    "inkRatio": 0.587
   },
   {
     "id": "C-02",
@@ -4799,7 +4802,7 @@
       "vi": "LONG LAI"
     },
     "ink": "C-02",
-    "inkRatio": 0.549
+    "inkRatio": 0.591
   },
   {
     "id": "C-03",
@@ -4841,7 +4844,7 @@
       "vi": "LONG LAI"
     },
     "ink": "C-03",
-    "inkRatio": 0.472
+    "inkRatio": 0.541
   },
   {
     "id": "C-04",
@@ -4883,7 +4886,7 @@
       "vi": "CƠ-rịch"
     },
     "ink": "C-04",
-    "inkRatio": 0.556
+    "inkRatio": 0.562
   },
   {
     "id": "C-05",
@@ -4925,7 +4928,7 @@
       "vi": "bơ-RẾP"
     },
     "ink": "C-05",
-    "inkRatio": 0.495
+    "inkRatio": 0.585
   },
   {
     "id": "C-06",
@@ -4967,7 +4970,7 @@
       "vi": "xì-TRONG"
     },
     "ink": "C-06",
-    "inkRatio": 0.451
+    "inkRatio": 0.477
   },
   {
     "id": "C-07",
@@ -5009,7 +5012,7 @@
       "vi": "xì-TRONG UY-lơ"
     },
     "ink": "C-07",
-    "inkRatio": 0.482
+    "inkRatio": 0.441
   },
   {
     "id": "C-08",
@@ -5051,7 +5054,7 @@
       "vi": "CAN-phơ-đơn"
     },
     "ink": "C-08",
-    "inkRatio": 0.484
+    "inkRatio": 0.463
   },
   {
     "id": "C-09",
@@ -5135,7 +5138,7 @@
       "vi": "A-nơ"
     },
     "ink": "C-10",
-    "inkRatio": 0.515
+    "inkRatio": 0.528
   },
   {
     "id": "C-11",
@@ -5177,7 +5180,7 @@
       "vi": "bơ-RẾP ơn CAI"
     },
     "ink": "C-11",
-    "inkRatio": 0.519
+    "inkRatio": 0.57
   },
   {
     "id": "C-12",
@@ -5219,7 +5222,7 @@
       "vi": "GÚT ĐÍCH"
     },
     "ink": "C-12",
-    "inkRatio": 0.556
+    "inkRatio": 0.622
   },
   {
     "id": "C-13",
@@ -5261,7 +5264,7 @@
       "vi": "PIU-ơ HÁT"
     },
     "ink": "C-13",
-    "inkRatio": 0.62
+    "inkRatio": 0.655
   },
   {
     "id": "C-14",
@@ -5303,7 +5306,7 @@
       "vi": "HỐP"
     },
     "ink": "C-14",
-    "inkRatio": 0.485
+    "inkRatio": 0.549
   },
   {
     "id": "C-15",
@@ -5345,7 +5348,7 @@
       "vi": "GIEN-tâu"
     },
     "ink": "C-15",
-    "inkRatio": 0.555
+    "inkRatio": 0.583
   },
   {
     "id": "C-16",
@@ -5387,7 +5390,7 @@
       "vi": "A-nịt"
     },
     "ink": "C-16",
-    "inkRatio": 0.516
+    "inkRatio": 0.518
   },
   {
     "id": "C-17",
@@ -5429,7 +5432,7 @@
       "vi": "xin-XI"
     },
     "ink": "C-17",
-    "inkRatio": 0.511
+    "inkRatio": 0.513
   },
   {
     "id": "C-18",
@@ -5471,7 +5474,7 @@
       "vi": "ơ-UÂY-cơ-ninh"
     },
     "ink": "C-18",
-    "inkRatio": 0.518
+    "inkRatio": 0.52
   },
   {
     "id": "D-01",
@@ -5513,7 +5516,7 @@
       "vi": "PÉT ẹc-DEM"
     },
     "ink": "D-01",
-    "inkRatio": 0.532
+    "inkRatio": 0.53
   },
   {
     "id": "D-02",
@@ -5555,7 +5558,7 @@
       "vi": "ẹc-DEM xặc-XÉT"
     },
     "ink": "D-02",
-    "inkRatio": 0.513
+    "inkRatio": 0.657
   },
   {
     "id": "D-03",
@@ -5597,7 +5600,7 @@
       "vi": "LẮP LƠ-ninh"
     },
     "ink": "D-03",
-    "inkRatio": 0.601
+    "inkRatio": 0.644
   },
   {
     "id": "D-04",
@@ -5639,7 +5642,7 @@
       "vi": "xì-TRONG UY-lơ"
     },
     "ink": "D-04",
-    "inkRatio": 0.493
+    "inkRatio": 0.533
   },
   {
     "id": "D-05",
@@ -5681,7 +5684,7 @@
       "vi": "PHƠM UY-lơ"
     },
     "ink": "D-05",
-    "inkRatio": 0.519
+    "inkRatio": 0.573
   },
   {
     "id": "D-06",
@@ -5723,7 +5726,7 @@
       "vi": "HÁT UỚC"
     },
     "ink": "D-06",
-    "inkRatio": 0.64
+    "inkRatio": 0.634
   },
   {
     "id": "D-07",
@@ -5765,7 +5768,7 @@
       "vi": "GÚT xì-TU-đơn"
     },
     "ink": "D-07",
-    "inkRatio": 0.446
+    "inkRatio": 0.454
   },
   {
     "id": "D-08",
@@ -5807,7 +5810,7 @@
       "vi": "GÚT CHAI"
     },
     "ink": "D-08",
-    "inkRatio": 0.483
+    "inkRatio": 0.535
   },
   {
     "id": "D-09",
@@ -5849,7 +5852,7 @@
       "vi": "HAI GÔN"
     },
     "ink": "D-09",
-    "inkRatio": 0.482
+    "inkRatio": 0.481
   },
   {
     "id": "D-10",
@@ -5891,7 +5894,7 @@
       "vi": "PHƠM"
     },
     "ink": "D-10",
-    "inkRatio": 0.491
+    "inkRatio": 0.517
   },
   {
     "id": "D-11",
@@ -5933,7 +5936,7 @@
       "vi": "xì-TRONG HỐP"
     },
     "ink": "D-11",
-    "inkRatio": 0.461
+    "inkRatio": 0.464
   },
   {
     "id": "D-12",
@@ -5975,7 +5978,7 @@
       "vi": "bơ-RAI MAI"
     },
     "ink": "D-12",
-    "inkRatio": 0.47
+    "inkRatio": 0.475
   },
   {
     "id": "D-13",
@@ -6017,7 +6020,7 @@
       "vi": "ri-xì-PÉC PE-rơn"
     },
     "ink": "D-13",
-    "inkRatio": 0.468
+    "inkRatio": 0.526
   },
   {
     "id": "D-14",
@@ -6059,7 +6062,7 @@
       "vi": "PHU-lơ VÍCH-tơ-ri"
     },
     "ink": "D-14",
-    "inkRatio": 0.566
+    "inkRatio": 0.567
   },
   {
     "id": "D-15",
@@ -6101,7 +6104,7 @@
       "vi": "xặc-XÉT"
     },
     "ink": "D-15",
-    "inkRatio": 0.519
+    "inkRatio": 0.489
   },
   {
     "id": "D-16",
@@ -6143,7 +6146,7 @@
       "vi": "ÉT du UÝCH"
     },
     "ink": "D-16",
-    "inkRatio": 0.516
+    "inkRatio": 0.518
   },
   {
     "id": "D-17",
@@ -6185,7 +6188,7 @@
       "vi": "xì-TRONG UY-lơ"
     },
     "ink": "D-17",
-    "inkRatio": 0.418
+    "inkRatio": 0.42
   },
   {
     "id": "D-18",
@@ -6227,7 +6230,7 @@
       "vi": "PÉT ẹc-DEM"
     },
     "ink": "D-18",
-    "inkRatio": 0.479
+    "inkRatio": 0.597
   },
   {
     "id": "D-19",
@@ -6311,7 +6314,7 @@
       "vi": "OEN bi-HẾP"
     },
     "ink": "D-20",
-    "inkRatio": 0.505
+    "inkRatio": 0.508
   },
   {
     "id": "D-21",
@@ -6353,7 +6356,7 @@
       "vi": "UY-đơm"
     },
     "ink": "D-21",
-    "inkRatio": 0.675
+    "inkRatio": 0.672
   },
   {
     "id": "D-22",
@@ -6395,7 +6398,7 @@
       "vi": "GIEN-nơ-rợt"
     },
     "ink": "D-22",
-    "inkRatio": 0.559
+    "inkRatio": 0.557
   },
   {
     "id": "D-23",
@@ -6437,7 +6440,7 @@
       "vi": "HÁT UỚC"
     },
     "ink": "D-23",
-    "inkRatio": 0.489
+    "inkRatio": 0.526
   },
   {
     "id": "D-24",
@@ -6479,7 +6482,7 @@
       "vi": "xì-MÁT"
     },
     "ink": "D-24",
-    "inkRatio": 0.521
+    "inkRatio": 0.596
   },
   {
     "id": "D-25",
@@ -6521,7 +6524,7 @@
       "vi": "GÚT PHEM-mơ-li"
     },
     "ink": "D-25",
-    "inkRatio": 0.633
+    "inkRatio": 0.505
   },
   {
     "id": "D-26",
@@ -6563,7 +6566,7 @@
       "vi": "GÚT PHO-chơn"
     },
     "ink": "D-26",
-    "inkRatio": 0.462
+    "inkRatio": 0.433
   },
   {
     "id": "D-27",
@@ -6605,7 +6608,7 @@
       "vi": "LA-vơ-bâu"
     },
     "ink": "D-27",
-    "inkRatio": 0.452
+    "inkRatio": 0.454
   },
   {
     "id": "D-28",
@@ -6647,7 +6650,7 @@
       "vi": "GÚT LẮC"
     },
     "ink": "D-28",
-    "inkRatio": 0.463
+    "inkRatio": 0.578
   },
   {
     "id": "D-29",
@@ -6689,7 +6692,7 @@
       "vi": "GÚT LẮC"
     },
     "ink": "D-29",
-    "inkRatio": 0.543
+    "inkRatio": 0.542
   },
   {
     "id": "D-30",
@@ -6731,7 +6734,7 @@
       "vi": "gơ-RẾT CÓT"
     },
     "ink": "D-30",
-    "inkRatio": 0.564
+    "inkRatio": 0.633
   },
   {
     "id": "D-31",
@@ -6773,7 +6776,7 @@
       "vi": "GÚT CHEN-xơ"
     },
     "ink": "D-31",
-    "inkRatio": 0.431
+    "inkRatio": 0.515
   },
   {
     "id": "D-32",
@@ -6815,7 +6818,7 @@
       "vi": "GÚT PHO-chơn"
     },
     "ink": "D-32",
-    "inkRatio": 0.503
+    "inkRatio": 0.558
   },
   {
     "id": "D-33",
@@ -6857,7 +6860,7 @@
       "vi": "xì-TRONG xì-PI-rợt"
     },
     "ink": "D-33",
-    "inkRatio": 0.574
+    "inkRatio": 0.569
   },
   {
     "id": "D-34",
@@ -6899,7 +6902,7 @@
       "vi": "LOI-âu-ti"
     },
     "ink": "D-34",
-    "inkRatio": 0.435
+    "inkRatio": 0.463
   },
   {
     "id": "D-35",
@@ -6941,7 +6944,7 @@
       "vi": "GIEN-tâu-mơn"
     },
     "ink": "D-35",
-    "inkRatio": 0.405
+    "inkRatio": 0.399
   },
   {
     "id": "D-36",
@@ -6983,7 +6986,7 @@
       "vi": "em-BI-sơn"
     },
     "ink": "D-36",
-    "inkRatio": 0.502
+    "inkRatio": 0.541
   },
   {
     "id": "E-01",
@@ -7025,7 +7028,7 @@
       "vi": "A-nơ"
     },
     "ink": "E-01",
-    "inkRatio": 0.539
+    "inkRatio": 0.54
   },
   {
     "id": "E-02",
@@ -7067,7 +7070,7 @@
       "vi": "bơ-LE-xinh"
     },
     "ink": "E-02",
-    "inkRatio": 0.467
+    "inkRatio": 0.524
   },
   {
     "id": "E-03",
@@ -7109,7 +7112,7 @@
       "vi": "MO OEN-thơ"
     },
     "ink": "E-03",
-    "inkRatio": 0.551
+    "inkRatio": 0.627
   },
   {
     "id": "E-04",
@@ -7151,7 +7154,7 @@
       "vi": "gơ-LO-ri"
     },
     "ink": "E-04",
-    "inkRatio": 0.482
+    "inkRatio": 0.458
   },
   {
     "id": "E-05",
@@ -7193,7 +7196,7 @@
       "vi": "OEN-thơ"
     },
     "ink": "E-05",
-    "inkRatio": 0.49
+    "inkRatio": 0.429
   },
   {
     "id": "E-06",
@@ -7235,7 +7238,7 @@
       "vi": "pơ-LEN-ti"
     },
     "ink": "E-06",
-    "inkRatio": 0.561
+    "inkRatio": 0.605
   },
   {
     "id": "E-07",
@@ -7277,7 +7280,7 @@
       "vi": "XÉT-tợt-phai"
     },
     "ink": "E-07",
-    "inkRatio": 0.503
+    "inkRatio": 0.497
   },
   {
     "id": "E-08",
@@ -7319,7 +7322,7 @@
       "vi": "UÝCH CĂM TRU"
     },
     "ink": "E-08",
-    "inkRatio": 0.462
+    "inkRatio": 0.597
   },
   {
     "id": "E-09",
@@ -7361,7 +7364,7 @@
       "vi": "A-nơ"
     },
     "ink": "E-09",
-    "inkRatio": 0.443
+    "inkRatio": 0.457
   },
   {
     "id": "TN-01",
@@ -7420,7 +7423,7 @@
       "vi": "PÍT-phâu LAI"
     },
     "ink": "TN-01",
-    "inkRatio": 1.14
+    "inkRatio": 1.225
   },
   {
     "id": "TN-02",
@@ -7478,7 +7481,7 @@
       "vi": "PHAI bơ-LE-xinh"
     },
     "ink": "TN-02",
-    "inkRatio": 1.183
+    "inkRatio": 1.156
   },
   {
     "id": "TN-03",
@@ -7536,7 +7539,7 @@
       "vi": "HE-vơn bơ-LE-xinh"
     },
     "ink": "TN-03",
-    "inkRatio": 1.065
+    "inkRatio": 1.06
   },
   {
     "id": "TN-04",
@@ -7594,7 +7597,7 @@
       "vi": "xì-MÁT ơn OAI"
     },
     "ink": "TN-04",
-    "inkRatio": 1.165
+    "inkRatio": 1.14
   },
   {
     "id": "TN-05",
@@ -7652,7 +7655,7 @@
       "vi": "xì-TA-đi ơn xật-XÍT"
     },
     "ink": "TN-05",
-    "inkRatio": 1.247
+    "inkRatio": 1.251
   },
   {
     "id": "TN-06",
@@ -7710,7 +7713,7 @@
       "vi": "RAI-dinh cơ-RI-ơ"
     },
     "ink": "TN-06",
-    "inkRatio": 1.276
+    "inkRatio": 1.238
   },
   {
     "id": "TN-07",
@@ -7768,7 +7771,7 @@
       "vi": "ON du UÝCH"
     },
     "ink": "TN-07",
-    "inkRatio": 1.101
+    "inkRatio": 1.02
   },
   {
     "id": "TN-08",
@@ -7826,7 +7829,7 @@
       "vi": "xì-MÚT XÂY-linh"
     },
     "ink": "TN-08",
-    "inkRatio": 1.085
+    "inkRatio": 1.087
   },
   {
     "id": "TN-09",
@@ -7884,7 +7887,7 @@
       "vi": "ON GÔ OEN"
     },
     "ink": "TN-09",
-    "inkRatio": 1.203
+    "inkRatio": 1.12
   },
   {
     "id": "TN-10",
@@ -7942,7 +7945,7 @@
       "vi": "QUÍCH xặc-XÉT"
     },
     "ink": "TN-10",
-    "inkRatio": 1.047
+    "inkRatio": 1.14
   },
   {
     "id": "TN-11",
@@ -8116,7 +8119,7 @@
       "vi": "GÁT HE-lợp UỚC-cơ"
     },
     "ink": "TN-13",
-    "inkRatio": 1.018
+    "inkRatio": 1.091
   },
   {
     "id": "TN-14",
@@ -8174,7 +8177,7 @@
       "vi": "PIU-ơ ơn HÉP-pi"
     },
     "ink": "TN-14",
-    "inkRatio": 1.014
+    "inkRatio": 1.04
   },
   {
     "id": "TN-15",
@@ -8232,7 +8235,7 @@
       "vi": "PÂY-sơn PÂY"
     },
     "ink": "TN-15",
-    "inkRatio": 1.101
+    "inkRatio": 1.138
   },
   {
     "id": "TN-16",
@@ -8290,7 +8293,7 @@
       "vi": "gơ-RÔ ÔN tơ-GHE-đơ"
     },
     "ink": "TN-16",
-    "inkRatio": 1.018
+    "inkRatio": 1.02
   },
   {
     "id": "TN-17",
@@ -8348,7 +8351,7 @@
       "vi": "bơ-LE-xinh ẹt HÔM"
     },
     "ink": "TN-17",
-    "inkRatio": 0.981
+    "inkRatio": 0.936
   },
   {
     "id": "TN-18",
@@ -8406,7 +8409,7 @@
       "vi": "HA-mơ-ni PHỚT"
     },
     "ink": "TN-18",
-    "inkRatio": 1.058
+    "inkRatio": 1.13
   },
   {
     "id": "BR-01-03",
@@ -8448,7 +8451,7 @@
       "vi": "TÁP xì-TU-đơn"
     },
     "ink": "BR-01-03",
-    "inkRatio": 1.208
+    "inkRatio": 1.21
   },
   {
     "id": "BR-01-04",
@@ -8490,7 +8493,7 @@
       "vi": "I-di ẹc-DEM"
     },
     "ink": "BR-01-04",
-    "inkRatio": 1.322
+    "inkRatio": 1.32
   },
   {
     "id": "BR-01-05",
@@ -8532,7 +8535,7 @@
       "vi": "gơ-RẾT ẹc-DEM"
     },
     "ink": "BR-01-05",
-    "inkRatio": 1.379
+    "inkRatio": 1.382
   },
   {
     "id": "BR-02-01",
@@ -8566,7 +8569,7 @@
       "vi": "PHEM-mơ-li"
     },
     "ink": "BR-02-01",
-    "inkRatio": 0.997
+    "inkRatio": 0.945
   },
   {
     "id": "BR-02-02",
@@ -8682,7 +8685,7 @@
       "vi": "PÂY-sơn"
     },
     "ink": "BR-03-01",
-    "inkRatio": 3.5
+    "inkRatio": 3.516
   },
   {
     "id": "BR-03-02",
@@ -8806,6 +8809,6 @@
       "vi": "LOI-âu-ti"
     },
     "ink": "BR-03-03",
-    "inkRatio": 3.177
+    "inkRatio": 3.141
   }
 ]

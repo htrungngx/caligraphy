@@ -19,17 +19,18 @@ const back = href(`/vi/words/${word.id}/`);
 ---
 <BaseLayout lang="vi" title={word.reading} bare>
   <div class="show">
+   <div class="show__inner">
     <p class="show__ask">{s.show.ask}</p>
 
     <Plate tone="field" class="show__plate">
       <div class="show__grid">
         <div class="show__ink">
-          <Ink id={word.ink} ratio={word.inkRatio} alt={`${word.reading}: ${word.meaning.vi}`} eager />
+          <Ink id={word.ink} ratio={word.inkRatio} photo={word.inkPhoto} alt={`${word.reading}: ${word.meaning.vi}`} eager />
         </div>
         <Cartouche chars={word.chars} reading={word.reading} size="lg" />
       </div>
       <div class="show__seal">
-        <Seal text="字" size={64} />
+        <Seal text="字" size={52} />
       </div>
     </Plate>
 
@@ -46,8 +47,9 @@ const back = href(`/vi/words/${word.id}/`);
 
     <div class="show__actions">
       <Button variant="secondary" href={back} data-back="true">{s.show.back}</Button>
-      <a class="show__done" href={href('/vi/pay/')}>{s.show.done}</a>
+      <Button href={href('/vi/pay/')}>{s.show.done}</Button>
     </div>
+   </div>
   </div>
 </BaseLayout>
 
@@ -79,28 +81,26 @@ const back = href(`/vi/words/${word.id}/`);
 <style>
   .show {
     min-height: 100dvh;
-    display: flex;
-    flex-direction: column;
-    gap: var(--s-5);
     padding: var(--s-5);
     background: var(--field);
     color: var(--field-text);
   }
-  .show__ask { font: 700 var(--step-2) / var(--lh-tight) var(--font-display); }
+  /* Read at arm's length by an elderly reader: the ask and the word are the largest things on screen. */
+  .show__inner { max-width: 44rem; min-height: calc(100dvh - 2 * var(--s-5)); margin-inline: auto;
+    display: flex; flex-direction: column; gap: var(--s-5); }
+  .show__ask { font: 700 clamp(1.8rem, 6.5vw, 2.6rem) / 1.1 var(--font-display); }
   .show__plate { position: relative; }
   .show__grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--s-4); }
-  .show__ink { display: grid; place-items: center; min-width: 0; }
-  .show__ink { --ink-max: min(52vh, 36rem); width: 100%; }
-  .show__seal { position: absolute; top: var(--s-3); right: var(--s-3); }
-  .show__reading { font-size: var(--step-5); }
-  .show__meaning { font-size: var(--step-2); }
-  .show__rule { border: 0; border-top: var(--rule) solid currentColor; width: 100%; }
-  .show__say { display: grid; gap: var(--s-2); }
-  .show__label { font-size: var(--step-2); }
-  .show__word { font: 600 var(--step-3) / var(--lh-tight) var(--font-body); }
-  .show__word-vi { font: 400 var(--step-3) / var(--lh-tight) var(--font-body); color: var(--text-2); }
-  .show__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4); margin-top: auto; }
-  .show__done { min-height: var(--tap); display: inline-flex; align-items: center; color: inherit; }
+  .show__ink { display: grid; place-items: center; min-width: 0; --ink-max: min(46vh, 30rem); width: 100%; }
+  .show__seal { position: absolute; bottom: var(--s-4); left: var(--s-4); }
+  .show__reading { font-size: clamp(4.5rem, 19vw, 7.5rem); line-height: 1; letter-spacing: -0.03em; }
+  .show__meaning { font-size: clamp(1.6rem, 5.6vw, 2.2rem); line-height: 1.3; }
+  .show__rule { border: 0; border-top: var(--rule) solid currentColor; width: 100%; opacity: 0.5; }
+  .show__say { display: grid; gap: var(--s-1); }
+  .show__label { font-size: var(--step-0); }
+  .show__word { font: 700 var(--step-2) / 1.1 var(--font-body); }
+  .show__word-vi { font: 400 var(--step-2) / 1.1 var(--font-body); color: var(--text-2); }
+  .show__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); margin-top: auto; padding-top: var(--s-4); }
 
   @media (prefers-reduced-motion: no-preference) {
     .show__ink { animation: print-pull var(--t-pull) var(--ease-out) both; }

@@ -18,6 +18,8 @@ const { word, lang } = Astro.props as { word: Word; lang: Lang };
 const s = t(lang);
 const other = otherLang(lang);
 const alt = `${word.reading}: ${word.meaning[lang]}`;
+const syllables = word.reading.split(/\s+/);
+const scripts = [...new Set(word.chars.map((c) => s.word.script[c.script]))].join(' · ');
 ---
 <BaseLayout lang={lang} title={word.reading} altPath={`/${other}/words/${word.id}/`}>
   <div class="wrap word">
@@ -27,7 +29,7 @@ const alt = `${word.reading}: ${word.meaning[lang]}`;
       <Plate tone="field">
         <div class="word__grid">
           <div class="word__ink">
-            <Ink id={word.ink} ratio={word.inkRatio} alt={alt} eager />
+            <Ink id={word.ink} ratio={word.inkRatio} photo={word.inkPhoto} alt={alt} eager />
           </div>
           <Cartouche chars={word.chars} reading={word.reading} size="lg" />
         </div>
@@ -38,14 +40,17 @@ const alt = `${word.reading}: ${word.meaning[lang]}`;
       <h1 lang="vi">{word.reading}</h1>
       {word.title_vi && <p class="word__title" lang="vi">{word.title_vi}</p>}
 
-      <ul class="chars">
-        {word.chars.map((c) => (
-          <li>
-            <span class="han" lang="zh-Hant">{c.char ?? '□'}</span>
-            <span class="muted">{s.word.script[c.script]}</span>
-          </li>
-        ))}
-      </ul>
+      <div class="chars">
+        <ul>
+          {word.chars.map((c, i) => (
+            <li>
+              <span class="han" lang="zh-Hant">{c.char ?? '□'}</span>
+              {syllables.length === word.chars.length && <span class="syl" lang="vi">{syllables[i]}</span>}
+            </li>
+          ))}
+        </ul>
+        <p class="muted">{scripts}</p>
+      </div>
 
       {lang === 'en' && <SayIt word={word} lang={lang} />}
 
@@ -71,9 +76,12 @@ const alt = `${word.reading}: ${word.meaning[lang]}`;
   .word__ink { display: grid; place-items: center; min-width: 0; }
   .word__ink { --ink-max: min(60vh, 28rem); width: 100%; }
   .word__title { font-size: var(--step-1); color: var(--text-2); margin-top: var(--s-2); }
-  .chars { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-5); margin-top: var(--s-4); }
-  .chars li { display: flex; align-items: baseline; gap: var(--s-2); }
+  .chars { margin-top: var(--s-4); }
+  .chars ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-4); }
+  .chars li { display: grid; justify-items: center; gap: var(--s-1); }
   .chars .han { font-size: var(--step-3); line-height: 1; }
+  .chars .syl { font-size: var(--step--1); color: var(--text-2); }
+  .chars p { font-size: var(--step--1); margin-top: var(--s-2); }
   .word__text > * + * { margin-top: var(--s-4); }
   .word__text h2, .word__text :global(h2) { font-size: var(--step-2); margin-top: var(--s-6); }
   .word__show { display: grid; justify-items: start; gap: var(--s-3); margin-top: var(--s-6); }
@@ -81,7 +89,7 @@ const alt = `${word.reading}: ${word.meaning[lang]}`;
   @media (min-width: 64rem) {
     .word { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--s-5); align-items: start; }
     .back { grid-column: 1 / -1; }
-    .word__hero { grid-column: 1 / span 7; }
+    .word__hero { grid-column: 1 / span 7; position: sticky; top: var(--s-5); align-self: start; }
     .word__text { grid-column: 8 / span 5; }
   }
 </style>

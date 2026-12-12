@@ -35,7 +35,6 @@ const stepSeals = ['一', '二', '三', '四'];
           <Ink id={hero.ink} ratio={hero.inkRatio} alt={`${hero.reading}: ${hero.meaning[lang]}`} eager sizes="(min-width: 64rem) 34rem, 70vw" class="hero__ink" />
           <div class="hero__label">
             <Cartouche chars={hero.chars} reading={hero.reading} size="lg" />
-            <Seal text="福" size={40} />
           </div>
         </div>
         <p class="hero__caption"><span lang="vi">{hero.reading}</span>: {hero.meaning[lang].split(';')[0]}</p>
@@ -106,7 +105,8 @@ const stepSeals = ['一', '二', '三', '四'];
   </section>
 
   <section class="wrap section pair" aria-label={`${c.calligrapher.title}, ${c.craft.title}`}>
-    <article class="pair__item">
+    <article class="pair__item pair__who">
+      <Seal text="字" size={44} />
       <h2>{c.calligrapher.title}</h2>
       {portrait && <img class="portrait" src={href(portrait)} alt={name} width="480" height="600" loading="lazy" />}
       {config.calligrapher.name && <p class="name" lang="vi">{name}</p>}
@@ -147,7 +147,7 @@ const stepSeals = ['一', '二', '三', '四'];
 
   .steps-band { background: var(--paper); border-block: var(--rule) solid var(--line); }
   .steps { list-style: none; padding: 0; display: grid; gap: var(--s-5); counter-reset: none; }
-  .steps li { display: grid; grid-template-columns: auto 1fr; gap: var(--s-4); align-items: start; }
+  .steps li { display: grid; grid-template-columns: auto 1fr; gap: var(--s-4); align-items: start; align-content: start; }
   .steps h3 { font-size: var(--step-1); margin-bottom: var(--s-1); }
   .note { font-size: var(--step--1); }
 
@@ -156,6 +156,8 @@ const stepSeals = ['一', '二', '三', '四'];
 
   .pair { display: grid; gap: var(--s-7); }
   .pair__item > * + * { margin-top: var(--s-4); }
+  .pair__who { align-self: start; background: var(--paper); border: var(--rule) solid var(--line); padding: var(--s-6); }
+  .pair__who h2 { font-size: var(--step-3); }
   .portrait { width: 100%; max-width: 20rem; height: auto; border: var(--rule) solid var(--line); }
   .name { font: 700 var(--step-2) / 1.1 var(--font-display); }
 
@@ -170,7 +172,7 @@ const stepSeals = ['一', '二', '三', '四'];
     .hero__plate { order: 2; }
     .hero__print { --ink-max: min(58vh, 30rem); }
     .story { grid-template-columns: 7fr 5fr; align-items: start; }
-    .pair { grid-template-columns: 1fr 1fr; }
+    .pair { grid-template-columns: 5fr 7fr; align-items: start; }
     .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .steps li { grid-template-columns: 1fr; }
     .rack { grid-template-columns: repeat(6, minmax(0, 1fr)); }

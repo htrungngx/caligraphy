@@ -92,20 +92,51 @@ function toWord(e) {
 
 // Returns RGBA raw pixels (RGB = black, alpha = ink coverage) for a crop.
 async function inkFromCrop(file) {
+  // Catalog crops are small (~110–720 px). Upscale 4× (Lanczos) and blur slightly *before* thresholding:
+  // the threshold then cuts a smooth contour through interpolated grey instead of stair-stepped pixels,
+  // and halftone dots in printed pages merge into solid strokes.
+  const meta = await sharp(file).metadata();
+  const scale = Math.max(1, Math.min(4, Math.round(1100 / Math.max(meta.width, meta.height))));
   const { data, info } = await sharp(file)
     .rotate()
     .greyscale()
     .normalise()
+    .resize({ width: meta.width * scale, kernel: 'lanczos3' })
+    .blur(0.45 * scale)
     .raw()
     .toBuffer({ resolveWithObject: true });
   const { width, height } = info;
   const rgba = Buffer.alloc(width * height * 4); // zeroed: RGB stays 0,0,0
-  for (let i = 0; i < width * height; i++) {
-    const lum = data[i] / 255;
-    const t = (LIGHT - lum) / (LIGHT - DARK);
-    rgba[i * 4 + 3] = Math.round(Math.min(1, Math.max(0, t)) * 255);
+  const cut = (light, dark) => {
+    let ink = 0, mid = 0;
+    for (let i = 0; i < width * height; i++) {
+      const lum = data[i] / 255;
+      const t = Math.min(1, Math.max(0, (light - lum) / (light - dark)));
+      const a = Math.round(t * t * (3 - 2 * t) * 255); // smoothstep: crisp edge, soft 1–2px antialias
+      rgba[i * 4 + 3] = a;
+      if (a > 20) { ink++; if (a < 200) mid++; }
+    }
+    return ink ? mid / ink : 0;
+  };
+  // Halftone-printed catalog pages (e.g. A-19…A-21) leave grey speckle: when most "ink" is half-transparent,
+  // cut again with a much darker threshold so only the solid strokes remain.
+  const noise = cut(LIGHT, DARK);
+  return { rgba, width, height, noise };
+}
+
+// Scans too noisy for a clean cut-out (halftone-printed pages, e.g. A-19…A-21) ship as the honest
+// photograph instead, flagged `inkPhoto` so the page shows it as a photo, not as clean ink.
+// These are listed in the build summary for re-photographing.
+const NOISE_LIMIT = 0.5;
+async function makePhoto(id) {
+  const input = path.join(CROPS, `${id}.jpg`);
+  const meta = await sharp(input).metadata();
+  for (const w of INK_WIDTHS) {
+    await sharp(input).rotate().greyscale().normalise()
+      .resize({ width: Math.min(w, meta.width * 3), kernel: 'lanczos3' })
+      .webp({ quality: WEBP_QUALITY }).toFile(path.join(INK_DIR, `${id}-${w}.webp`));
   }
-  return { rgba, width, height };
+  return Math.round((meta.width / meta.height) * 1000) / 1000;
 }
 
 
@@ -233,13 +264,22 @@ async function main() {
   await fs.mkdir(INK_DIR, { recursive: true });
   let inksWritten = 0;
   let inksSkipped = 0;
+  const photos = [];
   for (const word of words) {
     const input = path.join(CROPS, `${word.id}.jpg`);
     const ink = await inkFromCrop(input);
+    if (ink.noise > NOISE_LIMIT) {
+      word.inkRatio = await makePhoto(word.id);
+      word.inkPhoto = true;
+      photos.push(word.id);
+      continue;
+    }
     const result = await makeInk(word.id, ink);
     word.inkRatio = result.ratio;
     if (result.skipped) inksSkipped++; else inksWritten++;
   }
+
+  if (photos.length) console.log(`Shown as photos (scan too noisy for a cut-out; re-photograph): ${photos.join(', ')}`);
 
   // Words file
   await fs.mkdir(path.dirname(WORDS_OUT), { recursive: true });
