@@ -3,6 +3,11 @@ import os, sys, unittest
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import verify, vnphon
 
+# Some known answers look characters up in the local reference cache (reference/hvdic, vnpf, unihan).
+# Those sources are third-party and gitignored, so a clean checkout (CI) skips these tests.
+HAS_CACHE = all(os.path.isdir(os.path.join(verify.REF, d)) for d in ("hvdic", "vnpf", "unihan"))
+needs_cache = unittest.skipUnless(HAS_CACHE, "reference cache not present (run tools/refcache.py locally)")
+
 
 def entry(reading, chars, flags=()):
     return {"reading": reading, "flags": list(flags),
@@ -16,15 +21,18 @@ class ReadingTraps(unittest.TestCase):
     def test_sharp_teeth_lookalike_rejected(self):
         self.assertTrue(self.errs(entry("Học giỏi", [("學", "han"), ("䶪", "nom")])))
 
+    @needs_cache
     def test_gioi_correct_accepted(self):
         self.assertEqual(self.errs(entry("Học giỏi", [("學", "han"), ("𡤟", "nom")])), [])
 
     def test_mo_lookalike_rejected(self):
         self.assertTrue(self.errs(entry("Chăm ngoan", [("𢠩", "nom"), ("頑", "han")])))
 
+    @needs_cache
     def test_cham_correct_accepted(self):
         self.assertEqual(self.errs(entry("Chăm ngoan", [("𢟙", "nom"), ("頑", "han")])), [])
 
+    @needs_cache
     def test_do_sound_loan_accepted(self):
         self.assertEqual(self.errs(entry("Đỗ đạt", [("杜", "nom"), ("達", "han")])), [])
 
@@ -69,6 +77,7 @@ def content(**kw):
 
 
 class ContentRules(unittest.TestCase):
+    @needs_cache
     def test_good_content_passes(self):
         e = content()
         self.assertEqual(verify.check_text(e), [])

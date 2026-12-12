@@ -1,0 +1,49 @@
+---
+/** The VietQR transfer code. Shown only when payment is enabled and complete; otherwise a placeholder. Never prints account fields when not ready. */
+import Plate from './Plate.astro';
+import Seal from './Seal.astro';
+import { config } from '../../site.config';
+import { paymentReady, vietQrUrl } from '../lib/vietqr';
+import { t, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const pay = config.payment;
+const ready = paymentReady(pay);
+const src = paymentReady(pay)
+  ? vietQrUrl({ bank: pay.bank, account: pay.account, accountName: pay.accountName, note: 'Xin chu' })
+  : '';
+const labels = lang === 'vi'
+  ? { name: 'Chủ tài khoản', bank: 'Ngân hàng', account: 'Số tài khoản' }
+  : { name: 'Account name', bank: 'Bank', account: 'Account number' };
+---
+{ready ? (
+  <Plate as="section" class="pay-qr">
+    <img class="pay-qr__img" src={src} width="280" height="280" alt={s.pay.scan} loading="lazy" />
+    <dl class="pay-qr__details">
+      <dt>{labels.name}</dt>
+      <dd>{pay.accountName}</dd>
+      <dt>{labels.bank}</dt>
+      <dd>{pay.bank}</dd>
+      <dt>{labels.account}</dt>
+      <dd>{pay.account}</dd>
+    </dl>
+    <p class="pay-qr__caption muted">{s.pay.scan}</p>
+  </Plate>
+) : (
+  <Plate as="section" class="pay-qr">
+    <div class="pay-qr__seal"><Seal text="祿" size={56} /></div>
+    <p>{s.pay.soon}</p>
+  </Plate>
+)}
+
+<style>
+  .pay-qr { max-width: 34rem; margin-inline: auto; text-align: center; }
+  .pay-qr__img { display: block; width: 100%; max-width: 280px; height: auto; margin-inline: auto; }
+  .pay-qr__details { display: grid; grid-template-columns: auto 1fr; gap: var(--s-2) var(--s-4); margin-top: var(--s-5); text-align: left; }
+  .pay-qr__details dt { color: color-mix(in srgb, var(--text) 72%, transparent); }
+  .pay-qr__details dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+  .pay-qr__caption { margin-top: var(--s-4); font-size: var(--step--1); }
+  .pay-qr__seal { display: flex; justify-content: center; margin-bottom: var(--s-4); }
+</style>

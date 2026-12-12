@@ -1,0 +1,20 @@
+# Code owners are requested for review automatically on pull requests.
+# Later rules win, so the most specific paths are listed last.
+
+*                               @htrungngx
+
+# Catalog content: what the calligrapher approved. Cultural accuracy matters here.
+/output/                        @htrungngx
+/tools/                         @htrungngx
+/docs/research/                 @htrungngx
+/site/src/content/              @htrungngx
+/site/src/data/                 @htrungngx
+
+# Payment and family details (bank account, name, portrait).
+/site/site.config.ts            @htrungngx
+
+# Build, CI and deployment.
+/.github/                       @htrungngx
+/Dockerfile                     @htrungngx
+/docker-compose.yml             @htrungngx
+/deploy/                        @htrungngx

@@ -1,0 +1,121 @@
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { describe, expect, it } from 'vitest';
+import { parse, type HTMLElement } from 'node-html-parser';
+import words from '../src/data/words.json';
+
+const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
+const built = existsSync(join(DIST, 'index.html'));
+const SKIP_MSG = 'dist/index.html is missing: run `pnpm build` first';
+
+const list = words as { id: string; sayEn: { vi: string } }[];
+const SAMPLE = ['DT-01', 'A-04', 'TN-16', 'BR-01-03'];
+const LANGS = ['vi', 'en'] as const;
+
+const read = (rel: string) => readFileSync(join(DIST, rel), 'utf8');
+const parseRel = (rel: string) => parse(read(rel));
+
+function walk(dir: string): string[] {
+  return readdirSync(dir).flatMap((name) => {
+    const full = join(dir, name);
+    return statSync(full).isDirectory() ? walk(full) : [full];
+  });
+}
+
+function htmlFiles(): string[] {
+  return walk(DIST)
+    .filter((f) => f.endsWith('.html'))
+    .map((f) => f.slice(DIST.length));
+}
+
+describe.skipIf(!built)(SKIP_MSG, () => {
+  describe('top-level pages', () => {
+    it.each(LANGS)('dist/%s/index.html exists with matching html lang', (lang) => {
+      const rel = `${lang}/index.html`;
+      expect(existsSync(join(DIST, rel))).toBe(true);
+      const root = parseRel(rel);
+      expect(root.querySelector('html')?.getAttribute('lang')).toBe(lang);
+    });
+  });
+
+  describe('word and show pages', () => {
+    it.each(list.map((w) => [w.id] as const))('%s has word pages in both languages', (id) => {
+      for (const lang of LANGS) {
+        expect(existsSync(join(DIST, lang, 'words', id, 'index.html'))).toBe(true);
+      }
+    });
+
+    it.each(list.map((w) => [w.id] as const))('%s has a show page in Vietnamese', (id) => {
+      const rel = `show/${id}/index.html`;
+      expect(existsSync(join(DIST, rel))).toBe(true);
+      expect(parseRel(rel).querySelector('html')?.getAttribute('lang')).toBe('vi');
+    });
+
+    it.each(SAMPLE.map((id) => [id] as const))('%s word page has one primary button to its show page', (id) => {
+      for (const lang of LANGS) {
+        const root = parseRel(`${lang}/words/${id}/index.html`);
+        const primary = root.querySelectorAll('.btn--primary');
+        expect(primary).toHaveLength(1);
+        expect(primary[0].getAttribute('href')?.endsWith(`/show/${id}/`)).toBe(true);
+      }
+    });
+  });
+
+  describe('show page content', () => {
+    it('DT-01 shows the Vietnamese ask, the English word and the say_en reading', () => {
+      const html = read('show/DT-01/index.html');
+      const entry = list.find((w) => w.id === 'DT-01');
+      expect(entry).toBeDefined();
+      expect(html).toContain('Xin ông viết chữ');
+      expect(html).toContain('Happiness');
+      expect(html).toContain(entry!.sayEn.vi);
+    });
+  });
+
+  describe('structure of sample pages', () => {
+    const samplePages = [
+      ...LANGS.map((lang) => `${lang}/index.html`),
+      ...SAMPLE.flatMap((id) => LANGS.map((lang) => `${lang}/words/${id}/index.html`).concat(`show/${id}/index.html`)),
+    ];
+
+    it.each(samplePages)('%s has lang, a title, one h1 and alt on every img', (rel) => {
+      assertStructure(rel);
+    });
+  });
+
+  describe('every built page', () => {
+    const pages = htmlFiles();
+
+    it('there are built html pages', () => {
+      expect(pages.length).toBeGreaterThan(0);
+    });
+
+    it.each(pages.map((p) => [p] as const))('%s has lang, a title, one h1 and alt on every img', (rel) => {
+      assertStructure(rel);
+    });
+  });
+
+  describe('payment', () => {
+    it('the English pay page has no VietQR image while payment is disabled', () => {
+      expect(read('en/pay/index.html')).not.toContain('img.vietqr.io');
+    });
+  });
+
+  describe('no internal field names ship', () => {
+    it.each(['evidence', 'calligrapher_gloss'])('no built html contains "%s"', (needle) => {
+      const hits = htmlFiles().filter((rel) => read(rel).includes(needle));
+      expect(hits).toEqual([]);
+    });
+  });
+});
+
+function assertStructure(rel: string) {
+  const root = parseRel(rel);
+  expect(root.querySelector('html')?.getAttribute('lang'), `${rel}: html lang`).toBeTruthy();
+  expect(root.querySelector('title')?.text.trim(), `${rel}: title`).toBeTruthy();
+  expect(root.querySelectorAll('h1'), `${rel}: h1 count`).toHaveLength(1);
+  const imgs = root.querySelectorAll('img') as HTMLElement[];
+  const missing = imgs.filter((img) => !img.hasAttribute('alt')).map((img) => img.getAttribute('src'));
+  expect(missing, `${rel}: img without alt`).toEqual([]);
+}

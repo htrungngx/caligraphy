@@ -1,0 +1,28 @@
+---
+/** Primary = son seal-red block (one per view). Secondary = ink outline. Press "prints": 1px down, heavier rule. */
+interface Props { href?: string; variant?: 'primary' | 'secondary'; type?: 'button' | 'submit'; class?: string; [k: string]: unknown }
+const { href, variant = 'primary', type = 'button', class: cls, ...rest } = Astro.props;
+const Tag = href ? 'a' : 'button';
+---
+<Tag class:list={['btn', `btn--${variant}`, cls]} href={href} type={href ? undefined : type} {...rest}><slot /></Tag>
+<style>
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--s-3);
+    min-height: var(--tap);
+    padding: var(--s-3) var(--s-5);
+    border: var(--rule) solid var(--line);
+    font: 600 var(--step-0) / 1.2 var(--font-body);
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform var(--t-press) var(--ease-out), box-shadow var(--t-press) var(--ease-out);
+  }
+  .btn--primary { background: var(--son); border-color: var(--line); color: var(--on-accent); }
+  .btn--secondary { background: transparent; color: var(--text); }
+  .btn:hover { box-shadow: inset 0 0 0 1px var(--line); }
+  .btn--secondary:hover { box-shadow: inset 0 0 0 1px var(--line); transform: none; }
+  .btn:active { transform: translateY(1px); border-width: var(--rule-heavy); }
+  @media (prefers-reduced-motion: reduce) { .btn, .btn:hover, .btn:active { transform: none; } }
+</style>

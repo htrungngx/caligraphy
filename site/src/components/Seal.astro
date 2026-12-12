@@ -1,0 +1,28 @@
+---
+/** The red seal (triện): the brand's one red. Holds 1–2 characters or a numeral. */
+interface Props { text: string; size?: number; han?: boolean; label?: string }
+const { text, size = 44, han = true, label } = Astro.props;
+---
+<span
+  class:list={['seal', { han }]}
+  style={`--seal:${size}px`}
+  role={label ? 'img' : undefined}
+  aria-label={label}
+  aria-hidden={label ? undefined : 'true'}
+  lang={han ? 'zh-Hant' : undefined}>{text}</span>
+<style>
+  .seal {
+    display: inline-grid;
+    place-items: center;
+    width: var(--seal);
+    height: var(--seal);
+    flex: none;
+    background: var(--son);
+    color: var(--on-accent);
+    font-family: var(--font-display);
+    font-size: calc(var(--seal) * 0.5);
+    line-height: 1;
+    box-shadow: inset 0 0 0 3px var(--son), inset 0 0 0 4.5px color-mix(in srgb, var(--on-accent) 70%, transparent);
+  }
+  .seal.han { font-family: var(--font-han); font-size: calc(var(--seal) * 0.56); }
+</style>

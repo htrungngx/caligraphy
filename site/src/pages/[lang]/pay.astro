@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PayQR from '../../components/PayQR.astro';
+import { LANGS, otherLang, t, type Lang } from '../../i18n';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const s = t(lang);
+---
+<BaseLayout lang={lang} title={s.pay.title} altPath={`/${otherLang(lang)}/pay/`}>
+  <div class="wrap section">
+    <h1>{s.pay.title}</h1>
+    <PayQR lang={lang} />
+  </div>
+</BaseLayout>

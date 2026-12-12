@@ -1,0 +1,8814 @@
+[
+  {
+    "id": "DT-01",
+    "section": "DT",
+    "reading": "Phúc",
+    "chars": [
+      {
+        "char": "福",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "những sự tốt lành, số may",
+      "en": "Happiness; good fortune; blessings."
+    },
+    "usage": {
+      "vi": "Lời chúc hạnh phúc và may mắn; người lớn tuổi thường xin chữ này, hợp với chữ đầu năm.",
+      "en": "A wish for happiness and good fortune; older people often ask for it, and it suits a new-year wish."
+    },
+    "say": {
+      "respelling": "fook",
+      "tones": [
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Happiness",
+      "vi": "HÉP-pi-nẹt"
+    },
+    "ink": "DT-01",
+    "inkRatio": 0.99
+  },
+  {
+    "id": "DT-02",
+    "section": "DT",
+    "reading": "Lộc",
+    "chars": [
+      {
+        "char": "祿",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "phúc, tốt lành, lương bổng của quan lại",
+      "en": "Fortunate; good fortune, blessing; (historically) an official's salary."
+    },
+    "usage": {
+      "vi": "Lời chúc may mắn, tài lộc; hợp để xin đầu năm cho người đi làm.",
+      "en": "A wish for good fortune and prosperity; people who work often ask for it at the start of the new year."
+    },
+    "say": {
+      "respelling": "lohk",
+      "tones": [
+        {
+          "syllable": "Lộc",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good luck",
+      "vi": "GÚT LẮC"
+    },
+    "ink": "DT-02",
+    "inkRatio": 0.95
+  },
+  {
+    "id": "DT-03",
+    "section": "DT",
+    "reading": "Thọ",
+    "chars": [
+      {
+        "char": "壽",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "lâu dài, sống lâu",
+      "en": "Longevity; a long life."
+    },
+    "usage": {
+      "vi": "Lời chúc sống lâu; người lớn tuổi thường xin chữ thọ, hợp làm lời chúc cho ông bà, cha mẹ.",
+      "en": "A wish for a long life; older people often ask for it, and it suits a wish for grandparents or parents."
+    },
+    "say": {
+      "respelling": "taw",
+      "tones": [
+        {
+          "syllable": "Thọ",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Long life",
+      "vi": "LONG LAI"
+    },
+    "ink": "DT-03",
+    "inkRatio": 0.783
+  },
+  {
+    "id": "DT-04",
+    "section": "DT",
+    "reading": "Khang",
+    "chars": [
+      {
+        "char": "康",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "mạnh khỏe",
+      "en": "Good health; healthy and strong."
+    },
+    "usage": {
+      "vi": "Lời chúc sức khỏe, mạnh khỏe cho bản thân và người trong nhà.",
+      "en": "A wish for good health, for yourself and your family."
+    },
+    "say": {
+      "respelling": "khahng",
+      "tones": [
+        {
+          "syllable": "Khang",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good health",
+      "vi": "GÚT HEN-thơ"
+    },
+    "ink": "DT-04",
+    "inkRatio": 0.921
+  },
+  {
+    "id": "DT-05",
+    "section": "DT",
+    "reading": "Ninh",
+    "chars": [
+      {
+        "char": "寧",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "yên ổn",
+      "en": "Safe and sound; peaceful."
+    },
+    "usage": {
+      "vi": "Lời chúc cho cuộc sống yên ổn, bình an của gia đình.",
+      "en": "A wish for a safe and peaceful life, for you and your family."
+    },
+    "say": {
+      "respelling": "ning",
+      "tones": [
+        {
+          "syllable": "Ninh",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Safe and sound",
+      "vi": "XẾP ơn XAO"
+    },
+    "ink": "DT-05",
+    "inkRatio": 0.856
+  },
+  {
+    "id": "DT-06",
+    "section": "DT",
+    "reading": "Đức",
+    "chars": [
+      {
+        "char": "德",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "phẩm hạnh, cái đạo để lập thân",
+      "en": "Morality; virtue."
+    },
+    "usage": {
+      "vi": "Chữ nhắc về phẩm hạnh; người lớn tuổi thường xin chữ Đức.",
+      "en": "A reminder to live with virtue; older people often ask for this word."
+    },
+    "say": {
+      "respelling": "dook",
+      "tones": [
+        {
+          "syllable": "Đức",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Goodness",
+      "vi": "GÚT-nẹt"
+    },
+    "ink": "DT-06",
+    "inkRatio": 0.939
+  },
+  {
+    "id": "DT-07",
+    "section": "DT",
+    "reading": "Phú",
+    "chars": [
+      {
+        "char": "富",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "giàu có của cải, tiền bạc",
+      "en": "Rich; wealth."
+    },
+    "usage": {
+      "vi": "Lời chúc giàu có, của cải đầy đủ.",
+      "en": "A wish for wealth and plenty."
+    },
+    "say": {
+      "respelling": "foo",
+      "tones": [
+        {
+          "syllable": "Phú",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Wealth",
+      "vi": "OEN-thơ"
+    },
+    "ink": "DT-07",
+    "inkRatio": 0.752
+  },
+  {
+    "id": "DT-08",
+    "section": "DT",
+    "reading": "Quý",
+    "chars": [
+      {
+        "char": "貴",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "người được tôn kính, coi trọng, địa vị sang trọng",
+      "en": "Noble; honoured and valued, of high standing."
+    },
+    "usage": {
+      "vi": "Lời chúc được tôn kính, coi trọng và có địa vị.",
+      "en": "A wish to be honoured and respected, and to have standing."
+    },
+    "say": {
+      "respelling": "kwee",
+      "tones": [
+        {
+          "syllable": "Quý",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Noble",
+      "vi": "NÔ-bâu"
+    },
+    "ink": "DT-08",
+    "inkRatio": 0.78
+  },
+  {
+    "id": "DT-09",
+    "section": "DT",
+    "reading": "An",
+    "chars": [
+      {
+        "char": "安",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "ổn định, yên ổn",
+      "en": "Tranquillity; peaceful, safe."
+    },
+    "usage": {
+      "vi": "Lời chúc bình an; người đi làm thường xin, thí sinh trước kỳ thi cũng xin.",
+      "en": "A wish for peace and safety; working people ask for it, and so do students before an exam."
+    },
+    "say": {
+      "respelling": "ahn",
+      "tones": [
+        {
+          "syllable": "An",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Peace",
+      "vi": "PÍT"
+    },
+    "ink": "DT-09",
+    "inkRatio": 0.91
+  },
+  {
+    "id": "DT-10",
+    "section": "DT",
+    "reading": "Chí",
+    "chars": [
+      {
+        "char": "志",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "lòng quyết tâm, điều mà lòng mình hướng tới",
+      "en": "Fortitude; will, resolve."
+    },
+    "usage": {
+      "vi": "Chữ nhắc về ý chí, lòng quyết tâm theo đuổi điều mình muốn.",
+      "en": "A word for strong will and the resolve to pursue your goal."
+    },
+    "say": {
+      "respelling": "chee",
+      "tones": [
+        {
+          "syllable": "Chí",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Strong will",
+      "vi": "xì-TRONG UY-lơ"
+    },
+    "ink": "DT-10",
+    "inkRatio": 0.861
+  },
+  {
+    "id": "DT-11",
+    "section": "DT",
+    "reading": "Dũng",
+    "chars": [
+      {
+        "char": "勇",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "sức mạnh, bạo dạn",
+      "en": "Courage, bravery; strong will."
+    },
+    "usage": {
+      "vi": "Chữ cho sức mạnh và lòng can đảm, dám đối mặt thử thách.",
+      "en": "A word for strength and the courage to face a challenge."
+    },
+    "say": {
+      "respelling": "zoong",
+      "tones": [
+        {
+          "syllable": "Dũng",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Courage",
+      "vi": "CƠ-rịch"
+    },
+    "ink": "DT-11",
+    "inkRatio": 0.646
+  },
+  {
+    "id": "DT-12",
+    "section": "DT",
+    "reading": "Hạnh",
+    "chars": [
+      {
+        "char": "幸",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "may mắn, được phúc",
+      "en": "Lucky; happiness."
+    },
+    "usage": {
+      "vi": "Lời chúc may mắn, hạnh phúc.",
+      "en": "A wish for luck and happiness."
+    },
+    "say": {
+      "respelling": "haing",
+      "tones": [
+        {
+          "syllable": "Hạnh",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Lucky",
+      "vi": "LẮC-ki"
+    },
+    "ink": "DT-12",
+    "inkRatio": 0.783
+  },
+  {
+    "id": "DT-13",
+    "section": "DT",
+    "reading": "Lễ",
+    "chars": [
+      {
+        "char": "禮",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "nghi thức, phép tắc cư xử",
+      "en": "Politeness, civility; ritual propriety."
+    },
+    "usage": {
+      "vi": "Chữ nhắc về phép tắc, cách cư xử lịch sự với mọi người.",
+      "en": "A reminder of good manners and polite behaviour toward others."
+    },
+    "say": {
+      "respelling": "lay",
+      "tones": [
+        {
+          "syllable": "Lễ",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Politeness",
+      "vi": "pơ-LAI-nẹt"
+    },
+    "ink": "DT-13",
+    "inkRatio": 1.16
+  },
+  {
+    "id": "DT-14",
+    "section": "DT",
+    "reading": "Nghĩa",
+    "chars": [
+      {
+        "char": "義",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "sự tình hợp với lẽ phải, đúng với đạo lí",
+      "en": "Righteousness, what is right and just; also meaning, and the bond of affection (tình nghĩa)."
+    },
+    "usage": {
+      "vi": "Chữ nhắc sống ngay thẳng, đúng lẽ phải và giữ tình nghĩa.",
+      "en": "A reminder to do what is right and to keep the bonds of affection."
+    },
+    "say": {
+      "respelling": "ngeeuh",
+      "tones": [
+        {
+          "syllable": "Nghĩa",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Doing right",
+      "vi": "ĐU-inh RAI"
+    },
+    "ink": "DT-14",
+    "inkRatio": 0.788
+  },
+  {
+    "id": "DT-15",
+    "section": "DT",
+    "reading": "Nhân",
+    "chars": [
+      {
+        "char": "仁",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "đức khoan dung, từ ái, thiện lương",
+      "en": "The virtue of tolerance and kindness; benevolence."
+    },
+    "usage": {
+      "vi": "Chữ nhắc về lòng khoan dung, tử tế với người khác.",
+      "en": "A reminder to be tolerant and kind to others."
+    },
+    "say": {
+      "respelling": "nyuhn",
+      "tones": [
+        {
+          "syllable": "Nhân",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Kindness",
+      "vi": "CAI-nẹt"
+    },
+    "ink": "DT-15",
+    "inkRatio": 0.937
+  },
+  {
+    "id": "DT-16",
+    "section": "DT",
+    "reading": "Trí",
+    "chars": [
+      {
+        "char": "智",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "sự hiểu biết sáng suốt, thấu hiểu sự lí",
+      "en": "Intelligence; wisdom."
+    },
+    "usage": {
+      "vi": "Chữ cho sự sáng suốt; thí sinh trước kỳ thi thường xin chữ Trí.",
+      "en": "A wish for clear understanding; students ask for it before an exam."
+    },
+    "say": {
+      "respelling": "chee",
+      "tones": [
+        {
+          "syllable": "Trí",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Wisdom",
+      "vi": "UY-đơm"
+    },
+    "ink": "DT-16",
+    "inkRatio": 0.832
+  },
+  {
+    "id": "DT-17",
+    "section": "DT",
+    "reading": "Tín",
+    "chars": [
+      {
+        "char": "信",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "lòng thành thực, tin theo",
+      "en": "Trust; honesty, keeping one's word."
+    },
+    "usage": {
+      "vi": "Chữ nhắc sống thành thật, đã hứa thì giữ lời.",
+      "en": "A reminder to be honest and keep your word."
+    },
+    "say": {
+      "respelling": "tin",
+      "tones": [
+        {
+          "syllable": "Tín",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Trust",
+      "vi": "TRẮT"
+    },
+    "ink": "DT-17",
+    "inkRatio": 0.75
+  },
+  {
+    "id": "DT-18",
+    "section": "DT",
+    "reading": "Trung",
+    "chars": [
+      {
+        "char": "忠",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "hết lòng thành thật, làm hết bổn phận của mình",
+      "en": "Loyal; faithful."
+    },
+    "usage": {
+      "vi": "Chữ nhắc về lòng trung thành, hết lòng với bổn phận.",
+      "en": "A reminder of loyalty and of doing your duty fully."
+    },
+    "say": {
+      "respelling": "choong",
+      "tones": [
+        {
+          "syllable": "Trung",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Loyalty",
+      "vi": "LOI-âu-ti"
+    },
+    "ink": "DT-18",
+    "inkRatio": 0.711
+  },
+  {
+    "id": "DT-19",
+    "section": "DT",
+    "reading": "Hiền",
+    "chars": [
+      {
+        "char": "賢",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "người có đức hạnh, tài năng",
+      "en": "Talented and righteous (a person of virtue and talent)."
+    },
+    "usage": {
+      "vi": "Chữ để ca ngợi người vừa có đức vừa có tài.",
+      "en": "A word in praise of a person of both virtue and talent."
+    },
+    "say": {
+      "respelling": "hyen",
+      "tones": [
+        {
+          "syllable": "Hiền",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good and talented",
+      "vi": "GÚT ơn TE-lơn-tịt"
+    },
+    "ink": "DT-19",
+    "inkRatio": 0.663
+  },
+  {
+    "id": "DT-20",
+    "section": "DT",
+    "reading": "Thiện",
+    "chars": [
+      {
+        "char": "善",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "việc tốt lành, người có đức hạnh",
+      "en": "Good, kind."
+    },
+    "usage": {
+      "vi": "Chữ nhắc làm việc tốt, sống tử tế, có đạo đức.",
+      "en": "A reminder to do good and to live kindly."
+    },
+    "say": {
+      "respelling": "tyen",
+      "tones": [
+        {
+          "syllable": "Thiện",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Goodness",
+      "vi": "GÚT-nẹt"
+    },
+    "ink": "DT-20",
+    "inkRatio": 0.714
+  },
+  {
+    "id": "DT-21",
+    "section": "DT",
+    "reading": "Hiếu",
+    "chars": [
+      {
+        "char": "孝",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "con thờ cha mẹ hết lòng, kính trọng bề trên",
+      "en": "Pious toward one's parents; filial piety."
+    },
+    "usage": {
+      "vi": "Chữ nhắc con cái hiếu kính, hết lòng với cha mẹ.",
+      "en": "A reminder for children to honour and care for their parents."
+    },
+    "say": {
+      "respelling": "hyew",
+      "tones": [
+        {
+          "syllable": "Hiếu",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Respect parents",
+      "vi": "ri-xì-PÉC PE-rơn"
+    },
+    "ink": "DT-21",
+    "inkRatio": 0.853
+  },
+  {
+    "id": "DT-22",
+    "section": "DT",
+    "reading": "Nhẫn",
+    "chars": [
+      {
+        "char": "忍",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "nhịn, chịu đựng",
+      "en": "Patience; endurance."
+    },
+    "usage": {
+      "vi": "Chữ nhắc về sự nhẫn nại, biết nhịn và chịu đựng.",
+      "en": "A reminder to be patient and to endure."
+    },
+    "say": {
+      "respelling": "nyuhn",
+      "tones": [
+        {
+          "syllable": "Nhẫn",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Patience",
+      "vi": "PÂY-sơn"
+    },
+    "ink": "DT-22",
+    "inkRatio": 0.928
+  },
+  {
+    "id": "DT-23",
+    "section": "DT",
+    "reading": "Cần",
+    "chars": [
+      {
+        "char": "勤",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "siêng năng, chăm chỉ làm",
+      "en": "Industrious, hard-working; diligent."
+    },
+    "usage": {
+      "vi": "Chữ nhắc siêng năng, chăm chỉ; hợp với học trò và người làm việc.",
+      "en": "A reminder to work hard and steadily; it suits students and working people."
+    },
+    "say": {
+      "respelling": "kuhn",
+      "tones": [
+        {
+          "syllable": "Cần",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Hard work",
+      "vi": "HÁT UỚC"
+    },
+    "ink": "DT-23",
+    "inkRatio": 1.05
+  },
+  {
+    "id": "DT-24",
+    "section": "DT",
+    "reading": "Tĩnh",
+    "chars": [
+      {
+        "char": "静",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "yên lặng, yên ổn",
+      "en": "Keep a cool head; calm, quiet."
+    },
+    "usage": {
+      "vi": "Chữ nhắc giữ đầu óc bình tĩnh, lòng yên ổn.",
+      "en": "A reminder to keep a calm mind and a quiet heart."
+    },
+    "say": {
+      "respelling": "ting",
+      "tones": [
+        {
+          "syllable": "Tĩnh",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Calm",
+      "vi": "CAM"
+    },
+    "ink": "DT-24",
+    "inkRatio": 0.924
+  },
+  {
+    "id": "DT-25",
+    "section": "DT",
+    "reading": "Tài",
+    "title_vi": "Tiền Tài",
+    "chars": [
+      {
+        "char": "財",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "của cải, tiền bạc",
+      "en": "Wealth; money and property."
+    },
+    "usage": {
+      "vi": "Lời chúc có của cải, tiền bạc; người đi làm thường xin tài lộc.",
+      "en": "A wish for wealth and money; people who work often ask for good fortune in wealth."
+    },
+    "say": {
+      "respelling": "tai",
+      "tones": [
+        {
+          "syllable": "Tài",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Wealth",
+      "vi": "OEN-thơ"
+    },
+    "ink": "DT-25",
+    "inkRatio": 0.928
+  },
+  {
+    "id": "DT-26",
+    "section": "DT",
+    "reading": "Tài",
+    "title_vi": "Tài năng",
+    "chars": [
+      {
+        "char": "才",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "năng lực, sự giỏi giang",
+      "en": "A person of talent; talent, ability."
+    },
+    "usage": {
+      "vi": "Lời chúc có tài năng, giỏi giang.",
+      "en": "A wish for talent and ability."
+    },
+    "say": {
+      "respelling": "tai",
+      "tones": [
+        {
+          "syllable": "Tài",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Talent",
+      "vi": "TE-lơn"
+    },
+    "ink": "DT-26",
+    "inkRatio": 0.659
+  },
+  {
+    "id": "DT-27",
+    "section": "DT",
+    "reading": "Thuận",
+    "chars": [
+      {
+        "char": "順",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "xuôi theo, suôn sẻ",
+      "en": "Smooth and favourable; advantage."
+    },
+    "usage": {
+      "vi": "Lời chúc mọi việc suôn sẻ, thuận lợi.",
+      "en": "A wish for things to go smoothly and in your favour."
+    },
+    "say": {
+      "respelling": "twuhn",
+      "tones": [
+        {
+          "syllable": "Thuận",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Smooth",
+      "vi": "xì-MÚT"
+    },
+    "ink": "DT-27",
+    "inkRatio": 0.856
+  },
+  {
+    "id": "DT-28",
+    "section": "DT",
+    "reading": "Vinh",
+    "chars": [
+      {
+        "char": "榮",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "giàu sang, hiển đạt, vẻ vang",
+      "en": "Eminence; glory, honour."
+    },
+    "usage": {
+      "vi": "Lời chúc vinh hiển, vẻ vang.",
+      "en": "A wish for honour and glory."
+    },
+    "say": {
+      "respelling": "ving",
+      "tones": [
+        {
+          "syllable": "Vinh",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Glory",
+      "vi": "gơ-LO-ri"
+    },
+    "ink": "DT-28",
+    "inkRatio": 0.732
+  },
+  {
+    "id": "DT-29",
+    "section": "DT",
+    "reading": "Quang",
+    "chars": [
+      {
+        "char": "光",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "ánh sáng, sáng sủa, rực rỡ",
+      "en": "Glory; light, brightness."
+    },
+    "usage": {
+      "vi": "Lời chúc một tương lai sáng sủa, rực rỡ.",
+      "en": "A wish for a bright and shining future."
+    },
+    "say": {
+      "respelling": "kwahng",
+      "tones": [
+        {
+          "syllable": "Quang",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Light",
+      "vi": "LAI"
+    },
+    "ink": "DT-29",
+    "inkRatio": 0.748
+  },
+  {
+    "id": "DT-30",
+    "section": "DT",
+    "reading": "Thịnh",
+    "chars": [
+      {
+        "char": "盛",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "hưng vượng, phồn vinh, phong phú",
+      "en": "Prosperous; thriving."
+    },
+    "usage": {
+      "vi": "Lời chúc làm ăn hưng vượng, cuộc sống phồn vinh.",
+      "en": "A wish to prosper and thrive."
+    },
+    "say": {
+      "respelling": "ting",
+      "tones": [
+        {
+          "syllable": "Thịnh",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Thriving",
+      "vi": "thơ-RAI-vinh"
+    },
+    "ink": "DT-30",
+    "inkRatio": 0.855
+  },
+  {
+    "id": "DT-31",
+    "section": "DT",
+    "reading": "Thành",
+    "chars": [
+      {
+        "char": "成",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "làm xong, nên việc",
+      "en": "To succeed; to complete, to accomplish."
+    },
+    "usage": {
+      "vi": "Lời chúc nên việc, thành công; trẻ em thường xin chữ thành công.",
+      "en": "A wish to succeed in what you do; children ask for success."
+    },
+    "say": {
+      "respelling": "taing",
+      "tones": [
+        {
+          "syllable": "Thành",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Success",
+      "vi": "xặc-XÉT"
+    },
+    "ink": "DT-31",
+    "inkRatio": 0.914
+  },
+  {
+    "id": "DT-32",
+    "section": "DT",
+    "reading": "Đạt",
+    "chars": [
+      {
+        "char": "達",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "hoàn thành mục đích",
+      "en": "To succeed; to attain one's aim."
+    },
+    "usage": {
+      "vi": "Lời chúc đạt được mục đích, thành công như ý.",
+      "en": "A wish to reach your aim and succeed."
+    },
+    "say": {
+      "respelling": "daht",
+      "tones": [
+        {
+          "syllable": "Đạt",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Success",
+      "vi": "xặc-XÉT"
+    },
+    "ink": "DT-32",
+    "inkRatio": 0.899
+  },
+  {
+    "id": "DT-33",
+    "section": "DT",
+    "reading": "Phát",
+    "chars": [
+      {
+        "char": "發",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "khai mở, hưng thịnh",
+      "en": "Growth; to flourish, to develop."
+    },
+    "usage": {
+      "vi": "Lời chúc phát triển, hưng thịnh.",
+      "en": "A wish to grow and flourish."
+    },
+    "say": {
+      "respelling": "faht",
+      "tones": [
+        {
+          "syllable": "Phát",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Growth",
+      "vi": "gơ-RỐT"
+    },
+    "ink": "DT-33",
+    "inkRatio": 0.99
+  },
+  {
+    "id": "DT-34",
+    "section": "DT",
+    "reading": "Hưng",
+    "chars": [
+      {
+        "char": "興",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "nổi lên, làm cho thịnh vượng",
+      "en": "Prosperous; to rise up, to thrive."
+    },
+    "usage": {
+      "vi": "Lời chúc hưng vượng, ngày càng thịnh đạt.",
+      "en": "A wish to rise up and thrive."
+    },
+    "say": {
+      "respelling": "hoong",
+      "tones": [
+        {
+          "syllable": "Hưng",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Thriving",
+      "vi": "thơ-RAI-vinh"
+    },
+    "ink": "DT-34",
+    "inkRatio": 0.935
+  },
+  {
+    "id": "DT-35",
+    "section": "DT",
+    "reading": "Huy",
+    "chars": [
+      {
+        "char": "輝",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "ánh sáng rực rỡ",
+      "en": "Bright light; radiance."
+    },
+    "usage": {
+      "vi": "Lời chúc rạng rỡ, sáng sủa.",
+      "en": "A wish for radiance and brightness."
+    },
+    "say": {
+      "respelling": "hwee",
+      "tones": [
+        {
+          "syllable": "Huy",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Bright light",
+      "vi": "bơ-RAI LAI"
+    },
+    "ink": "DT-35",
+    "inkRatio": 0.807
+  },
+  {
+    "id": "DT-36",
+    "section": "DT",
+    "reading": "Hoàng",
+    "chars": [
+      {
+        "char": "煌",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "sáng sủa, tương lai tươi sáng",
+      "en": "Bright; a bright future."
+    },
+    "usage": {
+      "vi": "Lời chúc một tương lai tươi sáng.",
+      "en": "A wish for a bright future."
+    },
+    "say": {
+      "respelling": "hwahng",
+      "tones": [
+        {
+          "syllable": "Hoàng",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Bright future",
+      "vi": "bơ-RAI PHIU-chơ"
+    },
+    "ink": "DT-36",
+    "inkRatio": 0.92
+  },
+  {
+    "id": "DT-37",
+    "section": "DT",
+    "reading": "Tâm",
+    "chars": [
+      {
+        "char": "心",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "trái tim, tư tưởng, lòng dạ",
+      "en": "Mind, heart."
+    },
+    "usage": {
+      "vi": "Chữ nhắc về tấm lòng, tâm tư của mình.",
+      "en": "A word for the heart and mind."
+    },
+    "say": {
+      "respelling": "tuhm",
+      "tones": [
+        {
+          "syllable": "Tâm",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Heart",
+      "vi": "HÁT"
+    },
+    "ink": "DT-37",
+    "inkRatio": 1.485
+  },
+  {
+    "id": "DT-38",
+    "section": "DT",
+    "reading": "Lạc",
+    "chars": [
+      {
+        "char": "樂",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "vui, thích",
+      "en": "Joyful; optimistic."
+    },
+    "usage": {
+      "vi": "Lời chúc sống vui vẻ, lạc quan.",
+      "en": "A wish for a joyful and optimistic life."
+    },
+    "say": {
+      "respelling": "lahk",
+      "tones": [
+        {
+          "syllable": "Lạc",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Joy",
+      "vi": "GIOI"
+    },
+    "ink": "DT-38",
+    "inkRatio": 0.777
+  },
+  {
+    "id": "DT-39",
+    "section": "DT",
+    "reading": "Ái",
+    "chars": [
+      {
+        "char": "愛",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "yêu quý, thích",
+      "en": "Love."
+    },
+    "usage": {
+      "vi": "Chữ nói về tình yêu thương, sự yêu quý.",
+      "en": "A word for love and affection."
+    },
+    "say": {
+      "respelling": "ai",
+      "tones": [
+        {
+          "syllable": "Ái",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Love",
+      "vi": "LẮP"
+    },
+    "ink": "DT-39",
+    "inkRatio": 0.829
+  },
+  {
+    "id": "DT-40",
+    "section": "DT",
+    "reading": "Tình",
+    "chars": [
+      {
+        "char": "情",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "lòng yêu mến, sự thân ái",
+      "en": "Love; sentiment; cordiality."
+    },
+    "usage": {
+      "vi": "Chữ nói về tình cảm thân ái, lòng yêu mến.",
+      "en": "A word for warm feeling and cordiality."
+    },
+    "say": {
+      "respelling": "ting",
+      "tones": [
+        {
+          "syllable": "Tình",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Affection",
+      "vi": "ơ-PHÉC-sơn"
+    },
+    "ink": "DT-40",
+    "inkRatio": 0.829
+  },
+  {
+    "id": "DT-41",
+    "section": "DT",
+    "reading": "Chân",
+    "chars": [
+      {
+        "char": "真",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "thật, thành thật",
+      "en": "Genuine; frank, candid."
+    },
+    "usage": {
+      "vi": "Chữ nhắc sống chân thật, thành thực.",
+      "en": "A reminder to be genuine and frank."
+    },
+    "say": {
+      "respelling": "chuhn",
+      "tones": [
+        {
+          "syllable": "Chân",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Honest",
+      "vi": "A-nịt"
+    },
+    "ink": "DT-41",
+    "inkRatio": 0.9
+  },
+  {
+    "id": "DT-42",
+    "section": "DT",
+    "reading": "Đạo",
+    "chars": [
+      {
+        "char": "道",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "đường đi, lẽ phải mà ai cũng phải theo",
+      "en": "Virtue, morality; the way (path)."
+    },
+    "usage": {
+      "vi": "Chữ nhắc về đạo lý, con đường và lẽ phải mà ai cũng nên theo.",
+      "en": "A word for virtue and the right path that everyone should follow."
+    },
+    "say": {
+      "respelling": "dow",
+      "tones": [
+        {
+          "syllable": "Đạo",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "The way",
+      "vi": "đơ UÂY"
+    },
+    "ink": "DT-42",
+    "inkRatio": 0.878
+  },
+  {
+    "id": "DT-43",
+    "section": "DT",
+    "reading": "Duyên",
+    "chars": [
+      {
+        "char": "缘",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "mối liên kết đưa nhân tới quả; mối gắn kết do số phận",
+      "en": "Fate; predestined affinity."
+    },
+    "usage": {
+      "vi": "Chữ nói về duyên số, mối gắn kết do số phận.",
+      "en": "A word for fate and a bond that destiny has brought together."
+    },
+    "say": {
+      "respelling": "zwyen",
+      "tones": [
+        {
+          "syllable": "Duyên",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Fate",
+      "vi": "PHẾT"
+    },
+    "ink": "DT-43",
+    "inkRatio": 0.881
+  },
+  {
+    "id": "DT-44",
+    "section": "DT",
+    "reading": "Cát",
+    "chars": [
+      {
+        "char": "吉",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "tốt lành, việc vui mừng",
+      "en": "Good and lucky things; auspicious."
+    },
+    "usage": {
+      "vi": "Lời chúc những điều tốt lành, may mắn.",
+      "en": "A wish for good and lucky things."
+    },
+    "say": {
+      "respelling": "kaht",
+      "tones": [
+        {
+          "syllable": "Cát",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Lucky",
+      "vi": "LẮC-ki"
+    },
+    "ink": "DT-44",
+    "inkRatio": 0.771
+  },
+  {
+    "id": "DT-45",
+    "section": "DT",
+    "reading": "Tường",
+    "chars": [
+      {
+        "char": "祥",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "phúc lành, điềm lành",
+      "en": "Good omen; blessing."
+    },
+    "usage": {
+      "vi": "Lời chúc điềm lành, phúc lành.",
+      "en": "A wish for a good omen and blessings."
+    },
+    "say": {
+      "respelling": "toouhng",
+      "tones": [
+        {
+          "syllable": "Tường",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good omen",
+      "vi": "GÚT Ô-mơn"
+    },
+    "ink": "DT-45",
+    "inkRatio": 0.833
+  },
+  {
+    "id": "DT-46",
+    "section": "DT",
+    "reading": "Tuệ",
+    "chars": [
+      {
+        "char": "慧",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thông minh, sáng trí.",
+      "en": "Wisdom; intelligence, a clear and quick mind."
+    },
+    "usage": {
+      "vi": "Lời chúc sáng dạ, thông minh; hợp với học trò.",
+      "en": "A wish for a quick, clear mind; it suits students."
+    },
+    "say": {
+      "respelling": "tway",
+      "tones": [
+        {
+          "syllable": "Tuệ",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Quick mind",
+      "vi": "QUÍCH MAI"
+    },
+    "ink": "DT-46",
+    "inkRatio": 0.75
+  },
+  {
+    "id": "DT-47",
+    "section": "DT",
+    "reading": "Hòa",
+    "chars": [
+      {
+        "char": "和",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Êm thuận, yên ổn.",
+      "en": "Harmony; peace and agreement."
+    },
+    "usage": {
+      "vi": "Lời chúc êm thuận, yên ổn trong gia đình và với mọi người.",
+      "en": "A wish for harmony and peace among people."
+    },
+    "say": {
+      "respelling": "hwah",
+      "tones": [
+        {
+          "syllable": "Hòa",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Harmony",
+      "vi": "HA-mơ-ni"
+    },
+    "ink": "DT-47",
+    "inkRatio": 1.021
+  },
+  {
+    "id": "DT-48",
+    "section": "DT",
+    "reading": "Minh",
+    "chars": [
+      {
+        "char": "明",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Sáng suốt, có trí tuệ.",
+      "en": "Judicious and enlightened; bright, clear-sighted."
+    },
+    "usage": {
+      "vi": "Lời chúc sáng suốt, có trí tuệ.",
+      "en": "A wish for clear sight and sound judgement."
+    },
+    "say": {
+      "respelling": "ming",
+      "tones": [
+        {
+          "syllable": "Minh",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Clear mind",
+      "vi": "cơ-LI MAI"
+    },
+    "ink": "DT-48",
+    "inkRatio": 0.844
+  },
+  {
+    "id": "DT-49",
+    "section": "DT",
+    "reading": "Phật",
+    "chars": [
+      {
+        "char": "佛",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Bậc đã tu tới cõi giác ngộ hoàn toàn và giúp người khác cũng được giác ngộ hoàn toàn.",
+      "en": "Buddha; the Enlightened One."
+    },
+    "usage": {
+      "vi": "Chữ về Phật, bậc giác ngộ.",
+      "en": "A word for the Buddha, the Enlightened One."
+    },
+    "say": {
+      "respelling": "fuht",
+      "tones": [
+        {
+          "syllable": "Phật",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Buddha",
+      "vi": "BU-đơ"
+    },
+    "ink": "DT-49",
+    "inkRatio": 0.927
+  },
+  {
+    "id": "DT-50",
+    "section": "DT",
+    "reading": "Thần",
+    "chars": [
+      {
+        "char": "神",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Bậc thiêng liêng được thờ phụng; thần thánh, thiêng liêng.",
+      "en": "Divine, sacred; a deity or spirit."
+    },
+    "usage": {
+      "vi": "Chữ về bậc thiêng liêng được thờ phụng.",
+      "en": "A word for a sacred being who is worshipped."
+    },
+    "say": {
+      "respelling": "tuhn",
+      "tones": [
+        {
+          "syllable": "Thần",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Spirit",
+      "vi": "xì-PI-rợt"
+    },
+    "ink": "DT-50",
+    "inkRatio": 0.97
+  },
+  {
+    "id": "DT-51",
+    "section": "DT",
+    "reading": "Long",
+    "chars": [
+      {
+        "char": "龍",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Con rồng; chỉ người tài giỏi.",
+      "en": "Dragon; also a figure for an exceptionally talented person."
+    },
+    "usage": {
+      "vi": "Chữ về con rồng, cũng chỉ người tài giỏi xuất chúng.",
+      "en": "A word for the dragon, also a figure for an exceptionally talented person."
+    },
+    "say": {
+      "respelling": "lawng",
+      "tones": [
+        {
+          "syllable": "Long",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Dragon",
+      "vi": "đơ-RE-gơn"
+    },
+    "ink": "DT-51",
+    "inkRatio": 0.939
+  },
+  {
+    "id": "DT-52",
+    "section": "DT",
+    "reading": "Bảo",
+    "chars": [
+      {
+        "char": "寶",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Vật trân quý.",
+      "en": "Precious object."
+    },
+    "usage": {
+      "vi": "Chữ về vật quý, điều trân quý.",
+      "en": "A word for a precious object, something to treasure."
+    },
+    "say": {
+      "respelling": "bow",
+      "tones": [
+        {
+          "syllable": "Bảo",
+          "hint": "dips down, then slightly up"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Treasure",
+      "vi": "TRE-giơ"
+    },
+    "ink": "DT-52",
+    "inkRatio": 0.762
+  },
+  {
+    "id": "DT-53",
+    "section": "DT",
+    "reading": "Yến",
+    "chars": [
+      {
+        "char": "燕",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Chim yến; chim én.",
+      "en": "The swallow (a bird)."
+    },
+    "usage": {
+      "vi": "Chữ về loài chim yến, chim én.",
+      "en": "A word for the swallow, a bird."
+    },
+    "say": {
+      "respelling": "yen",
+      "tones": [
+        {
+          "syllable": "Yến",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Swallow",
+      "vi": "xì-OA-lô"
+    },
+    "ink": "DT-53",
+    "inkRatio": 0.705
+  },
+  {
+    "id": "DT-54",
+    "section": "DT",
+    "reading": "Thông",
+    "chars": [
+      {
+        "char": "通",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Hanh thông, thuận lợi.",
+      "en": "Flowing; smooth and unobstructed."
+    },
+    "usage": {
+      "vi": "Lời chúc hanh thông, mọi việc thuận lợi.",
+      "en": "A wish for things to flow smoothly and without obstacles."
+    },
+    "say": {
+      "respelling": "tohng",
+      "tones": [
+        {
+          "syllable": "Thông",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Flowing",
+      "vi": "phơ-LÔ-inh"
+    },
+    "ink": "DT-54",
+    "inkRatio": 0.879
+  },
+  {
+    "id": "DT-55",
+    "section": "DT",
+    "reading": "Học",
+    "chars": [
+      {
+        "char": "學",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Học tập, thu nhận hiểu biết.",
+      "en": "To study; learning and knowledge."
+    },
+    "usage": {
+      "vi": "Chữ cho học trò, nhắc việc học tập và hiểu biết.",
+      "en": "A word for students, about study and knowledge."
+    },
+    "say": {
+      "respelling": "hawk",
+      "tones": [
+        {
+          "syllable": "Học",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Study",
+      "vi": "xì-TA-đi"
+    },
+    "ink": "DT-55",
+    "inkRatio": 0.847
+  },
+  {
+    "id": "DT-56",
+    "section": "DT",
+    "reading": "Thanh",
+    "chars": [
+      {
+        "char": "青",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tuổi trẻ; màu xanh.",
+      "en": "Youth; the colour blue-green."
+    },
+    "usage": {
+      "vi": "Chữ nói về tuổi trẻ, cũng là màu xanh.",
+      "en": "A word for youth, and also for the colour blue-green."
+    },
+    "say": {
+      "respelling": "taing",
+      "tones": [
+        {
+          "syllable": "Thanh",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Youth",
+      "vi": "DÚT"
+    },
+    "ink": "DT-56",
+    "inkRatio": 0.847
+  },
+  {
+    "id": "DT-57",
+    "section": "DT",
+    "reading": "Thanh",
+    "chars": [
+      {
+        "char": "清",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Trong sạch; nước trong.",
+      "en": "Pure; stainless; clear and clean."
+    },
+    "usage": {
+      "vi": "Chữ nhắc sống trong sạch, ngay thẳng.",
+      "en": "A reminder to live a pure and clean life."
+    },
+    "say": {
+      "respelling": "taing",
+      "tones": [
+        {
+          "syllable": "Thanh",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Pure",
+      "vi": "PIU-ơ"
+    },
+    "ink": "DT-57",
+    "inkRatio": 0.898
+  },
+  {
+    "id": "DT-58",
+    "section": "DT",
+    "reading": "Thành",
+    "chars": [
+      {
+        "char": "誠",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thành thực, chân thật.",
+      "en": "Frank, honest, sincere."
+    },
+    "usage": {
+      "vi": "Chữ nhắc sống thành thực, chân thật.",
+      "en": "A reminder to be sincere and honest."
+    },
+    "say": {
+      "respelling": "taing",
+      "tones": [
+        {
+          "syllable": "Thành",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Honest",
+      "vi": "A-nịt"
+    },
+    "ink": "DT-58",
+    "inkRatio": 0.968
+  },
+  {
+    "id": "DT-59",
+    "section": "DT",
+    "reading": "Hậu",
+    "chars": [
+      {
+        "char": "厚",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Dày; chân thực.",
+      "en": "Thick; truthfulness (being genuine and truthful)."
+    },
+    "usage": {
+      "vi": "Chữ nhắc về sự chân thực, dày dặn trong tình người.",
+      "en": "A word for truthfulness, being genuine in what you say and do."
+    },
+    "say": {
+      "respelling": "hoh",
+      "tones": [
+        {
+          "syllable": "Hậu",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Truthful",
+      "vi": "TRÚT-phâu"
+    },
+    "ink": "DT-59",
+    "inkRatio": 0.874
+  },
+  {
+    "id": "DT-60",
+    "section": "DT",
+    "reading": "Mỹ",
+    "chars": [
+      {
+        "char": "美",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Đẹp, tốt.",
+      "en": "Beautiful; good."
+    },
+    "usage": {
+      "vi": "Chữ để khen cái đẹp, cái tốt.",
+      "en": "A word in praise of what is beautiful and good."
+    },
+    "say": {
+      "respelling": "mee",
+      "tones": [
+        {
+          "syllable": "Mỹ",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Beautiful",
+      "vi": "BIU-ti-phâu"
+    },
+    "ink": "DT-60",
+    "inkRatio": 0.801
+  },
+  {
+    "id": "DT-61",
+    "section": "DT",
+    "reading": "Cường",
+    "chars": [
+      {
+        "char": "強",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mạnh, khỏe, cứng rắn.",
+      "en": "Strong, powerful."
+    },
+    "usage": {
+      "vi": "Lời chúc mạnh khỏe, vững vàng.",
+      "en": "A wish for strength and power."
+    },
+    "say": {
+      "respelling": "koouhng",
+      "tones": [
+        {
+          "syllable": "Cường",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Strong",
+      "vi": "xì-TRONG"
+    },
+    "ink": "DT-61",
+    "inkRatio": 0.855
+  },
+  {
+    "id": "DT-62",
+    "section": "DT",
+    "reading": "Thái",
+    "chars": [
+      {
+        "char": "泰",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Hanh thông, yên vui, thời vận tốt.",
+      "en": "Great fortune; peaceful and happy."
+    },
+    "usage": {
+      "vi": "Lời chúc may mắn lớn, yên vui, thời vận tốt.",
+      "en": "A wish for great fortune, peace and happiness."
+    },
+    "say": {
+      "respelling": "tai",
+      "tones": [
+        {
+          "syllable": "Thái",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Great fortune",
+      "vi": "gơ-RẾT PHO-chơn"
+    },
+    "ink": "DT-62",
+    "inkRatio": 0.953
+  },
+  {
+    "id": "DT-63",
+    "section": "DT",
+    "reading": "Khánh",
+    "chars": [
+      {
+        "char": "慶",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Việc mừng, lễ mừng; chúc mừng.",
+      "en": "Celebration; to congratulate."
+    },
+    "usage": {
+      "vi": "Chữ nói về việc mừng, lời chúc mừng.",
+      "en": "A word for celebration and congratulations."
+    },
+    "say": {
+      "respelling": "khaing",
+      "tones": [
+        {
+          "syllable": "Khánh",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Celebrate",
+      "vi": "XE-lơ-bơ-rây"
+    },
+    "ink": "DT-63",
+    "inkRatio": 0.906
+  },
+  {
+    "id": "DT-64",
+    "section": "DT",
+    "reading": "Huệ",
+    "chars": [
+      {
+        "char": "惠",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Lòng nhân ái, ơn huệ.",
+      "en": "Compassion; kindness and favour."
+    },
+    "usage": {
+      "vi": "Chữ nhắc về lòng nhân ái, thương người.",
+      "en": "A reminder of compassion and kindness toward others."
+    },
+    "say": {
+      "respelling": "hway",
+      "tones": [
+        {
+          "syllable": "Huệ",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Kindness",
+      "vi": "CAI-nẹt"
+    },
+    "ink": "DT-64",
+    "inkRatio": 0.835
+  },
+  {
+    "id": "DT-65",
+    "section": "DT",
+    "reading": "Vĩ",
+    "chars": [
+      {
+        "char": "偉",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Lớn, quý báu hiếm có.",
+      "en": "Great; highly valuable."
+    },
+    "usage": {
+      "vi": "Chữ để khen điều lớn lao, quý báu hiếm có.",
+      "en": "A word for something great and rare in value."
+    },
+    "say": {
+      "respelling": "vee",
+      "tones": [
+        {
+          "syllable": "Vĩ",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Great",
+      "vi": "gơ-RẾT"
+    },
+    "ink": "DT-65",
+    "inkRatio": 0.809
+  },
+  {
+    "id": "DT-66",
+    "section": "DT",
+    "reading": "Mẫn",
+    "chars": [
+      {
+        "char": "敏",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Nhanh nhẹn, thông minh.",
+      "en": "Agile and smart; quick-witted."
+    },
+    "usage": {
+      "vi": "Lời chúc nhanh nhẹn, thông minh.",
+      "en": "A wish for a quick, smart mind."
+    },
+    "say": {
+      "respelling": "muhn",
+      "tones": [
+        {
+          "syllable": "Mẫn",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Smart",
+      "vi": "xì-MÁT"
+    },
+    "ink": "DT-66",
+    "inkRatio": 1.047
+  },
+  {
+    "id": "DT-67",
+    "section": "DT",
+    "reading": "Hoa",
+    "chars": [
+      {
+        "char": "華",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tốt đẹp, rực rỡ; phồn thịnh.",
+      "en": "Splendid and brilliant; flourishing."
+    },
+    "usage": {
+      "vi": "Lời chúc tốt đẹp, rực rỡ, phồn thịnh.",
+      "en": "A wish for splendour and a flourishing life."
+    },
+    "say": {
+      "respelling": "hwah",
+      "tones": [
+        {
+          "syllable": "Hoa",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Blooming",
+      "vi": "bơ-LU-minh"
+    },
+    "ink": "DT-67",
+    "inkRatio": 0.856
+  },
+  {
+    "id": "DT-68",
+    "section": "DT",
+    "reading": "Hỉ",
+    "chars": [
+      {
+        "char": "喜",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Việc tốt lành, vui mừng.",
+      "en": "Rejoicing; a happy, auspicious event."
+    },
+    "usage": {
+      "vi": "Chữ nói về việc vui mừng, tốt lành.",
+      "en": "A word for a happy and auspicious event."
+    },
+    "say": {
+      "respelling": "hee",
+      "tones": [
+        {
+          "syllable": "Hỉ",
+          "hint": "dips down, then slightly up"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Happy event",
+      "vi": "HÉP-pi i-VEN"
+    },
+    "ink": "DT-68",
+    "inkRatio": 0.863
+  },
+  {
+    "id": "DT-69",
+    "section": "DT",
+    "reading": "Hinh",
+    "chars": [
+      {
+        "char": "馨",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mùi hương bay xa, tiếng thơm truyền mãi mãi.",
+      "en": "The fragrance spreads forever; a good name that lasts."
+    },
+    "usage": {
+      "vi": "Lời chúc giữ được tiếng thơm lâu dài.",
+      "en": "A wish for a good name that lasts."
+    },
+    "say": {
+      "respelling": "hing",
+      "tones": [
+        {
+          "syllable": "Hinh",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good name",
+      "vi": "GÚT NÊM"
+    },
+    "ink": "DT-69",
+    "inkRatio": 0.962
+  },
+  {
+    "id": "DT-70",
+    "section": "DT",
+    "reading": "Khôi",
+    "chars": [
+      {
+        "char": "魁",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Đầu sỏ, người đỗ đầu.",
+      "en": "First place; the one who comes top in the examinations."
+    },
+    "usage": {
+      "vi": "Lời chúc đỗ đầu, đứng đầu trong thi cử.",
+      "en": "A wish to come first in the examinations."
+    },
+    "say": {
+      "respelling": "khoy",
+      "tones": [
+        {
+          "syllable": "Khôi",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "First place",
+      "vi": "PHỚT pơ-LẾT"
+    },
+    "ink": "DT-70",
+    "inkRatio": 0.826
+  },
+  {
+    "id": "DT-71",
+    "section": "DT",
+    "reading": "Gia",
+    "chars": [
+      {
+        "char": "嘉",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tốt đẹp, phúc lành.",
+      "en": "Good; blessing."
+    },
+    "usage": {
+      "vi": "Lời chúc điều tốt đẹp, phúc lành.",
+      "en": "A wish for good things and blessings."
+    },
+    "say": {
+      "respelling": "zah",
+      "tones": [
+        {
+          "syllable": "Gia",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Blessing",
+      "vi": "bơ-LE-xinh"
+    },
+    "ink": "DT-71",
+    "inkRatio": 0.822
+  },
+  {
+    "id": "DT-72",
+    "section": "DT",
+    "reading": "Nhã",
+    "chars": [
+      {
+        "char": "雅",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thanh cao, lịch sự, nhã nhặn.",
+      "en": "Courteous; modest; refined and elegant."
+    },
+    "usage": {
+      "vi": "Chữ khen người thanh cao, lịch sự, nhã nhặn.",
+      "en": "A word in praise of someone refined, courteous and modest."
+    },
+    "say": {
+      "respelling": "nyah",
+      "tones": [
+        {
+          "syllable": "Nhã",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Elegant",
+      "vi": "E-lơ-gơn"
+    },
+    "ink": "DT-72",
+    "inkRatio": 0.93
+  },
+  {
+    "id": "A-01",
+    "section": "A",
+    "reading": "Hồng Phúc",
+    "chars": [
+      {
+        "char": "洪",
+        "script": "han"
+      },
+      {
+        "char": "福",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Phúc lớn.",
+      "en": "Great blessing."
+    },
+    "usage": {
+      "vi": "Lời chúc phúc lớn; hợp tặng cửa hàng, công ty làm ăn.",
+      "en": "A wish for great blessing; suits a shop, business or office."
+    },
+    "say": {
+      "respelling": "hohng fook",
+      "tones": [
+        {
+          "syllable": "Hồng",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Great blessing",
+      "vi": "gơ-RẾT bơ-LE-xinh"
+    },
+    "ink": "A-01",
+    "inkRatio": 0.555
+  },
+  {
+    "id": "A-02",
+    "section": "A",
+    "reading": "Hồng Phúc",
+    "chars": [
+      {
+        "char": "鴻",
+        "script": "han"
+      },
+      {
+        "char": "福",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Phúc lớn, may mắn lớn.",
+      "en": "Great blessing; great good fortune."
+    },
+    "usage": {
+      "vi": "Lời chúc phúc lớn và may mắn lớn cho người làm ăn.",
+      "en": "A wish for great blessing and good fortune for people in business."
+    },
+    "say": {
+      "respelling": "hohng fook",
+      "tones": [
+        {
+          "syllable": "Hồng",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Great blessing",
+      "vi": "gơ-RẾT bơ-LE-xinh"
+    },
+    "ink": "A-02",
+    "inkRatio": 0.6
+  },
+  {
+    "id": "A-03",
+    "section": "A",
+    "reading": "Hồng Vận",
+    "chars": [
+      {
+        "char": "鴻",
+        "script": "han"
+      },
+      {
+        "char": "運",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Vận may, số đỏ.",
+      "en": "Good fortune."
+    },
+    "usage": {
+      "vi": "Lời chúc vận may đến với việc làm ăn buôn bán.",
+      "en": "A wish for good luck to come to a business or trade."
+    },
+    "say": {
+      "respelling": "hohng vuhn",
+      "tones": [
+        {
+          "syllable": "Hồng",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "Vận",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good luck",
+      "vi": "GÚT LẮC"
+    },
+    "ink": "A-03",
+    "inkRatio": 0.56
+  },
+  {
+    "id": "A-04",
+    "section": "A",
+    "reading": "Hưng Thịnh",
+    "chars": [
+      {
+        "char": "興",
+        "script": "han"
+      },
+      {
+        "char": "盛",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Phát triển, giàu có.",
+      "en": "Wealth and strength; thriving and prosperous."
+    },
+    "usage": {
+      "vi": "Lời chúc làm ăn phát triển, giàu có; hợp với cửa hàng, công ty.",
+      "en": "A wish for a business to grow and thrive; suits a shop or company."
+    },
+    "say": {
+      "respelling": "hoong ting",
+      "tones": [
+        {
+          "syllable": "Hưng",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "Thịnh",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good business",
+      "vi": "GÚT BÍT-nẹt"
+    },
+    "ink": "A-04",
+    "inkRatio": 0.532
+  },
+  {
+    "id": "A-05",
+    "section": "A",
+    "reading": "Thịnh vận",
+    "chars": [
+      {
+        "char": "盛",
+        "script": "han"
+      },
+      {
+        "char": "運",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thời vận thịnh.",
+      "en": "Good luck; a prosperous fortune."
+    },
+    "usage": {
+      "vi": "Lời chúc thời vận thịnh cho người làm ăn.",
+      "en": "A wish for a prosperous run of fortune for those in business."
+    },
+    "say": {
+      "respelling": "ting vuhn",
+      "tones": [
+        {
+          "syllable": "Thịnh",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "vận",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good luck",
+      "vi": "GÚT LẮC"
+    },
+    "ink": "A-05",
+    "inkRatio": 0.531
+  },
+  {
+    "id": "A-06",
+    "section": "A",
+    "reading": "Thịnh Phát",
+    "chars": [
+      {
+        "char": "盛",
+        "script": "han"
+      },
+      {
+        "char": "發",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Làm ăn giàu có.",
+      "en": "Wealthy business; a thriving, prosperous business."
+    },
+    "usage": {
+      "vi": "Lời chúc việc làm ăn giàu có, phát đạt.",
+      "en": "A wish for a business to be wealthy and thriving."
+    },
+    "say": {
+      "respelling": "ting faht",
+      "tones": [
+        {
+          "syllable": "Thịnh",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "Phát",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good business",
+      "vi": "GÚT BÍT-nẹt"
+    },
+    "ink": "A-06",
+    "inkRatio": 0.533
+  },
+  {
+    "id": "A-07",
+    "section": "A",
+    "reading": "Thịnh Vượng",
+    "chars": [
+      {
+        "char": "盛",
+        "script": "han"
+      },
+      {
+        "char": "旺",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Phát đạt, giàu có.",
+      "en": "Prosperity."
+    },
+    "usage": {
+      "vi": "Lời chúc làm ăn phát đạt, giàu có; hợp với nơi buôn bán.",
+      "en": "A wish for prosperity and wealth; suits a place of trade."
+    },
+    "say": {
+      "respelling": "ting voouhng",
+      "tones": [
+        {
+          "syllable": "Thịnh",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "Vượng",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good business",
+      "vi": "GÚT BÍT-nẹt"
+    },
+    "ink": "A-07",
+    "inkRatio": 0.472
+  },
+  {
+    "id": "A-08",
+    "section": "A",
+    "reading": "Hiển Vinh",
+    "chars": [
+      {
+        "char": "顯",
+        "script": "han"
+      },
+      {
+        "char": "榮",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Sự vẻ vang sáng chói.",
+      "en": "Successful and honoured; glorious and radiant."
+    },
+    "usage": {
+      "vi": "Lời chúc thành đạt, vẻ vang cho người làm ăn.",
+      "en": "A wish for honour and success in one's work or business."
+    },
+    "say": {
+      "respelling": "hyen ving",
+      "tones": [
+        {
+          "syllable": "Hiển",
+          "hint": "dips down, then slightly up"
+        },
+        {
+          "syllable": "Vinh",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Glory",
+      "vi": "gơ-LO-ri"
+    },
+    "ink": "A-08",
+    "inkRatio": 0.453
+  },
+  {
+    "id": "A-09",
+    "section": "A",
+    "reading": "Phát Tài",
+    "chars": [
+      {
+        "char": "發",
+        "script": "han"
+      },
+      {
+        "char": "財",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Của cải nhiều, giàu có.",
+      "en": "To gain wealth; wealth."
+    },
+    "usage": {
+      "vi": "Lời chúc của cải đầy nhà, buôn bán phát tài.",
+      "en": "A wish for wealth to grow; suits trade and business."
+    },
+    "say": {
+      "respelling": "faht tai",
+      "tones": [
+        {
+          "syllable": "Phát",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "Tài",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Wealth",
+      "vi": "OEN-thơ"
+    },
+    "ink": "A-09",
+    "inkRatio": 0.495
+  },
+  {
+    "id": "A-10",
+    "section": "A",
+    "reading": "Tài Lộc",
+    "chars": [
+      {
+        "char": "財",
+        "script": "han"
+      },
+      {
+        "char": "祿",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tiền của và phúc lộc.",
+      "en": "Wealth and blessings; property and profit."
+    },
+    "usage": {
+      "vi": "Lời chúc tiền của và phúc lộc; người đi làm thường xin tài lộc đầu năm.",
+      "en": "A wish for wealth and good fortune; working people often ask for tài lộc at the new year."
+    },
+    "say": {
+      "respelling": "tai lohk",
+      "tones": [
+        {
+          "syllable": "Tài",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "Lộc",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Wealth",
+      "vi": "OEN-thơ"
+    },
+    "ink": "A-10",
+    "inkRatio": 0.579
+  },
+  {
+    "id": "A-11",
+    "section": "A",
+    "reading": "Đắc Lộc",
+    "chars": [
+      {
+        "char": "得",
+        "script": "han"
+      },
+      {
+        "char": "祿",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Làm ăn được tốt lành.",
+      "en": "To obtain good fortune."
+    },
+    "usage": {
+      "vi": "Lời chúc làm ăn gặp điều tốt lành.",
+      "en": "A wish for good fortune in one's business."
+    },
+    "say": {
+      "respelling": "dahk lohk",
+      "tones": [
+        {
+          "syllable": "Đắc",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "Lộc",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good fortune",
+      "vi": "GÚT PHO-chơn"
+    },
+    "ink": "A-11",
+    "inkRatio": 0.57
+  },
+  {
+    "id": "A-12",
+    "section": "A",
+    "reading": "Vận đáo",
+    "chars": [
+      {
+        "char": "運",
+        "script": "han"
+      },
+      {
+        "char": "到",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thời vận đến.",
+      "en": "Opportunity comes; one's fortune arrives."
+    },
+    "usage": {
+      "vi": "Lời chúc thời vận đến với người làm ăn.",
+      "en": "A wish that good fortune arrives for those in business."
+    },
+    "say": {
+      "respelling": "vuhn dow",
+      "tones": [
+        {
+          "syllable": "Vận",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "đáo",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Luck comes",
+      "vi": "LẮC CĂM"
+    },
+    "ink": "A-12",
+    "inkRatio": 0.463
+  },
+  {
+    "id": "A-13",
+    "section": "A",
+    "reading": "Chiêu Tài",
+    "chars": [
+      {
+        "char": "招",
+        "script": "han"
+      },
+      {
+        "char": "財",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mời của cải đến.",
+      "en": "Inviting wealth; to attract wealth."
+    },
+    "usage": {
+      "vi": "Lời chúc mời của cải đến; hợp với cửa hàng, nơi buôn bán.",
+      "en": "A wish to invite wealth in; suits a shop or place of trade."
+    },
+    "say": {
+      "respelling": "chyew tai",
+      "tones": [
+        {
+          "syllable": "Chiêu",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "Tài",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Welcome wealth",
+      "vi": "OEN-cơm OEN-thơ"
+    },
+    "ink": "A-13",
+    "inkRatio": 0.581
+  },
+  {
+    "id": "A-14",
+    "section": "A",
+    "reading": "Đắc Tài",
+    "chars": [
+      {
+        "char": "得",
+        "script": "han"
+      },
+      {
+        "char": "財",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Được của cải, tài lộc.",
+      "en": "Obtaining wealth."
+    },
+    "usage": {
+      "vi": "Lời chúc được của cải, tài lộc trong làm ăn.",
+      "en": "A wish to gain wealth and profit in business."
+    },
+    "say": {
+      "respelling": "dahk tai",
+      "tones": [
+        {
+          "syllable": "Đắc",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "Tài",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Wealth",
+      "vi": "OEN-thơ"
+    },
+    "ink": "A-14",
+    "inkRatio": 0.583
+  },
+  {
+    "id": "A-15",
+    "section": "A",
+    "reading": "Lai Tài",
+    "chars": [
+      {
+        "char": "来",
+        "script": "han"
+      },
+      {
+        "char": "財",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tài lộc đến.",
+      "en": "Fortune comes to the house."
+    },
+    "usage": {
+      "vi": "Lời chúc tài lộc đến nhà, đến nơi làm ăn.",
+      "en": "A wish for wealth and fortune to come to the home or business."
+    },
+    "say": {
+      "respelling": "lai tai",
+      "tones": [
+        {
+          "syllable": "Lai",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "Tài",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good fortune",
+      "vi": "GÚT PHO-chơn"
+    },
+    "ink": "A-15",
+    "inkRatio": 0.535
+  },
+  {
+    "id": "A-16",
+    "section": "A",
+    "reading": "Tiến phát",
+    "chars": [
+      {
+        "char": "進",
+        "script": "han"
+      },
+      {
+        "char": "發",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tiến lên và phát triển.",
+      "en": "Towards development; advancing and growing."
+    },
+    "usage": {
+      "vi": "Lời chúc việc làm ăn tiến lên và phát triển.",
+      "en": "A wish for a business to move forward and grow."
+    },
+    "say": {
+      "respelling": "tyen faht",
+      "tones": [
+        {
+          "syllable": "Tiến",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "phát",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Moving forward",
+      "vi": "MU-vinh PHO-oạt"
+    },
+    "ink": "A-16",
+    "inkRatio": 0.453
+  },
+  {
+    "id": "A-17",
+    "section": "A",
+    "reading": "Thành Đạt",
+    "chars": [
+      {
+        "char": "成",
+        "script": "han"
+      },
+      {
+        "char": "達",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thành công, đạt kết quả tốt.",
+      "en": "Successful career; to succeed in life."
+    },
+    "usage": {
+      "vi": "Lời chúc thành công, đạt kết quả tốt trong công việc.",
+      "en": "A wish for success and good results in one's work or career."
+    },
+    "say": {
+      "respelling": "taing daht",
+      "tones": [
+        {
+          "syllable": "Thành",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "Đạt",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Success",
+      "vi": "xặc-XÉT"
+    },
+    "ink": "A-17",
+    "inkRatio": 0.421
+  },
+  {
+    "id": "A-18",
+    "section": "A",
+    "reading": "Thành công",
+    "chars": [
+      {
+        "char": "成",
+        "script": "han"
+      },
+      {
+        "char": "功",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Hoàn thành tốt công việc.",
+      "en": "Success."
+    },
+    "usage": {
+      "vi": "Lời chúc thành công; trẻ em thường xin chữ này đầu năm.",
+      "en": "A wish for success; children are often given this word at the new year."
+    },
+    "say": {
+      "respelling": "taing kohng",
+      "tones": [
+        {
+          "syllable": "Thành",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "công",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Success",
+      "vi": "xặc-XÉT"
+    },
+    "ink": "A-18",
+    "inkRatio": 0.466
+  },
+  {
+    "id": "A-19",
+    "section": "A",
+    "reading": "Thuận phát",
+    "chars": [
+      {
+        "char": "順",
+        "script": "han"
+      },
+      {
+        "char": "發",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thuận lợi, phát đạt.",
+      "en": "Favorable and prosperous."
+    },
+    "usage": {
+      "vi": "Lời chúc việc làm ăn thuận lợi, phát đạt.",
+      "en": "A wish for a business to go smoothly and prosper."
+    },
+    "say": {
+      "respelling": "twuhn faht",
+      "tones": [
+        {
+          "syllable": "Thuận",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "phát",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Smooth sailing",
+      "vi": "xì-MÚT XÂY-linh"
+    },
+    "ink": "A-19",
+    "inkRatio": 0.633,
+    "inkPhoto": true
+  },
+  {
+    "id": "A-20",
+    "section": "A",
+    "reading": "Hanh thông",
+    "chars": [
+      {
+        "char": "亨",
+        "script": "han"
+      },
+      {
+        "char": "通",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mọi việc đều thuận lợi.",
+      "en": "Everything goes smoothly."
+    },
+    "usage": {
+      "vi": "Lời chúc mọi việc làm ăn đều suôn sẻ.",
+      "en": "A wish that all one's work and business go smoothly."
+    },
+    "say": {
+      "respelling": "haing tohng",
+      "tones": [
+        {
+          "syllable": "Hanh",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "thông",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Smooth sailing",
+      "vi": "xì-MÚT XÂY-linh"
+    },
+    "ink": "A-20",
+    "inkRatio": 0.646,
+    "inkPhoto": true
+  },
+  {
+    "id": "A-21",
+    "section": "A",
+    "reading": "Hiển hách",
+    "chars": [
+      {
+        "char": "顯",
+        "script": "han"
+      },
+      {
+        "char": "赫",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Vẻ vang, rực rỡ.",
+      "en": "Glorious; brilliant."
+    },
+    "usage": {
+      "vi": "Lời chúc vẻ vang, rực rỡ cho sự nghiệp.",
+      "en": "A wish for a glorious, brilliant career."
+    },
+    "say": {
+      "respelling": "hyen haik",
+      "tones": [
+        {
+          "syllable": "Hiển",
+          "hint": "dips down, then slightly up"
+        },
+        {
+          "syllable": "hách",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Glory",
+      "vi": "gơ-LO-ri"
+    },
+    "ink": "A-21",
+    "inkRatio": 0.604,
+    "inkPhoto": true
+  },
+  {
+    "id": "A-22",
+    "section": "A",
+    "reading": "Hưng Long",
+    "chars": [
+      {
+        "char": "興",
+        "script": "han"
+      },
+      {
+        "char": "隆",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Phát đạt, giàu có.",
+      "en": "Prosperity."
+    },
+    "usage": {
+      "vi": "Lời chúc làm ăn phát đạt, giàu có.",
+      "en": "A wish for a business to prosper and grow rich."
+    },
+    "say": {
+      "respelling": "hoong lawng",
+      "tones": [
+        {
+          "syllable": "Hưng",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "Long",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good business",
+      "vi": "GÚT BÍT-nẹt"
+    },
+    "ink": "A-22",
+    "inkRatio": 0.611
+  },
+  {
+    "id": "A-23",
+    "section": "A",
+    "reading": "Cường Thịnh",
+    "chars": [
+      {
+        "char": "強",
+        "script": "han"
+      },
+      {
+        "char": "盛",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Lớn mạnh, thịnh vượng.",
+      "en": "Prosperity; growing strong and thriving."
+    },
+    "usage": {
+      "vi": "Lời chúc làm ăn lớn mạnh, thịnh vượng.",
+      "en": "A wish for a business to grow strong and thrive."
+    },
+    "say": {
+      "respelling": "koouhng ting",
+      "tones": [
+        {
+          "syllable": "Cường",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "Thịnh",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good business",
+      "vi": "GÚT BÍT-nẹt"
+    },
+    "ink": "A-23",
+    "inkRatio": 0.495
+  },
+  {
+    "id": "A-24",
+    "section": "A",
+    "reading": "Lạc Nghiệp",
+    "chars": [
+      {
+        "char": "樂",
+        "script": "han"
+      },
+      {
+        "char": "業",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Vui với nghề nghiệp.",
+      "en": "Happiness in one's profession."
+    },
+    "usage": {
+      "vi": "Lời chúc vui với nghề nghiệp của mình.",
+      "en": "A wish to be happy in one's profession."
+    },
+    "say": {
+      "respelling": "lahk ngyep",
+      "tones": [
+        {
+          "syllable": "Lạc",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "Nghiệp",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Happy work",
+      "vi": "HÉP-pi UỚC"
+    },
+    "ink": "A-24",
+    "inkRatio": 0.601
+  },
+  {
+    "id": "A-25",
+    "section": "A",
+    "reading": "Thời cơ",
+    "chars": [
+      {
+        "char": "時",
+        "script": "han"
+      },
+      {
+        "char": "機",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Cơ hội thuận lợi.",
+      "en": "Opportunity; a favorable moment."
+    },
+    "usage": {
+      "vi": "Lời chúc gặp thời cơ thuận lợi trong làm ăn.",
+      "en": "A wish to meet a favourable moment in one's business."
+    },
+    "say": {
+      "respelling": "tuhy kuh",
+      "tones": [
+        {
+          "syllable": "Thời",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "cơ",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Chance",
+      "vi": "CHEN-xơ"
+    },
+    "ink": "A-25",
+    "inkRatio": 0.49
+  },
+  {
+    "id": "A-26",
+    "section": "A",
+    "reading": "Khởi nghiệp",
+    "chars": [
+      {
+        "char": "起",
+        "script": "han"
+      },
+      {
+        "char": "業",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Dấy lên sự nghiệp của mình.",
+      "en": "Starting one's career."
+    },
+    "usage": {
+      "vi": "Lời chúc cho người mới bắt đầu gây dựng sự nghiệp.",
+      "en": "A wish for someone starting out on a new career or business."
+    },
+    "say": {
+      "respelling": "khuhy ngyep",
+      "tones": [
+        {
+          "syllable": "Khởi",
+          "hint": "dips down, then slightly up"
+        },
+        {
+          "syllable": "nghiệp",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "New start",
+      "vi": "NIU xì-TÁT"
+    },
+    "ink": "A-26",
+    "inkRatio": 0.491
+  },
+  {
+    "id": "A-27",
+    "section": "A",
+    "reading": "Cơ hội",
+    "chars": [
+      {
+        "char": "機",
+        "script": "han"
+      },
+      {
+        "char": "會",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Dịp may, thời cơ thuận lợi đến đúng lúc.",
+      "en": "Opportunity."
+    },
+    "usage": {
+      "vi": "Lời chúc gặp dịp may đến đúng lúc trong làm ăn.",
+      "en": "A wish for a lucky chance to arrive at the right moment."
+    },
+    "say": {
+      "respelling": "kuh hoy",
+      "tones": [
+        {
+          "syllable": "Cơ",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "hội",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Chance",
+      "vi": "CHEN-xơ"
+    },
+    "ink": "A-27",
+    "inkRatio": 0.448
+  },
+  {
+    "id": "B-01",
+    "section": "B",
+    "reading": "An nhàn",
+    "chars": [
+      {
+        "char": "安",
+        "script": "han"
+      },
+      {
+        "char": "閑",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Rảnh rỗi vui với cuộc sống.",
+      "en": "Leisured, leisurely."
+    },
+    "usage": {
+      "vi": "Lời chúc cuộc sống thong thả, nhàn nhã.",
+      "en": "A wish for a relaxed and carefree life."
+    },
+    "say": {
+      "respelling": "ahn nyahn",
+      "tones": [
+        {
+          "syllable": "An",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "nhàn",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Easy life",
+      "vi": "I-di LAI"
+    },
+    "ink": "B-01",
+    "inkRatio": 0.739
+  },
+  {
+    "id": "B-02",
+    "section": "B",
+    "reading": "An Lạc",
+    "chars": [
+      {
+        "char": "安",
+        "script": "han"
+      },
+      {
+        "char": "樂",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Yên ổn và vui vẻ.",
+      "en": "Peace and contentment."
+    },
+    "usage": {
+      "vi": "Lời chúc cuộc sống yên ổn, vui vẻ cho gia đình.",
+      "en": "A wish for a peaceful and happy life at home."
+    },
+    "say": {
+      "respelling": "ahn lahk",
+      "tones": [
+        {
+          "syllable": "An",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "Lạc",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Peace and joy",
+      "vi": "PÍT ơn GIOI"
+    },
+    "ink": "B-02",
+    "inkRatio": 0.642
+  },
+  {
+    "id": "B-03",
+    "section": "B",
+    "reading": "An Khang",
+    "chars": [
+      {
+        "char": "安",
+        "script": "han"
+      },
+      {
+        "char": "康",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Bình yên và mạnh khỏe.",
+      "en": "Healthy and peaceful."
+    },
+    "usage": {
+      "vi": "Lời chúc cả nhà bình yên, mạnh khỏe.",
+      "en": "A wish for a family to be safe, healthy and at peace."
+    },
+    "say": {
+      "respelling": "ahn khahng",
+      "tones": [
+        {
+          "syllable": "An",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "Khang",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Health and peace",
+      "vi": "HEN-thơ ơn PÍT"
+    },
+    "ink": "B-03",
+    "inkRatio": 0.657
+  },
+  {
+    "id": "B-04",
+    "section": "B",
+    "reading": "Bình An",
+    "chars": [
+      {
+        "char": "平",
+        "script": "han"
+      },
+      {
+        "char": "安",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Yên ổn, bình yên.",
+      "en": "Peace and happiness; safe and tranquil."
+    },
+    "usage": {
+      "vi": "Lời chúc cuộc sống bình yên; người đi làm thường xin chữ bình an đầu năm.",
+      "en": "A wish for a safe, peaceful life; working people often ask for bình an at the new year."
+    },
+    "say": {
+      "respelling": "bing ahn",
+      "tones": [
+        {
+          "syllable": "Bình",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "An",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Peace",
+      "vi": "PÍT"
+    },
+    "ink": "B-04",
+    "inkRatio": 0.658
+  },
+  {
+    "id": "B-05",
+    "section": "B",
+    "reading": "Hạnh Phúc",
+    "chars": [
+      {
+        "char": "幸",
+        "script": "han"
+      },
+      {
+        "char": "福",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "May mắn có phúc.",
+      "en": "Happiness."
+    },
+    "usage": {
+      "vi": "Lời chúc hạnh phúc, may mắn có phúc cho gia đình.",
+      "en": "A wish for happiness and good fortune for a family."
+    },
+    "say": {
+      "respelling": "haing fook",
+      "tones": [
+        {
+          "syllable": "Hạnh",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Happiness",
+      "vi": "HÉP-pi-nẹt"
+    },
+    "ink": "B-05",
+    "inkRatio": 0.488
+  },
+  {
+    "id": "B-06",
+    "section": "B",
+    "reading": "Khang lạc",
+    "chars": [
+      {
+        "char": "康",
+        "script": "han"
+      },
+      {
+        "char": "樂",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Sống khỏe, sống vui.",
+      "en": "To live healthily and happily ever after."
+    },
+    "usage": {
+      "vi": "Lời chúc sống khỏe, sống vui.",
+      "en": "A wish to live in good health and happiness."
+    },
+    "say": {
+      "respelling": "khahng lahk",
+      "tones": [
+        {
+          "syllable": "Khang",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "lạc",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Health and joy",
+      "vi": "HEN-thơ ơn GIOI"
+    },
+    "ink": "B-06",
+    "inkRatio": 0.566
+  },
+  {
+    "id": "B-07",
+    "section": "B",
+    "reading": "Khang Phú",
+    "chars": [
+      {
+        "char": "康",
+        "script": "han"
+      },
+      {
+        "char": "富",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mạnh khỏe và giàu có.",
+      "en": "Healthy and wealthy."
+    },
+    "usage": {
+      "vi": "Lời chúc mạnh khỏe và giàu có.",
+      "en": "A wish for good health and wealth."
+    },
+    "say": {
+      "respelling": "khahng foo",
+      "tones": [
+        {
+          "syllable": "Khang",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "Phú",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Healthy and wealthy",
+      "vi": "HEN-thi ơn OEN-thi"
+    },
+    "ink": "B-07",
+    "inkRatio": 0.566
+  },
+  {
+    "id": "B-08",
+    "section": "B",
+    "reading": "Khang Cường",
+    "chars": [
+      {
+        "char": "康",
+        "script": "han"
+      },
+      {
+        "char": "強",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mạnh khỏe và khí thế cao.",
+      "en": "Healthy, strong and high-spirited."
+    },
+    "usage": {
+      "vi": "Lời chúc mạnh khỏe và tinh thần vững vàng.",
+      "en": "A wish for good health and high spirits."
+    },
+    "say": {
+      "respelling": "khahng koouhng",
+      "tones": [
+        {
+          "syllable": "Khang",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "Cường",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Healthy and strong",
+      "vi": "HEN-thi ơn xì-TRONG"
+    },
+    "ink": "B-08",
+    "inkRatio": 0.49
+  },
+  {
+    "id": "B-09",
+    "section": "B",
+    "reading": "Khang Ninh",
+    "chars": [
+      {
+        "char": "康",
+        "script": "han"
+      },
+      {
+        "char": "寧",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mạnh khỏe và yên ổn.",
+      "en": "Health and peace."
+    },
+    "usage": {
+      "vi": "Lời chúc mạnh khỏe và yên ổn.",
+      "en": "A wish for good health and a peaceful life."
+    },
+    "say": {
+      "respelling": "khahng ning",
+      "tones": [
+        {
+          "syllable": "Khang",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "Ninh",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Health and peace",
+      "vi": "HEN-thơ ơn PÍT"
+    },
+    "ink": "B-09",
+    "inkRatio": 0.566
+  },
+  {
+    "id": "B-10",
+    "section": "B",
+    "reading": "Diễm Phúc",
+    "chars": [
+      {
+        "char": "艷",
+        "script": "han"
+      },
+      {
+        "char": "福",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Có phúc tuyệt đẹp.",
+      "en": "Felicity; blissful good fortune."
+    },
+    "usage": {
+      "vi": "Lời chúc được phúc lành tuyệt đẹp trong cuộc sống.",
+      "en": "A wish for wonderful good fortune in life."
+    },
+    "say": {
+      "respelling": "zyem fook",
+      "tones": [
+        {
+          "syllable": "Diễm",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good fortune",
+      "vi": "GÚT PHO-chơn"
+    },
+    "ink": "B-10",
+    "inkRatio": 0.613
+  },
+  {
+    "id": "B-11",
+    "section": "B",
+    "reading": "Toại tâm",
+    "chars": [
+      {
+        "char": "遂",
+        "script": "han"
+      },
+      {
+        "char": "心",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Bằng lòng của mình.",
+      "en": "Satisfaction."
+    },
+    "usage": {
+      "vi": "Lời chúc mọi việc vừa lòng, toại ý.",
+      "en": "A wish for things to turn out as one hopes."
+    },
+    "say": {
+      "respelling": "twai tuhm",
+      "tones": [
+        {
+          "syllable": "Toại",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "tâm",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Happy heart",
+      "vi": "HÉP-pi HÁT"
+    },
+    "ink": "B-11",
+    "inkRatio": 0.564
+  },
+  {
+    "id": "B-12",
+    "section": "B",
+    "reading": "Phúc lai",
+    "chars": [
+      {
+        "char": "福",
+        "script": "han"
+      },
+      {
+        "char": "来",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Sự tốt lành lại đến.",
+      "en": "Happiness comes."
+    },
+    "usage": {
+      "vi": "Lời chúc điều tốt lành đến với gia đình.",
+      "en": "A wish for happiness to come to one's home."
+    },
+    "say": {
+      "respelling": "fook lai",
+      "tones": [
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "lai",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Happiness",
+      "vi": "HÉP-pi-nẹt"
+    },
+    "ink": "B-12",
+    "inkRatio": 0.521
+  },
+  {
+    "id": "B-13",
+    "section": "B",
+    "reading": "Lương duyên",
+    "chars": [
+      {
+        "char": "良",
+        "script": "han"
+      },
+      {
+        "char": "缘",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Hôn nhân tốt đẹp.",
+      "en": "Happy marriage."
+    },
+    "usage": {
+      "vi": "Lời chúc hôn nhân tốt đẹp.",
+      "en": "A wish for a happy marriage."
+    },
+    "say": {
+      "respelling": "loouhng zwyen",
+      "tones": [
+        {
+          "syllable": "Lương",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "duyên",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Happy marriage",
+      "vi": "HÉP-pi ME-rịch"
+    },
+    "ink": "B-13",
+    "inkRatio": 0.54
+  },
+  {
+    "id": "B-14",
+    "section": "B",
+    "reading": "Hồng dực",
+    "chars": [
+      {
+        "char": "鴻",
+        "script": "han"
+      },
+      {
+        "char": "翼",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Chim hồng bay cao.",
+      "en": "A hồng (a great wild goose) flying high."
+    },
+    "usage": {
+      "vi": "Lời chúc cao bay như chim hồng; hợp để khích lệ người trẻ.",
+      "en": "A wish to soar like a great wild goose; an encouragement to rise high."
+    },
+    "say": {
+      "respelling": "hohng zook",
+      "tones": [
+        {
+          "syllable": "Hồng",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "dực",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Fly high",
+      "vi": "phơ-LAI HAI"
+    },
+    "ink": "B-14",
+    "inkRatio": 0.539
+  },
+  {
+    "id": "B-15",
+    "section": "B",
+    "reading": "Đại Lợi",
+    "chars": [
+      {
+        "char": "大",
+        "script": "han"
+      },
+      {
+        "char": "利",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Có được lợi lớn.",
+      "en": "Great advantage."
+    },
+    "usage": {
+      "vi": "Lời chúc được lợi lớn.",
+      "en": "A wish for great advantage and gain."
+    },
+    "say": {
+      "respelling": "dai luhy",
+      "tones": [
+        {
+          "syllable": "Đại",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "Lợi",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Great gain",
+      "vi": "gơ-RẾT GHÊN"
+    },
+    "ink": "B-15",
+    "inkRatio": 0.648
+  },
+  {
+    "id": "B-16",
+    "section": "B",
+    "reading": "Tích thiện",
+    "chars": [
+      {
+        "char": "積",
+        "script": "han"
+      },
+      {
+        "char": "善",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Luôn làm điều tốt.",
+      "en": "Doing good things; storing up good deeds."
+    },
+    "usage": {
+      "vi": "Lời nhắc luôn làm điều tốt, tích thiện.",
+      "en": "A reminder to keep doing good and store up good deeds."
+    },
+    "say": {
+      "respelling": "tik tyen",
+      "tones": [
+        {
+          "syllable": "Tích",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "thiện",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good deeds",
+      "vi": "GÚT ĐÍCH"
+    },
+    "ink": "B-16",
+    "inkRatio": 0.51
+  },
+  {
+    "id": "B-17",
+    "section": "B",
+    "reading": "Thiện chí",
+    "chars": [
+      {
+        "char": "善",
+        "script": "han"
+      },
+      {
+        "char": "志",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Có chí hướng tốt lành.",
+      "en": "Goodwill."
+    },
+    "usage": {
+      "vi": "Lời nhắc sống có chí hướng tốt lành.",
+      "en": "A reminder to live with good intentions toward others."
+    },
+    "say": {
+      "respelling": "tyen chee",
+      "tones": [
+        {
+          "syllable": "Thiện",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "chí",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Goodwill",
+      "vi": "GÚT-UY-lơ"
+    },
+    "ink": "B-17",
+    "inkRatio": 0.429
+  },
+  {
+    "id": "B-18",
+    "section": "B",
+    "reading": "Thiện Tâm",
+    "chars": [
+      {
+        "char": "善",
+        "script": "han"
+      },
+      {
+        "char": "心",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Có tấm lòng từ thiện.",
+      "en": "Kind heart."
+    },
+    "usage": {
+      "vi": "Lời nhắc giữ tấm lòng nhân hậu.",
+      "en": "A reminder to keep a kind heart."
+    },
+    "say": {
+      "respelling": "tyen tuhm",
+      "tones": [
+        {
+          "syllable": "Thiện",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "Tâm",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Kind heart",
+      "vi": "CAI HÁT"
+    },
+    "ink": "B-18",
+    "inkRatio": 0.474
+  },
+  {
+    "id": "B-19",
+    "section": "B",
+    "reading": "Phúc đáo",
+    "chars": [
+      {
+        "char": "福",
+        "script": "han"
+      },
+      {
+        "char": "到",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Phúc đến nhà.",
+      "en": "Happiness comes; good fortune arrives."
+    },
+    "usage": {
+      "vi": "Lời chúc phúc đến nhà.",
+      "en": "A wish for happiness and blessing to come to the house."
+    },
+    "say": {
+      "respelling": "fook dow",
+      "tones": [
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "đáo",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Happiness",
+      "vi": "HÉP-pi-nẹt"
+    },
+    "ink": "B-19",
+    "inkRatio": 0.656
+  },
+  {
+    "id": "B-20",
+    "section": "B",
+    "reading": "Đa Phúc",
+    "chars": [
+      {
+        "char": "多",
+        "script": "han"
+      },
+      {
+        "char": "福",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Nhiều phúc đến.",
+      "en": "Very fortunate; blessed with much good fortune."
+    },
+    "usage": {
+      "vi": "Lời chúc nhiều phúc đến với gia đình.",
+      "en": "A wish for many blessings to come to a family."
+    },
+    "say": {
+      "respelling": "dah fook",
+      "tones": [
+        {
+          "syllable": "Đa",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Much happiness",
+      "vi": "MẮT HÉP-pi-nẹt"
+    },
+    "ink": "B-20",
+    "inkRatio": 0.591
+  },
+  {
+    "id": "B-21",
+    "section": "B",
+    "reading": "Đại Phúc",
+    "chars": [
+      {
+        "char": "大",
+        "script": "han"
+      },
+      {
+        "char": "福",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Có được phúc lớn.",
+      "en": "Great happiness; great good fortune."
+    },
+    "usage": {
+      "vi": "Lời chúc được phúc lớn.",
+      "en": "A wish for great happiness and good fortune."
+    },
+    "say": {
+      "respelling": "dai fook",
+      "tones": [
+        {
+          "syllable": "Đại",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Great happiness",
+      "vi": "gơ-RẾT HÉP-pi-nẹt"
+    },
+    "ink": "B-21",
+    "inkRatio": 0.534
+  },
+  {
+    "id": "B-22",
+    "section": "B",
+    "reading": "Tĩnh tâm",
+    "chars": [
+      {
+        "char": "静",
+        "script": "han"
+      },
+      {
+        "char": "心",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Lòng phải bình tĩnh.",
+      "en": "Calm mind."
+    },
+    "usage": {
+      "vi": "Lời nhắc giữ lòng bình tĩnh trong cuộc sống.",
+      "en": "A reminder to keep a calm mind in daily life."
+    },
+    "say": {
+      "respelling": "ting tuhm",
+      "tones": [
+        {
+          "syllable": "Tĩnh",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "tâm",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Calm mind",
+      "vi": "CAM MAI"
+    },
+    "ink": "B-22",
+    "inkRatio": 0.548
+  },
+  {
+    "id": "B-23",
+    "section": "B",
+    "reading": "Tuệ Tâm",
+    "chars": [
+      {
+        "char": "慧",
+        "script": "han"
+      },
+      {
+        "char": "心",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tấm lòng thông sáng.",
+      "en": "Enlightened heart."
+    },
+    "usage": {
+      "vi": "Lời nhắc giữ tấm lòng thông sáng.",
+      "en": "A reminder to keep a clear and wise heart."
+    },
+    "say": {
+      "respelling": "tway tuhm",
+      "tones": [
+        {
+          "syllable": "Tuệ",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "Tâm",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Wisdom",
+      "vi": "UY-đơm"
+    },
+    "ink": "B-23",
+    "inkRatio": 0.462
+  },
+  {
+    "id": "B-24",
+    "section": "B",
+    "reading": "Chân Tâm",
+    "chars": [
+      {
+        "char": "真",
+        "script": "han"
+      },
+      {
+        "char": "心",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tấm lòng thành thật.",
+      "en": "Sincerity."
+    },
+    "usage": {
+      "vi": "Lời nhắc sống bằng tấm lòng thành thật.",
+      "en": "A reminder to live with a sincere heart."
+    },
+    "say": {
+      "respelling": "chuhn tuhm",
+      "tones": [
+        {
+          "syllable": "Chân",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "Tâm",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Honest heart",
+      "vi": "A-nịt HÁT"
+    },
+    "ink": "B-24",
+    "inkRatio": 0.499
+  },
+  {
+    "id": "B-25",
+    "section": "B",
+    "reading": "Hiếu Thuận",
+    "chars": [
+      {
+        "char": "孝",
+        "script": "han"
+      },
+      {
+        "char": "順",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Hết lòng phụng dưỡng và vâng lời cha mẹ.",
+      "en": "Dutiful to one's parents; filial."
+    },
+    "usage": {
+      "vi": "Lời nhắc con cháu hiếu thuận, phụng dưỡng cha mẹ.",
+      "en": "A reminder for children to honour and care for their parents."
+    },
+    "say": {
+      "respelling": "hyew twuhn",
+      "tones": [
+        {
+          "syllable": "Hiếu",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "Thuận",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Respect parents",
+      "vi": "ri-xì-PÉC PE-rơn"
+    },
+    "ink": "B-25",
+    "inkRatio": 0.475
+  },
+  {
+    "id": "B-26",
+    "section": "B",
+    "reading": "Hòa Thuận",
+    "chars": [
+      {
+        "char": "和",
+        "script": "han"
+      },
+      {
+        "char": "順",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Trên thuận dưới hòa.",
+      "en": "Harmony."
+    },
+    "usage": {
+      "vi": "Lời chúc gia đình trên thuận dưới hòa.",
+      "en": "A wish for harmony in the family."
+    },
+    "say": {
+      "respelling": "hwah twuhn",
+      "tones": [
+        {
+          "syllable": "Hòa",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "Thuận",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Harmony",
+      "vi": "HA-mơ-ni"
+    },
+    "ink": "B-26",
+    "inkRatio": 0.53
+  },
+  {
+    "id": "B-27",
+    "section": "B",
+    "reading": "Hòa khí",
+    "chars": [
+      {
+        "char": "和",
+        "script": "han"
+      },
+      {
+        "char": "氣",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Yên ấm, hòa nhã.",
+      "en": "A harmonious atmosphere."
+    },
+    "usage": {
+      "vi": "Lời chúc không khí gia đình yên ấm, hòa nhã.",
+      "en": "A wish for a warm and peaceful atmosphere at home."
+    },
+    "say": {
+      "respelling": "hwah khee",
+      "tones": [
+        {
+          "syllable": "Hòa",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "khí",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Harmony",
+      "vi": "HA-mơ-ni"
+    },
+    "ink": "B-27",
+    "inkRatio": 0.512
+  },
+  {
+    "id": "C-01",
+    "section": "C",
+    "reading": "Diên thọ",
+    "chars": [
+      {
+        "char": "延",
+        "script": "han"
+      },
+      {
+        "char": "壽",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Chúc sống lâu.",
+      "en": "Wishing long life; to extend one's years."
+    },
+    "usage": {
+      "vi": "Lời chúc người cao tuổi sống lâu.",
+      "en": "A wish for long life, given to an older person."
+    },
+    "say": {
+      "respelling": "zyen taw",
+      "tones": [
+        {
+          "syllable": "Diên",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "thọ",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Long life",
+      "vi": "LONG LAI"
+    },
+    "ink": "C-01",
+    "inkRatio": 0.587
+  },
+  {
+    "id": "C-02",
+    "section": "C",
+    "reading": "Trường thọ",
+    "chars": [
+      {
+        "char": "長",
+        "script": "han"
+      },
+      {
+        "char": "壽",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Chúc sống lâu.",
+      "en": "To be long-lived; long life."
+    },
+    "usage": {
+      "vi": "Lời chúc người cao tuổi sống lâu; người lớn tuổi hay xin chữ thọ.",
+      "en": "A wish for long life; older people often ask for thọ."
+    },
+    "say": {
+      "respelling": "choouhng taw",
+      "tones": [
+        {
+          "syllable": "Trường",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "thọ",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Long life",
+      "vi": "LONG LAI"
+    },
+    "ink": "C-02",
+    "inkRatio": 0.592
+  },
+  {
+    "id": "C-03",
+    "section": "C",
+    "reading": "Khánh Thọ",
+    "chars": [
+      {
+        "char": "慶",
+        "script": "han"
+      },
+      {
+        "char": "壽",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mừng thọ, sống lâu.",
+      "en": "Celebrating longevity."
+    },
+    "usage": {
+      "vi": "Lời mừng thọ cho người cao tuổi.",
+      "en": "A greeting to celebrate an elder's long life."
+    },
+    "say": {
+      "respelling": "khaing taw",
+      "tones": [
+        {
+          "syllable": "Khánh",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "Thọ",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Long life",
+      "vi": "LONG LAI"
+    },
+    "ink": "C-03",
+    "inkRatio": 0.543
+  },
+  {
+    "id": "C-04",
+    "section": "C",
+    "reading": "Dũng khí",
+    "chars": [
+      {
+        "char": "勇",
+        "script": "han"
+      },
+      {
+        "char": "氣",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Chí khí mạnh mẽ.",
+      "en": "Strong will; courage."
+    },
+    "usage": {
+      "vi": "Lời chúc có chí khí mạnh mẽ, không lùi bước.",
+      "en": "A wish for strength of will and courage that does not back down."
+    },
+    "say": {
+      "respelling": "zoong khee",
+      "tones": [
+        {
+          "syllable": "Dũng",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "khí",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Courage",
+      "vi": "CƠ-rịch"
+    },
+    "ink": "C-04",
+    "inkRatio": 0.561
+  },
+  {
+    "id": "C-05",
+    "section": "C",
+    "reading": "Dũng cảm",
+    "chars": [
+      {
+        "char": "勇",
+        "script": "han"
+      },
+      {
+        "char": "敢",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mạnh dạn, dám làm.",
+      "en": "Brave; bold, daring to act."
+    },
+    "usage": {
+      "vi": "Lời chúc mạnh dạn, dám làm.",
+      "en": "A wish to be bold and to dare to act."
+    },
+    "say": {
+      "respelling": "zoong kahm",
+      "tones": [
+        {
+          "syllable": "Dũng",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "cảm",
+          "hint": "dips down, then slightly up"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Brave",
+      "vi": "bơ-RẾP"
+    },
+    "ink": "C-05",
+    "inkRatio": 0.61
+  },
+  {
+    "id": "C-06",
+    "section": "C",
+    "reading": "Dũng mãnh",
+    "chars": [
+      {
+        "char": "勇",
+        "script": "han"
+      },
+      {
+        "char": "猛",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mạnh mẽ.",
+      "en": "Brave and strong."
+    },
+    "usage": {
+      "vi": "Lời chúc mạnh mẽ, dũng cảm.",
+      "en": "A wish to be strong and brave."
+    },
+    "say": {
+      "respelling": "zoong maing",
+      "tones": [
+        {
+          "syllable": "Dũng",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "mãnh",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Strong",
+      "vi": "xì-TRONG"
+    },
+    "ink": "C-06",
+    "inkRatio": 0.476
+  },
+  {
+    "id": "C-07",
+    "section": "C",
+    "reading": "Chí Khí",
+    "chars": [
+      {
+        "char": "志",
+        "script": "han"
+      },
+      {
+        "char": "氣",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Có ý chí mạnh mẽ.",
+      "en": "Strong will."
+    },
+    "usage": {
+      "vi": "Lời chúc có ý chí mạnh mẽ.",
+      "en": "A wish for a strong will and firm resolve."
+    },
+    "say": {
+      "respelling": "chee khee",
+      "tones": [
+        {
+          "syllable": "Chí",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "Khí",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Strong will",
+      "vi": "xì-TRONG UY-lơ"
+    },
+    "ink": "C-07",
+    "inkRatio": 0.441
+  },
+  {
+    "id": "C-08",
+    "section": "C",
+    "reading": "Bản lĩnh",
+    "chars": [
+      {
+        "char": "本",
+        "script": "han"
+      },
+      {
+        "char": "領",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Bản thân vững vàng.",
+      "en": "Skill and spirit; ability and a steady, confident character."
+    },
+    "usage": {
+      "vi": "Lời chúc bản thân vững vàng, tự tin.",
+      "en": "A wish for a steady, confident character."
+    },
+    "say": {
+      "respelling": "bahn ling",
+      "tones": [
+        {
+          "syllable": "Bản",
+          "hint": "dips down, then slightly up"
+        },
+        {
+          "syllable": "lĩnh",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Confidence",
+      "vi": "CAN-phơ-đơn"
+    },
+    "ink": "C-08",
+    "inkRatio": 0.464
+  },
+  {
+    "id": "C-09",
+    "section": "C",
+    "reading": "Hào kiệt",
+    "chars": [
+      {
+        "char": "豪",
+        "script": "han"
+      },
+      {
+        "char": "傑",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Người có chí lớn tài cao.",
+      "en": "A person with great will and talent; a hero."
+    },
+    "usage": {
+      "vi": "Lời chúc người có chí lớn, tài cao.",
+      "en": "A wish for someone of great will and talent."
+    },
+    "say": {
+      "respelling": "how kyet",
+      "tones": [
+        {
+          "syllable": "Hào",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "kiệt",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Hero",
+      "vi": "HI-rô"
+    },
+    "ink": "C-09",
+    "inkRatio": 0.524
+  },
+  {
+    "id": "C-10",
+    "section": "C",
+    "reading": "Trọng nghĩa",
+    "chars": [
+      {
+        "char": "重",
+        "script": "han"
+      },
+      {
+        "char": "義",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Coi trọng việc nghĩa.",
+      "en": "Valuing righteousness; having a sense of honour."
+    },
+    "usage": {
+      "vi": "Lời nhắc sống trọng việc nghĩa và giữ danh dự; hợp để tặng người coi trọng lẽ phải.",
+      "en": "A reminder to value what is right and live with honour; suits someone who prizes fairness."
+    },
+    "say": {
+      "respelling": "chawng ngeeuh",
+      "tones": [
+        {
+          "syllable": "Trọng",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "nghĩa",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Honour",
+      "vi": "A-nơ"
+    },
+    "ink": "C-10",
+    "inkRatio": 0.528
+  },
+  {
+    "id": "C-11",
+    "section": "C",
+    "reading": "Nghĩa hiệp",
+    "chars": [
+      {
+        "char": "義",
+        "script": "han"
+      },
+      {
+        "char": "侠",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Khẳng khái vì lẽ phải.",
+      "en": "Chivalrous, knightly."
+    },
+    "usage": {
+      "vi": "Chữ ca ngợi người khẳng khái, dám đứng về lẽ phải; dành tặng người có tính hào hiệp.",
+      "en": "Praises a person who bravely stands up for what is right; a gift for someone chivalrous."
+    },
+    "say": {
+      "respelling": "ngeeuh hyep",
+      "tones": [
+        {
+          "syllable": "Nghĩa",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "hiệp",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Brave and kind",
+      "vi": "bơ-RẾP ơn CAI"
+    },
+    "ink": "C-11",
+    "inkRatio": 0.57
+  },
+  {
+    "id": "C-12",
+    "section": "C",
+    "reading": "Nghĩa cử",
+    "chars": [
+      {
+        "char": "義",
+        "script": "han"
+      },
+      {
+        "char": "舉",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Việc làm theo lẽ phải, hành động vì lợi ích quần chúng.",
+      "en": "A righteous act; action for the good of the public."
+    },
+    "usage": {
+      "vi": "Chữ nói về việc làm đúng lẽ phải, vì lợi ích chung; hợp để khích lệ lòng tốt với cộng đồng.",
+      "en": "Honours a right action done for the public good; encourages kindness toward others."
+    },
+    "say": {
+      "respelling": "ngeeuh koo",
+      "tones": [
+        {
+          "syllable": "Nghĩa",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "cử",
+          "hint": "dips down, then slightly up"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good deed",
+      "vi": "GÚT ĐÍCH"
+    },
+    "ink": "C-12",
+    "inkRatio": 0.622
+  },
+  {
+    "id": "C-13",
+    "section": "C",
+    "reading": "Thanh cao",
+    "chars": [
+      {
+        "char": "清",
+        "script": "han"
+      },
+      {
+        "char": "高",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Trong sáng, cao thượng.",
+      "en": "Noble and pure."
+    },
+    "usage": {
+      "vi": "Chữ chúc một tâm hồn trong sáng, cao thượng; hợp để tặng người sống thanh sạch.",
+      "en": "A wish for a pure, noble spirit; suits someone who values a clean, honest life."
+    },
+    "say": {
+      "respelling": "taing kow",
+      "tones": [
+        {
+          "syllable": "Thanh",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "cao",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Pure heart",
+      "vi": "PIU-ơ HÁT"
+    },
+    "ink": "C-13",
+    "inkRatio": 0.655
+  },
+  {
+    "id": "C-14",
+    "section": "C",
+    "reading": "Hy vọng",
+    "chars": [
+      {
+        "char": "希",
+        "script": "han"
+      },
+      {
+        "char": "望",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mong chờ, ước mong, trông mong.",
+      "en": "Hope."
+    },
+    "usage": {
+      "vi": "Lời gửi gắm niềm mong ước vào tương lai; hợp cho ai đang chờ một điều tốt đẹp.",
+      "en": "A word of hope for the future; suits anyone looking forward to something good."
+    },
+    "say": {
+      "respelling": "hee vawng",
+      "tones": [
+        {
+          "syllable": "Hy",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "vọng",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Hope",
+      "vi": "HỐP"
+    },
+    "ink": "C-14",
+    "inkRatio": 0.546
+  },
+  {
+    "id": "C-15",
+    "section": "C",
+    "reading": "Hiền hòa",
+    "chars": [
+      {
+        "char": "賢",
+        "script": "han"
+      },
+      {
+        "char": "和",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Hiền từ, hòa nhã.",
+      "en": "Meek and affable; mild and gentle."
+    },
+    "usage": {
+      "vi": "Chữ chúc người hiền từ, hòa nhã; hợp để tặng người có tính ôn hòa hoặc nhắc mình sống nhẹ nhàng.",
+      "en": "Wishes a kind, mild nature; suits a gentle person or a reminder to live calmly."
+    },
+    "say": {
+      "respelling": "hyen hwah",
+      "tones": [
+        {
+          "syllable": "Hiền",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "hòa",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Gentle",
+      "vi": "GIEN-tâu"
+    },
+    "ink": "C-15",
+    "inkRatio": 0.583
+  },
+  {
+    "id": "C-16",
+    "section": "C",
+    "reading": "Thanh liêm",
+    "chars": [
+      {
+        "char": "清",
+        "script": "han"
+      },
+      {
+        "char": "廉",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Trong sạch, liêm khiết.",
+      "en": "Probity; honesty and incorruptibility."
+    },
+    "usage": {
+      "vi": "Chữ khuyên giữ lòng trong sạch, liêm khiết; hợp để tặng người làm việc ngay thẳng.",
+      "en": "Encourages a clean, incorruptible character; suits someone who values honest work."
+    },
+    "say": {
+      "respelling": "taing lyem",
+      "tones": [
+        {
+          "syllable": "Thanh",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "liêm",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Honest",
+      "vi": "A-nịt"
+    },
+    "ink": "C-16",
+    "inkRatio": 0.518
+  },
+  {
+    "id": "C-17",
+    "section": "C",
+    "reading": "Chân thành",
+    "chars": [
+      {
+        "char": "真",
+        "script": "han"
+      },
+      {
+        "char": "誠",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thật lòng, thành khẩn; thật tâm mình.",
+      "en": "Sincerity; being genuine and heartfelt."
+    },
+    "usage": {
+      "vi": "Chữ nhắc sống thật lòng, chân thành với mọi người; hợp để tặng bạn bè, người thân.",
+      "en": "A reminder to be genuine and heartfelt with others; suits a friend or family member."
+    },
+    "say": {
+      "respelling": "chuhn taing",
+      "tones": [
+        {
+          "syllable": "Chân",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "thành",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Sincere",
+      "vi": "xin-XI"
+    },
+    "ink": "C-17",
+    "inkRatio": 0.514
+  },
+  {
+    "id": "C-18",
+    "section": "C",
+    "reading": "Giác ngộ",
+    "chars": [
+      {
+        "char": "覺",
+        "script": "han"
+      },
+      {
+        "char": "悟",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tỉnh ra mà hiểu rõ; luôn tìm chân lý.",
+      "en": "To enlighten; to awaken to understanding."
+    },
+    "usage": {
+      "vi": "Chữ nói về sự tỉnh ngộ, hiểu rõ chân lý; hợp cho người đang tìm đạo lý và hiểu biết.",
+      "en": "About waking up to understanding and truth; suits someone seeking insight."
+    },
+    "say": {
+      "respelling": "zahk ngoh",
+      "tones": [
+        {
+          "syllable": "Giác",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "ngộ",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Awakening",
+      "vi": "ơ-UÂY-cơ-ninh"
+    },
+    "ink": "C-18",
+    "inkRatio": 0.52
+  },
+  {
+    "id": "D-01",
+    "section": "D",
+    "reading": "Đỗ đạt",
+    "chars": [
+      {
+        "char": "杜",
+        "script": "nom"
+      },
+      {
+        "char": "達",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thi đỗ, đạt kết quả tốt trong thi cử.",
+      "en": "To pass an examination; to succeed in exams."
+    },
+    "usage": {
+      "vi": "Lời chúc thi đỗ, đạt kết quả tốt; hợp cho học sinh, sinh viên trước kỳ thi.",
+      "en": "A wish to pass exams with good results; suits students before a test."
+    },
+    "say": {
+      "respelling": "doh daht",
+      "tones": [
+        {
+          "syllable": "Đỗ",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "đạt",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Pass exams",
+      "vi": "PÉT ẹc-DEM"
+    },
+    "ink": "D-01",
+    "inkRatio": 0.532
+  },
+  {
+    "id": "D-02",
+    "section": "D",
+    "reading": "Đăng Khoa",
+    "chars": [
+      {
+        "char": "登",
+        "script": "han"
+      },
+      {
+        "char": "科",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Được đỗ khoa cử: thi đỗ, có tên trên bảng (thời khoa cử).",
+      "en": "To pass the examinations (originally the old imperial civil-service exams)."
+    },
+    "usage": {
+      "vi": "Lời chúc thi đỗ, có tên trên bảng vàng; hợp cho học trò trước kỳ thi.",
+      "en": "A wish to pass the exams, in the old tradition of the examination lists; suits students."
+    },
+    "say": {
+      "respelling": "dahng khwah",
+      "tones": [
+        {
+          "syllable": "Đăng",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "Khoa",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Exam success",
+      "vi": "ẹc-DEM xặc-XÉT"
+    },
+    "ink": "D-02",
+    "inkRatio": 0.657
+  },
+  {
+    "id": "D-03",
+    "section": "D",
+    "reading": "Hiếu học",
+    "chars": [
+      {
+        "char": "好",
+        "script": "han"
+      },
+      {
+        "char": "學",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Ham học, chăm học.",
+      "en": "Fond of learning; eager to study."
+    },
+    "usage": {
+      "vi": "Chữ khen người ham học, chăm học; hợp để khích lệ trẻ em và học trò.",
+      "en": "Praises a love of study; encourages children and students."
+    },
+    "say": {
+      "respelling": "hyew hawk",
+      "tones": [
+        {
+          "syllable": "Hiếu",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "học",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Love learning",
+      "vi": "LẮP LƠ-ninh"
+    },
+    "ink": "D-03",
+    "inkRatio": 0.644
+  },
+  {
+    "id": "D-04",
+    "section": "D",
+    "reading": "Ý chí",
+    "chars": [
+      {
+        "char": "意",
+        "script": "han"
+      },
+      {
+        "char": "志",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Lòng quyết tâm mạnh mẽ, nhất định thực hiện cho được điều đã định.",
+      "en": "Willpower; determination."
+    },
+    "usage": {
+      "vi": "Chữ nhắc lòng quyết tâm làm cho bằng được; hợp để tặng người đang theo đuổi mục tiêu.",
+      "en": "A word for strong determination; suits someone pursuing a goal."
+    },
+    "say": {
+      "respelling": "ee chee",
+      "tones": [
+        {
+          "syllable": "Ý",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "chí",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Strong will",
+      "vi": "xì-TRONG UY-lơ"
+    },
+    "ink": "D-04",
+    "inkRatio": 0.535
+  },
+  {
+    "id": "D-05",
+    "section": "D",
+    "reading": "Kiên chí",
+    "chars": [
+      {
+        "char": "堅",
+        "script": "han"
+      },
+      {
+        "char": "志",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Ý chí vững vàng; giữ vững lòng mong muốn cao cả.",
+      "en": "Strong, steadfast will; firm resolve."
+    },
+    "usage": {
+      "vi": "Chữ chúc ý chí vững vàng, không bỏ cuộc; hợp để tặng người cần thêm nghị lực.",
+      "en": "Wishes a steady, unshaken will; suits someone who needs resolve."
+    },
+    "say": {
+      "respelling": "kyen chee",
+      "tones": [
+        {
+          "syllable": "Kiên",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "chí",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Firm will",
+      "vi": "PHƠM UY-lơ"
+    },
+    "ink": "D-05",
+    "inkRatio": 0.575
+  },
+  {
+    "id": "D-06",
+    "section": "D",
+    "reading": "Cần mẫn",
+    "chars": [
+      {
+        "char": "勤",
+        "script": "han"
+      },
+      {
+        "char": "敏",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Cần cù, siêng năng.",
+      "en": "Diligence; being hard-working and assiduous."
+    },
+    "usage": {
+      "vi": "Chữ khuyên siêng năng, chăm chỉ; hợp để khích lệ học trò và người đang làm việc.",
+      "en": "Encourages diligence; suits students and people at work."
+    },
+    "say": {
+      "respelling": "kuhn muhn",
+      "tones": [
+        {
+          "syllable": "Cần",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "mẫn",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Hard work",
+      "vi": "HÁT UỚC"
+    },
+    "ink": "D-06",
+    "inkRatio": 0.636
+  },
+  {
+    "id": "D-07",
+    "section": "D",
+    "reading": "Học giỏi",
+    "chars": [
+      {
+        "char": "學",
+        "script": "han"
+      },
+      {
+        "char": "𡤟",
+        "script": "nom"
+      }
+    ],
+    "meaning": {
+      "vi": "Học tốt, đạt kết quả cao trong học tập.",
+      "en": "Good at learning; a good learner."
+    },
+    "usage": {
+      "vi": "Lời chúc học giỏi, đạt kết quả cao; hợp để tặng trẻ em và học sinh.",
+      "en": "A wish to do well in school; a gift for children and students."
+    },
+    "say": {
+      "respelling": "hawk zoy",
+      "tones": [
+        {
+          "syllable": "Học",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "giỏi",
+          "hint": "dips down, then slightly up"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good student",
+      "vi": "GÚT xì-TU-đơn"
+    },
+    "ink": "D-07",
+    "inkRatio": 0.451
+  },
+  {
+    "id": "D-08",
+    "section": "D",
+    "reading": "Chăm ngoan",
+    "chars": [
+      {
+        "char": "𢟙",
+        "script": "nom"
+      },
+      {
+        "char": "頑",
+        "script": "nom"
+      }
+    ],
+    "meaning": {
+      "vi": "Chăm chỉ, ngoan ngoãn.",
+      "en": "Diligent and obedient; hard-working and well-behaved."
+    },
+    "usage": {
+      "vi": "Chữ khen đứa trẻ chăm chỉ, ngoan ngoãn; hợp để tặng trẻ em hoặc học trò.",
+      "en": "Praises a hard-working, well-behaved child; a gift for children and students."
+    },
+    "say": {
+      "respelling": "chahm ngwahn",
+      "tones": [
+        {
+          "syllable": "Chăm",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "ngoan",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good child",
+      "vi": "GÚT CHAI"
+    },
+    "ink": "D-08",
+    "inkRatio": 0.536
+  },
+  {
+    "id": "D-09",
+    "section": "D",
+    "reading": "Chí cao",
+    "chars": [
+      {
+        "char": "志",
+        "script": "han"
+      },
+      {
+        "char": "高",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Ý chí lớn lao, cao thượng.",
+      "en": "Noble will; lofty aspiration."
+    },
+    "usage": {
+      "vi": "Chữ chúc chí lớn, ý chí cao thượng; hợp để tặng người trẻ đang nuôi hoài bão.",
+      "en": "Wishes a great, noble ambition; suits a young person with big hopes."
+    },
+    "say": {
+      "respelling": "chee kow",
+      "tones": [
+        {
+          "syllable": "Chí",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "cao",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "High goals",
+      "vi": "HAI GÔN"
+    },
+    "ink": "D-09",
+    "inkRatio": 0.482
+  },
+  {
+    "id": "D-10",
+    "section": "D",
+    "reading": "Kiên định",
+    "chars": [
+      {
+        "char": "堅",
+        "script": "han"
+      },
+      {
+        "char": "定",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Vững vàng, không dao động.",
+      "en": "Firmness; steadfastness."
+    },
+    "usage": {
+      "vi": "Chữ nhắc sự vững vàng, không dao động; hợp để tặng người cần giữ vững lập trường.",
+      "en": "A word for staying steady and unshaken; suits someone who needs to hold firm."
+    },
+    "say": {
+      "respelling": "kyen ding",
+      "tones": [
+        {
+          "syllable": "Kiên",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "định",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Firm",
+      "vi": "PHƠM"
+    },
+    "ink": "D-10",
+    "inkRatio": 0.516
+  },
+  {
+    "id": "D-11",
+    "section": "D",
+    "reading": "Khát vọng",
+    "chars": [
+      {
+        "char": "渴",
+        "script": "han"
+      },
+      {
+        "char": "望",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Sự trông ngóng, ước ao.",
+      "en": "Aspiration; strong longing."
+    },
+    "usage": {
+      "vi": "Chữ nói về ước mơ lớn trong lòng; hợp để tặng người đang nuôi một mục tiêu cao.",
+      "en": "About a deep longing for something great; suits someone with a big dream."
+    },
+    "say": {
+      "respelling": "khaht vawng",
+      "tones": [
+        {
+          "syllable": "Khát",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "vọng",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Strong hope",
+      "vi": "xì-TRONG HỐP"
+    },
+    "ink": "D-11",
+    "inkRatio": 0.464
+  },
+  {
+    "id": "D-12",
+    "section": "D",
+    "reading": "Minh tuệ",
+    "chars": [
+      {
+        "char": "明",
+        "script": "han"
+      },
+      {
+        "char": "慧",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Trí sáng.",
+      "en": "Intelligent; of a bright mind."
+    },
+    "usage": {
+      "vi": "Lời chúc trí sáng, thông tuệ; hợp để tặng học sinh và người cần sự minh mẫn.",
+      "en": "A wish for a clear, bright mind; suits students and anyone who needs clear thinking."
+    },
+    "say": {
+      "respelling": "ming tway",
+      "tones": [
+        {
+          "syllable": "Minh",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "tuệ",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Bright mind",
+      "vi": "bơ-RAI MAI"
+    },
+    "ink": "D-12",
+    "inkRatio": 0.474
+  },
+  {
+    "id": "D-13",
+    "section": "D",
+    "reading": "Hiếu Thuận",
+    "chars": [
+      {
+        "char": "孝",
+        "script": "han"
+      },
+      {
+        "char": "順",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Hết lòng với cha mẹ và biết vâng lời.",
+      "en": "Dutiful to one's parents."
+    },
+    "usage": {
+      "vi": "Chữ khen con cái hết lòng với cha mẹ, biết vâng lời; hợp để nhắc đạo hiếu.",
+      "en": "Praises a child devoted and obedient to parents; a reminder of respect for family."
+    },
+    "say": {
+      "respelling": "hyew twuhn",
+      "tones": [
+        {
+          "syllable": "Hiếu",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "Thuận",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Respect parents",
+      "vi": "ri-xì-PÉC PE-rơn"
+    },
+    "ink": "D-13",
+    "inkRatio": 0.502
+  },
+  {
+    "id": "D-14",
+    "section": "D",
+    "reading": "Toàn thắng",
+    "chars": [
+      {
+        "char": "全",
+        "script": "han"
+      },
+      {
+        "char": "勝",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thắng toàn vẹn; thắng lợi hoàn toàn.",
+      "en": "Complete victory."
+    },
+    "usage": {
+      "vi": "Lời chúc thắng lợi trọn vẹn; hợp để khích lệ người đang cố gắng đạt mục tiêu.",
+      "en": "A wish for complete victory; encourages someone working toward a goal."
+    },
+    "say": {
+      "respelling": "twahn tahng",
+      "tones": [
+        {
+          "syllable": "Toàn",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "thắng",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Full victory",
+      "vi": "PHU-lơ VÍCH-tơ-ri"
+    },
+    "ink": "D-14",
+    "inkRatio": 0.567
+  },
+  {
+    "id": "D-15",
+    "section": "D",
+    "reading": "Thành Công",
+    "chars": [
+      {
+        "char": "成",
+        "script": "han"
+      },
+      {
+        "char": "功",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Nên việc, xong việc một cách tốt đẹp; hoàn tất công việc.",
+      "en": "Success."
+    },
+    "usage": {
+      "vi": "Lời chúc nên việc, thành công; hợp cho học sinh và người đi làm.",
+      "en": "A wish for success; suits students and people at work."
+    },
+    "say": {
+      "respelling": "taing kohng",
+      "tones": [
+        {
+          "syllable": "Thành",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "Công",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Success",
+      "vi": "xặc-XÉT"
+    },
+    "ink": "D-15",
+    "inkRatio": 0.487
+  },
+  {
+    "id": "D-16",
+    "section": "D",
+    "reading": "Như ý",
+    "chars": [
+      {
+        "char": "如",
+        "script": "han"
+      },
+      {
+        "char": "意",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Hợp với điều mình mong muốn, vừa lòng.",
+      "en": "To one's liking; as one wishes."
+    },
+    "usage": {
+      "vi": "Lời chúc mọi việc đúng như ý muốn; hợp làm lời chúc đầu năm.",
+      "en": "A wish that things go as you hope; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "nyoo ee",
+      "tones": [
+        {
+          "syllable": "Như",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "ý",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "As you wish",
+      "vi": "ÉT du UÝCH"
+    },
+    "ink": "D-16",
+    "inkRatio": 0.518
+  },
+  {
+    "id": "D-17",
+    "section": "D",
+    "reading": "Ý chí",
+    "chars": [
+      {
+        "char": "意",
+        "script": "han"
+      },
+      {
+        "char": "志",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Lòng muốn mạnh mẽ, nhất định thực hiện cho bằng được; chí cao, có ý thức và bền chí.",
+      "en": "Strong will; willpower."
+    },
+    "usage": {
+      "vi": "Chữ nhắc ý chí mạnh, bền bỉ làm cho bằng được; hợp để tặng người đang theo đuổi mục tiêu.",
+      "en": "A word for strong, lasting determination; suits someone pursuing a goal."
+    },
+    "say": {
+      "respelling": "ee chee",
+      "tones": [
+        {
+          "syllable": "Ý",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "chí",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Strong will",
+      "vi": "xì-TRONG UY-lơ"
+    },
+    "ink": "D-17",
+    "inkRatio": 0.421
+  },
+  {
+    "id": "D-18",
+    "section": "D",
+    "reading": "Chiết quế",
+    "chars": [
+      {
+        "char": "折",
+        "script": "han"
+      },
+      {
+        "char": "桂",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Bẻ cành quế, chỉ việc thi đậu; quyết chí khi đi thi.",
+      "en": "To pass examinations."
+    },
+    "usage": {
+      "vi": "Lời chúc thi đậu, quyết chí khi đi thi; hợp cho học trò trước kỳ thi.",
+      "en": "A wish to pass exams with firm resolve; suits students before a test."
+    },
+    "say": {
+      "respelling": "chyet kway",
+      "tones": [
+        {
+          "syllable": "Chiết",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "quế",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Pass exams",
+      "vi": "PÉT ẹc-DEM"
+    },
+    "ink": "D-18",
+    "inkRatio": 0.597
+  },
+  {
+    "id": "D-19",
+    "section": "D",
+    "reading": "Đức hạnh",
+    "chars": [
+      {
+        "char": "德",
+        "script": "han"
+      },
+      {
+        "char": "行",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Các nết tốt nói chung; nết na tốt đẹp.",
+      "en": "Virtue and good character; righteous conduct."
+    },
+    "usage": {
+      "vi": "Chữ khuyên sống có đức, nết na tốt đẹp; hợp để tặng trẻ em và cả gia đình.",
+      "en": "Encourages a life of virtue and good conduct; suits children and families."
+    },
+    "say": {
+      "respelling": "dook haing",
+      "tones": [
+        {
+          "syllable": "Đức",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "hạnh",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good character",
+      "vi": "GÚT KE-rẹc-tơ"
+    },
+    "ink": "D-19",
+    "inkRatio": 0.636
+  },
+  {
+    "id": "D-20",
+    "section": "D",
+    "reading": "Ngoan ngoãn",
+    "chars": [
+      {
+        "char": "頑",
+        "script": "nom"
+      },
+      {
+        "char": "阮",
+        "script": "nom"
+      }
+    ],
+    "meaning": {
+      "vi": "Biết vâng lời, dễ bảo, cư xử đúng mực.",
+      "en": "Obedient, docile, well-behaved."
+    },
+    "usage": {
+      "vi": "Chữ khen đứa trẻ biết vâng lời, cư xử đúng mực; hợp để tặng trẻ em.",
+      "en": "Praises a child who listens and behaves well; a gift for children."
+    },
+    "say": {
+      "respelling": "ngwahn ngwahn",
+      "tones": [
+        {
+          "syllable": "Ngoan",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "ngoãn",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Well-behaved",
+      "vi": "OEN bi-HẾP"
+    },
+    "ink": "D-20",
+    "inkRatio": 0.508
+  },
+  {
+    "id": "D-21",
+    "section": "D",
+    "reading": "Trí tuệ",
+    "chars": [
+      {
+        "char": "智",
+        "script": "han"
+      },
+      {
+        "char": "慧",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thông minh, hiểu rộng.",
+      "en": "Wisdom."
+    },
+    "usage": {
+      "vi": "Lời chúc thông minh, hiểu rộng; hợp để tặng học sinh và người ham học hỏi.",
+      "en": "A wish for intelligence and broad understanding; suits students and curious minds."
+    },
+    "say": {
+      "respelling": "chee tway",
+      "tones": [
+        {
+          "syllable": "Trí",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "tuệ",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Wisdom",
+      "vi": "UY-đơm"
+    },
+    "ink": "D-21",
+    "inkRatio": 0.673
+  },
+  {
+    "id": "D-22",
+    "section": "D",
+    "reading": "Đức độ",
+    "chars": [
+      {
+        "char": "德",
+        "script": "han"
+      },
+      {
+        "char": "度",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Có đức và độ lượng.",
+      "en": "Righteousness and generosity."
+    },
+    "usage": {
+      "vi": "Chữ chúc người có đức và rộng lượng; hợp để tặng người sống tử tế.",
+      "en": "Wishes virtue and a generous nature; suits someone kind to others."
+    },
+    "say": {
+      "respelling": "dook doh",
+      "tones": [
+        {
+          "syllable": "Đức",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "độ",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Generous",
+      "vi": "GIEN-nơ-rợt"
+    },
+    "ink": "D-22",
+    "inkRatio": 0.559
+  },
+  {
+    "id": "D-23",
+    "section": "D",
+    "reading": "Cần cù",
+    "chars": [
+      {
+        "char": "勤",
+        "script": "han"
+      },
+      {
+        "char": "劬",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Chăm chỉ, siêng năng.",
+      "en": "Laborious; industrious."
+    },
+    "usage": {
+      "vi": "Chữ khuyên chăm chỉ, siêng năng; hợp để khích lệ học trò và người đang làm việc.",
+      "en": "Encourages industry and effort; suits students and people at work."
+    },
+    "say": {
+      "respelling": "kuhn koo",
+      "tones": [
+        {
+          "syllable": "Cần",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "cù",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Hard work",
+      "vi": "HÁT UỚC"
+    },
+    "ink": "D-23",
+    "inkRatio": 0.527
+  },
+  {
+    "id": "D-24",
+    "section": "D",
+    "reading": "Thông minh",
+    "chars": [
+      {
+        "char": "聰",
+        "script": "han"
+      },
+      {
+        "char": "明",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Đầu óc sáng suốt, mau hiểu.",
+      "en": "Intelligent."
+    },
+    "usage": {
+      "vi": "Lời chúc đầu óc sáng suốt, mau hiểu; hợp để tặng học sinh.",
+      "en": "A wish for a quick, clear mind; a gift for students."
+    },
+    "say": {
+      "respelling": "tohng ming",
+      "tones": [
+        {
+          "syllable": "Thông",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "minh",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Smart",
+      "vi": "xì-MÁT"
+    },
+    "ink": "D-24",
+    "inkRatio": 0.487
+  },
+  {
+    "id": "D-25",
+    "section": "D",
+    "reading": "Gia giáo",
+    "chars": [
+      {
+        "char": "家",
+        "script": "han"
+      },
+      {
+        "char": "教",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Nhà có giáo dục tốt; sự dạy dỗ trong nhà.",
+      "en": "Good family education (upbringing)."
+    },
+    "usage": {
+      "vi": "Chữ nói về nhà có giáo dục tốt, dạy dỗ con cái nề nếp; hợp để treo trong gia đình.",
+      "en": "About a family that raises children well; suits a family home."
+    },
+    "say": {
+      "respelling": "zah zow",
+      "tones": [
+        {
+          "syllable": "Gia",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "giáo",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good family",
+      "vi": "GÚT PHEM-mơ-li"
+    },
+    "ink": "D-25",
+    "inkRatio": 0.505
+  },
+  {
+    "id": "D-26",
+    "section": "D",
+    "reading": "Phúc hậu",
+    "chars": [
+      {
+        "char": "福",
+        "script": "han"
+      },
+      {
+        "char": "厚",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Có phúc dày; ăn ở tốt đẹp, được hưởng nhiều may mắn.",
+      "en": "Abundant good fortune; kindly and good-natured."
+    },
+    "usage": {
+      "vi": "Chữ chúc người có phúc dày, ăn ở tốt đẹp, nhiều may mắn; hợp làm lời chúc đầu năm.",
+      "en": "Wishes a kind nature and plenty of good luck; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "fook hoh",
+      "tones": [
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "hậu",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good fortune",
+      "vi": "GÚT PHO-chơn"
+    },
+    "ink": "D-26",
+    "inkRatio": 0.481
+  },
+  {
+    "id": "D-27",
+    "section": "D",
+    "reading": "Khả ái",
+    "chars": [
+      {
+        "char": "可",
+        "script": "han"
+      },
+      {
+        "char": "愛",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Đáng yêu, dễ thương.",
+      "en": "Lovable."
+    },
+    "usage": {
+      "vi": "Chữ khen người đáng yêu, dễ thương; hợp để tặng trẻ em hoặc người thân.",
+      "en": "Praises someone lovable and sweet; a gift for a child or loved one."
+    },
+    "say": {
+      "respelling": "khah ai",
+      "tones": [
+        {
+          "syllable": "Khả",
+          "hint": "dips down, then slightly up"
+        },
+        {
+          "syllable": "ái",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Lovable",
+      "vi": "LA-vơ-bâu"
+    },
+    "ink": "D-27",
+    "inkRatio": 0.455
+  },
+  {
+    "id": "D-28",
+    "section": "D",
+    "reading": "Phúc duyên",
+    "chars": [
+      {
+        "char": "福",
+        "script": "han"
+      },
+      {
+        "char": "缘",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Hạnh phúc, duyên may.",
+      "en": "Fortune; happiness and good luck by fate."
+    },
+    "usage": {
+      "vi": "Lời chúc hạnh phúc, duyên may; hợp làm lời chúc đầu năm.",
+      "en": "A wish for happiness and lucky chances; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "fook zwyen",
+      "tones": [
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "duyên",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good luck",
+      "vi": "GÚT LẮC"
+    },
+    "ink": "D-28",
+    "inkRatio": 0.579
+  },
+  {
+    "id": "D-29",
+    "section": "D",
+    "reading": "Cát tường",
+    "chars": [
+      {
+        "char": "吉",
+        "script": "han"
+      },
+      {
+        "char": "祥",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Sự tốt lành; điềm lành.",
+      "en": "Good fortune; an auspicious omen."
+    },
+    "usage": {
+      "vi": "Lời chúc điều lành, may mắn; hợp làm lời chúc đầu năm.",
+      "en": "A wish for good fortune and lucky signs; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "kaht toouhng",
+      "tones": [
+        {
+          "syllable": "Cát",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "tường",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good luck",
+      "vi": "GÚT LẮC"
+    },
+    "ink": "D-29",
+    "inkRatio": 0.542
+  },
+  {
+    "id": "D-30",
+    "section": "D",
+    "reading": "Đại Nghĩa",
+    "chars": [
+      {
+        "char": "大",
+        "script": "han"
+      },
+      {
+        "char": "義",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Việc làm có nghĩa lớn; lẽ phải to lớn, chính đáng.",
+      "en": "Great cause; a great principle of righteousness."
+    },
+    "usage": {
+      "vi": "Chữ nói về lẽ phải lớn lao, việc làm có nghĩa lớn; hợp để nhắc chí hướng cao đẹp.",
+      "en": "About a great principle and noble purpose; a reminder of high ideals."
+    },
+    "say": {
+      "respelling": "dai ngeeuh",
+      "tones": [
+        {
+          "syllable": "Đại",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "Nghĩa",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Great cause",
+      "vi": "gơ-RẾT CÓT"
+    },
+    "ink": "D-30",
+    "inkRatio": 0.634
+  },
+  {
+    "id": "D-31",
+    "section": "D",
+    "reading": "Duyên lai",
+    "chars": [
+      {
+        "char": "缘",
+        "script": "han"
+      },
+      {
+        "char": "来",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Cơ duyên về với mình.",
+      "en": "Opportunity coming to oneself."
+    },
+    "usage": {
+      "vi": "Lời chúc cơ hội tốt tìm đến mình; hợp làm lời chúc đầu năm.",
+      "en": "A wish for good opportunity to come your way; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "zwyen lai",
+      "tones": [
+        {
+          "syllable": "Duyên",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "lai",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good chance",
+      "vi": "GÚT CHEN-xơ"
+    },
+    "ink": "D-31",
+    "inkRatio": 0.516
+  },
+  {
+    "id": "D-32",
+    "section": "D",
+    "reading": "Hưng vận",
+    "chars": [
+      {
+        "char": "興",
+        "script": "han"
+      },
+      {
+        "char": "運",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Vận phát triển tốt.",
+      "en": "Fortune for development; fortune that develops well."
+    },
+    "usage": {
+      "vi": "Lời chúc vận tốt phát triển, làm ăn khấm khá; hợp làm lời chúc đầu năm.",
+      "en": "A wish for a rising, growing fortune; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "hoong vuhn",
+      "tones": [
+        {
+          "syllable": "Hưng",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "vận",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Good fortune",
+      "vi": "GÚT PHO-chơn"
+    },
+    "ink": "D-32",
+    "inkRatio": 0.46
+  },
+  {
+    "id": "D-33",
+    "section": "D",
+    "reading": "Khí thế",
+    "chars": [
+      {
+        "char": "氣",
+        "script": "han"
+      },
+      {
+        "char": "勢",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Phong thái mạnh; sức mạnh, sinh lực.",
+      "en": "Strong bearing; spirit and vigour."
+    },
+    "usage": {
+      "vi": "Chữ chúc phong thái mạnh mẽ, tràn đầy sinh lực; hợp để tặng người cần thêm khí thế.",
+      "en": "Wishes a strong bearing and lively spirit; suits someone who needs energy."
+    },
+    "say": {
+      "respelling": "khee tay",
+      "tones": [
+        {
+          "syllable": "Khí",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "thế",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Strong spirit",
+      "vi": "xì-TRONG xì-PI-rợt"
+    },
+    "ink": "D-33",
+    "inkRatio": 0.57
+  },
+  {
+    "id": "D-34",
+    "section": "D",
+    "reading": "Trung nghĩa",
+    "chars": [
+      {
+        "char": "忠",
+        "script": "han"
+      },
+      {
+        "char": "義",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Trung thành vì nghĩa.",
+      "en": "Faithfulness; loyalty and righteousness."
+    },
+    "usage": {
+      "vi": "Chữ nói về lòng trung thành vì nghĩa; hợp để tặng người sống thủy chung.",
+      "en": "About faithfulness to what is right; suits a loyal person."
+    },
+    "say": {
+      "respelling": "choong ngeeuh",
+      "tones": [
+        {
+          "syllable": "Trung",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "nghĩa",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Loyalty",
+      "vi": "LOI-âu-ti"
+    },
+    "ink": "D-34",
+    "inkRatio": 0.463
+  },
+  {
+    "id": "D-35",
+    "section": "D",
+    "reading": "Hào hoa",
+    "chars": [
+      {
+        "char": "豪",
+        "script": "han"
+      },
+      {
+        "char": "華",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Sang trọng, rộng rãi; vẻ đẹp đẽ và cử chỉ lịch sự của đàn ông.",
+      "en": "Gentlemanliness: elegance, courtesy and generosity."
+    },
+    "usage": {
+      "vi": "Chữ khen người đàn ông lịch sự, rộng rãi, phong thái đẹp; hợp để tặng nam giới.",
+      "en": "Praises a man who is elegant, polite and generous; a gift for a gentleman."
+    },
+    "say": {
+      "respelling": "how hwah",
+      "tones": [
+        {
+          "syllable": "Hào",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "hoa",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Gentleman",
+      "vi": "GIEN-tâu-mơn"
+    },
+    "ink": "D-35",
+    "inkRatio": 0.4
+  },
+  {
+    "id": "D-36",
+    "section": "D",
+    "reading": "Hoài bão",
+    "chars": [
+      {
+        "char": "懷",
+        "script": "han"
+      },
+      {
+        "char": "抱",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Điều mong muốn trong lòng; điều ôm ấp trong lòng.",
+      "en": "Aspiration; ambition."
+    },
+    "usage": {
+      "vi": "Chữ nói về điều ấp ủ trong lòng; hợp để khích lệ người trẻ theo đuổi ước mơ.",
+      "en": "About a hope held in the heart; encourages young people to chase their dreams."
+    },
+    "say": {
+      "respelling": "hwai bow",
+      "tones": [
+        {
+          "syllable": "Hoài",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "bão",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Ambition",
+      "vi": "em-BI-sơn"
+    },
+    "ink": "D-36",
+    "inkRatio": 0.468
+  },
+  {
+    "id": "E-01",
+    "section": "E",
+    "reading": "Vinh hoa",
+    "chars": [
+      {
+        "char": "榮",
+        "script": "han"
+      },
+      {
+        "char": "華",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Vinh quang rạng rỡ; vẻ vang đẹp đẽ.",
+      "en": "Eminence; splendour and honour."
+    },
+    "usage": {
+      "vi": "Lời chúc vinh quang, vẻ vang; hợp làm lời chúc đầu năm.",
+      "en": "A wish for honour and splendour; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "ving hwah",
+      "tones": [
+        {
+          "syllable": "Vinh",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "hoa",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Honour",
+      "vi": "A-nơ"
+    },
+    "ink": "E-01",
+    "inkRatio": 0.538
+  },
+  {
+    "id": "E-02",
+    "section": "E",
+    "reading": "Phúc lộc",
+    "chars": [
+      {
+        "char": "福",
+        "script": "han"
+      },
+      {
+        "char": "祿",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Điều may mắn tốt lành và tiền của trong nhà; chúc được Phúc và Lộc.",
+      "en": "Blessings and prosperity."
+    },
+    "usage": {
+      "vi": "Lời chúc phúc và lộc đầy nhà; hợp làm lời chúc đầu năm cho cả gia đình.",
+      "en": "A wish for blessings and prosperity in the home; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "fook lohk",
+      "tones": [
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "lộc",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Blessings",
+      "vi": "bơ-LE-xinh"
+    },
+    "ink": "E-02",
+    "inkRatio": 0.525
+  },
+  {
+    "id": "E-03",
+    "section": "E",
+    "reading": "Chấn hưng",
+    "chars": [
+      {
+        "char": "振",
+        "script": "han"
+      },
+      {
+        "char": "興",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Phát đạt lên, giàu lên; làm cho hưng thịnh.",
+      "en": "To revive and bring prosperity; growing wealth."
+    },
+    "usage": {
+      "vi": "Lời chúc làm ăn phát đạt, giàu lên; hợp cho người kinh doanh.",
+      "en": "A wish to grow and prosper; suits a business or trade."
+    },
+    "say": {
+      "respelling": "chuhn hoong",
+      "tones": [
+        {
+          "syllable": "Chấn",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "hưng",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "More wealth",
+      "vi": "MO OEN-thơ"
+    },
+    "ink": "E-03",
+    "inkRatio": 0.549
+  },
+  {
+    "id": "E-04",
+    "section": "E",
+    "reading": "Vinh quang",
+    "chars": [
+      {
+        "char": "榮",
+        "script": "han"
+      },
+      {
+        "char": "光",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Vẻ vang chói lọi; vẻ vang việc làm.",
+      "en": "Glory."
+    },
+    "usage": {
+      "vi": "Lời chúc vẻ vang, rạng rỡ; hợp để tặng người đang cố gắng vươn lên.",
+      "en": "A wish for glory and bright achievement; suits someone striving to rise."
+    },
+    "say": {
+      "respelling": "ving kwahng",
+      "tones": [
+        {
+          "syllable": "Vinh",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "quang",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Glory",
+      "vi": "gơ-LO-ri"
+    },
+    "ink": "E-04",
+    "inkRatio": 0.458
+  },
+  {
+    "id": "E-05",
+    "section": "E",
+    "reading": "Phú quý",
+    "chars": [
+      {
+        "char": "富",
+        "script": "han"
+      },
+      {
+        "char": "貴",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Giàu có và sang trọng.",
+      "en": "Riches and honours."
+    },
+    "usage": {
+      "vi": "Lời chúc giàu có, sang trọng; hợp làm lời chúc đầu năm.",
+      "en": "A wish for riches and honour; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "foo kwee",
+      "tones": [
+        {
+          "syllable": "Phú",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "quý",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Wealth",
+      "vi": "OEN-thơ"
+    },
+    "ink": "E-05",
+    "inkRatio": 0.422
+  },
+  {
+    "id": "E-06",
+    "section": "E",
+    "reading": "Dư dật",
+    "chars": [
+      {
+        "char": "餘",
+        "script": "han"
+      },
+      {
+        "char": "溢",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Của cải dồi dào; thừa thãi, no đủ.",
+      "en": "Abundant property (plenty to spare)."
+    },
+    "usage": {
+      "vi": "Lời chúc của cải dồi dào, no đủ; hợp làm lời chúc đầu năm cho gia đình.",
+      "en": "A wish for plenty and having enough; suits a family at new year."
+    },
+    "say": {
+      "respelling": "zoo zuht",
+      "tones": [
+        {
+          "syllable": "Dư",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "dật",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Plenty",
+      "vi": "pơ-LEN-ti"
+    },
+    "ink": "E-06",
+    "inkRatio": 0.605
+  },
+  {
+    "id": "E-07",
+    "section": "E",
+    "reading": "Mãn nguyện",
+    "chars": [
+      {
+        "char": "滿",
+        "script": "han"
+      },
+      {
+        "char": "愿",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Vừa lòng; đầy đủ như lòng mong mỏi.",
+      "en": "To have one's wishes fulfilled and be fully satisfied."
+    },
+    "usage": {
+      "vi": "Lời chúc mọi điều vừa lòng, đầy đủ như mong muốn; hợp làm lời chúc đầu năm.",
+      "en": "A wish to be fully content, with hopes fulfilled; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "mahn ngwyen",
+      "tones": [
+        {
+          "syllable": "Mãn",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "nguyện",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Satisfied",
+      "vi": "XÉT-tợt-phai"
+    },
+    "ink": "E-07",
+    "inkRatio": 0.48
+  },
+  {
+    "id": "E-08",
+    "section": "E",
+    "reading": "Toại nguyện",
+    "chars": [
+      {
+        "char": "遂",
+        "script": "han"
+      },
+      {
+        "char": "願",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Đạt được niềm mong ước; thỏa lòng mong ước.",
+      "en": "To have one's wishes fulfilled; satisfaction."
+    },
+    "usage": {
+      "vi": "Lời chúc đạt được điều mong ước; hợp cho ai đang ấp ủ một nguyện vọng.",
+      "en": "A wish that your hopes come true; suits anyone holding a dream."
+    },
+    "say": {
+      "respelling": "twai ngwyen",
+      "tones": [
+        {
+          "syllable": "Toại",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "nguyện",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Wish come true",
+      "vi": "UÝCH CĂM TRU"
+    },
+    "ink": "E-08",
+    "inkRatio": 0.597
+  },
+  {
+    "id": "E-09",
+    "section": "E",
+    "reading": "Vinh hạnh",
+    "chars": [
+      {
+        "char": "榮",
+        "script": "han"
+      },
+      {
+        "char": "幸",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Vẻ vang và may mắn.",
+      "en": "Glory and good fortune; an honour, a privilege."
+    },
+    "usage": {
+      "vi": "Chữ nói về niềm vinh dự và may mắn; hợp để tặng người được trân trọng.",
+      "en": "About the joy of an honour and good fortune; a gift for someone esteemed."
+    },
+    "say": {
+      "respelling": "ving haing",
+      "tones": [
+        {
+          "syllable": "Vinh",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "hạnh",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Honour",
+      "vi": "A-nơ"
+    },
+    "ink": "E-09",
+    "inkRatio": 0.457
+  },
+  {
+    "id": "TN-01",
+    "section": "TN",
+    "reading": "Nhất sinh bình yên",
+    "title_vi": "cả đời Bình yên",
+    "chars": [
+      {
+        "char": "一",
+        "script": "han"
+      },
+      {
+        "char": "生",
+        "script": "han"
+      },
+      {
+        "char": "平",
+        "script": "han"
+      },
+      {
+        "char": "安",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Cả đời được bình yên.",
+      "en": "A peaceful life: peace and safety throughout one's whole life."
+    },
+    "usage": {
+      "vi": "Lời chúc cả đời được bình yên; hợp làm lời chúc đầu năm cho gia đình.",
+      "en": "A wish for peace and safety all through life; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "nyuht sing bing yen",
+      "tones": [
+        {
+          "syllable": "Nhất",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "sinh",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "bình",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "yên",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Peaceful life",
+      "vi": "PÍT-phâu LAI"
+    },
+    "ink": "TN-01",
+    "inkRatio": 1.225
+  },
+  {
+    "id": "TN-02",
+    "section": "TN",
+    "reading": "Ngũ phúc lâm môn",
+    "chars": [
+      {
+        "char": "五",
+        "script": "han"
+      },
+      {
+        "char": "福",
+        "script": "han"
+      },
+      {
+        "char": "臨",
+        "script": "han"
+      },
+      {
+        "char": "門",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Năm phúc đều đến nhà: phú, quý, thọ, khang, ninh.",
+      "en": "May the five blessings come to the home: happiness inside the house."
+    },
+    "usage": {
+      "vi": "Lời chúc năm điều phúc đến nhà; hợp làm lời chúc đầu năm cho gia đình.",
+      "en": "A wish that the five blessings come to the home; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "ngoo fook luhm mohn",
+      "tones": [
+        {
+          "syllable": "Ngũ",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "phúc",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "lâm",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "môn",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Five blessings",
+      "vi": "PHAI bơ-LE-xinh"
+    },
+    "ink": "TN-02",
+    "inkRatio": 1.157
+  },
+  {
+    "id": "TN-03",
+    "section": "TN",
+    "reading": "Thiên quan tứ phúc",
+    "chars": [
+      {
+        "char": "天",
+        "script": "han"
+      },
+      {
+        "char": "官",
+        "script": "han"
+      },
+      {
+        "char": "賜",
+        "script": "han"
+      },
+      {
+        "char": "福",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Trời ban cho phúc lành.",
+      "en": "May heaven bless you: the Official of Heaven bestows good fortune."
+    },
+    "usage": {
+      "vi": "Lời chúc được trời ban phúc lành; hợp làm lời chúc đầu năm.",
+      "en": "A wish for heaven to bestow good fortune; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "tyen kwahn too fook",
+      "tones": [
+        {
+          "syllable": "Thiên",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "quan",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "tứ",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "phúc",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Heaven's blessing",
+      "vi": "HE-vơn bơ-LE-xinh"
+    },
+    "ink": "TN-03",
+    "inkRatio": 1.06
+  },
+  {
+    "id": "TN-04",
+    "section": "TN",
+    "reading": "Thông minh duệ trí",
+    "chars": [
+      {
+        "char": "聰",
+        "script": "han"
+      },
+      {
+        "char": "明",
+        "script": "han"
+      },
+      {
+        "char": "睿",
+        "script": "han"
+      },
+      {
+        "char": "智",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thông minh, sáng suốt.",
+      "en": "Wisdom: intelligence and clear insight."
+    },
+    "usage": {
+      "vi": "Lời chúc thông minh, sáng suốt; hợp để tặng học sinh và người ham học.",
+      "en": "A wish for intelligence and clear insight; suits students and learners."
+    },
+    "say": {
+      "respelling": "tohng ming zway chee",
+      "tones": [
+        {
+          "syllable": "Thông",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "minh",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "duệ",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "trí",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Smart and wise",
+      "vi": "xì-MÁT ơn OAI"
+    },
+    "ink": "TN-04",
+    "inkRatio": 1.14
+  },
+  {
+    "id": "TN-05",
+    "section": "TN",
+    "reading": "Hiếu học thành tài",
+    "chars": [
+      {
+        "char": "好",
+        "script": "han"
+      },
+      {
+        "char": "學",
+        "script": "han"
+      },
+      {
+        "char": "成",
+        "script": "han"
+      },
+      {
+        "char": "才",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Chăm chỉ học tập để trở thành người có tài.",
+      "en": "Study hard and become a person of talent."
+    },
+    "usage": {
+      "vi": "Lời chúc chăm học để thành người có tài; hợp để tặng học sinh.",
+      "en": "A wish to study hard and grow into a talented person; a gift for students."
+    },
+    "say": {
+      "respelling": "hyew hawk taing tai",
+      "tones": [
+        {
+          "syllable": "Hiếu",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "học",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "thành",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "tài",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Study and succeed",
+      "vi": "xì-TA-đi ơn xật-XÍT"
+    },
+    "ink": "TN-05",
+    "inkRatio": 1.253
+  },
+  {
+    "id": "TN-06",
+    "section": "TN",
+    "reading": "Phi hoàng đằng đạt",
+    "chars": [
+      {
+        "char": "飛",
+        "script": "han"
+      },
+      {
+        "char": "黃",
+        "script": "han"
+      },
+      {
+        "char": "騰",
+        "script": "han"
+      },
+      {
+        "char": "達",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Công danh sự nghiệp thành công.",
+      "en": "A brilliant career: a meteoric rise and career success."
+    },
+    "usage": {
+      "vi": "Lời chúc công danh, sự nghiệp thăng tiến nhanh; hợp cho người đi làm.",
+      "en": "A wish for a fast-rising, successful career; suits people at work."
+    },
+    "say": {
+      "respelling": "fee hwahng dahng daht",
+      "tones": [
+        {
+          "syllable": "Phi",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "hoàng",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "đằng",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "đạt",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Rising career",
+      "vi": "RAI-dinh cơ-RI-ơ"
+    },
+    "ink": "TN-06",
+    "inkRatio": 1.238
+  },
+  {
+    "id": "TN-07",
+    "section": "TN",
+    "reading": "Vạn sự như ý",
+    "chars": [
+      {
+        "char": "萬",
+        "script": "han"
+      },
+      {
+        "char": "事",
+        "script": "han"
+      },
+      {
+        "char": "如",
+        "script": "han"
+      },
+      {
+        "char": "意",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mọi việc đều được như ý muốn.",
+      "en": "May everything be as desired; may you have all that you desire."
+    },
+    "usage": {
+      "vi": "Lời chúc mọi việc đều như ý; hợp làm lời chúc đầu năm.",
+      "en": "A wish that everything goes as you hope; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "vahn soo nyoo ee",
+      "tones": [
+        {
+          "syllable": "Vạn",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "sự",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "như",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "ý",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "All you wish",
+      "vi": "ON du UÝCH"
+    },
+    "ink": "TN-07",
+    "inkRatio": 1.02
+  },
+  {
+    "id": "TN-08",
+    "section": "TN",
+    "reading": "Nhất phàm phong thuận",
+    "chars": [
+      {
+        "char": "一",
+        "script": "han"
+      },
+      {
+        "char": "帆",
+        "script": "han"
+      },
+      {
+        "char": "風",
+        "script": "han"
+      },
+      {
+        "char": "順",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thuận buồm xuôi gió.",
+      "en": "Smooth sailing: things go smoothly."
+    },
+    "usage": {
+      "vi": "Lời chúc thuận buồm xuôi gió, mọi việc suôn sẻ; hợp cho người làm ăn.",
+      "en": "A wish that all goes smoothly; suits people at work or in business."
+    },
+    "say": {
+      "respelling": "nyuht fahm fawng twuhn",
+      "tones": [
+        {
+          "syllable": "Nhất",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "phàm",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "phong",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "thuận",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Smooth sailing",
+      "vi": "xì-MÚT XÂY-linh"
+    },
+    "ink": "TN-08",
+    "inkRatio": 1.087
+  },
+  {
+    "id": "TN-09",
+    "section": "TN",
+    "reading": "Phong điều vũ thuận",
+    "chars": [
+      {
+        "char": "風",
+        "script": "han"
+      },
+      {
+        "char": "調",
+        "script": "han"
+      },
+      {
+        "char": "雨",
+        "script": "han"
+      },
+      {
+        "char": "順",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mọi điều đều thuận lợi; nói về thời tiết thuận lợi, mưa gió ôn hòa đúng lúc cho việc trồng trọt.",
+      "en": "Everything is favourable; it describes favourable weather, with moderate and timely wind and rain for raising crops."
+    },
+    "usage": {
+      "vi": "Lời chúc mọi điều thuận lợi, như mưa thuận gió hòa; hợp làm lời chúc đầu năm.",
+      "en": "A wish that everything is favourable, like good weather for crops; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "fawng dyew voo twuhn",
+      "tones": [
+        {
+          "syllable": "Phong",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "điều",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "vũ",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "thuận",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "All goes well",
+      "vi": "ON GÔ OEN"
+    },
+    "ink": "TN-09",
+    "inkRatio": 1.12
+  },
+  {
+    "id": "TN-10",
+    "section": "TN",
+    "reading": "Mã đáo thành công",
+    "chars": [
+      {
+        "char": "馬",
+        "script": "han"
+      },
+      {
+        "char": "到",
+        "script": "han"
+      },
+      {
+        "char": "成",
+        "script": "han"
+      },
+      {
+        "char": "功",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Mọi việc đều thành công.",
+      "en": "Success in everything, and at once: instant success."
+    },
+    "usage": {
+      "vi": "Lời chúc mọi việc thành công ngay; hợp cho người làm ăn và học sinh.",
+      "en": "A wish for success right away; suits people in business and students."
+    },
+    "say": {
+      "respelling": "mah dow taing kohng",
+      "tones": [
+        {
+          "syllable": "Mã",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "đáo",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "thành",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "công",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Quick success",
+      "vi": "QUÍCH xặc-XÉT"
+    },
+    "ink": "TN-10",
+    "inkRatio": 1.14
+  },
+  {
+    "id": "TN-11",
+    "section": "TN",
+    "reading": "Tâm bình khí hòa",
+    "chars": [
+      {
+        "char": "心",
+        "script": "han"
+      },
+      {
+        "char": "平",
+        "script": "han"
+      },
+      {
+        "char": "氣",
+        "script": "han"
+      },
+      {
+        "char": "和",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Lòng bình tĩnh, tính khí điềm đạm, hòa nhã (nghĩa trong từ điển). Người viết chú giải: “tâm yên ổn, người khỏe mạnh”.",
+      "en": "A calm heart and an even, gentle temper (the dictionary sense). The calligrapher's own gloss reads “tâm yên ổn, người khỏe mạnh” (a peaceful heart, a healthy person), and his printed English reads “CALM HEART AND HARMONYSOUL”."
+    },
+    "usage": {
+      "vi": "Lời chúc lòng yên ổn, người khỏe mạnh; hợp để treo trong nhà.",
+      "en": "A wish for a peaceful heart and good health; suits the home."
+    },
+    "say": {
+      "respelling": "tuhm bing khee hwah",
+      "tones": [
+        {
+          "syllable": "Tâm",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "bình",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "khí",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "hòa",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Calm heart",
+      "vi": "CAM HÁT"
+    },
+    "ink": "TN-11",
+    "inkRatio": 1.167
+  },
+  {
+    "id": "TN-12",
+    "section": "TN",
+    "reading": "Công thành danh toại",
+    "chars": [
+      {
+        "char": "功",
+        "script": "han"
+      },
+      {
+        "char": "成",
+        "script": "han"
+      },
+      {
+        "char": "名",
+        "script": "han"
+      },
+      {
+        "char": "遂",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Công danh, sự nghiệp đạt được theo ý muốn.",
+      "en": "Achieve success and fame: merits accomplished and fame obtained."
+    },
+    "usage": {
+      "vi": "Lời chúc công danh, sự nghiệp đạt như ý; hợp cho người đi làm.",
+      "en": "A wish for career success and a good name; suits people at work."
+    },
+    "say": {
+      "respelling": "kohng taing zaing twai",
+      "tones": [
+        {
+          "syllable": "Công",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "thành",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "danh",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "toại",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Success and fame",
+      "vi": "xặc-XÉT ơn PHÊM"
+    },
+    "ink": "TN-12",
+    "inkRatio": 1.167
+  },
+  {
+    "id": "TN-13",
+    "section": "TN",
+    "reading": "Thiên đạo thù cần",
+    "chars": [
+      {
+        "char": "天",
+        "script": "han"
+      },
+      {
+        "char": "道",
+        "script": "han"
+      },
+      {
+        "char": "酬",
+        "script": "han"
+      },
+      {
+        "char": "勤",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Trời giúp đỡ người cần cù.",
+      "en": "Heaven rewards diligent people; God helps those who help themselves."
+    },
+    "usage": {
+      "vi": "Lời nhắc rằng trời giúp người cần cù; hợp để khích lệ học trò và người làm việc.",
+      "en": "A reminder that heaven helps the diligent; encourages students and workers."
+    },
+    "say": {
+      "respelling": "tyen dow too kuhn",
+      "tones": [
+        {
+          "syllable": "Thiên",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "đạo",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "thù",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "cần",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "God helps workers",
+      "vi": "GÁT HE-lợp UỚC-cơ"
+    },
+    "ink": "TN-13",
+    "inkRatio": 1.091
+  },
+  {
+    "id": "TN-14",
+    "section": "TN",
+    "reading": "Thanh tâm thường lạc",
+    "chars": [
+      {
+        "char": "清",
+        "script": "han"
+      },
+      {
+        "char": "心",
+        "script": "han"
+      },
+      {
+        "char": "常",
+        "script": "han"
+      },
+      {
+        "char": "樂",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Có tấm lòng trong sáng thì luôn vui vẻ.",
+      "en": "If you keep a pure heart, you will always be happy."
+    },
+    "usage": {
+      "vi": "Lời nhắc giữ lòng trong sáng thì luôn vui vẻ; hợp để treo trong nhà.",
+      "en": "A reminder that a pure heart stays happy; suits the home."
+    },
+    "say": {
+      "respelling": "taing tuhm toouhng lahk",
+      "tones": [
+        {
+          "syllable": "Thanh",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "tâm",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "thường",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "lạc",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Pure and happy",
+      "vi": "PIU-ơ ơn HÉP-pi"
+    },
+    "ink": "TN-14",
+    "inkRatio": 1.04
+  },
+  {
+    "id": "TN-15",
+    "section": "TN",
+    "reading": "Bách nhẫn thái hòa",
+    "chars": [
+      {
+        "char": "百",
+        "script": "han"
+      },
+      {
+        "char": "忍",
+        "script": "han"
+      },
+      {
+        "char": "泰",
+        "script": "han"
+      },
+      {
+        "char": "和",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Một điều nhịn, chín sự lành.",
+      "en": "Patience in one matter brings many good things."
+    },
+    "usage": {
+      "vi": "Lời nhắc một điều nhịn là chín điều lành; hợp để treo trong nhà.",
+      "en": "A reminder that patience brings good things; suits the home."
+    },
+    "say": {
+      "respelling": "baik nyuhn tai hwah",
+      "tones": [
+        {
+          "syllable": "Bách",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "nhẫn",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "thái",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "hòa",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Patience pays",
+      "vi": "PÂY-sơn PÂY"
+    },
+    "ink": "TN-15",
+    "inkRatio": 1.139
+  },
+  {
+    "id": "TN-16",
+    "section": "TN",
+    "reading": "Bách niên giai lão",
+    "chars": [
+      {
+        "char": "百",
+        "script": "han"
+      },
+      {
+        "char": "年",
+        "script": "han"
+      },
+      {
+        "char": "皆",
+        "script": "han"
+      },
+      {
+        "char": "老",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Cùng nhau sống đến già trăm tuổi.",
+      "en": "To live together to a hundred years old: to grow old together."
+    },
+    "usage": {
+      "vi": "Lời chúc vợ chồng bền chặt, sống đến già bên nhau; thường dùng làm lời chúc trong đám cưới.",
+      "en": "A wish for a couple to grow old together; commonly used as a wedding blessing."
+    },
+    "say": {
+      "respelling": "baik nyen zai low",
+      "tones": [
+        {
+          "syllable": "Bách",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "niên",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "giai",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "lão",
+          "hint": "rising with a catch in the throat"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Grow old together",
+      "vi": "gơ-RÔ ÔN tơ-GHE-đơ"
+    },
+    "ink": "TN-16",
+    "inkRatio": 1.021
+  },
+  {
+    "id": "TN-17",
+    "section": "TN",
+    "reading": "Mãn đường cát khánh",
+    "chars": [
+      {
+        "char": "滿",
+        "script": "han"
+      },
+      {
+        "char": "堂",
+        "script": "han"
+      },
+      {
+        "char": "吉",
+        "script": "han"
+      },
+      {
+        "char": "慶",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Phúc tốt đầy nhà.",
+      "en": "Good blessings fill the house."
+    },
+    "usage": {
+      "vi": "Lời chúc phúc lành đầy nhà; hợp làm lời chúc đầu năm cho gia đình.",
+      "en": "A wish for good blessings to fill the house; suits a new-year blessing."
+    },
+    "say": {
+      "respelling": "mahn doouhng kaht khaing",
+      "tones": [
+        {
+          "syllable": "Mãn",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "đường",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "cát",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "khánh",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Blessings at home",
+      "vi": "bơ-LE-xinh ẹt HÔM"
+    },
+    "ink": "TN-17",
+    "inkRatio": 0.93
+  },
+  {
+    "id": "TN-18",
+    "section": "TN",
+    "reading": "Dĩ hòa vi quý",
+    "chars": [
+      {
+        "char": "以",
+        "script": "han"
+      },
+      {
+        "char": "和",
+        "script": "han"
+      },
+      {
+        "char": "為",
+        "script": "han"
+      },
+      {
+        "char": "貴",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Lấy sự hòa thuận làm trọng.",
+      "en": "Take harmony as most important; to prize and maintain harmony."
+    },
+    "usage": {
+      "vi": "Lời nhắc lấy hòa thuận làm trọng; hợp để treo trong nhà.",
+      "en": "A reminder to value harmony above all; suits the home."
+    },
+    "say": {
+      "respelling": "zee hwah vee kwee",
+      "tones": [
+        {
+          "syllable": "Dĩ",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "hòa",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "vi",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "quý",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Harmony first",
+      "vi": "HA-mơ-ni PHỚT"
+    },
+    "ink": "TN-18",
+    "inkRatio": 1.13
+  },
+  {
+    "id": "BR-01-03",
+    "section": "BR",
+    "reading": "Thủ khoa",
+    "chars": [
+      {
+        "char": "首",
+        "script": "han"
+      },
+      {
+        "char": "科",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Người đỗ đầu trong kỳ thi.",
+      "en": "Valedictorian: the top candidate in an examination."
+    },
+    "usage": {
+      "vi": "Chữ cầu may mắn cho thi cử; chúc học trò đỗ đầu.",
+      "en": "A word for luck in exams; wishes a student to finish at the top."
+    },
+    "say": {
+      "respelling": "too khwah",
+      "tones": [
+        {
+          "syllable": "Thủ",
+          "hint": "dips down, then slightly up"
+        },
+        {
+          "syllable": "khoa",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Top student",
+      "vi": "TÁP xì-TU-đơn"
+    },
+    "ink": "BR-01-03",
+    "inkRatio": 1.21
+  },
+  {
+    "id": "BR-01-04",
+    "section": "BR",
+    "reading": "Thuận khoa",
+    "chars": [
+      {
+        "char": "順",
+        "script": "han"
+      },
+      {
+        "char": "科",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Thi cử thuận lợi.",
+      "en": "Favourable exams: may the examinations go smoothly."
+    },
+    "usage": {
+      "vi": "Chữ cầu may mắn cho thi cử; chúc kỳ thi thuận lợi.",
+      "en": "A word for luck in exams; wishes that the examinations go smoothly."
+    },
+    "say": {
+      "respelling": "twuhn khwah",
+      "tones": [
+        {
+          "syllable": "Thuận",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "khoa",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Easy exams",
+      "vi": "I-di ẹc-DEM"
+    },
+    "ink": "BR-01-04",
+    "inkRatio": 1.323
+  },
+  {
+    "id": "BR-01-05",
+    "section": "BR",
+    "reading": "Đại khoa",
+    "chars": [
+      {
+        "char": "大",
+        "script": "han"
+      },
+      {
+        "char": "科",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Kỳ thi lớn thời xưa, như thi Hội, thi Đình; cũng chỉ người đỗ các kỳ thi ấy.",
+      "en": "The great examinations of the old system, such as the thi Hội (metropolitan examination) and the thi Đình (palace examination); also a candidate who passed them. The calligrapher's own caption reads “UNIVERSITY”."
+    },
+    "usage": {
+      "vi": "Chữ cầu may mắn cho thi cử; chúc đỗ các kỳ thi lớn.",
+      "en": "A word for luck in exams; wishes success in the great examinations."
+    },
+    "say": {
+      "respelling": "dai khwah",
+      "tones": [
+        {
+          "syllable": "Đại",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "khoa",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Great exams",
+      "vi": "gơ-RẾT ẹc-DEM"
+    },
+    "ink": "BR-01-05",
+    "inkRatio": 1.382
+  },
+  {
+    "id": "BR-02-01",
+    "section": "BR",
+    "reading": "Gia",
+    "chars": [
+      {
+        "char": "家",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Gia đình; nhà.",
+      "en": "Family; home. The calligrapher's own caption under the character reads “GiA (MY FAMILY LOVE)”."
+    },
+    "usage": {
+      "vi": "Chữ viết tay về gia đình, ghi kèm lời \"my family love\".",
+      "en": "A handwritten word for family, captioned by the calligrapher \"my family love\"."
+    },
+    "say": {
+      "respelling": "zah",
+      "tones": [
+        {
+          "syllable": "Gia",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Family",
+      "vi": "PHEM-mơ-li"
+    },
+    "ink": "BR-02-01",
+    "inkRatio": 0.955
+  },
+  {
+    "id": "BR-02-02",
+    "section": "BR",
+    "reading": "Ái nhân gia",
+    "chars": [
+      {
+        "char": "愛",
+        "script": "han"
+      },
+      {
+        "char": "人",
+        "script": "han"
+      },
+      {
+        "char": "家",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tôi yêu gia đình của tôi.",
+      "en": "I love my family."
+    },
+    "usage": {
+      "vi": "Câu viết tay thể hiện tình yêu dành cho gia đình.",
+      "en": "A handwritten line expressing love for one's family."
+    },
+    "say": {
+      "respelling": "ai nyuhn zah",
+      "tones": [
+        {
+          "syllable": "Ái",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "nhân",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "gia",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Family love",
+      "vi": "PHEM-mơ-li LẮP"
+    },
+    "ink": "BR-02-02",
+    "inkRatio": 2.345
+  },
+  {
+    "id": "BR-03-01",
+    "section": "BR",
+    "reading": "Bách nhẫn Vạn sự thành",
+    "chars": [
+      {
+        "char": "百",
+        "script": "han"
+      },
+      {
+        "char": "忍",
+        "script": "han"
+      },
+      {
+        "char": "萬",
+        "script": "han"
+      },
+      {
+        "char": "事",
+        "script": "han"
+      },
+      {
+        "char": "成",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Nhẫn nhịn trăm điều thì muôn việc thành công.",
+      "en": "Patience in a hundred matters, and ten thousand matters succeed."
+    },
+    "usage": {
+      "vi": "Lời nhắc kiên nhẫn để mọi việc được thành công.",
+      "en": "A reminder that patience helps all undertakings succeed."
+    },
+    "say": {
+      "respelling": "baik nyuhn vahn soo taing",
+      "tones": [
+        {
+          "syllable": "Bách",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "nhẫn",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "Vạn",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "sự",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "thành",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Patience",
+      "vi": "PÂY-sơn"
+    },
+    "ink": "BR-03-01",
+    "inkRatio": 3.519
+  },
+  {
+    "id": "BR-03-02",
+    "section": "BR",
+    "reading": "Gia hòa vạn sự hưng",
+    "chars": [
+      {
+        "char": "家",
+        "script": "han"
+      },
+      {
+        "char": "和",
+        "script": "han"
+      },
+      {
+        "char": "萬",
+        "script": "han"
+      },
+      {
+        "char": "事",
+        "script": "han"
+      },
+      {
+        "char": "興",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Gia đình hòa thuận thì mọi việc đều tốt đẹp.",
+      "en": "Family harmony brings prosperity in all undertakings."
+    },
+    "usage": {
+      "vi": "Lời chúc gia đình hòa thuận để mọi việc đều tốt đẹp.",
+      "en": "A wish for a harmonious family so that all goes well."
+    },
+    "say": {
+      "respelling": "zah hwah vahn soo hoong",
+      "tones": [
+        {
+          "syllable": "Gia",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "hòa",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "vạn",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "sự",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "hưng",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Family harmony",
+      "vi": "PHEM-mơ-li HA-mơ-ni"
+    },
+    "ink": "BR-03-02",
+    "inkRatio": 3.575
+  },
+  {
+    "id": "BR-03-03",
+    "section": "BR",
+    "reading": "Nghĩa tình chung thủy",
+    "chars": [
+      {
+        "char": "義",
+        "script": "han"
+      },
+      {
+        "char": "情",
+        "script": "han"
+      },
+      {
+        "char": "終",
+        "script": "han"
+      },
+      {
+        "char": "始",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Nghĩa tình từ đầu đến cuối; mãi mãi bên nhau.",
+      "en": "Loyalty: affection and duty from beginning to end; always together."
+    },
+    "usage": {
+      "vi": "Lời chúc tình nghĩa trọn vẹn, mãi mãi bên nhau.",
+      "en": "A wish for lasting loyalty and for people to stay together always."
+    },
+    "say": {
+      "respelling": "ngeeuh ting choong twee",
+      "tones": [
+        {
+          "syllable": "Nghĩa",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "tình",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "chung",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "thủy",
+          "hint": "dips down, then slightly up"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Loyalty",
+      "vi": "LOI-âu-ti"
+    },
+    "ink": "BR-03-03",
+    "inkRatio": 3.141
+  }
+]
