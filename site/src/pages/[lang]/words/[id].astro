@@ -1,0 +1,87 @@
+---
+/** One word: his ink on the field plate, how to say it, what it means, when to use it, and the show button. */
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Plate from '../../../components/Plate.astro';
+import Ink from '../../../components/Ink.astro';
+import Cartouche from '../../../components/Cartouche.astro';
+import Button from '../../../components/Button.astro';
+import Icon from '../../../components/Icon.astro';
+import SayIt from '../../../components/SayIt.astro';
+import { WORDS, type Word } from '../../../lib/words';
+import { href, otherLang, t, LANGS, type Lang } from '../../../i18n';
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => WORDS.map((word) => ({ params: { lang, id: word.id }, props: { word, lang } })));
+}
+
+const { word, lang } = Astro.props as { word: Word; lang: Lang };
+const s = t(lang);
+const other = otherLang(lang);
+const alt = `${word.reading}: ${word.meaning[lang]}`;
+---
+<BaseLayout lang={lang} title={word.reading} altPath={`/${other}/words/${word.id}/`}>
+  <div class="wrap word">
+    <a class="back" href={href(`/${lang}/words/`)}><Icon name="back" />{s.word.back}</a>
+
+    <div class="word__hero">
+      <Plate tone="field">
+        <div class="word__grid">
+          <div class="word__ink">
+            <Ink id={word.ink} ratio={word.inkRatio} alt={alt} eager />
+          </div>
+          <Cartouche chars={word.chars} reading={word.reading} size="lg" />
+        </div>
+      </Plate>
+    </div>
+
+    <div class="word__text">
+      <h1 lang="vi">{word.reading}</h1>
+      {word.title_vi && <p class="word__title" lang="vi">{word.title_vi}</p>}
+
+      <ul class="chars">
+        {word.chars.map((c) => (
+          <li>
+            <span class="han" lang="zh-Hant">{c.char ?? '□'}</span>
+            <span class="muted">{s.word.script[c.script]}</span>
+          </li>
+        ))}
+      </ul>
+
+      {lang === 'en' && <SayIt word={word} lang={lang} />}
+
+      <h2>{s.word.meaning}</h2>
+      <p>{word.meaning[lang]}</p>
+      {lang === 'en' && <p class="muted" lang="vi">{word.meaning.vi}</p>}
+
+      <h2>{s.word.usage}</h2>
+      <p>{word.usage[lang]}</p>
+
+      <div class="word__show">
+        <Button href={href(`/show/${word.id}/`)}><Icon name="show" />{s.word.show}</Button>
+        <p class="muted">{s.word.showHint}</p>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .word { display: grid; gap: var(--s-6); padding-block: var(--s-5) var(--s-7); }
+  .back { display: inline-flex; align-items: center; gap: var(--s-2); justify-self: start; min-height: var(--tap); text-decoration: none; }
+  .word__grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--s-4); }
+  .word__ink { display: grid; place-items: center; min-width: 0; }
+  .word__ink { --ink-max: min(60vh, 28rem); width: 100%; }
+  .word__title { font-size: var(--step-1); color: var(--text-2); margin-top: var(--s-2); }
+  .chars { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-5); margin-top: var(--s-4); }
+  .chars li { display: flex; align-items: baseline; gap: var(--s-2); }
+  .chars .han { font-size: var(--step-3); line-height: 1; }
+  .word__text > * + * { margin-top: var(--s-4); }
+  .word__text h2, .word__text :global(h2) { font-size: var(--step-2); margin-top: var(--s-6); }
+  .word__show { display: grid; justify-items: start; gap: var(--s-3); margin-top: var(--s-6); }
+
+  @media (min-width: 64rem) {
+    .word { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--s-5); align-items: start; }
+    .back { grid-column: 1 / -1; }
+    .word__hero { grid-column: 1 / span 7; }
+    .word__text { grid-column: 8 / span 5; }
+  }
+</style>

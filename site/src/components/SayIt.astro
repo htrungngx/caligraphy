@@ -1,0 +1,26 @@
+---
+/** How to say the word: the respelling big, then each tone's syllable (bold, Vietnamese) with its hint. */
+import type { Word } from '../lib/words';
+import { t, type Lang } from '../i18n';
+interface Props { word: Word; lang: Lang }
+const { word, lang } = Astro.props;
+const s = t(lang);
+---
+<section class="say">
+  <h2>{s.word.sayIt}</h2>
+  <p class="say__respelling">{word.say.respelling}</p>
+  <ul class="say__tones">
+    {word.say.tones.map((tone) => (
+      <li>
+        <strong lang="vi">{tone.syllable}</strong>
+        <span class="say__hint">{tone.hint}</span>
+      </li>
+    ))}
+  </ul>
+</section>
+<style>
+  .say__respelling { font: 700 var(--step-3) / var(--lh-tight) var(--font-display); }
+  .say__tones { list-style: none; padding: 0; display: grid; gap: var(--s-2); margin-top: var(--s-3); }
+  .say__tones li { max-width: var(--measure); }
+  .say__hint { color: var(--text-2); }
+</style>

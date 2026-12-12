@@ -1,0 +1,117 @@
+---
+/** The show screen, for the calligrapher: always Vietnamese, large, read at arm's length. */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Plate from '../../components/Plate.astro';
+import Ink from '../../components/Ink.astro';
+import Cartouche from '../../components/Cartouche.astro';
+import Seal from '../../components/Seal.astro';
+import Button from '../../components/Button.astro';
+import { WORDS, type Word } from '../../lib/words';
+import { href, t } from '../../i18n';
+
+export function getStaticPaths() {
+  return WORDS.map((word) => ({ params: { id: word.id }, props: { word } }));
+}
+
+const { word } = Astro.props as { word: Word };
+const s = t('vi');
+const back = href(`/vi/words/${word.id}/`);
+---
+<BaseLayout lang="vi" title={word.reading} bare>
+  <div class="show">
+    <p class="show__ask">{s.show.ask}</p>
+
+    <Plate tone="field" class="show__plate">
+      <div class="show__grid">
+        <div class="show__ink">
+          <Ink id={word.ink} ratio={word.inkRatio} alt={`${word.reading}: ${word.meaning.vi}`} eager />
+        </div>
+        <Cartouche chars={word.chars} reading={word.reading} size="lg" />
+      </div>
+      <div class="show__seal">
+        <Seal text="字" size={64} />
+      </div>
+    </Plate>
+
+    <h1 class="show__reading" lang="vi">{word.reading}</h1>
+    <p class="show__meaning" lang="vi">{word.meaning.vi}</p>
+
+    <hr class="show__rule" />
+
+    <section class="show__say">
+      <p class="show__label">{s.show.sayToGuest}:</p>
+      <p class="show__word" lang="en">{word.sayEn.word}</p>
+      <p class="show__word-vi" lang="vi">{word.sayEn.vi}</p>
+    </section>
+
+    <div class="show__actions">
+      <Button variant="secondary" href={back} data-back="true">{s.show.back}</Button>
+      <a class="show__done" href={href('/vi/pay/')}>{s.show.done}</a>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  // Keep the screen awake while he writes. Fails silently where the Wake Lock API is missing or refused.
+  type WakeNav = Navigator & { wakeLock?: { request: (type: 'screen') => Promise<unknown> } };
+  const nav = navigator as WakeNav;
+  const keepAwake = () => {
+    try {
+      nav.wakeLock?.request('screen').catch(() => {});
+    } catch {
+      /* unsupported: nothing to do */
+    }
+  };
+  keepAwake();
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') keepAwake();
+  });
+
+  // "Quay lại" goes back in history; the href is the fallback for a fresh visit.
+  document.querySelector<HTMLAnchorElement>('[data-back]')?.addEventListener('click', (e) => {
+    if (history.length > 1) {
+      e.preventDefault();
+      history.back();
+    }
+  });
+</script>
+
+<style>
+  .show {
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-5);
+    padding: var(--s-5);
+    background: var(--field);
+    color: var(--field-text);
+  }
+  .show__ask { font: 700 var(--step-2) / var(--lh-tight) var(--font-display); }
+  .show__plate { position: relative; }
+  .show__grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--s-4); }
+  .show__ink { display: grid; place-items: center; min-width: 0; }
+  .show__ink { --ink-max: min(52vh, 36rem); width: 100%; }
+  .show__seal { position: absolute; top: var(--s-3); right: var(--s-3); }
+  .show__reading { font-size: var(--step-5); }
+  .show__meaning { font-size: var(--step-2); }
+  .show__rule { border: 0; border-top: var(--rule) solid currentColor; width: 100%; }
+  .show__say { display: grid; gap: var(--s-2); }
+  .show__label { font-size: var(--step-2); }
+  .show__word { font: 600 var(--step-3) / var(--lh-tight) var(--font-body); }
+  .show__word-vi { font: 400 var(--step-3) / var(--lh-tight) var(--font-body); color: var(--text-2); }
+  .show__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4); margin-top: auto; }
+  .show__done { min-height: var(--tap); display: inline-flex; align-items: center; color: inherit; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .show__ink { animation: print-pull var(--t-pull) var(--ease-out) both; }
+    .show__seal { animation: seal-stamp 180ms var(--ease-out) var(--t-pull) both; }
+  }
+  @keyframes print-pull {
+    from { clip-path: inset(0 0 100% 0); }
+    to { clip-path: inset(0); }
+  }
+  @keyframes seal-stamp {
+    from { opacity: 0; transform: scale(1.06); }
+    to { opacity: 1; transform: scale(1); }
+  }
+</style>

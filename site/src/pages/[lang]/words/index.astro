@@ -1,0 +1,181 @@
+---
+/** The print rack: all words in one grid, filtered by wish and search. Works without JS (every word shows). */
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Chip from '../../../components/Chip.astro';
+import Icon from '../../../components/Icon.astro';
+import WordPrint from '../../../components/WordPrint.astro';
+import { t, otherLang, LANGS, type Lang } from '../../../i18n';
+import { WORDS, searchText, wordWishes } from '../../../lib/words';
+import { WISHES } from '../../../data/wishes';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const s = t(lang);
+const altPath = `/${otherLang(lang)}/words/`;
+const extra = {
+  vi: { wishes: 'Lọc theo điều mong ước' },
+  en: { wishes: 'Filter by wish' },
+}[lang];
+---
+<BaseLayout lang={lang} title={s.words.title} description={s.words.lede} altPath={altPath}>
+  <div class="wrap intro">
+    <h1>{s.words.title}</h1>
+    <p class="lede">{s.words.lede}</p>
+  </div>
+
+  <div class="filter" data-rack data-lang={lang}>
+    <div class="wrap filter__inner">
+      <label class="filter__search">
+        <span class="visually-hidden">{s.words.search}</span>
+        <Icon name="search" size={20} class="filter__icon" />
+        <input type="search" name="q" placeholder={s.words.searchHint} autocomplete="off" spellcheck="false" />
+      </label>
+      <div class="chips" role="group" aria-label={extra.wishes}>
+        <Chip value="all" selected>{s.words.allWishes}</Chip>
+        {WISHES.map((w) => <Chip value={w.id}>{w.label[lang]}</Chip>)}
+      </div>
+      <p class="count" aria-live="polite">{s.words.count(WORDS.length)}</p>
+    </div>
+  </div>
+
+  <div class="wrap rack">
+    <p class="empty" data-empty hidden>{s.words.empty}</p>
+    <ul class="grid" role="list">
+      {WORDS.map((w, i) => (
+        <li data-id={w.id} data-wishes={wordWishes(w).join(' ')} data-search={searchText(w)}>
+          <WordPrint word={w} lang={lang} eager={i < 8} />
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>
+
+<style>
+  .intro { padding-top: var(--s-7); display: grid; gap: var(--s-3); }
+
+  .filter {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: var(--ground);
+    border-bottom: var(--rule) solid var(--line);
+    margin-top: var(--s-6);
+    padding-block: var(--s-4);
+  }
+  .filter__inner { display: grid; gap: var(--s-3); }
+
+  .filter__search { position: relative; display: block; }
+  .filter__search :global(.filter__icon) {
+    position: absolute;
+    left: var(--s-4);
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-2);
+    pointer-events: none;
+  }
+  .filter__search input {
+    width: 100%;
+    min-height: var(--tap);
+    padding: var(--s-2) var(--s-4) var(--s-2) calc(var(--s-4) + 28px);
+    font: inherit;
+    font-size: var(--step-0);
+    color: var(--text);
+    background: var(--paper);
+    border: var(--rule) solid var(--line);
+    border-radius: 0;
+    appearance: none;
+  }
+  .filter__search input::placeholder { color: var(--text-2); }
+
+  .chips {
+    display: flex;
+    gap: var(--s-2);
+    overflow-x: auto;
+    padding-block: var(--s-1);
+    scrollbar-width: thin;
+  }
+  .chips > * { flex: none; }
+
+  .count { font-size: var(--step--1); color: var(--text-2); }
+
+  .rack { padding-top: var(--s-6); padding-bottom: var(--s-7); }
+  .empty { font-size: var(--step-1); margin-bottom: var(--s-5); }
+
+  .grid {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s-4);
+  }
+  @media (min-width: 48rem) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 64rem) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .grid > li { display: grid; min-width: 0; max-width: none; }
+  .grid > li[hidden], .empty[hidden] { display: none; }
+  .grid > li > :global(*) { min-width: 0; }
+</style>
+
+<script>
+  import { matches } from '../../../lib/search';
+  import { t, type Lang } from '../../../i18n';
+
+  const root = document.querySelector<HTMLElement>('[data-rack]');
+  if (root) {
+    const s = t(root.dataset.lang as Lang);
+    const input = root.querySelector<HTMLInputElement>('input[type="search"]')!;
+    const chips = Array.from(root.querySelectorAll<HTMLButtonElement>('button[data-value]'));
+    const items = Array.from(document.querySelectorAll<HTMLLIElement>('.grid > li[data-id]'));
+    const count = root.querySelector<HTMLElement>('.count')!;
+    const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+
+    const params = new URLSearchParams(location.search);
+    let wish = params.get('wish') ?? 'all';
+    if (!chips.some((c) => c.dataset.value === wish)) wish = 'all';
+    let q = (params.get('q') ?? '').trim();
+    input.value = q;
+
+    function writeUrl() {
+      const url = new URL(location.href);
+      if (wish === 'all') url.searchParams.delete('wish');
+      else url.searchParams.set('wish', wish);
+      if (q) url.searchParams.set('q', q);
+      else url.searchParams.delete('q');
+      if (url.href !== location.href) history.replaceState(history.state, '', url);
+    }
+
+    function apply() {
+      let shown = 0;
+      for (const li of items) {
+        const wishes = (li.dataset.wishes ?? '').split(' ');
+        const ok = (wish === 'all' || wishes.includes(wish)) && matches(li.dataset.search ?? '', q);
+        li.hidden = !ok;
+        if (ok) shown++;
+      }
+      for (const c of chips) c.setAttribute('aria-pressed', String(c.dataset.value === wish));
+      count.textContent = s.words.count(shown);
+      empty.hidden = shown > 0;
+      writeUrl();
+    }
+
+    let timer: number | undefined;
+    input.addEventListener('input', () => {
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        q = input.value.trim();
+        apply();
+      }, 120);
+    });
+
+    for (const c of chips) {
+      c.addEventListener('click', () => {
+        wish = c.dataset.value ?? 'all';
+        apply();
+      });
+    }
+
+    apply();
+  }
+</script>

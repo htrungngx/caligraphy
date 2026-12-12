@@ -1,0 +1,181 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Plate from '../../components/Plate.astro';
+import Ink from '../../components/Ink.astro';
+import Cartouche from '../../components/Cartouche.astro';
+import Seal from '../../components/Seal.astro';
+import Chip from '../../components/Chip.astro';
+import Button from '../../components/Button.astro';
+import WordPrint from '../../components/WordPrint.astro';
+import { LANGS, t, otherLang, href, type Lang } from '../../i18n';
+import { intro } from '../../content/intro';
+import { WISHES, FEATURED } from '../../data/wishes';
+import { getWord } from '../../lib/words';
+import { config } from '../../../site.config';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const s = t(lang);
+const c = intro[lang];
+const hero = getWord('DT-01');
+const featured = FEATURED.map(getWord);
+const name = config.calligrapher.name || c.calligrapher.fallbackName;
+const bio = config.calligrapher.bio?.[lang];
+const portrait = config.calligrapher.portrait;
+const stepSeals = ['一', '二', '三', '四'];
+---
+<BaseLayout lang={lang} title={s.siteName} description={s.hero.lede} altPath={`/${otherLang(lang)}/`}>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <Plate class="hero__plate">
+        <div class="hero__print">
+          <Ink id={hero.ink} ratio={hero.inkRatio} alt={`${hero.reading}: ${hero.meaning[lang]}`} eager sizes="(min-width: 64rem) 34rem, 70vw" class="hero__ink" />
+          <div class="hero__label">
+            <Cartouche chars={hero.chars} reading={hero.reading} size="lg" />
+            <Seal text="福" size={40} />
+          </div>
+        </div>
+        <p class="hero__caption"><span lang="vi">{hero.reading}</span>: {hero.meaning[lang].split(';')[0]}</p>
+      </Plate>
+      <div class="hero__text">
+        <h1 id="hero-title">{s.hero.title}</h1>
+        <p class="lede">{s.hero.lede}</p>
+        <h2 class="hero__prompt" id="wish-prompt">{s.hero.wishPrompt}</h2>
+        <ul class="chips" aria-labelledby="wish-prompt">
+          {WISHES.map((w) => (
+            <li><Chip href={href(`/${lang}/words/?wish=${w.id}`)}>{w.label[lang]}</Chip></li>
+          ))}
+        </ul>
+        <Button href={href(`/${lang}/words/`)} variant="secondary">{s.hero.all}</Button>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section story" aria-labelledby="story-title">
+    <div class="story__text">
+      <h2 id="story-title">{c.story.title}</h2>
+      {c.story.paras.map((p) => <p>{p}</p>)}
+    </div>
+    <figure class="poem">
+      <h3>{c.poem.title}</h3>
+      <p class="muted">{c.poem.intro}</p>
+      <blockquote lang="vi">
+        {c.poem.open.map((l) => <span>{l}</span>)}
+        <span class="poem__gap" aria-hidden="true">…</span>
+        {c.poem.close.map((l) => <span>{l}</span>)}
+      </blockquote>
+      {c.poem.openEn && (
+        <div class="poem__en" lang="en">
+          {c.poem.openEn.map((l) => <span>{l}</span>)}
+          <span class="poem__gap" aria-hidden="true">…</span>
+          {c.poem.closeEn?.map((l) => <span>{l}</span>)}
+        </div>
+      )}
+      <figcaption class="muted">{c.poem.credit}</figcaption>
+    </figure>
+  </section>
+
+  <section class="steps-band" aria-labelledby="steps-title">
+    <div class="wrap section">
+      <h2 id="steps-title">{c.steps.title}</h2>
+      <ol class="steps">
+        {c.steps.items.map((it, i) => (
+          <li>
+            <Seal text={stepSeals[i]} size={48} label={String(i + 1)} />
+            <div>
+              <h3>{it.title}</h3>
+              <p>{it.body}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+      <p class="muted note">{c.steps.note}</p>
+    </div>
+  </section>
+
+  <section class="wrap section featured" aria-labelledby="featured-title">
+    <h2 id="featured-title">{c.featured.title}</h2>
+    <p class="lede">{c.featured.lede}</p>
+    <ul class="rack">
+      {featured.map((w) => <li><WordPrint word={w} lang={lang} /></li>)}
+    </ul>
+    <Button href={href(`/${lang}/words/`)} variant="secondary">{s.hero.all}</Button>
+  </section>
+
+  <section class="wrap section pair" aria-label={`${c.calligrapher.title}, ${c.craft.title}`}>
+    <article class="pair__item">
+      <h2>{c.calligrapher.title}</h2>
+      {portrait && <img class="portrait" src={href(portrait)} alt={name} width="480" height="600" loading="lazy" />}
+      {config.calligrapher.name && <p class="name" lang="vi">{name}</p>}
+      {bio && <p>{bio}</p>}
+      <p>{c.calligrapher.body}</p>
+    </article>
+    <article class="pair__item">
+      <h2>{c.craft.title}</h2>
+      {c.craft.paras.map((p) => <p>{p}</p>)}
+      <h3>{c.after.title}</h3>
+      <p>{c.after.body}</p>
+    </article>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero { background: var(--field); color: var(--field-text); border-bottom: var(--rule) solid var(--line); }
+  .hero__grid > * { min-width: 0; }
+  .hero__grid { display: grid; gap: var(--s-5); padding-block: var(--s-5) var(--s-7); }
+  .hero__print { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-4); align-items: start; }
+  .hero__print { --ink-max: clamp(11rem, 34vh, 26rem); }
+  .hero__label { display: grid; justify-items: center; gap: var(--s-3); }
+  .hero__caption { margin-top: var(--s-3); font-size: var(--step--1); color: var(--text-2); }
+  .hero__text > * + * { margin-top: var(--s-4); }
+  .hero__text h1 { font-size: var(--step-5); max-width: 14ch; }
+  .hero .lede { color: color-mix(in srgb, var(--field-text) 80%, transparent); }
+  .hero__prompt { font: 600 var(--step-1) / 1.2 var(--font-body); padding-top: var(--s-3); }
+  .chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2); }
+
+  .story { display: grid; gap: var(--s-7); }
+  .story__text > * + * { margin-top: var(--s-4); }
+  .poem { border-top: var(--rule) solid var(--line); padding-top: var(--s-5); }
+  .poem > * + * { margin-top: var(--s-4); }
+  .poem blockquote { display: grid; font: 700 var(--step-2) / 1.3 var(--font-display); }
+  .poem__en { display: grid; font-style: italic; color: var(--text-2); }
+  .poem__gap { color: var(--text-2); }
+
+  .steps-band { background: var(--paper); border-block: var(--rule) solid var(--line); }
+  .steps { list-style: none; padding: 0; display: grid; gap: var(--s-5); counter-reset: none; }
+  .steps li { display: grid; grid-template-columns: auto 1fr; gap: var(--s-4); align-items: start; }
+  .steps h3 { font-size: var(--step-1); margin-bottom: var(--s-1); }
+  .note { font-size: var(--step--1); }
+
+  .rack { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s-4); }
+  .rack li { display: grid; }
+
+  .pair { display: grid; gap: var(--s-7); }
+  .pair__item > * + * { margin-top: var(--s-4); }
+  .portrait { width: 100%; max-width: 20rem; height: auto; border: var(--rule) solid var(--line); }
+  .name { font: 700 var(--step-2) / 1.1 var(--font-display); }
+
+  @media (min-width: 48rem) {
+    .rack { grid-template-columns: repeat(3, 1fr); }
+    .steps { grid-template-columns: repeat(2, 1fr); gap: var(--s-6) var(--s-7); }
+  }
+  @media (min-width: 64rem) {
+    .hero__grid { grid-template-columns: 6fr 6fr; align-items: center; gap: var(--s-7); padding-block: var(--s-7) var(--s-8); }
+    .hero__plate { order: 2; }
+    .hero__print { --ink-max: min(58vh, 30rem); }
+    .story { grid-template-columns: 7fr 5fr; align-items: start; }
+    .pair { grid-template-columns: 1fr 1fr; }
+    .steps { grid-template-columns: repeat(4, 1fr); }
+    .steps li { grid-template-columns: 1fr; }
+    .rack { grid-template-columns: repeat(6, 1fr); }
+  }
+
+  /* The print pull: hero ink lifts off the block once, after first paint (DESIGN.md §6). */
+  @media (prefers-reduced-motion: no-preference) {
+    .hero__print :global(.hero__ink) { animation: pull 320ms var(--ease-out) both; }
+    @keyframes pull { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
+  }
+</style>

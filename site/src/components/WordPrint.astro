@@ -1,0 +1,26 @@
+---
+/** One word in the print rack: his ink on a plate, cartouche, reading, one-line meaning. Links to the word page. */
+import Plate from './Plate.astro';
+import Ink from './Ink.astro';
+import { shortMeaning, type Word } from '../lib/words';
+import { href, type Lang } from '../i18n';
+interface Props { word: Word; lang: Lang; eager?: boolean }
+const { word, lang, eager = false } = Astro.props;
+const meaning = shortMeaning(word, lang);
+---
+<Plate as="a" href={href(`/${lang}/words/${word.id}/`)} class="print">
+  <span class="print__body">
+  <span class="print__ink">
+    <Ink id={word.ink} ratio={word.inkRatio} alt="" sizes="(min-width: 64rem) 16rem, 45vw" eager={eager} />
+  </span>
+  <span class="print__reading" lang="vi">{word.reading}</span>
+  <span class="print__meaning">{meaning}</span>
+  </span>
+</Plate>
+<style>
+  .print__body { display: grid; grid-template-rows: auto auto 1fr; gap: var(--s-2); height: 100%; }
+  .print__ink { display: grid; place-items: center; padding-block: var(--s-2); }
+  .print__ink :global(.ink) { height: clamp(7.5rem, 28vw, 11rem); }
+  .print__reading { font: 700 var(--step-2) / 1.05 var(--font-display); }
+  .print__meaning { font-size: var(--step--1); color: var(--text-2); }
+</style>
