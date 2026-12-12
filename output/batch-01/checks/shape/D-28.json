@@ -1,0 +1,25 @@
+{
+  "id": "D-28",
+  "chars": [
+    {
+      "order": 1,
+      "char": "福",
+      "codepoint": "U+798F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "緣",
+      "codepoint": "U+7DE3",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "Silk radical drawn as cursive 纟-like with no visible 小 dots; printed shape could equally be 缘 U+7F18"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg"
+  ]
+}

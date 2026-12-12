@@ -1,0 +1,316 @@
+{
+ "page_id": "cat-18",
+ "pass": "A",
+ "images_used": [
+  "1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 10,
+   "reading": "Kiên định",
+   "gloss_vi": "vững vàng",
+   "english_printed": "FIRMNESS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "堅",
+     "codepoint": "U+5805",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "定",
+     "codepoint": "U+5B9A",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    225,
+    230,
+    85,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 11,
+   "reading": "Khát vọng",
+   "gloss_vi": "sự trông ngóng, ước ao",
+   "english_printed": "ASPIRATION",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "渴",
+     "codepoint": "U+6E34",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "望",
+     "codepoint": "U+671B",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    465,
+    240,
+    90,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 12,
+   "reading": "Minh tuệ",
+   "gloss_vi": "Trí sáng",
+   "english_printed": "INTERLIGENT",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "明",
+     "codepoint": "U+660E",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "慧",
+     "codepoint": "U+6167",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    705,
+    255,
+    85,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 13,
+   "reading": "Hiếu Thuận",
+   "gloss_vi": "hiếu thuận với cha mẹ",
+   "english_printed": "DUTIFUN TO MIENTS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "孝",
+     "codepoint": "U+5B5D",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "順",
+     "codepoint": "U+9806",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    210,
+    535,
+    95,
+    190
+   ],
+   "notes": null
+  },
+  {
+   "number": 14,
+   "reading": "Toàn thắng",
+   "gloss_vi": "thắng toàn vẹn",
+   "english_printed": "COMPLETE VICTORY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "全",
+     "codepoint": "U+5168",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "勝",
+     "codepoint": "U+52DD",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    450,
+    545,
+    95,
+    175
+   ],
+   "notes": null
+  },
+  {
+   "number": 15,
+   "reading": "Thành Công",
+   "gloss_vi": "hoàn thành công việc",
+   "english_printed": "SUCCESS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "成",
+     "codepoint": "U+6210",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "功",
+     "codepoint": "U+529F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    695,
+    555,
+    95,
+    175
+   ],
+   "notes": null
+  },
+  {
+   "number": 16,
+   "reading": "Như ý",
+   "gloss_vi": "được như ý muốn",
+   "english_printed": "YOUR LIKING",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "如",
+     "codepoint": "U+5982",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "意",
+     "codepoint": "U+610F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    185,
+    870,
+    100,
+    195
+   ],
+   "notes": null
+  },
+  {
+   "number": 17,
+   "reading": "Ý chí",
+   "gloss_vi": "chí cao,có ý thức&bền chí",
+   "english_printed": "STRONG WILL",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "意",
+     "codepoint": "U+610F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "志",
+     "codepoint": "U+5FD7",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    445,
+    870,
+    95,
+    200
+   ],
+   "notes": null
+  },
+  {
+   "number": 18,
+   "reading": "Chiết quế",
+   "gloss_vi": "quyết chí khi đi thi",
+   "english_printed": "PASSING EXAMINATIONS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "折",
+     "codepoint": "U+6298",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "桂",
+     "codepoint": "U+6842",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    705,
+    875,
+    95,
+    190
+   ],
+   "notes": null
+  }
+ ]
+}

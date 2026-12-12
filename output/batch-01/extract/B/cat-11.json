@@ -1,0 +1,322 @@
+{
+  "page_id": "cat-11",
+  "pass": "B",
+  "images_used": [
+    "1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 19,
+      "reading": "Thuận phát(?)",
+      "gloss_vi": "Làm ăn thuận(?) lợi(?)",
+      "english_printed": "FAVORABLE(?) AND PROSPEROUS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "順",
+          "codepoint": "U+9806",
+          "components": "⿰川頁",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Top row of page is under heavy laminate glare; shape consistent with 順."
+        },
+        {
+          "order": 2,
+          "char": "發",
+          "codepoint": "U+767C",
+          "components": "⿱癶弓殳",
+          "confidence": "low",
+          "candidates": [
+            "発 U+767A"
+          ],
+          "note": "Badly obscured by glare; 癶 top and overall outline suggest 發, consistent with syllable 'phát'."
+        }
+      ],
+      "box": [
+        105,
+        140,
+        105,
+        195
+      ],
+      "notes": "Vertical, read top to bottom: 順 (thuận) 發 (phát). Heading and gloss text partly unreadable due to glare; no alternate image available."
+    },
+    {
+      "number": 20,
+      "reading": "Hanh(?) thông(?)",
+      "gloss_vi": "Mọi(?) việc(?) đều(?) thuận(?) lợi(?)",
+      "english_printed": "EVERYTHINGS(?) GOES SMOOTHLY(?)",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "亨",
+          "codepoint": "U+4EA8",
+          "components": "⿱亠⿱口了",
+          "confidence": "medium",
+          "candidates": [
+            "享 U+4EAB"
+          ],
+          "note": "Faint under glare; lower part looks like 了 (亨) rather than 子 (享)."
+        },
+        {
+          "order": 2,
+          "char": "通",
+          "codepoint": "U+901A",
+          "components": "⿺辶甬",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Faint under glare; 辶 with 甬 visible."
+        }
+      ],
+      "box": [
+        400,
+        160,
+        105,
+        190
+      ],
+      "notes": "Vertical, top to bottom: 亨 (hanh) 通 (thông). Glare across whole cell."
+    },
+    {
+      "number": 21,
+      "reading": "Hiển hách",
+      "gloss_vi": "Hiển đạt(?), vẻ vang chói(?) lọi(?)",
+      "english_printed": "GLORIOUS(?); BRILLIANT(?)",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "顯",
+          "codepoint": "U+986F",
+          "components": "⿰㬎頁",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Faint under glare; left 㬎-like dense part, right 頁."
+        },
+        {
+          "order": 2,
+          "char": "赫",
+          "codepoint": "U+8D6B",
+          "components": "⿰赤赤",
+          "confidence": "low",
+          "candidates": [],
+          "note": "Faint under glare; appears as two 赤 side by side, consistent with 'hách'."
+        }
+      ],
+      "box": [
+        680,
+        165,
+        110,
+        215
+      ],
+      "notes": "Vertical, top to bottom: 顯 (hiển) 赫 (hách). Glare across whole cell."
+    },
+    {
+      "number": 22,
+      "reading": "Hưng Long",
+      "gloss_vi": "Phát đạt, giàu có",
+      "english_printed": "PROSPERITY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "興",
+          "codepoint": "U+8208",
+          "components": "⿳𦥑冖一八",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "隆",
+          "codepoint": "U+9686",
+          "components": "⿰阝夅生",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        85,
+        530,
+        105,
+        230
+      ],
+      "notes": "Vertical, top to bottom: 興 (hưng) 隆 (long)."
+    },
+    {
+      "number": 23,
+      "reading": "Cường Thịnh",
+      "gloss_vi": "Lớn mạnh, thịnh vượng",
+      "english_printed": "PROSVERITY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "強",
+          "codepoint": "U+5F37",
+          "components": "⿰弓⿱厶虫",
+          "confidence": "medium",
+          "candidates": [
+            "强 U+5F3A"
+          ],
+          "note": "Upper right looks like 厶 (強) not 口 (强)."
+        },
+        {
+          "order": 2,
+          "char": "盛",
+          "codepoint": "U+76DB",
+          "components": "⿱成皿",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        395,
+        545,
+        105,
+        215
+      ],
+      "notes": "Vertical, top to bottom: 強 (cường) 盛 (thịnh)."
+    },
+    {
+      "number": 24,
+      "reading": "Lạc Nghiệp",
+      "gloss_vi": "Vui với nghề nghiệp",
+      "english_printed": "MADPINESS IN PROPESSION",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "樂",
+          "codepoint": "U+6A02",
+          "components": "⿱𢆶白木",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "業",
+          "codepoint": "U+696D",
+          "components": "⿱业𦍌木",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        690,
+        550,
+        100,
+        215
+      ],
+      "notes": "Vertical, top to bottom: 樂 (lạc) 業 (nghiệp)."
+    },
+    {
+      "number": 25,
+      "reading": "Thời cơ",
+      "gloss_vi": "Cơ hội thuận lợi",
+      "english_printed": "OPPORTUNITY ...(?)",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "時",
+          "codepoint": "U+6642",
+          "components": "⿰日寺",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "機",
+          "codepoint": "U+6A5F",
+          "components": "⿰木幾",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        55,
+        955,
+        110,
+        260
+      ],
+      "notes": "Vertical, top to bottom: 時 (thời) 機 (cơ). English text runs off the bottom of the photo; a second line is cut off."
+    },
+    {
+      "number": 26,
+      "reading": "Khởi nghiệp",
+      "gloss_vi": "Dấy lên sự nghiệpcủa mình",
+      "english_printed": "STATINH CAREER",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "起",
+          "codepoint": "U+8D77",
+          "components": "⿺走己",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "業",
+          "codepoint": "U+696D",
+          "components": "⿱业𦍌木",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        385,
+        955,
+        100,
+        255
+      ],
+      "notes": "Vertical, top to bottom: 起 (khởi) 業 (nghiệp)."
+    },
+    {
+      "number": 27,
+      "reading": "Cơ hội",
+      "gloss_vi": "Thời may hội nhập",
+      "english_printed": "OPPORTUNITY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "機",
+          "codepoint": "U+6A5F",
+          "components": "⿰木幾",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "會",
+          "codepoint": "U+6703",
+          "components": "⿱亼⿱𭥴日",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        700,
+        955,
+        105,
+        265
+      ],
+      "notes": "Vertical, top to bottom: 機 (cơ) 會 (hội). Bottom of English text may be cut off."
+    }
+  ]
+}

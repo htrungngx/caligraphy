@@ -1,0 +1,20 @@
+{
+ "id": "DT-67",
+ "meaning_ok": false,
+ "meaning_issue": "The flag says 'phồn thịnh' is not stated by hvdic for 華, but hvdic sense 11 is '(Tính) Phồn thịnh' (phồn hoa 繁華, vinh hoa 榮華). So his gloss is fully supported, and meaning_en drops that sense without reason (it should keep 'flourishing').",
+ "english_ok": false,
+ "english_issue": "meaning_en 'Splendid, brilliant and beautiful' omits his 'phồn thịnh' (flourishing, prosperous), which is in meaning_vi and in hvdic.",
+ "cultural_ok": false,
+ "cultural_issue": "tourist_explanation says 'Hoa (this one is 華, not the word for \"flower\")', which is false: hvdic sense 7 is '(Danh) Hoa của cây cỏ. § Cũng như “hoa” 花' (華 also means flower, the same as 花). The note about China (Hoa Hạ) is accurate but is the least relevant sense for this word; consider the glory/prosperity examples instead.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Splendid and brilliant; flourishing.",
+  "meaning_vi": "Tốt đẹp, rực rỡ; phồn thịnh. (drop the printed parentheses; style)",
+  "tourist_explanation": "Hoa (華) means splendid and radiant, and flourishing. The same character can also mean a flower, like the more common 花. It is a Chinese (Hán) character read in Sino-Vietnamese.",
+  "evidence": "Cite hvdic 83EF sense 9 '9. (Tính) Tốt đẹp, rực rỡ. ◎Như: “hoa lệ” 華麗 rực rỡ, lộng lẫy, “hoa mĩ” 華美 xinh đẹp.' and sense 11 '11. (Tính) Phồn thịnh. ◎Như: “phồn hoa” 繁華 náo nhiệt, đông đúc, “vinh hoa” 榮華 giàu sang, vẻ vang.' (and sense 7 for the flower remark).",
+  "cultural_note.en": "The dictionary hvdic lists the sense 'flourishing' with the examples phồn hoa 繁華 (bustling, thriving) and vinh hoa 榮華 (riches and honour).",
+  "flags": "Remove the 'phồn thịnh not stated by hvdic' flag."
+ },
+ "checked_by": "opus"
+}

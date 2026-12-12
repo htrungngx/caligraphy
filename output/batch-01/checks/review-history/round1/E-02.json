@@ -1,0 +1,16 @@
+{
+ "id": "E-02",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "In this catalog, Phúc lộc belongs to the section \"Tâm tưởng sự thành\" (What the heart wishes comes true). The Nguyễn Quốc Hùng dictionary (on hvdic.thivien.net) describes Phúc and Lộc as two of the Tam đa (the 'three abundances'): Phúc refers to many children and grandchildren, Lộc to high office with much wealth, and Thọ to long life.",
+  "note": "The rewrite of 'BLESSING AND PROFIT' as 'Blessings and prosperity' is justified (lộc means wealth or official emolument, not business profit) and it is flagged. Style: meaning_vi ends with his gloss 'chúc được Phúc và Lộc', which repeats the headword's syllables. That is acceptable because it is his gloss, but 'lời chúc được phúc và lộc' would read better after a definition. Section heading: 'What the heart wishes comes true' is an accurate rendering of Tâm tưởng sự thành 心想事成 (Wiktionary: 'may your dreams come true, wish you the best!; to have one's wishes come true', reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json; the parsed file has no definition, so cite the raw file). Optional: the phrase is a wish, so 'May what the heart wishes come true' keeps its blessing mood."
+ },
+ "checked_by": "opus"
+}

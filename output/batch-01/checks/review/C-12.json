@@ -1,0 +1,15 @@
+{
+ "id": "C-12",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 failure fixed: literal_en now 'cử (act, deed)', backed by hvdic 8209 '(Danh) Hành vi, động tác. ◎Như: “nghĩa cử” 義舉 việc làm vì nghĩa'; tourist_explanation corrected. No new issues."
+ },
+ "checked_by": "opus"
+}

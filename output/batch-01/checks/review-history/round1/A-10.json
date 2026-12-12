@@ -1,0 +1,23 @@
+{
+ "id": "A-10",
+ "meaning_ok": false,
+ "meaning_issue": "meaning_vi 'Của cải và bổng lộc' takes 祿 in hvdic sense 2 (bổng lộc, lương bổng: an official's salary and emoluments). That is not the sense meant in a business calligraphy. His English 'PROPERTY AND PROFIT' and the draft's own meaning_en 'Wealth and blessings' both take lộc as luck or blessing (hvdic sense 1: 'Phúc, tốt lành'), so meaning_vi and meaning_en now disagree. The family-sense flag also says 'not attested in … wiktionary (財祿 and tài lộc)', but refcache shows that Wiktionary has a Vietnamese page for tài lộc ('endowed resource'). That page's etymology is 材祿, not 財祿, so the right reason to set it aside is the different character, and the flag must say so.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "The cultural_note evidence cites the page-10 photo (1784890524002_…686a1e…jpg) for the quote 'A- KINH DOANH – THƯƠNG MẠI (page heading)', but page 10 has no heading at all (checked both printings: the new one starts with '10' and the older one with '8'). The heading is printed only on page 9. The claim itself is true, because entries 10–18 continue section A's numbering, but the citation points at a photo that does not contain the quoted text (rules 1 and 16).",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence[cultural_note]": {
+   "field": "cultural_note",
+   "source": "catalog",
+   "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+   "quote": "A- KINH DOANH – THƯƠNG MẠI (printed section heading on page 9; page 10 continues the section's numbering 10–18)"
+  },
+  "meaning_vi": "Tiền của và phúc lộc.",
+  "flags": "Replace the family-sense flag with: 'family sense: 財祿 not in hvdic and has no Wiktionary page; Wiktionary's tài lộc is 材祿 \"endowed resource\", a different character and sense.' Keep the rewrite flag ('có Tài có Lộc' is circular) but quote the new wording.",
+  "literal_en": "Optional: 'lộc (blessing, good fortune)' fits better than 'official salary'."
+ },
+ "checked_by": "opus"
+}

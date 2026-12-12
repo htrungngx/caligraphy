@@ -1,0 +1,15 @@
+{
+ "id": "B-07",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Family-sense flag re-verified: there is no hvdic or Wiktionary page for 康富, and 康富 isn't among the examples or Từ ghép on hvdic's 康 page. The cultural_note keeps to the senses of 康 that fit this word."
+ },
+ "checked_by": "opus"
+}

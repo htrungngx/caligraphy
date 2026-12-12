@@ -1,0 +1,25 @@
+{
+  "id": "C-14",
+  "chars": [
+    {
+      "order": 1,
+      "char": "希",
+      "codepoint": "U+5E0C",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "alternate image has a different entry in this cell (燭慧); primary only used"
+    },
+    {
+      "order": 2,
+      "char": "望",
+      "codepoint": "U+671B",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg"
+  ]
+}

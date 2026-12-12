@@ -1,0 +1,433 @@
+[
+ {
+  "id": "BR-01-01",
+  "page": "brush-01",
+  "number": null,
+  "reading": "Đỗ đạt",
+  "characters": [
+   {
+    "char": "杜",
+    "codepoint": "U+675C",
+    "reading": "đỗ",
+    "script": "nom",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "達",
+    "codepoint": "U+9054",
+    "reading": "đạt",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đỗ đạt",
+   "gloss_vi": "Chữ cầu(?) may mắn cho thi cử",
+   "english": "PASS",
+   "english_pass_a": "PASS",
+   "gloss_vi_pass_a": null
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+    "box": [
+     220,
+     40,
+     315,
+     150
+    ],
+    "kind": "brush",
+    "page": "brush-01"
+   },
+   {
+    "image": "1784889343021_4177010543789007041_4177010543789007041_74335534f36481e50fa1ccb658e92413.jpg",
+    "kind": "brush",
+    "page": "brush-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Left to right. Heading box below these two entries.",
+   "Horizontal: left character = first syllable, right = second; order matches the handwritten reading. Heading (boxed, handwritten): the mark over 'cầu' is a near-horizontal stroke; read as grave+circumflex 'cầu' but it could be 'cấu' visually. "
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Script check: 杜 marked nom, as in catalog D-01: it writes the sound of Vietnamese đỗ \"to pass an exam\"; its Hán meaning is a pear tree / to block (Hán-Việt đỗ in sources is the surname/tree sense). check_char 杜 đỗ: 4 sources."
+ },
+ {
+  "id": "BR-01-02",
+  "page": "brush-01",
+  "number": null,
+  "reading": "Đăng khoa",
+  "characters": [
+   {
+    "char": "登",
+    "codepoint": "U+767B",
+    "reading": "đăng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "科",
+    "codepoint": "U+79D1",
+    "reading": "khoa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đăngkhoa",
+   "gloss_vi": "Chữ cầu(?) may mắn cho thi cử",
+   "english": "ADMISSION",
+   "english_pass_a": "ADMISSION",
+   "gloss_vi_pass_a": null
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+    "box": [
+     560,
+     45,
+     255,
+     165
+    ],
+    "kind": "brush",
+    "page": "brush-01"
+   },
+   {
+    "image": "1784889343021_4177010543789007041_4177010543789007041_74335534f36481e50fa1ccb658e92413.jpg",
+    "kind": "brush",
+    "page": "brush-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Left to right.",
+   "Horizontal: left character = first syllable, right = second; order matches the handwritten reading. Reading is handwritten without a visible gap between the syllables ('Đăngkhoa'); kept as written."
+  ],
+  "flags": [
+   "printed typo corrected: 'Đăngkhoa' → 'Đăng khoa'"
+  ],
+  "resolved": true,
+  "resolution": "Brush shows 登 (癶 over 豆) then 科 (禾+斗), left to right. The handwritten caption runs the two syllables together ('Đăngkhoa'); split into Đăng khoa, one syllable per character (đăng khoa = to pass the imperial exam, matching the page heading 'Chữ cầu may mắn cho thi cử'). check_char: 登 đăng 4 sources, 科 khoa 4 sources, both Hán-Việt."
+ },
+ {
+  "id": "BR-01-03",
+  "page": "brush-01",
+  "number": null,
+  "reading": "Thủ khoa",
+  "characters": [
+   {
+    "char": "首",
+    "codepoint": "U+9996",
+    "reading": "thủ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "科",
+    "codepoint": "U+79D1",
+    "reading": "khoa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thủ khoa",
+   "gloss_vi": "Chữ cầu(?) may mắn cho thi cử",
+   "english": "VALEDICTORIAN",
+   "english_pass_a": "VALEDICTORIAN",
+   "gloss_vi_pass_a": "Chữ cầu may mắn cho thi cử"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+    "box": [
+     205,
+     375,
+     265,
+     195
+    ],
+    "kind": "brush",
+    "page": "brush-01"
+   },
+   {
+    "image": "1784889343021_4177010543789007041_4177010543789007041_74335534f36481e50fa1ccb658e92413.jpg",
+    "kind": "brush",
+    "page": "brush-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Left to right.",
+   "Horizontal: left character = first syllable, right = second; order matches the handwritten reading. "
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "BR-01-04",
+  "page": "brush-01",
+  "number": null,
+  "reading": "Thuận khoa",
+  "characters": [
+   {
+    "char": "順",
+    "codepoint": "U+9806",
+    "reading": "thuận",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "科",
+    "codepoint": "U+79D1",
+    "reading": "khoa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thuận khoa",
+   "gloss_vi": "Chữ cầu(?) may mắn cho thi cử",
+   "english": "FAVORABLE",
+   "english_pass_a": "FAVORABLE",
+   "gloss_vi_pass_a": "Chữ cầu may mắn cho thi cử"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+    "box": [
+     550,
+     385,
+     275,
+     190
+    ],
+    "kind": "brush",
+    "page": "brush-01"
+   },
+   {
+    "image": "1784889343021_4177010543789007041_4177010543789007041_74335534f36481e50fa1ccb658e92413.jpg",
+    "kind": "brush",
+    "page": "brush-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Left to right.",
+   "Horizontal: left character = first syllable, right = second; order matches the handwritten reading. "
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "BR-01-05",
+  "page": "brush-01",
+  "number": null,
+  "reading": "Đại khoa",
+  "characters": [
+   {
+    "char": "大",
+    "codepoint": "U+5927",
+    "reading": "đại",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "科",
+    "codepoint": "U+79D1",
+    "reading": "khoa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đại khoa",
+   "gloss_vi": "Chữ cầu(?) may mắn cho thi cử",
+   "english": "UNIVERSITY",
+   "english_pass_a": "UNIVERSITY",
+   "gloss_vi_pass_a": "Chữ cầu may mắn cho thi cử"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+    "box": [
+     180,
+     680,
+     300,
+     190
+    ],
+    "kind": "brush",
+    "page": "brush-01"
+   },
+   {
+    "image": "1784889343021_4177010543789007041_4177010543789007041_74335534f36481e50fa1ccb658e92413.jpg",
+    "kind": "brush",
+    "page": "brush-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Left to right.",
+   "Horizontal: left character = first syllable, right = second; order matches the handwritten reading. "
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "BR-01-06",
+  "page": "brush-01",
+  "number": null,
+  "reading": "Hanh thông",
+  "characters": [
+   {
+    "char": "亨",
+    "codepoint": "U+4EA8",
+    "reading": "hanh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "通",
+    "codepoint": "U+901A",
+    "reading": "thông",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hanh thông",
+   "gloss_vi": "Chữ cầu(?) may mắn cho thi cử",
+   "english": "SMOOTM",
+   "english_pass_a": "SMOOTM",
+   "gloss_vi_pass_a": "Chữ cầu may mắn cho thi cử"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+    "box": [
+     575,
+     685,
+     280,
+     195
+    ],
+    "kind": "brush",
+    "page": "brush-01"
+   },
+   {
+    "image": "1784889343021_4177010543789007041_4177010543789007041_74335534f36481e50fa1ccb658e92413.jpg",
+    "kind": "brush",
+    "page": "brush-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Left to right.",
+   "Horizontal: left character = first syllable, right = second; order matches the handwritten reading. English 'SMOOTM' (for SMOOTH) kept as written."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Brush clearly shows 亨 (亠 口 了) and 通 (辶+甬); the cursive caption's initial looped letter is H, so 'Hanh thông' (亨通 = smooth, going well), matching the English 'SMOOTM' (= SMOOTH). check_char: 亨 hanh 4 sources, 通 thông 4 sources, both Hán-Việt."
+ }
+]

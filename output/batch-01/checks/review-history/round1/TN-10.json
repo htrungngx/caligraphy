@@ -1,0 +1,15 @@
+{
+ "id": "TN-10",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Style: 'Success in everything, and at once: instant success.' ('goes on to success' is awkward English.)"
+ },
+ "checked_by": "opus"
+}

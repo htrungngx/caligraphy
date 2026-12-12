@@ -1,0 +1,26 @@
+{
+  "id": "C-12",
+  "chars": [
+    {
+      "order": 1,
+      "char": "義",
+      "codepoint": "U+7FA9",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "舉",
+      "codepoint": "U+8209",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "臼-type top with 八 and 手 below; 舉 U+8209 vs 擧 U+64E7 not distinguishable at this resolution"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "source/batch-01/1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg"
+  ]
+}

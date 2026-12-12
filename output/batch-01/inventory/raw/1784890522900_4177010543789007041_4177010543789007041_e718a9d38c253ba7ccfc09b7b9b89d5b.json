@@ -1,0 +1,37 @@
+{
+ "file": "1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+ "kind": "brush",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": null,
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": null,
+   "reading": "GIA",
+   "gloss_vi": null,
+   "english": "(MY FAMILY LOVE)",
+   "char_count": 1,
+   "position": "top large"
+  },
+  {
+   "number": null,
+   "reading": "(small line, no printed reading)",
+   "gloss_vi": "(Tôi yêu gia đình của tôi)",
+   "english": null,
+   "char_count": 3,
+   "position": "below GIA, small 3-char line"
+  },
+  {
+   "number": null,
+   "reading": "Ái",
+   "gloss_vi": "(Yêu quý, bình thường)(?)",
+   "english": "(LOVE)",
+   "char_count": 1,
+   "position": "bottom large"
+  }
+ ],
+ "partial_entries_visible": "Small vertical column of ~4 characters at top-left (decorative/cursive, no reading).",
+ "legibility": "fair",
+ "legibility_notes": "Wrinkled plastic sleeve, glare; cursive Vietnamese gloss partly uncertain."
+}

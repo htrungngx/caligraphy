@@ -1,0 +1,22 @@
+{
+ "id": "D-03",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": "Accurate; hvdic w-597D-5B78 states Luận Ngữ, Khổng Văn Tử = đại phu nước Vệ, thụy Văn. Minor: the cited quote covers only the classical line; add the line that states the Luận Ngữ/Khổng Văn Tử facts. The gloss 'cultured' for Văn is not in the source (acceptable translation of a name, but could be dropped).",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence+": [
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-597D-5B78.json",
+    "quote": "§ “Khổng Văn Tử” 孔文子 là một đại phu nước Vệ, tên là Ngữ, thụy là Văn."
+   }
+  ]
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,164 @@
+[
+ {
+  "id": "DT-28",
+  "cell_number": 28,
+  "reading": "Vinh",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+  "approx_box": [
+   185,
+   250,
+   120,
+   115
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg"
+  ]
+ },
+ {
+  "id": "DT-29",
+  "cell_number": 29,
+  "reading": "Quang",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+  "approx_box": [
+   420,
+   250,
+   115,
+   110
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg"
+  ]
+ },
+ {
+  "id": "DT-30",
+  "cell_number": 30,
+  "reading": "Thịnh",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+  "approx_box": [
+   650,
+   255,
+   120,
+   115
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg"
+  ]
+ },
+ {
+  "id": "DT-31",
+  "cell_number": 31,
+  "reading": "Thành",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+  "approx_box": [
+   195,
+   560,
+   115,
+   115
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg"
+  ]
+ },
+ {
+  "id": "DT-32",
+  "cell_number": 32,
+  "reading": "Đạt",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+  "approx_box": [
+   430,
+   560,
+   115,
+   115
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg"
+  ]
+ },
+ {
+  "id": "DT-33",
+  "cell_number": 33,
+  "reading": "Phát",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+  "approx_box": [
+   660,
+   550,
+   120,
+   120
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg"
+  ]
+ },
+ {
+  "id": "DT-34",
+  "cell_number": 34,
+  "reading": "Hưng",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+  "approx_box": [
+   180,
+   895,
+   125,
+   120
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg"
+  ]
+ },
+ {
+  "id": "DT-35",
+  "cell_number": 35,
+  "reading": "Huy",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+  "approx_box": [
+   435,
+   895,
+   115,
+   125
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg"
+  ]
+ },
+ {
+  "id": "DT-36",
+  "cell_number": 36,
+  "reading": "Hoàng",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+  "approx_box": [
+   685,
+   880,
+   125,
+   125
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg"
+  ]
+ }
+]

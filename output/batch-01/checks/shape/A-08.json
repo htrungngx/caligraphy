@@ -1,0 +1,26 @@
+{
+  "id": "A-08",
+  "chars": [
+    {
+      "order": 1,
+      "char": "顯",
+      "codepoint": "U+986F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "榮",
+      "codepoint": "U+69AE",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "two 火 on top: traditional 榮"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "source/batch-01/1784889343978_4177010543789007041_4177010543789007041_6e1a7d1201eb4dfe07e0bdc1a8358fb1.jpg"
+  ]
+}

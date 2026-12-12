@@ -1,0 +1,34 @@
+{
+  "id": "BR-02-02",
+  "chars": [
+    {
+      "order": 1,
+      "char": "愛",
+      "codepoint": "U+611B",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "small semi-cursive; 心 element visible as dots, so 愛 rather than 爱"
+    },
+    {
+      "order": 2,
+      "char": "人",
+      "codepoint": "U+4EBA",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "家",
+      "codepoint": "U+5BB6",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+    "source/batch-01/1784889344685_4177010543789007041_4177010543789007041_37c566a159fccbe188ec35ba54907713.jpg"
+  ]
+}

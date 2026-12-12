@@ -1,0 +1,17 @@
+{
+ "id": "E-09",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "'the honour of a privilege' is not natural English, and it garbles Wiktionary's 'honor (privilege)', which means an honour in the sense of a privilege (as in 'rất vinh hạnh được…', 'it is an honour to…').",
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Glory and good fortune; an honour, a privilege.",
+  "tourist_explanation": "Glory and good fortune; an honour, a privilege. The two syllables are vinh (glory, honour) and hạnh (fortunate, luck).",
+  "note": "hvdic w-69AE-5E78 (Từ điển phổ thông) 'vinh hạnh, vinh dự' also supports the 'honour' sense. Section heading: 'What the heart wishes comes true' is an accurate rendering of Tâm tưởng sự thành 心想事成 (Wiktionary: 'may your dreams come true, wish you the best!; to have one's wishes come true', reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json; the parsed file has no definition, so cite the raw file). Optional: the phrase is a wish, so 'May what the heart wishes come true' keeps its blessing mood."
+ },
+ "checked_by": "opus"
+}

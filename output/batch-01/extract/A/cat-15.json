@@ -1,0 +1,316 @@
+{
+ "page_id": "cat-15",
+ "pass": "A",
+ "images_used": [
+  "1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg"
+ ],
+ "section_heading": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC",
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Diên thọ",
+   "gloss_vi": "(chúc sống lâu)",
+   "english_printed": "HICH LONG LIFE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "延",
+     "codepoint": "U+5EF6",
+     "components": "⿺廴正",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "壽",
+     "codepoint": "U+58FD",
+     "components": "⿱⿻老工⿻口寸",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    185,
+    235,
+    215,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 2,
+   "reading": "Trường thọ",
+   "gloss_vi": "(chúc sống lâu)",
+   "english_printed": "TO BE LONG LIVED",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "長",
+     "codepoint": "U+9577",
+     "components": "長",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "壽",
+     "codepoint": "U+58FD",
+     "components": "⿱⿻老工⿻口寸",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    430,
+    235,
+    210,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 3,
+   "reading": "Khánh Thọ",
+   "gloss_vi": "(mừng thọ sống lâu)",
+   "english_printed": "CELEBRATING LONGEVITY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "慶",
+     "codepoint": "U+6176",
+     "components": "⿸广⿱心⿻夂文",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "壽",
+     "codepoint": "U+58FD",
+     "components": "⿱⿻老工⿻口寸",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    670,
+    235,
+    195,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 4,
+   "reading": "Dũng khí",
+   "gloss_vi": "(chí khí mạnh mẽ)",
+   "english_printed": "STRONG WILL",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "勇",
+     "codepoint": "U+52C7",
+     "components": "⿱甬力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "氣",
+     "codepoint": "U+6C23",
+     "components": "⿹气米",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    185,
+    550,
+    215,
+    190
+   ],
+   "notes": null
+  },
+  {
+   "number": 5,
+   "reading": "Dũng cảm",
+   "gloss_vi": "(mạnh dạn, dám làm)",
+   "english_printed": "PROPENIY AND PAOFIT",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "勇",
+     "codepoint": "U+52C7",
+     "components": "⿱甬力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "敢",
+     "codepoint": "U+6562",
+     "components": "⿰⿱⿱厂耳攵",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    430,
+    550,
+    210,
+    190
+   ],
+   "notes": null
+  },
+  {
+   "number": 6,
+   "reading": "Dũng mãnh",
+   "gloss_vi": "(mạnh mẽ)",
+   "english_printed": "BRVE AND STRONG",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "勇",
+     "codepoint": "U+52C7",
+     "components": "⿱甬力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "猛",
+     "codepoint": "U+731B",
+     "components": "⿰犭孟",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    670,
+    550,
+    195,
+    190
+   ],
+   "notes": null
+  },
+  {
+   "number": 7,
+   "reading": "Chí Khí",
+   "gloss_vi": "(có ý chí mạnh mẽ)",
+   "english_printed": "STRONG WILL",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "志",
+     "codepoint": "U+5FD7",
+     "components": "⿱士心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "氣",
+     "codepoint": "U+6C23",
+     "components": "⿹气米",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    185,
+    865,
+    215,
+    195
+   ],
+   "notes": null
+  },
+  {
+   "number": 8,
+   "reading": "Bản lĩnh",
+   "gloss_vi": "(bản thân vững vãng)",
+   "english_printed": "SKILL AND SPIRIT",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "本",
+     "codepoint": "U+672C",
+     "components": "⿻木一",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "領",
+     "codepoint": "U+9818",
+     "components": "⿰令頁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    430,
+    865,
+    210,
+    195
+   ],
+   "notes": null
+  },
+  {
+   "number": 9,
+   "reading": "Hào kiệt",
+   "gloss_vi": "(người có chí lớn tài cao)",
+   "english_printed": "A PERSON WITH GREAT WILL AND TALENT",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "豪",
+     "codepoint": "U+8C6A",
+     "components": "⿱高豕",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "傑",
+     "codepoint": "U+5091",
+     "components": "⿰亻桀",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    670,
+    865,
+    195,
+    195
+   ],
+   "notes": null
+  }
+ ]
+}

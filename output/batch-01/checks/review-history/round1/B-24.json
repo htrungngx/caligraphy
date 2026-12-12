@@ -1,0 +1,15 @@
+{
+ "id": "B-24",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "None required. Sources and senses check out against hvdic w-771F-5FC3."
+ },
+ "checked_by": "opus"
+}

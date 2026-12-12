@@ -1,0 +1,15 @@
+{
+ "id": "DT-12",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Character confirmed on the photo as 幸 (luck), not the homonym 行 hạnh (conduct, as in đức hạnh) or 杏 (apricot); sense chosen is right. The royal-favour/royal-outing note is accurate but obscure for visitors; a plainer option is the hvdic example hạnh phúc 幸福 if quoted from the file."
+ },
+ "checked_by": "opus"
+}

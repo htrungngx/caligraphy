@@ -1,0 +1,26 @@
+{
+  "id": "B-10",
+  "chars": [
+    {
+      "order": 1,
+      "char": "艷",
+      "codepoint": "U+8277",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "left 豐, right 色 (艷 U+8277), not 盍 (豔)"
+    },
+    {
+      "order": 2,
+      "char": "福",
+      "codepoint": "U+798F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "source/batch-01/1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg"
+  ]
+}

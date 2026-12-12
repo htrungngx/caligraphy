@@ -1,0 +1,25 @@
+{
+  "id": "D-11",
+  "chars": [
+    {
+      "order": 1,
+      "char": "渴",
+      "codepoint": "U+6E34",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "望",
+      "codepoint": "U+671B",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg"
+  ]
+}

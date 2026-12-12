@@ -1,0 +1,25 @@
+{
+  "id": "D-07",
+  "chars": [
+    {
+      "order": 1,
+      "char": "學",
+      "codepoint": "U+5B78",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "𡤟",
+      "codepoint": "U+2191F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "女 over 磊-like body with 女 replacing top 石; matches Nom Na Tong rendering"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg"
+  ]
+}

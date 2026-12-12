@@ -1,0 +1,17 @@
+{
+ "id": "DT-71",
+ "chars": [
+  {
+   "order": 1,
+   "char": "嘉",
+   "codepoint": "U+5609",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg"
+ ]
+}

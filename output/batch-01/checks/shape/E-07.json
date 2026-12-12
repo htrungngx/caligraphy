@@ -1,0 +1,25 @@
+{
+  "id": "E-07",
+  "chars": [
+    {
+      "order": 1,
+      "char": "滿",
+      "codepoint": "U+6EFF",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "Right part 㒼; inner 入入 blurred, 満 U+6E80 not fully excluded"
+    },
+    {
+      "order": 2,
+      "char": "愿",
+      "codepoint": "U+613F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "Printed form is 愿 (厂+原+心), not 願 — unlike E-08 which prints 願"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg"
+  ]
+}

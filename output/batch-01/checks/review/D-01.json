@@ -1,0 +1,16 @@
+{
+ "id": "D-01",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence_note": "For the cultural_note claim that 杜 writes Vietnamese đỗ 'to pass an exam' by sound, add the VNPF 675C row (context 'đỗ quyên; đỗ trọng; đỗ xe; thi đỗ', english '... to pass the examination') as a cultural_note evidence item, alongside the resolved/ quote. That gives the claim a lexical source as well as a project file.",
+  "tourist_explanation": "A wish to pass exams. The first syllable, đỗ, means to pass an exam; the second, đạt, means to reach or attain."
+ },
+ "checked_by": "opus"
+}

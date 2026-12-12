@@ -1,0 +1,16 @@
+{
+ "id": "BR-02-02",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 failure fixed. The tourist line now places 'GiA (MY FAMILY LOVE)' on the line above, under the large 家, which matches the photo, and a needs-human flag asks whether it also translates 愛人家. 人家 is handled honestly: the flag gives both Wiktionary senses with the saved source, and no published field asserts either one.",
+  "flags": "Still unmerged (rule 31). Flag 1 and flag 4 are the same 'translation, not a reading' note. Flag 2 (needs-human) and flag 6 (needs-family-knowledge) ask the same question. Keep flag 6's fuller wording."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "D-33",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "The printed 'STRONG LEIRING' is almost certainly a typo for 'STRONG BEARING': the letter pattern -E-?-R-I-N-G matches and it translates his gloss 'phong thái mạnh' exactly. Wiktionary qn-phong_thái gives 'manners and attitude; carriage; bearing'. The draft calls it 'not an English word' and drops his sense for 'Strong momentum; vigour', which breaks rule 3 (fix typos, keep his sense). The meaning_en evidence also cites his Vietnamese gloss, not his printed English.",
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Strong bearing; spirit and vigour.",
+  "tourist_explanation": "Strong bearing; spirit and vigour. The two syllables are khí (air, breath, spirit) and thế (power, force).",
+  "evidence_add": {
+   "field": "meaning_en",
+   "source": "wiktionary",
+   "ref": "reference/wiktionary/parsed/qn-phong_th%C3%A1i.json",
+   "quote": "manners and attitude; carriage; bearing"
+  },
+  "evidence_replace": "meaning_en catalog item: quote 'STRONG  LEIRING (printed English)' instead of the Vietnamese gloss.",
+  "flags": "Printed English 'STRONG LEIRING' read as 'STRONG BEARING' (typo), matching his gloss 'phong thái mạnh' (Wiktionary phong thái: 'manners and attitude; carriage; bearing'); 'spirit and vigour' from Wiktionary khí thế 'momentum; strength; force; vigor; energy'. Replaces the old flag."
+ },
+ "checked_by": "opus"
+}

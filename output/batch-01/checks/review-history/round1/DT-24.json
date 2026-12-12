@@ -1,0 +1,18 @@
+{
+ "id": "DT-24",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Keep a cool head; calm, quiet.",
+  "tourist_explanation": "Keep a cool head; calm, quiet.",
+  "flags": "Update the flag: Printed English 'KEEP ONES HEAD COOL' changed to the idiom 'Keep a cool head'.",
+  "note": "'Keep one's head cool' is not idiomatic English (style only)."
+ },
+ "checked_by": "opus"
+}

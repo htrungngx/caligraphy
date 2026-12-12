@@ -1,0 +1,18 @@
+{
+ "id": "D-01",
+ "meaning_ok": false,
+ "meaning_issue": "Meanings are correct, but the evidence fails the two-source rule. Two cited refs don't state the meaning: hvdic 9054 (達: thông suốt, đến, hiển đạt; nothing about passing exams) is cited for meaning_vi, and Unihan (達 'arrive at, reach'; 杜 'stop, prevent') is cited for meaning_en. The only cited ref that states 'pass an exam' is VNPF (675C row 'thi đỗ … to pass the examination'; 9054 row 'đỗ đạt … to pass'), which is one source. Wiktionary qn 'đỗ' (raw page) has the needed second source: 'alt form of đậu, from northern Vietnam: to pass (an examination)'. The parsed cache file came back with an empty definitions list (refcache parser bug with {{alt form}}), so the drafter could not see it.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Conflates two sources. The list 'Đỗ đạt, Đăng khoa, Đậu' comes from Tiền Phong (3 Jul 2011), which describes students on 'phố ông đồ' near Văn Miếu before the summer exams, not at a New Year fair. The Tết source (Tuổi Trẻ 2025) only says children ask for 'thành công, đỗ đạt'. The note says 'At the New Year calligraphy fairs … students and children ask … Đỗ đạt, Đăng khoa and Đậu', which no source states. 'ông đồ' is not glossed for tourists. 'In the grandfather's list' is internal wording that doesn't belong in published text. The VI version has the same conflation. The Hán-sense claim (pear tree; to block) is correct per hvdic 675C.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Before exams, students visit the scholar-calligraphers (ông đồ) on the street beside the Temple of Literature (Văn Miếu) in Hanoi to ask for words such as Đỗ đạt, Đăng khoa or Đậu. At the Tết calligraphy fair there, children also ask for Đỗ đạt. Here 杜 is used for the sound of the Vietnamese word đỗ 'to pass an exam', not for its Chinese meaning (a kind of pear tree; to block).",
+  "cultural_note.vi": "Trước các kỳ thi, sĩ tử thường đến phố ông đồ cạnh Văn Miếu – Quốc Tử Giám (Hà Nội) xin các chữ như Đỗ đạt, Đăng khoa, Đậu; ở hội chữ Xuân đầu năm, các bạn nhỏ cũng xin chữ đỗ đạt. Chữ 杜 ở đây được mượn âm để ghi từ đỗ (thi đỗ) của tiếng Việt, không mang nghĩa Hán (cây đỗ, một loài lê; lấp, ngăn chặn).",
+  "evidence": "Remove hvdic/9054 from meaning_vi and unihan from meaning_en. Cite vnpf/675C + vnpf/9054 for meaning_vi and meaning_en, and add wiktionary qn-%C4%91%E1%BB%97.json for meaning_en ('to pass (an examination)', northern). Fix refcache's wiktionary parser so the alt-form gloss appears in parsed/qn-%C4%91%E1%BB%97.json.",
+  "flags": "Drop 'Printed … kept in sense' (no difference to report)."
+ },
+ "checked_by": "opus"
+}

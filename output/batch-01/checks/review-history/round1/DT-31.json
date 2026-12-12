@@ -1,0 +1,21 @@
+{
+ "id": "DT-31",
+ "meaning_ok": false,
+ "meaning_issue": "meaning_vi was changed from the printed 'hoàn thành, đã xong' to 'làm xong, nên việc' (a legitimate change, since 'hoàn thành' contains the headword), but flags is empty. Rules 3 and 15 require a flag quoting both versions. 'nên việc' is also not quoted: the cited line is the phổ thông 'làm xong, hoàn thành'; the NQH line 'Nên việc. Xong việc' in the same file states it.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Hồ Văn is glossed as '(Văn Miếu – Quốc Tử Giám, the Temple of Literature complex in Hanoi)', which tells an English reader that Hồ Văn is the Temple itself. Hồ Văn is the lake (Văn Lake) beside the Temple of Literature, part of the same site; rule 16 requires a correct gloss of the place name (the passed D-01 has 'by Hồ Văn (Văn Lake), part of the Temple of Literature site'). 'reporting from Mùng 2 Tết' is also awkward.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": [
+   "Printed Vietnamese gloss 'hoàn thành, đã xong' contains the headword in 'hoàn thành' (circular); changed to 'làm xong, nên việc' (hvdic NQH: 'Nên việc. Xong việc')."
+  ],
+  "evidence": "Add meaning_vi item: hvdic, reference/hvdic/parsed/w-6210.json, quote 'Nên việc. Xong việc'.",
+  "cultural_note.en": "A 2025 report in the newspaper Tuổi Trẻ describes the Spring Calligraphy Fair (Hội chữ Xuân) at Hồ Văn (Văn Lake), part of the Temple of Literature (Văn Miếu – Quốc Tử Giám) site in Hanoi. On the second day of Tết (Lunar New Year), an ông đồ (traditional calligraphy scholar) said that children ask for the words thành công (success) and đỗ đạt (passing exams). This character is the first syllable of thành công (success). It is a single Hán (Sino-Vietnamese) character.",
+  "cultural_note.vi": "Bài báo Tuổi Trẻ năm 2025 về Hội chữ Xuân tại Hồ Văn (Văn Miếu – Quốc Tử Giám, Hà Nội) cho biết, vào Mùng 2 Tết, một ông đồ kể các bạn nhỏ xin chữ thành công, đỗ đạt. Chữ này là âm tiết thứ nhất của từ thành công. Đây là một chữ Hán (âm Hán Việt).",
+  "tourist_explanation": "Thành means to succeed, to complete or accomplish something."
+ },
+ "checked_by": "opus"
+}

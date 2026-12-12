@@ -1,0 +1,19 @@
+{
+ "id": "DT-24",
+ "chars": [
+  {
+   "order": 1,
+   "char": "静",
+   "codepoint": "U+9759",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "Right component top is ⺈ (争), not 爫 (爭); so the printed form is 静 U+9759, not 靜 U+975C. Left 青 with 月-shaped bottom."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+  "source/batch-01/1784889344343_4177010543789007041_4177010543789007041_5afa4c8986da2bc6d9c5b0656fd21115.jpg",
+  "source/batch-01/1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg"
+ ]
+}

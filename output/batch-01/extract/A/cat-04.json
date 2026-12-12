@@ -1,0 +1,235 @@
+{
+ "page_id": "cat-04",
+ "pass": "A",
+ "images_used": [
+  "1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 28,
+   "reading": "Vinh",
+   "gloss_vi": "giàu sang, hiển đạt, vẻ vang",
+   "english_printed": "EMINENCE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "榮",
+     "codepoint": "U+69AE",
+     "components": "⿱⿵⺍冖木",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    190,
+    250,
+    150,
+    135
+   ],
+   "notes": null
+  },
+  {
+   "number": 29,
+   "reading": "Quang",
+   "gloss_vi": "ánh sáng, sáng sủa, rực rỡ",
+   "english_printed": "GLORY",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "光",
+     "codepoint": "U+5149",
+     "components": "⿱⺌兀",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    430,
+    250,
+    150,
+    135
+   ],
+   "notes": null
+  },
+  {
+   "number": 30,
+   "reading": "Thịnh",
+   "gloss_vi": "hưng vượng, phồn vinh, phong phú",
+   "english_printed": "PROSPEROUS",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "盛",
+     "codepoint": "U+76DB",
+     "components": "⿱成皿",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    660,
+    250,
+    150,
+    135
+   ],
+   "notes": null
+  },
+  {
+   "number": 31,
+   "reading": "Thành",
+   "gloss_vi": "hoàn thành, đã xong",
+   "english_printed": "SUCCEED",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "成",
+     "codepoint": "U+6210",
+     "components": "⿹戌丁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    190,
+    555,
+    150,
+    135
+   ],
+   "notes": null
+  },
+  {
+   "number": 32,
+   "reading": "Đạt",
+   "gloss_vi": "hoàn thành mục đích",
+   "english_printed": "SUCCEED",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "達",
+     "codepoint": "U+9054",
+     "components": "⿺辶幸",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    430,
+    555,
+    150,
+    135
+   ],
+   "notes": null
+  },
+  {
+   "number": 33,
+   "reading": "Phát",
+   "gloss_vi": "khai mở, hưng thịnh",
+   "english_printed": "GROWTH",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "發",
+     "codepoint": "U+767C",
+     "components": null,
+     "confidence": "medium",
+     "candidates": [],
+     "note": "ink blotches on printed glyph"
+    }
+   ],
+   "box": [
+    660,
+    555,
+    150,
+    135
+   ],
+   "notes": null
+  },
+  {
+   "number": 34,
+   "reading": "Hưng",
+   "gloss_vi": "nổi lên, làm cho thịnh vượng",
+   "english_printed": "PROSPEROUS",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "興",
+     "codepoint": "U+8208",
+     "components": "⿳臼同八",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    190,
+    880,
+    150,
+    135
+   ],
+   "notes": null
+  },
+  {
+   "number": 35,
+   "reading": "Huy",
+   "gloss_vi": "ánh sáng rực rỡ",
+   "english_printed": "BRIGHT LIGHT",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "輝",
+     "codepoint": "U+8F1D",
+     "components": "⿰光軍",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    430,
+    880,
+    150,
+    135
+   ],
+   "notes": null
+  },
+  {
+   "number": 36,
+   "reading": "Hoàng(?)",
+   "gloss_vi": "sáng sủa, tương lai tươi sáng",
+   "english_printed": "BRIGHT FUYURE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "煌",
+     "codepoint": "U+714C",
+     "components": "⿰火皇",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    660,
+    880,
+    150,
+    135
+   ],
+   "notes": null
+  }
+ ]
+}

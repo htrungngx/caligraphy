@@ -1,0 +1,17 @@
+{
+ "id": "DT-14",
+ "chars": [
+  {
+   "order": 1,
+   "char": "義",
+   "codepoint": "U+7FA9",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "Traditional, not 义."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg"
+ ]
+}

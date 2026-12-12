@@ -1,0 +1,678 @@
+[
+ {
+  "id": "D-10",
+  "page": "cat-18",
+  "number": 10,
+  "reading": "Kiên định",
+  "characters": [
+   {
+    "char": "堅",
+    "codepoint": "U+5805",
+    "reading": "kiên",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "定",
+    "codepoint": "U+5B9A",
+    "reading": "định",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Kiên định",
+   "gloss_vi": "vững vàng",
+   "english": "FIRMNESS",
+   "english_pass_a": "FIRMNESS",
+   "gloss_vi_pass_a": "vững vàng"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "box": [
+     225,
+     235,
+     85,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-18"
+   },
+   {
+    "image": "1784889343263_4177010543789007041_4177010543789007041_dd0a726d01ab8c03afeda81cd6c61972.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   },
+   {
+    "image": "1784889343337_4177010543789007041_4177010543789007041_44497a27ee546a2394f2d07df4e4e777.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 堅 = Kiên, 定 = định."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-11",
+  "page": "cat-18",
+  "number": 11,
+  "reading": "Khát vọng",
+  "characters": [
+   {
+    "char": "渴",
+    "codepoint": "U+6E34",
+    "reading": "khát",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "望",
+    "codepoint": "U+671B",
+    "reading": "vọng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Khát vọng",
+   "gloss_vi": "sự trông ngóng, ước ao",
+   "english": "ASPIRATION",
+   "english_pass_a": "ASPIRATION",
+   "gloss_vi_pass_a": "sự trông ngóng, ước ao"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "box": [
+     465,
+     240,
+     90,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-18"
+   },
+   {
+    "image": "1784889343263_4177010543789007041_4177010543789007041_dd0a726d01ab8c03afeda81cd6c61972.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   },
+   {
+    "image": "1784889343337_4177010543789007041_4177010543789007041_44497a27ee546a2394f2d07df4e4e777.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 渴 = Khát, 望 = vọng."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-12",
+  "page": "cat-18",
+  "number": 12,
+  "reading": "Minh tuệ",
+  "characters": [
+   {
+    "char": "明",
+    "codepoint": "U+660E",
+    "reading": "minh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "慧",
+    "codepoint": "U+6167",
+    "reading": "tuệ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Minh tuệ",
+   "gloss_vi": "Trí sáng",
+   "english": "INTERLIGENT",
+   "english_pass_a": "INTERLIGENT",
+   "gloss_vi_pass_a": "Trí sáng"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "box": [
+     705,
+     255,
+     75,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-18"
+   },
+   {
+    "image": "1784889343263_4177010543789007041_4177010543789007041_dd0a726d01ab8c03afeda81cd6c61972.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   },
+   {
+    "image": "1784889343337_4177010543789007041_4177010543789007041_44497a27ee546a2394f2d07df4e4e777.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 明 = Minh, 慧 = tuệ. English 'INTERLIGENT' (typo kept)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-13",
+  "page": "cat-18",
+  "number": 13,
+  "reading": "Hiếu Thuận",
+  "characters": [
+   {
+    "char": "孝",
+    "codepoint": "U+5B5D",
+    "reading": "hiếu",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "順",
+    "codepoint": "U+9806",
+    "reading": "thuận",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hiếu Thuận",
+   "gloss_vi": "hiếu thuận với cha mẹ",
+   "english": "DUTIFUN TO MIENTS",
+   "english_pass_a": "DUTIFUN TO MIENTS",
+   "gloss_vi_pass_a": "hiếu thuận với cha mẹ"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "box": [
+     210,
+     540,
+     85,
+     185
+    ],
+    "kind": "catalog",
+    "page": "cat-18"
+   },
+   {
+    "image": "1784889343263_4177010543789007041_4177010543789007041_dd0a726d01ab8c03afeda81cd6c61972.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   },
+   {
+    "image": "1784889343337_4177010543789007041_4177010543789007041_44497a27ee546a2394f2d07df4e4e777.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 孝 = Hiếu, 順 = Thuận. English typos kept."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-14",
+  "page": "cat-18",
+  "number": 14,
+  "reading": "Toàn thắng",
+  "characters": [
+   {
+    "char": "全",
+    "codepoint": "U+5168",
+    "reading": "toàn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "勝",
+    "codepoint": "U+52DD",
+    "reading": "thắng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Toàn thắng",
+   "gloss_vi": "thắng toàn vẹn",
+   "english": "COMPLETE VICTORY",
+   "english_pass_a": "COMPLETE VICTORY",
+   "gloss_vi_pass_a": "thắng toàn vẹn"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "box": [
+     450,
+     545,
+     95,
+     185
+    ],
+    "kind": "catalog",
+    "page": "cat-18"
+   },
+   {
+    "image": "1784889343263_4177010543789007041_4177010543789007041_dd0a726d01ab8c03afeda81cd6c61972.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   },
+   {
+    "image": "1784889343337_4177010543789007041_4177010543789007041_44497a27ee546a2394f2d07df4e4e777.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 全 = Toàn, 勝 = thắng. Gloss printed without closing parenthesis: '(thắng toàn vẹn'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-15",
+  "page": "cat-18",
+  "number": 15,
+  "reading": "Thành Công",
+  "characters": [
+   {
+    "char": "成",
+    "codepoint": "U+6210",
+    "reading": "thành",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "功",
+    "codepoint": "U+529F",
+    "reading": "công",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thành Công",
+   "gloss_vi": "hoàn thành công việc",
+   "english": "SUCCESS",
+   "english_pass_a": "SUCCESS",
+   "gloss_vi_pass_a": "hoàn thành công việc"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "box": [
+     695,
+     555,
+     90,
+     185
+    ],
+    "kind": "catalog",
+    "page": "cat-18"
+   },
+   {
+    "image": "1784889343263_4177010543789007041_4177010543789007041_dd0a726d01ab8c03afeda81cd6c61972.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   },
+   {
+    "image": "1784889343337_4177010543789007041_4177010543789007041_44497a27ee546a2394f2d07df4e4e777.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 成 = Thành, 功 = Công."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-16",
+  "page": "cat-18",
+  "number": 16,
+  "reading": "Như ý",
+  "characters": [
+   {
+    "char": "如",
+    "codepoint": "U+5982",
+    "reading": "như",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "意",
+    "codepoint": "U+610F",
+    "reading": "ý",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Như ý",
+   "gloss_vi": "được như ý muốn",
+   "english": "YOUR LIKING",
+   "english_pass_a": "YOUR LIKING",
+   "gloss_vi_pass_a": "được như ý muốn"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "box": [
+     185,
+     870,
+     100,
+     200
+    ],
+    "kind": "catalog",
+    "page": "cat-18"
+   },
+   {
+    "image": "1784889343263_4177010543789007041_4177010543789007041_dd0a726d01ab8c03afeda81cd6c61972.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   },
+   {
+    "image": "1784889343337_4177010543789007041_4177010543789007041_44497a27ee546a2394f2d07df4e4e777.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 如 = Như, 意 = ý."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-17",
+  "page": "cat-18",
+  "number": 17,
+  "reading": "Ý chí",
+  "characters": [
+   {
+    "char": "意",
+    "codepoint": "U+610F",
+    "reading": "ý",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "志",
+    "codepoint": "U+5FD7",
+    "reading": "chí",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Ý chí",
+   "gloss_vi": "chí cao,có ý thức&bền chí",
+   "english": "STRONG WILL",
+   "english_pass_a": "STRONG WILL",
+   "gloss_vi_pass_a": "chí cao,có ý thức&bền chí"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "box": [
+     440,
+     870,
+     95,
+     210
+    ],
+    "kind": "catalog",
+    "page": "cat-18"
+   },
+   {
+    "image": "1784889343263_4177010543789007041_4177010543789007041_dd0a726d01ab8c03afeda81cd6c61972.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   },
+   {
+    "image": "1784889343337_4177010543789007041_4177010543789007041_44497a27ee546a2394f2d07df4e4e777.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 意 = Ý, 志 = chí. Gloss printed without parentheses and without spaces around ',' and '&'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-18",
+  "page": "cat-18",
+  "number": 18,
+  "reading": "Chiết quế",
+  "characters": [
+   {
+    "char": "折",
+    "codepoint": "U+6298",
+    "reading": "chiết",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "桂",
+    "codepoint": "U+6842",
+    "reading": "quế",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Chiết quế",
+   "gloss_vi": "quyết chí khi đi thi",
+   "english": "PASSING EXAMINATIONS",
+   "english_pass_a": "PASSING EXAMINATIONS",
+   "gloss_vi_pass_a": "quyết chí khi đi thi"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "box": [
+     705,
+     875,
+     90,
+     200
+    ],
+    "kind": "catalog",
+    "page": "cat-18"
+   },
+   {
+    "image": "1784889343263_4177010543789007041_4177010543789007041_dd0a726d01ab8c03afeda81cd6c61972.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   },
+   {
+    "image": "1784889343337_4177010543789007041_4177010543789007041_44497a27ee546a2394f2d07df4e4e777.jpg",
+    "kind": "catalog",
+    "page": "cat-18",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 折 = Chiết, 桂 = quế."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

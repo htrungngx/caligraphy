@@ -1,0 +1,20 @@
+{
+ "id": "DT-27",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Published cultural_note (en and vi) spells the idiom 'Thuận bườm xuôi gió'; the Vietnamese idiom is 'Thuận buồm xuôi gió' (buồm = sail). 'bườm' is a typo copied from hvdic; the quote can stay verbatim in evidence, but published text must not carry it. Also the printed English 'ADVANTAGE' was demoted behind 'Smooth and favourable' without a flag (rule 15).",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "The Nguyễn Quốc Hùng dictionary (on hvdic.thivien.net) gives the saying 'Thuận buồm xuôi gió' (favourable sail, following wind: smooth sailing). This is a single Hán (Sino-Vietnamese) character.",
+  "cultural_note.vi": "Từ điển Nguyễn Quốc Hùng (trên hvdic.thivien.net) dẫn thành ngữ 'Thuận buồm xuôi gió'. Đây là một chữ Hán (âm Hán Việt).",
+  "flags (add)": [
+   "Source hvdic prints 'Thuận bườm xuôi gió' (typo); published as 'Thuận buồm xuôi gió'.",
+   "Printed English 'ADVANTAGE' kept second; 'smooth and favourable' added first (hvdic '1. suôn sẻ')."
+  ]
+ },
+ "checked_by": "opus"
+}

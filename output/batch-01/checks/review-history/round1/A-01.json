@@ -1,0 +1,16 @@
+{
+ "id": "A-01",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "Family-sense flag verified: hvdic returns 'Không có kết quả phù hợp' for 洪福 and the quốc ngữ page is absent from Wiktionary. Wiktionary does have a 洪福 page, but it has only a Chinese section. Reword the flag as 'not in hvdic; Wiktionary has 洪福 only as Chinese (no Vietnamese section); quốc ngữ page absent'.",
+  "tourist_explanation": "Replace 'the next entry (鴻福)' with 'another entry in this section, Hồng Phúc 鴻福': the reader may see entries separately."
+ },
+ "checked_by": "opus"
+}

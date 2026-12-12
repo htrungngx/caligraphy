@@ -1,0 +1,85 @@
+{
+ "file": "1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": "18",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 10,
+   "reading": "Kiên định",
+   "gloss_vi": "(vững vàng)",
+   "english": "FIRMNESS",
+   "char_count": 2,
+   "position": "r1c1"
+  },
+  {
+   "number": 11,
+   "reading": "Khát vọng",
+   "gloss_vi": "(sự trông ngóng, ước ao)",
+   "english": "ASPIRATION",
+   "char_count": 2,
+   "position": "r1c2"
+  },
+  {
+   "number": 12,
+   "reading": "Minh tuệ",
+   "gloss_vi": "(Trí sáng)",
+   "english": "INTERLIGENT",
+   "char_count": 2,
+   "position": "r1c3"
+  },
+  {
+   "number": 13,
+   "reading": "Hiếu Thuận",
+   "gloss_vi": "(hiếu thuận với cha mẹ)",
+   "english": "DUTIFUN TO MIENTS",
+   "char_count": 2,
+   "position": "r2c1"
+  },
+  {
+   "number": 14,
+   "reading": "Toàn thắng",
+   "gloss_vi": "(thắng toàn vẹn)",
+   "english": "COMPLETE VICTORY",
+   "char_count": 2,
+   "position": "r2c2"
+  },
+  {
+   "number": 15,
+   "reading": "Thành Công",
+   "gloss_vi": "(hoàn thành công việc)",
+   "english": "SUCCESS",
+   "char_count": 2,
+   "position": "r2c3"
+  },
+  {
+   "number": 16,
+   "reading": "Như ý",
+   "gloss_vi": "(được như ý muốn)",
+   "english": "YOUR LIKING",
+   "char_count": 2,
+   "position": "r3c1"
+  },
+  {
+   "number": 17,
+   "reading": "Ý chí",
+   "gloss_vi": "chí cao,có ý thức&bền chí",
+   "english": "STRONG WILL",
+   "char_count": 2,
+   "position": "r3c2"
+  },
+  {
+   "number": 18,
+   "reading": "Chiết quế",
+   "gloss_vi": "(quyết chí khi đi thi)",
+   "english": "PASSING EXAMINATIONS",
+   "char_count": 2,
+   "position": "r3c3"
+  }
+ ],
+ "partial_entries_visible": null,
+ "legibility": "good",
+ "legibility_notes": null
+}

@@ -1,0 +1,16 @@
+{
+ "id": "B-23",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "literal_en": "Optional: 'tuệ (wisdom, intelligence) + tâm (heart)'. In 慧心 the sense meant is wisdom (as in Buddhist trí tuệ); 'intelligence' alone reads as IQ to an English reader. Keep the VNPF citation, which covers trí tuệ.",
+  "tourist_explanation": "The phrase means an enlightened heart, one that sees clearly. The first syllable tuệ means wisdom; the second, tâm, means heart."
+ },
+ "checked_by": "opus"
+}

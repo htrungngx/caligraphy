@@ -1,0 +1,15 @@
+{
+ "id": "A-09",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "The trailing-space flag is noise; it can be dropped."
+ },
+ "checked_by": "opus"
+}

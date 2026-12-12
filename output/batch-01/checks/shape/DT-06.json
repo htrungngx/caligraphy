@@ -1,0 +1,18 @@
+{
+ "id": "DT-06",
+ "chars": [
+  {
+   "order": 1,
+   "char": "德",
+   "codepoint": "U+5FB7",
+   "confidence": "medium",
+   "matches_ids": null,
+   "note": "彳 + 十 + 罒 + 心. The 一 between 罒 and 心 is not separately visible (merged into a thick bottom of 罒 in brush form); if it is really absent the printed shape is 徳 U+5FB3."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+  "source/batch-01/1784889344413_4177010543789007041_4177010543789007041_d3a5bdd9f17df43eea5fa14023fa6675.jpg"
+ ]
+}

@@ -1,0 +1,644 @@
+{
+ "DT-02": [
+  "Chữ 祿 (Lộc) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-04": [
+  "Chữ 康 (Khang) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-05": [
+  "Chữ 寧 (Ninh) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-07": [
+  "Chữ 富 (Phú) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-08": [
+  "Chữ 貴 (Quý) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-10": [
+  "Chữ 志 (Chí) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-11": [
+  "Chữ 勇 (Dũng) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-12": [
+  "Chữ 幸 (Hạnh) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-13": [
+  "Chữ 禮 (Lễ) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-14": [
+  "Chữ 義 (Nghĩa) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-15": [
+  "Chữ 仁 (Nhân) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-17": [
+  "Chữ 信 (Tín) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-18": [
+  "Chữ 忠 (Trung) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-19": [
+  "Chữ 賢 (Hiền) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-20": [
+  "Chữ 善 (Thiện) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-21": [
+  "Chữ 孝 (Hiếu) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-22": [
+  "Chữ 忍 (Nhẫn) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-23": [
+  "Chữ 勤 (Cần) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-24": [
+  "Chữ 静 (Tĩnh) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-25": [
+  "Chữ 財 (Tài) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-26": [
+  "Chữ 才 (Tài) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-27": [
+  "Chữ 順 (Thuận) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-28": [
+  "Chữ 榮 (Vinh) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-29": [
+  "Chữ 光 (Quang) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-30": [
+  "Chữ 盛 (Thịnh) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-33": [
+  "Chữ 發 (Phát) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-34": [
+  "Chữ 興 (Hưng) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-35": [
+  "Chữ 輝 (Huy) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-36": [
+  "Hai cuốn từ điển cháu tra ghi chữ 煌 (Hoàng) là “sáng sủa, rực rỡ”; ông in thêm “tương lai tươi sáng”. Ý đó có đúng ý ông không?"
+ ],
+ "DT-37": [
+  "Chữ 心 (Tâm) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-38": [
+  "Chữ 樂 (Lạc) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-39": [
+  "Chữ 愛 (Ái) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-40": [
+  "Chữ 情 (Tình) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-41": [
+  "Chữ 真 (Chân) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-42": [
+  "Chữ 道 (Đạo) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-43": [
+  "Chữ 缘 (Duyên) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-44": [
+  "Chữ 吉 (Cát) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-45": [
+  "Chữ 祥 (Tường) thường được xin hoặc treo vào dịp nào, ai hay xin, và có hay đi cùng chữ nào khác không?"
+ ],
+ "DT-46": [
+  "Chữ 慧 (Tuệ) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-47": [
+  "Chữ 和 (Hòa) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-48": [
+  "Chữ 明 (Minh) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-49": [
+  "Chữ 佛 (Phật) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-50": [
+  "Quyển mẫu chú chữ 神 (Thần) là “CONSECRTE”. Trong nhà mình hiểu chữ này với nghĩa gì, và thường xin hoặc treo vào dịp nào?"
+ ],
+ "DT-51": [
+  "Chữ 龍 (Long) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-52": [
+  "Chữ 寶 (Bảo) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-53": [
+  "Chữ 燕 (Yến) ông muốn nói chim én hay chim yến?",
+  "Chữ 燕 (Yến) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-54": [
+  "Chữ 通 (Thông) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?",
+  "Ông in “PINE (TREC)”: có phải ông cố ý chơi chữ với “thông” (cây thông) không? Có nên giải thích cho khách không?"
+ ],
+ "DT-55": [
+  "Chữ 學 (Học) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-56": [
+  "Chữ 青 (Thanh) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-57": [
+  "Chữ 清 (Thanh) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-58": [
+  "Chữ 誠 (Thành) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-59": [
+  "Chữ 厚 (Hậu) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-60": [
+  "Chữ 美 (Mỹ) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-61": [
+  "Chữ 強 (Cường) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-62": [
+  "Chữ 泰 (Thái) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-63": [
+  "Chữ 慶 (Khánh) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-64": [
+  "Chữ 惠 (Huệ) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-65": [
+  "Chữ 偉 (Vĩ) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-66": [
+  "Chữ 敏 (Mẫn) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-67": [
+  "Chữ 華 (Hoa) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-68": [
+  "Chữ 喜 (Hỉ) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-69": [
+  "Chữ 馨 (Hinh) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-70": [
+  "Chữ 魁 (Khôi) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?",
+  "Chữ 魁 (Khôi), ông ghi “đầu sỏ” có nghĩa là “người đứng đầu” phải không, hay ông muốn ghi cách khác?"
+ ],
+ "DT-71": [
+  "Chữ 嘉 (Gia) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "DT-72": [
+  "Chữ 雅 (Nhã) thường được xin hoặc treo vào dịp nào, và gia đình mình nói gì về chữ này?"
+ ],
+ "A-01": [
+  "Hai cuốn từ điển cháu tra không có cụm 洪福 (Hồng Phúc). Cháu ghi nghĩa theo lời ông in: “phúc lớn”. Có đúng ý ông không?",
+  "Cụm 洪福 (Hồng Phúc) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-02": [
+  "Hai cuốn từ điển cháu tra không có cụm 鴻福 (Hồng Phúc). Cháu ghi nghĩa theo lời ông in: “phúc lớn, may mắn lớn”. Có đúng ý ông không?",
+  "Cụm 鴻福 (Hồng Phúc) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-03": [
+  "Hai cuốn từ điển cháu tra không có cụm 鴻運 (Hồng Vận). Cháu ghi nghĩa theo lời ông in: “vận may, số đỏ”. Có đúng ý ông không?",
+  "Cụm 鴻運 (Hồng Vận) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-04": [
+  "Hai cuốn từ điển cháu tra không có cụm 興盛 (Hưng Thịnh). Cháu ghi nghĩa theo lời ông in: “phát triển, giàu có”. Có đúng ý ông không?",
+  "Cụm 興盛 (Hưng Thịnh) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-05": [
+  "Hai cuốn từ điển cháu tra không có cụm 盛運 (Thịnh vận). Cháu ghi nghĩa theo lời ông in: “thời vận thịnh”. Có đúng ý ông không?",
+  "Cụm 盛運 (Thịnh vận) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-06": [
+  "Hai cuốn từ điển cháu tra không có cụm 盛發 (Thịnh Phát). Cháu ghi nghĩa theo lời ông in: “làm ăn giàu có”. Có đúng ý ông không?",
+  "Cụm 盛發 (Thịnh Phát) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-07": [
+  "Cụm 盛旺 (Thịnh Vượng) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-08": [
+  "Cụm 顯榮 (Hiển Vinh) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-09": [
+  "Cụm 發財 (Phát Tài) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-10": [
+  "Hai cuốn từ điển cháu tra không có cụm 財祿 (Tài Lộc). Cháu ghi nghĩa theo lời ông in: “có Tài có Lộc”. Có đúng ý ông không?"
+ ],
+ "A-11": [
+  "Hai cuốn từ điển cháu tra không có cụm 得祿 (Đắc Lộc). Cháu ghi nghĩa theo lời ông in: “làm ăn được tốt lành”. Có đúng ý ông không?",
+  "Cụm 得祿 (Đắc Lộc) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-12": [
+  "Hai cuốn từ điển cháu tra không có cụm 運到 (Vận đáo). Cháu ghi nghĩa theo lời ông in: “thời vận đến”. Có đúng ý ông không?",
+  "Cụm 運到 (Vận đáo) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-13": [
+  "Hai cuốn từ điển cháu tra không có cụm 招財 (Chiêu Tài). Cháu ghi nghĩa theo lời ông in: “mời của cải đến”. Có đúng ý ông không?",
+  "Cụm 招財 (Chiêu Tài) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-14": [
+  "Hai cuốn từ điển cháu tra không có cụm 得財 (Đắc Tài). Cháu ghi nghĩa theo lời ông in: “được của cải, tài lộc”. Có đúng ý ông không?",
+  "Cụm 得財 (Đắc Tài) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-15": [
+  "Hai cuốn từ điển cháu tra không có cụm 来財 (Lai Tài). Cháu ghi nghĩa theo lời ông in: “tài lộc đến”. Có đúng ý ông không?",
+  "Cụm 来財 (Lai Tài) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-16": [
+  "Hai cuốn từ điển cháu tra không có cụm 進發 (Tiến phát). Cháu ghi nghĩa theo lời ông in: “tiến lên và phát triển”. Có đúng ý ông không?",
+  "Cụm 進發 (Tiến phát) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-17": [
+  "Cụm 成達 (Thành Đạt) thường được xin hoặc treo vào dịp nào, chẳng hạn khi làm ăn, và gia đình mình nói gì về cụm này?"
+ ],
+ "A-19": [
+  "Dòng chú dưới chữ 順發 (Thuận phát) bị lóa, cháu đọc là “Làm ăn thuận lợi”. Ông xem giúp cháu dòng chú đó và hai chữ 順發 có đúng không?",
+  "Ai thường xin chữ 順發 (Thuận phát), và chữ này được viết vào dịp nào?"
+ ],
+ "A-20": [
+  "Dòng chú dưới chữ 亨通 (Hanh thông) bị lóa, cháu đọc là “Mọi việc đều thuận lợi”. Ông xem lại dòng chú và xác nhận hai chữ 亨通 giúp cháu.",
+  "Trang chữ viết tay của ông xếp 亨通 (Hanh thông) cùng nhóm chữ cầu may mắn thi cử. Ngoài thi cử, ai thường xin chữ này, và vào dịp nào?"
+ ],
+ "A-21": [
+  "Dòng chú dưới chữ 顯赫 (Hiển hách) bị lóa. Cháu đọc là “Hiển đạt, vẻ vang chói lọi”, tiếng Anh “GLORIOUS; BRILLIANT”. Ông xem giúp cháu có đúng không?",
+  "Ai thường xin chữ 顯赫 (Hiển hách), và chữ này được viết vào dịp nào?"
+ ],
+ "A-22": [
+  "Ai thường xin cụm 興隆 (Hưng Long), và cụm này được viết vào dịp nào?"
+ ],
+ "A-23": [
+  "Hai cuốn từ điển cháu tra không có cụm 強盛 (Cường Thịnh). Cháu ghi nghĩa theo lời ông in: “Lớn mạnh, thịnh vượng”. Có đúng ý ông không?",
+  "Ai thường xin cụm 強盛 (Cường Thịnh), và cụm này được viết vào dịp nào?"
+ ],
+ "A-24": [
+  "Ai thường xin cụm 樂業 (Lạc Nghiệp), và cụm này được viết vào dịp nào?"
+ ],
+ "A-25": [
+  "Dòng chú tiếng Anh dưới chữ 時機 (Thời cơ) bị cắt ở mép ảnh, chỉ thấy “OPPORTUNITY”. Xin ông cho cháu biết dòng thứ hai viết gì.",
+  "Ai thường xin cụm 時機 (Thời cơ), và cụm này được viết vào dịp nào?"
+ ],
+ "A-26": [
+  "Ai thường xin cụm 起業 (Khởi nghiệp), và cụm này được viết vào dịp nào?"
+ ],
+ "A-27": [
+  "Ai thường xin cụm 機會 (Cơ hội), và cụm này được viết vào dịp nào?"
+ ],
+ "B-01": [
+  "Ai thường xin cụm 安閑 (An nhàn), và cụm này được viết vào dịp nào?"
+ ],
+ "B-02": [
+  "Ai thường xin cụm 安樂 (An Lạc), và cụm này được viết vào dịp nào?"
+ ],
+ "B-03": [
+  "Ai thường xin cụm 安康 (An Khang), và cụm này được viết vào dịp nào?"
+ ],
+ "B-04": [
+  "Ai thường xin cụm 平安 (Bình An), và cụm này được viết vào dịp nào?"
+ ],
+ "B-05": [
+  "Ai thường xin cụm 幸福 (Hạnh Phúc), và cụm này được viết vào dịp nào?"
+ ],
+ "B-06": [
+  "Ai thường xin cụm 康樂 (Khang lạc), và cụm này được viết vào dịp nào?"
+ ],
+ "B-07": [
+  "Hai cuốn từ điển cháu tra không có cụm 康富 (Khang Phú). Cháu ghi nghĩa theo lời ông in: “mạnh khỏe & giàu có”. Có đúng ý ông không?",
+  "Ai thường xin cụm 康富 (Khang Phú), và cụm này được viết vào dịp nào?"
+ ],
+ "B-08": [
+  "Ai thường xin cụm 康強 (Khang Cường), và cụm này được viết vào dịp nào?"
+ ],
+ "B-09": [
+  "Ai thường xin cụm 康寧 (Khang Ninh), và cụm này được viết vào dịp nào?"
+ ],
+ "B-10": [
+  "Ai thường xin cụm 艷福 (Diễm Phúc), và cụm này được viết vào dịp nào?"
+ ],
+ "B-11": [
+  "Hai cuốn từ điển cháu tra không có cụm 遂心 (Toại tâm). Cháu ghi nghĩa theo lời ông in: “bằng lòng của mình”. Có đúng ý ông không?",
+  "Ai thường xin cụm 遂心 (Toại tâm), và cụm này được viết vào dịp nào?"
+ ],
+ "B-12": [
+  "Hai cuốn từ điển cháu tra không có cụm 福来 (Phúc lai). Cháu ghi nghĩa theo lời ông in: “sự tốt lành lại đến”. Có đúng ý ông không?",
+  "Ai thường xin cụm 福来 (Phúc lai), và cụm này được viết vào dịp nào?"
+ ],
+ "B-13": [
+  "Ai thường xin cụm 良缘 (Lương duyên), và cụm này được viết vào dịp nào?"
+ ],
+ "B-14": [
+  "Chim hồng trong cụm 鴻翼 (Hồng dực), ông muốn nói “chim hồng (ngỗng trời lớn)” hay “hồng hạc (flamingo)”?",
+  "Ai thường xin cụm 鴻翼 (Hồng dực), và cụm này được viết vào dịp nào?"
+ ],
+ "B-15": [
+  "Hai cuốn từ điển cháu tra không có cụm 大利 (Đại Lợi). Cháu ghi nghĩa theo lời ông in: “có được lợi lớn”. Có đúng ý ông không?",
+  "Ai thường xin cụm 大利 (Đại Lợi), và cụm này được viết vào dịp nào?"
+ ],
+ "B-16": [
+  "Ai thường xin cụm 積善 (Tích thiện), và cụm này được viết vào dịp nào?"
+ ],
+ "B-17": [
+  "Ai thường xin cụm 善志 (Thiện chí), và cụm này được viết vào dịp nào?"
+ ],
+ "B-18": [
+  "Ai thường xin cụm 善心 (Thiện Tâm), và cụm này được viết vào dịp nào?"
+ ],
+ "B-19": [
+  "Hai cuốn từ điển cháu tra không có cụm 福到 (Phúc đáo). Cháu ghi nghĩa theo lời ông in: “Phúc đến nhà”. Có đúng ý ông không?",
+  "Ai thường xin cụm 福到 (Phúc đáo), và cụm này được viết vào dịp nào?"
+ ],
+ "B-20": [
+  "Hai cuốn từ điển cháu tra không có cụm 多福 (Đa Phúc). Cháu ghi nghĩa theo lời ông in: “nhiều Phúc đến”. Có đúng ý ông không?",
+  "Ai thường xin cụm 多福 (Đa Phúc), và cụm này được viết vào dịp nào?"
+ ],
+ "B-21": [
+  "Hai cuốn từ điển cháu tra không có cụm 大福 (Đại Phúc). Cháu ghi nghĩa theo lời ông in: “có được Phúc lớn”. Có đúng ý ông không?",
+  "Ai thường xin cụm 大福 (Đại Phúc), và cụm này được viết vào dịp nào?"
+ ],
+ "B-22": [
+  "Hai cuốn từ điển cháu tra không có cụm 静心 (Tĩnh tâm). Cháu ghi nghĩa theo lời ông in: “lòng phải bình tĩnh”. Có đúng ý ông không?",
+  "Ai thường xin cụm 静心 (Tĩnh tâm), và cụm này được viết vào dịp nào?"
+ ],
+ "B-23": [
+  "Ai thường xin cụm 慧心 (Tuệ Tâm), và cụm này được viết vào dịp nào?"
+ ],
+ "B-24": [
+  "Ai thường xin cụm 真心 (Chân Tâm), và cụm này được viết vào dịp nào?"
+ ],
+ "B-25": [
+  "Ai thường xin cụm 孝順 (Hiếu Thuận), và cụm này được viết vào dịp nào?"
+ ],
+ "B-26": [
+  "Ai thường xin cụm 和順 (Hòa Thuận), và cụm này được viết vào dịp nào?"
+ ],
+ "B-27": [
+  "Ai thường xin cụm 和氣 (Hòa khí), và cụm này được viết vào dịp nào?"
+ ],
+ "C-01": [
+  "Ai thường xin cụm 延壽 (Diên thọ), và cụm này được viết vào dịp nào?"
+ ],
+ "C-02": [
+  "Ai thường xin cụm 長壽 (Trường thọ), và cụm này được viết vào dịp nào?"
+ ],
+ "C-03": [
+  "Ai thường xin cụm 慶壽 (Khánh Thọ), và cụm này được viết vào dịp nào?"
+ ],
+ "C-04": [
+  "Ai thường xin cụm 勇氣 (Dũng khí), và cụm này được viết vào dịp nào?"
+ ],
+ "C-05": [
+  "Ai thường xin cụm 勇敢 (Dũng cảm), và cụm này được viết vào dịp nào?"
+ ],
+ "C-06": [
+  "Ai thường xin cụm 勇猛 (Dũng mãnh), và cụm này được viết vào dịp nào?"
+ ],
+ "C-07": [
+  "Ai thường xin cụm 志氣 (Chí Khí), và cụm này được viết vào dịp nào?"
+ ],
+ "C-08": [
+  "Ai thường xin cụm 本領 (Bản lĩnh), và cụm này được viết vào dịp nào?"
+ ],
+ "C-09": [
+  "Ai thường xin cụm 豪傑 (Hào kiệt), và cụm này được viết vào dịp nào?"
+ ],
+ "C-10": [
+  "Cụm 重義 (Trọng nghĩa) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "C-11": [
+  "Cụm 義侠 (Nghĩa hiệp) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "C-12": [
+  "Cụm 義舉 (Nghĩa cử) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "C-13": [
+  "Cụm 清高 (Thanh cao) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "C-14": [
+  "Cụm 希望 (Hy vọng) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "C-15": [
+  "Cụm 賢和 (Hiền hòa) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "C-16": [
+  "Cụm 清廉 (Thanh liêm) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "C-17": [
+  "Cụm 真誠 (Chân thành) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "C-18": [
+  "Cụm 覺悟 (Giác ngộ) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-03": [
+  "Chữ 好學 (Hiếu học) thường tặng cho học trò, hay treo ở nơi học của gia đình?"
+ ],
+ "D-04": [
+  "Cụm 意志 (Ý chí), ông chú “quyết định hướng đi”. Ông hiểu nghĩa ấy thế nào, và cụm này được tặng hoặc treo vào dịp nào?"
+ ],
+ "D-05": [
+  "Cụm 堅志 (Kiên chí), ông chú “ý chí vững vàng”. Ông hiểu nghĩa ấy thế nào, và cụm này được tặng hoặc treo vào dịp nào?"
+ ],
+ "D-06": [
+  "Vì sao ông đặt tên mục là “Cần mẫn thành công”, và cụm 勤敏 (Cần mẫn) được tặng hoặc treo vào dịp nào?"
+ ],
+ "D-08": [
+  "Chữ 𢟙頑 (Chăm ngoan) có phải ông thường viết tặng hoặc treo cho trẻ em không, và vào dịp nào?"
+ ],
+ "D-09": [
+  "Cụm 志高 (Chí cao), ông chú “Ý chí cao cả”. Ông viết cho ai, và vào dịp nào?"
+ ],
+ "D-10": [
+  "Cụm 堅定 (Kiên định) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-11": [
+  "Cụm 渴望 (Khát vọng) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-12": [
+  "Hai cuốn từ điển cháu tra không có cụm 明慧 (Minh tuệ). Cháu ghi nghĩa theo lời ông in: “Trí sáng”. Có đúng ý ông không?",
+  "Cụm 明慧 (Minh tuệ) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-13": [
+  "Cụm 孝順 (Hiếu Thuận) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-14": [
+  "Cụm 全勝 (Toàn thắng) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-16": [
+  "Cụm 如意 (Như ý) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-17": [
+  "Cụm 意志 (Ý chí) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-18": [
+  "Cụm 折桂 (Chiết quế) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-19": [
+  "Cụm 德行 (Đức hạnh) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-20": [
+  "Cụm 頑阮 (Ngoan ngoãn) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-21": [
+  "Cụm 智慧 (Trí tuệ) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-22": [
+  "Hai cuốn từ điển cháu tra không có cụm 德度 (Đức độ). Cháu ghi nghĩa theo lời ông in: “có đức và độ lượng”. Có đúng ý ông không?",
+  "Cụm 德度 (Đức độ) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-23": [
+  "Cụm 勤劬 (Cần cù) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-24": [
+  "Cụm 聰明 (Thông minh) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-25": [
+  "Cụm 家教 (Gia giáo) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-26": [
+  "Cụm 福厚 (Phúc hậu) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-27": [
+  "Cụm 可愛 (Khả ái) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-28": [
+  "Hai cuốn từ điển cháu tra không có cụm 福缘 (Phúc duyên). Cháu ghi nghĩa theo lời ông in: “hạnh phúc duyên may”. Có đúng ý ông không?",
+  "Cụm 福缘 (Phúc duyên) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-29": [
+  "Cụm 吉祥 (Cát tường) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-30": [
+  "Cụm 大義 (Đại Nghĩa) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-31": [
+  "Hai cuốn từ điển cháu tra không có cụm 缘来 (Duyên lai). Cháu ghi nghĩa theo lời ông in: “cơ duyên về với mình”. Có đúng ý ông không?",
+  "Cụm 缘来 (Duyên lai) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-32": [
+  "Hai cuốn từ điển cháu tra không có cụm 興運 (Hưng vận). Cháu ghi nghĩa theo lời ông in: “vận phát triển tốt”. Có đúng ý ông không?",
+  "Cụm 興運 (Hưng vận) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-33": [
+  "Cụm 氣勢 (Khí thế) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-34": [
+  "Cụm 忠義 (Trung nghĩa) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-35": [
+  "Cụm 豪華 (Hào hoa) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "D-36": [
+  "Cụm 懷抱 (Hoài bão) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "E-01": [
+  "Cụm 榮華 (Vinh hoa) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "E-03": [
+  "Cụm 振興 (Chấn hưng) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "E-04": [
+  "Cụm 榮光 (Vinh quang) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "E-05": [
+  "Cụm 富貴 (Phú quý) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "E-06": [
+  "Cụm 餘溢 (Dư dật) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "E-07": [
+  "Cụm 滿愿 (Mãn nguyện) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "E-08": [
+  "Cụm 遂願 (Toại nguyện) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "E-09": [
+  "Cụm 榮幸 (Vinh hạnh) có hay được viết hoặc chọn vào dịp đặc biệt nào không, và với ông cụm này có nghĩa gì?"
+ ],
+ "TN-01": [
+  "Tên cụm 一生平安 ông in là “cả đời Bình yên”. Nên để tên đó, hay đọc theo âm Hán Việt “Nhất sinh bình yên” (hoặc “bình an”)?",
+  "Cụm 一生平安 thường được viết hoặc xin vào dịp nào?"
+ ],
+ "TN-03": [
+  "Cụm 天官賜福 (Thiên quan tứ phúc) thường được viết hoặc xin vào dịp nào?"
+ ],
+ "TN-04": [
+  "Hai cuốn từ điển cháu tra không có cụm 聰明睿智 (Thông minh duệ trí). Cháu ghi nghĩa theo lời ông in: “thông minh sáng suốt”. Có đúng ý ông không?",
+  "Cụm 聰明睿智 (Thông minh duệ trí) thường được viết hoặc xin vào dịp nào?"
+ ],
+ "TN-05": [
+  "Cụm 好學成才 (Hiếu học thành tài), nhà mình chú nghĩa tiếng Việt thế nào, và thường viết hoặc xin vào dịp nào?"
+ ],
+ "TN-07": [
+  "Cụm 萬事如意 (Vạn sự như ý) thường được viết hoặc xin vào dịp nào?"
+ ],
+ "TN-08": [
+  "Cụm 一帆風順 (Nhất phàm phong thuận) thường được viết hoặc xin vào dịp nào?"
+ ],
+ "TN-11": [
+  "Cụm 心平氣和 (Tâm bình khí hòa), ông chú “tâm yên ổn, người khỏe mạnh”. Nhà mình có hiểu cụm này gồm cả sức khỏe không? Viết vào dịp nào?"
+ ],
+ "TN-13": [
+  "Cụm 天道酬勤 (Thiên đạo thù cần) thường được viết hoặc xin vào dịp nào?"
+ ],
+ "TN-14": [
+  "Hai cuốn từ điển cháu tra không có cụm 清心常樂. Cháu ghi nghĩa theo lời ông in: “có tấm lòng trong sáng thì luôn vui vẻ”. Đúng ý ông không?",
+  "Cụm 清心常樂 (Thanh tâm thường lạc) thường được viết hoặc xin vào dịp nào?"
+ ],
+ "TN-15": [
+  "Câu “một điều nhịn, chín sự lành” là lời chú nghĩa cho 百忍泰和, hay là câu tục ngữ tương đương? Cụm này viết hoặc xin vào dịp nào?"
+ ],
+ "TN-16": [
+  "Bản in viết 百年皆老 (chữ 皆), còn câu thành ngữ thường viết 百年偕老 (chữ 偕). Nên giữ như bản in hay sửa? Cụm này viết hoặc xin vào dịp nào?"
+ ],
+ "TN-17": [
+  "Hai cuốn từ điển cháu tra không có cụm 滿堂吉慶 (Mãn đường cát khánh). Cháu ghi nghĩa theo lời ông in: “Phúc tốt đầy nhà”. Có đúng ý ông không?",
+  "Cụm 滿堂吉慶 (Mãn đường cát khánh) thường được viết hoặc xin vào dịp nào?"
+ ],
+ "TN-18": [
+  "Cụm 以和為貴 (Dĩ hòa vi quý) thường được viết hoặc xin vào dịp nào?"
+ ],
+ "BR-01-03": [
+  "Dòng chú viết tay dưới 首科, 順科, 大科 khó đọc trong ảnh; cháu đọc là “Chữ cầu may mắn cho thi cử”. Ông xem giúp cháu có đúng không?"
+ ],
+ "BR-01-04": [
+  "Chữ 順科 (Thuận khoa) trong nhà mình hiểu nghĩa là gì, có phải là thi cử thuận lợi không? Ai hay xin chữ này, và vào dịp nào?"
+ ],
+ "BR-01-05": [
+  "Ông chú “UNIVERSITY” cho chữ 大科 (Đại khoa). Trong nhà mình có hiểu chữ này theo nghĩa đó không? Ai hay xin chữ này, và vào dịp nào?"
+ ],
+ "BR-02-01": [
+  "Chữ 家 viết lớn trên một trang riêng, dòng chú “MY FAMILY LOVE” (gia đình tôi yêu thương) có ý nghĩa gì, vì sao ông viết riêng chữ này?"
+ ],
+ "BR-02-02": [
+  "Cụm 愛人家 trong nhà mình đọc là “Ái nhân gia”, nghĩa là “yêu thương gia đình” phải không? Dòng “MY FAMILY LOVE” có dịch cụm này không?"
+ ],
+ "BR-03-01": [
+  "Dòng chữ tay dưới 百忍萬事成 khó đọc; cháu đọc là “Nhẫn nhịn trăm điều thì muôn việc thành công”. Ông xác nhận giúp cháu “trăm điều” và chữ “sự”.",
+  "Câu 百忍萬事成 thường được viết hoặc xin vào dịp nào?"
+ ],
+ "BR-03-02": [
+  "Cụm 家和萬事興 (Gia hòa vạn sự hưng) thường được viết hoặc xin vào dịp nào?"
+ ],
+ "BR-03-03": [
+  "Cụm 義情終始, chữ thứ tư cháu đọc là 始 (thủy, “chung thủy”). Có đúng không, hay là chữ 姑? Cụm này viết vào dịp nào?",
+  "Dòng chú viết tay dưới cụm 義情終始, chữ đầu cháu chưa rõ là “Mãi” hay “Ngãi”. Ông cho cháu biết là chữ nào?"
+ ],
+ "brush-02-meta": [
+  "Cột chữ viết ở góc trái trang chữ 家, cháu đọc là 家貴祥和 (Gia quý tường hòa). Chữ thứ ba rất thảo, có phải 祥 không, hay là 樣? Ông viết với ý gì?"
+ ],
+ "brush-03-meta": [
+  "Con dấu đỏ cháu đọc là 阮伯覺印 (Nguyễn Bá Giác ấn). Tên ông là Nguyễn Bá Giác, chữ đệm là “Bá” chứ không phải “Bác”, đúng không?"
+ ],
+ "_chung": [
+  "Khi giới thiệu bộ chữ cho khách nước ngoài, những chỗ in sai trong quyển mẫu nên để đúng như bản in, hay sửa lại cho đúng?",
+  "Phần danh sách chữ đơn và phần các câu bốn chữ, ông thường gọi tên là gì?",
+  "Những dòng chữ in bị lóa trong ảnh (trang 11), ông có còn bản in rõ hơn để cháu chụp lại không?"
+ ]
+}

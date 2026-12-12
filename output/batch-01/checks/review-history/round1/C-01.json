@@ -1,0 +1,17 @@
+{
+ "id": "C-01",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "(Wishing) long life; to extend one's years.",
+  "tourist_explanation": "A wish for long life. The first syllable diên means to extend; the second, thọ, means long life.",
+  "flags": "'HICH LONG LIFE' most plausibly reads 'WISH LONG LIFE', which matches his 'chúc sống lâu'. Say so in the flag ('probably WISH') rather than 'cannot be read'; keeping the wish keeps his sense."
+ },
+ "checked_by": "opus"
+}

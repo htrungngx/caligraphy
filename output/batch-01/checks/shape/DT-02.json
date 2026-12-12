@@ -1,0 +1,17 @@
+{
+ "id": "DT-02",
+ "chars": [
+  {
+   "order": 1,
+   "char": "祿",
+   "codepoint": "U+797F",
+   "confidence": "medium",
+   "matches_ids": null,
+   "note": "Left is 礻 (4-stroke form). Right component brush-written: top looks like 彑 (彔) rather than 彐 (录), consistent with the traditional forms elsewhere on the page, but 祿 U+797F vs 禄 U+7984 is not fully resolvable in this calligraphy."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg"
+ ]
+}

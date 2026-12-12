@@ -1,0 +1,24 @@
+{
+ "id": "D-02",
+ "meaning_ok": false,
+ "meaning_issue": "meaning_vi 'Lên đường khoa cử' is wrong: 'lên đường' means to set off on a journey. 登 here means to mount the list of successful candidates. hvdic word page 登科: 'Lên bảng thi đậu (thời đại khoa cử)'; Nguyễn Quốc Hùng: 'Thi đậu'. The draft cites only per-character pages. hvdic 767B (lên, leo lên) and 79D1 (khoa) don't state the compound meaning, and neither do vnpf 79D1 or the Unihan refs. The word-level refs exist and state it directly: hvdic w-767B-79D1, wiktionary w-767B-79D1 ('(archaic, literary) to pass the civil service examinations'), plus wiktionary 767B '(historical) to succeed in imperial examinations' and the vnpf 767B context 'đăng khoa'.",
+ "english_ok": false,
+ "english_issue": "'to win success in exams' is unnatural. Minor: the second clause repeats the first.",
+ "cultural_ok": false,
+ "cultural_issue": "'among the characters most often requested' overstates Tiền Phong, which only says 'nhiều bạn xin chữ Đăng khoa, Đỗ đạt, Đậu…' (many ask for them). The VI 'xin nhiều nhất' has the same problem. 'khoa cử exams' is unglossed jargon. The tourist explanation 'literally to climb up through the exam ranks' is not the literal sense: it is 'to ascend (onto the list of) the examination'. The 'gold list' claim is supported by viwiki ('bảng vàng ghi danh là vinh hiển tột cùng').",
+ "pronunciation_ok": false,
+ "pronunciation_issue": "'khwah': most English readers will say a plain k. The house style glosses kh as the 'ch' in Scottish 'loch', but vnphon adds no note for kh (it does add one for th/t).",
+ "suggested_fix": {
+  "meaning_vi": "Thi đỗ, được ghi tên lên bảng (thời khoa cử); nay dùng để chúc thi cử đỗ đạt.",
+  "meaning_en": "To pass the examinations (originally the imperial civil-service exams); success in exams.",
+  "tourist_explanation": "A wish to pass one's exams. In the old imperial exams, successful candidates had their names posted on the list of graduates; the words literally mean 'to rise onto the exam list'. Students ask for it before exams.",
+  "cultural_note.en": "Before exams, many students ask the calligraphers on the street beside the Temple of Literature in Hanoi for Đăng khoa. Under the old imperial examinations (khoa cử), having one's name posted on the 'golden board' of successful candidates was the highest honour.",
+  "cultural_note.vi": "Trước các kỳ thi, nhiều sĩ tử đến phố ông đồ cạnh Văn Miếu xin chữ Đăng khoa. Thời khoa cử, được ghi danh trên bảng vàng là niềm vinh hiển tột cùng.",
+  "evidence": "meaning_vi: hvdic/w-767B-79D1.json, wiktionary/767B.json; meaning_en: wiktionary/w-767B-79D1.json, wiktionary/767B.json. Drop unihan from literal_en unless it is the per-character gloss (it is: 登 'rise, mount', fine); hvdic 79D1 'khoa cử, khoa thi' supports khoa.",
+  "pronunciation.syllables[1].notes": [
+   "kh like the 'ch' in Scottish 'loch'"
+  ],
+  "reading": "Consider normalising 'Đăng Khoa' to 'Đăng khoa' for display; keep the capital K in as_printed."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "D-33",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 failure fixed. meaning_en is now 'Strong bearing; spirit and vigour', and the reconstruction is presented honestly. calligrapher_gloss publishes 'STRONG  LEIRING' verbatim. The flag quotes both versions and gives the basis. 'Strong bearing' does not depend on the reconstruction alone, since it translates his own Vietnamese gloss 'phong thái mạnh', backed by Wiktionary phong thái 'carriage; bearing'. No visitor text claims he printed 'bearing'. The 'no hvdic entry' claim is right: w-6C23-52E2 is not_found. Optional: a visitor may wonder at 'LEIRING' beside 'bearing'. A published line such as 'His printed English, STRONG LEIRING, is most likely a misprint for \"strong bearing\", which matches his Vietnamese gloss phong thái mạnh' would make the reading explicit."
+ },
+ "checked_by": "opus"
+}

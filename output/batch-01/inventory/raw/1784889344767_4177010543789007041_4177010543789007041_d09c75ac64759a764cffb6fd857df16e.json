@@ -1,0 +1,85 @@
+{
+ "file": "1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg",
+ "kind": "catalog",
+ "section_heading": "B- CUỘC SỐNG - SỨC KHỎE",
+ "section_letter": "B",
+ "page_number": null,
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 1,
+   "reading": "An nhàn",
+   "gloss_vi": "(Rảnh rỗi vui với cuộc sống)",
+   "english": "LEISURED, LEISURELY",
+   "char_count": 2,
+   "position": "r1c1"
+  },
+  {
+   "number": 2,
+   "reading": "An Lạc",
+   "gloss_vi": "(Yên ổn và Vui vẻ)",
+   "english": "PEACE AND CONTINENT(?)",
+   "char_count": 2,
+   "position": "r1c2"
+  },
+  {
+   "number": 3,
+   "reading": "An Khang",
+   "gloss_vi": "(Bình yên & mạnh khỏe)",
+   "english": "HEALTHY AND PEACEFUL",
+   "char_count": 2,
+   "position": "r1c3"
+  },
+  {
+   "number": 4,
+   "reading": "Bình An",
+   "gloss_vi": "(Yên ổn, bình yên)",
+   "english": "PEACE AND HAPPINESS",
+   "char_count": 2,
+   "position": "r2c1"
+  },
+  {
+   "number": 5,
+   "reading": "Hạnh Phúc",
+   "gloss_vi": "(May mắn có Phúc)",
+   "english": "HAPPINESS",
+   "char_count": 2,
+   "position": "r2c2"
+  },
+  {
+   "number": 6,
+   "reading": "Khang lạc",
+   "gloss_vi": "(Sống khỏe sống vui)",
+   "english": "LIVE HAPPY EVER AFTER",
+   "char_count": 2,
+   "position": "r2c3"
+  },
+  {
+   "number": 7,
+   "reading": "Khang Phú",
+   "gloss_vi": "(Mạnh khỏe & giàu có)",
+   "english": "HEALTHY AND WEALTHY",
+   "char_count": 2,
+   "position": "r3c1"
+  },
+  {
+   "number": 8,
+   "reading": "Khang Cường",
+   "gloss_vi": "(Mạnh khỏe, khí thế cao)",
+   "english": "HEAL THY",
+   "char_count": 2,
+   "position": "r3c2"
+  },
+  {
+   "number": 9,
+   "reading": "Khang Ninh",
+   "gloss_vi": "(Khỏe mạnh, yên ổn)",
+   "english": "HEALTH AND PEACE",
+   "char_count": 2,
+   "position": "r3c3"
+  }
+ ],
+ "partial_entries_visible": "Right edge: adjacent page.",
+ "legibility": "good",
+ "legibility_notes": "Glare on top-middle cells; heading partly faint."
+}

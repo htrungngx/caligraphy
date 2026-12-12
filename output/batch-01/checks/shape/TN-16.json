@@ -1,0 +1,41 @@
+{
+  "id": "TN-16",
+  "chars": [
+    {
+      "order": 1,
+      "char": "百",
+      "codepoint": "U+767E",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "年",
+      "codepoint": "U+5E74",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "皆",
+      "codepoint": "U+7686",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "Printed 皆 (not 偕) for 'giai'"
+    },
+    {
+      "order": 4,
+      "char": "老",
+      "codepoint": "U+8001",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg"
+  ]
+}

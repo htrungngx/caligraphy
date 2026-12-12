@@ -1,0 +1,17 @@
+{
+ "id": "TN-15",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note": "Optional, needs a saved source: 百忍 recalls the Tang-dynasty story of Zhang Gongyi 張公藝, whose family lived together for nine generations and who answered Emperor Gaozong by writing the character 忍 (forbearance) over a hundred times (Old Book of Tang). Add only with a reference/web file and 'recalls/compare', not 'comes from'.",
+  "meaning_en": "Optional, to keep both the proverb and the characters: 'Patience in one matter brings many good things; literally, a hundred forbearances bring great harmony.'",
+  "flags": "The 'family sense' flag says the compound is not attested in hvdic, but `refcache.py word` returns 'unexpected hvdic page' (a fetch/parse error) for this phrase, not a not-found. Reword to: 'family sense: compound not found in Wiktionary (Chinese and Vietnamese entries) or the web search made; hvdic lookup failed (unexpected page)'."
+ },
+ "checked_by": "opus"
+}

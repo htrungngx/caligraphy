@@ -1,0 +1,85 @@
+{
+ "file": "1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+ "kind": "catalog",
+ "section_heading": "E- TÂM TƯỞNG SỰ THÀNH",
+ "section_letter": "E",
+ "page_number": null,
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Vinh hoa",
+   "gloss_vi": "(Vinh quang rạng rỡ)(?)",
+   "english": "EMINENCE",
+   "char_count": 2,
+   "position": "r1c1"
+  },
+  {
+   "number": 2,
+   "reading": "Phúc lộc",
+   "gloss_vi": "(Chúc được Phúc vẻ lộc)(?)",
+   "english": "BLESSING AND PROFIT",
+   "char_count": 2,
+   "position": "r1c2"
+  },
+  {
+   "number": 3,
+   "reading": "Chấn hưng",
+   "gloss_vi": "(Phát đạt lên, giàu lên)",
+   "english": "IMPROVING WEALTH",
+   "char_count": 2,
+   "position": "r1c3"
+  },
+  {
+   "number": 4,
+   "reading": "Vinh quang",
+   "gloss_vi": "(vẻ vang việc làm)",
+   "english": "GLORY",
+   "char_count": 2,
+   "position": "r2c1"
+  },
+  {
+   "number": 5,
+   "reading": "Phú quý",
+   "gloss_vi": "(Giàu có và sang trọng)",
+   "english": "RICHES AND HONOURS",
+   "char_count": 2,
+   "position": "r2c2"
+  },
+  {
+   "number": 6,
+   "reading": "Dư dật",
+   "gloss_vi": "(Của cải dồi dào)",
+   "english": "ABUNDANT PROPERTY",
+   "char_count": 2,
+   "position": "r2c3"
+  },
+  {
+   "number": 7,
+   "reading": "Mãn nguyện",
+   "gloss_vi": null,
+   "english": "HAVE ONES WISHES FULFILLED BE FULYSATISFIED",
+   "char_count": 2,
+   "position": "r3c1"
+  },
+  {
+   "number": 8,
+   "reading": "Toại nguyện",
+   "gloss_vi": null,
+   "english": "FULY ONES WISHES (SATISFACTION)",
+   "char_count": 2,
+   "position": "r3c2"
+  },
+  {
+   "number": 9,
+   "reading": "Vinh hạnh",
+   "gloss_vi": "(Vẻ vang và may mắn)",
+   "english": "GLORY AND LUCK",
+   "char_count": 2,
+   "position": "r3c3"
+  }
+ ],
+ "partial_entries_visible": "Right edge: next page fragment with gloss starts '(Những...'.",
+ "legibility": "good",
+ "legibility_notes": "Heading partly washed out by glare; letter E fairly clear. Entry 1-3 glosses faint."
+}

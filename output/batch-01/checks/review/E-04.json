@@ -1,0 +1,15 @@
+{
+ "id": "E-04",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 failure fixed: meaning_vi now keeps his exact gloss, 'Vẻ vang chói lọi; vẻ vang việc làm.', and the flag says 'kept in full'."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "DT-38",
+ "chars": [
+  {
+   "order": 1,
+   "char": "樂",
+   "codepoint": "U+6A02",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "Traditional, not 乐."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg"
+ ]
+}

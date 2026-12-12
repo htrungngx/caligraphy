@@ -1,0 +1,25 @@
+{
+  "id": "D-08",
+  "chars": [
+    {
+      "order": 1,
+      "char": "𢟙",
+      "codepoint": "U+227D9",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "忄 + 斟; matches Nom Na Tong rendering"
+    },
+    {
+      "order": 2,
+      "char": "頑",
+      "codepoint": "U+9811",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg"
+  ]
+}

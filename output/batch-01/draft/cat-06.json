@@ -1,0 +1,595 @@
+[
+ {
+  "id": "DT-46",
+  "meaning_vi": "Thông minh, sáng trí.",
+  "meaning_en": "Wisdom; intelligence, a clear and quick mind.",
+  "literal_en": "tuệ (wisdom, intelligence)",
+  "tourist_explanation": "Tuệ means wisdom: a bright, quick mind.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) lists 慧 in tuệ căn 慧根 (an inborn brightness of mind: 'sinh ra đã có tính sáng láng hơn người', born with a brighter nature than others) and thông tuệ 聰慧 (clever, bright of mind). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi chữ 慧 trong các từ tuệ căn 慧根 (sinh ra đã có tính sáng láng hơn người) và thông tuệ 聰慧 (thông minh, sáng trí). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6167.json",
+    "quote": "2. (Tính) Khôn, sáng trí, lanh lẹ, mẫn tiệp. ◎Như: “tuệ căn” 慧根 sinh ra đã có tính sáng láng hơn người, “thông tuệ” 聰慧 thông minh, sáng trí."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "thông minh, sáng trí (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6167.json",
+    "quote": "1. (Danh) Trí thông minh, tài trí. ◎Như: “trí tuệ” 智慧 tài trí, trí thông minh. ◇Nguyễn Du 阮攸: “Nhất chú đàn hương tiêu tuệ nghiệp” 一炷檀香消慧業 (Vọng Quan Âm miếu 望觀音廟) Đốt né"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "WISDOM (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6167.json",
+    "quote": "1. (Danh) Trí thông minh, tài trí. ◎Như: “trí tuệ” 智慧 tài trí, trí thông minh. ◇Nguyễn Du 阮攸: “Nhất chú đàn hương tiêu tuệ nghiệp” 一炷檀香消慧業 (Vọng Quan Âm miếu 望觀音廟) Đốt né"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6167.json",
+    "quote": "2. (Tính) Khôn, sáng trí, lanh lẹ, mẫn tiệp. ◎Như: “tuệ căn” 慧根 sinh ra đã có tính sáng láng hơn người, “thông tuệ” 聰慧 thông minh, sáng trí."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'WISDOM' extended to 'Wisdom; intelligence, a clear and quick mind' from his printed Vietnamese 'thông minh, sáng trí' and the dictionary's 'Khôn, sáng trí, lanh lẹ'.",
+   "needs family knowledge: When is Tuệ requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Quick mind",
+  "usage": {
+   "vi": "Lời chúc sáng dạ, thông minh; hợp với học trò.",
+   "en": "A wish for a quick, clear mind; it suits students."
+  }
+ },
+ {
+  "id": "DT-47",
+  "meaning_vi": "Êm thuận, yên ổn.",
+  "meaning_en": "Harmony; peace and agreement.",
+  "literal_en": "hòa (harmony, peace)",
+  "tourist_explanation": "Hòa means harmony: things fitting together peacefully.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) quotes the Analects (Luận Ngữ, a classical Confucian text): “Lễ chi dụng, hòa vi quý” 禮之用, 和為貴, explained there as “Công dụng của lễ nghi, hòa là quý” (in the use of ritual, harmony is what is valued). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn dẫn Luận Ngữ: “Lễ chi dụng, hòa vi quý” 禮之用, 和為貴, giải nghĩa là “Công dụng của lễ nghi, hòa là quý”. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C.json",
+    "quote": "2. (Danh) Thuận hợp. ◇Luận Ngữ 論語: “Lễ chi dụng, hòa vi quý” 禮之用, 和為貴 (Học nhi 學而) Công dụng của lễ nghi, hòa là quý."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "êm thuận, yên ổn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-548C.json",
+    "quote": "hoà (peace, harmony)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "HARMONY (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-548C.json",
+    "quote": "hoà (peace, harmony)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C.json",
+    "quote": "2. (Danh) Thuận hợp. ◇Luận Ngữ 論語: “Lễ chi dụng, hòa vi quý” 禮之用, 和為貴 (Học nhi 學而) Công dụng của lễ nghi, hòa là quý."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'HARMONY' extended to 'Harmony; peace and agreement' from his printed Vietnamese 'êm thuận, yên ổn'.",
+   "needs family knowledge: When is Hòa requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Harmony",
+  "usage": {
+   "vi": "Lời chúc êm thuận, yên ổn trong gia đình và với mọi người.",
+   "en": "A wish for harmony and peace among people."
+  }
+ },
+ {
+  "id": "DT-48",
+  "meaning_vi": "Sáng suốt, có trí tuệ.",
+  "meaning_en": "Judicious and enlightened; bright, clear-sighted.",
+  "literal_en": "minh (bright, clear)",
+  "tourist_explanation": "Minh means bright and clear-sighted: a mind that sees and understands.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) lists the sense 'có trí tuệ' (intelligent) with thông minh 聰明 ('thông hiểu': understanding) and minh trí 明智 ('thông minh dĩnh ngộ': bright and perceptive), and the sense 'sáng suốt' (clear-sighted) with minh chủ 明主 (a clear-sighted ruler, 'bậc cầm đầu sáng suốt') and minh quân 明君 (a clear-sighted king). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi nghĩa “có trí tuệ” với thông minh 聰明 (thông hiểu) và minh trí 明智 (thông minh dĩnh ngộ), và nghĩa “sáng suốt” với minh chủ 明主 (bậc cầm đầu sáng suốt) và minh quân 明君 (vua sáng suốt). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "sáng suốt, có trí tuệ (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-660E.json",
+    "quote": "minh (bright; clear)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "JUDIC IOUS (ENLGHTEN MENT) (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-660E.json",
+    "quote": "minh (bright; clear)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-660E.json",
+    "quote": "6. (Tính) Có trí tuệ. ◎Như: “thông minh” 聰明 thông hiểu, “minh trí” 明智 thông minh dĩnh ngộ."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-660E.json",
+    "quote": "8. (Tính) Sáng suốt. ◎Như: “minh chủ” 明主 bậc cầm đầu sáng suốt, “minh quân” 明君 vua sáng suốt."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-660E.json",
+    "quote": "6. (Tính) Có trí tuệ. ◎Như: “thông minh” 聰明 thông hiểu, “minh trí” 明智 thông minh dĩnh ngộ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-660E.json",
+    "quote": "8. (Tính) Sáng suốt. ◎Như: “minh chủ” 明主 bậc cầm đầu sáng suốt, “minh quân” 明君 vua sáng suốt."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'JUDIC IOUS (ENLGHTEN MENT)' is a typo; read as 'JUDICIOUS (ENLIGHTENMENT)' and rendered as 'Judicious and enlightened; bright, clear-sighted' ('bright, clear-sighted' added from his printed Vietnamese 'sáng suốt, có trí tuệ').",
+   "needs family knowledge: When is Minh requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Clear mind",
+  "usage": {
+   "vi": "Lời chúc sáng suốt, có trí tuệ.",
+   "en": "A wish for clear sight and sound judgement."
+  }
+ },
+ {
+  "id": "DT-49",
+  "meaning_vi": "Bậc đã tu tới cõi giác ngộ hoàn toàn và giúp người khác cũng được giác ngộ hoàn toàn.",
+  "meaning_en": "Buddha; the Enlightened One.",
+  "literal_en": "phật (Buddha, the Enlightened One)",
+  "tourist_explanation": "Phật means the Buddha, the Enlightened One: one who has reached complete awakening.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) says that Phật is a transliteration of the Sanskrit (Phạn) word buddha (full form Phật đà 佛陀): one who has reached complete enlightenment and who also teaches others to reach it. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi Phật là chữ dịch âm từ tiếng Phạn “buddha” (nói đủ là Phật đà 佛陀): bậc tu đã tới cõi giác ngộ hoàn toàn, lại giáo hóa cho người được hoàn toàn giác ngộ. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-4F5B.json",
+    "quote": "1. (Danh) Dịch âm tiếng Phạn \"buddha\", nói đủ là “Phật đà” 佛陀, bậc tu đã tới cõi giác ngộ hoàn toàn, lại giáo hóa cho người được hoàn toàn giác ngộ. Tín đồ tôn xưng người"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-4F5B.json",
+    "quote": "Phật (Buddha, the Enlightened One)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-4F5B.json",
+    "quote": "Phật (Buddha, the Enlightened One)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "BUDDHA (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-4F5B.json",
+    "quote": "Phật (Buddha, the Enlightened One)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-4F5B.json",
+    "quote": "1. (Danh) Dịch âm tiếng Phạn \"buddha\", nói đủ là “Phật đà” 佛陀, bậc tu đã tới cõi giác ngộ hoàn toàn, lại giáo hóa cho người được hoàn toàn giác ngộ. Tín đồ tôn xưng người"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "No Vietnamese gloss is printed; meaning_vi is written from hvdic and Wiktionary.",
+   "Printed English 'BUDDHA' extended to 'Buddha; the Enlightened One' (Wiktionary: 'Phật (Buddha, the Enlightened One)').",
+   "needs family knowledge: When is Phật requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Buddha",
+  "usage": {
+   "vi": "Chữ về Phật, bậc giác ngộ.",
+   "en": "A word for the Buddha, the Enlightened One."
+  }
+ },
+ {
+  "id": "DT-50",
+  "meaning_vi": "Bậc thiêng liêng được thờ phụng; thần thánh, thiêng liêng.",
+  "meaning_en": "Divine, sacred; a deity or spirit.",
+  "literal_en": "thần (deity, god)",
+  "tourist_explanation": "Thần means a deity or spirit: a sacred being that people worship. The calligrapher's printed English caption for it reads 'CONSECRTE' (misspelled).",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) says that the sovereign (đấng chủ tể) over heaven and earth, which bring forth all things, is called thần, and gives the examples san thần 山神 (spirit of a mountain), thiên thần 天神 (spirit of heaven) and hải thần 海神 (spirit of the sea). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi đấng chủ tể của trời đất sinh ra muôn vật gọi là “thần”, với các ví dụ san thần 山神 (thần núi), thiên thần 天神 (thần trời) và hải thần 海神 (thần biển). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-795E.json",
+    "quote": "Phần vô hình thiêng liêng của con người. Td: Tinh thần — Bậc thiêng liêng được thờ phụng. Truyện Nhị độ mai : » Mắt thần không giấu lướt trời không dung « — Tài giỏi vượt"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%E1%BA%A7n.json",
+    "quote": "deity; god"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-795E.json",
+    "quote": "Phần vô hình thiêng liêng của con người. Td: Tinh thần — Bậc thiêng liêng được thờ phụng. Truyện Nhị độ mai : » Mắt thần không giấu lướt trời không dung « — Tài giỏi vượt"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-795E.json",
+    "quote": "deity"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%E1%BA%A7n.json",
+    "quote": "deity; god"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%E1%BA%A7n.json",
+    "quote": "deity; god"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-795E.json",
+    "quote": "1. (Danh) Trời đất sinh ra muôn vật, đấng chủ tể gọi là “thần”. ◎Như: “san thần” 山神 thần núi, “thiên thần” 天神 thần trời, “hải thần” 海神 thần biển."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-795E.json",
+    "quote": "② Thần thánh, không ai lường biết được gọi là thần."
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-795E.json",
+    "quote": "② Thần thánh, không ai lường biết được gọi là thần."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'CONSECRTE' (probably 'consecrate(d)'): the verb 'to consecrate' is not a sense of 神, but the dictionaries give 'thiêng liêng' and 'thần thánh' (sacred, divine); rendered as 'Divine, sacred; a deity or spirit'. No Vietnamese gloss is printed.",
+   "needs family knowledge: What did the family mean by 'consecrate' for Thần, and when is it requested or displayed?"
+  ],
+  "say_en": "Spirit",
+  "usage": {
+   "vi": "Chữ về bậc thiêng liêng được thờ phụng.",
+   "en": "A word for a sacred being who is worshipped."
+  }
+ },
+ {
+  "id": "DT-51",
+  "meaning_vi": "Con rồng; chỉ người tài giỏi.",
+  "meaning_en": "Dragon; also a figure for an exceptionally talented person.",
+  "literal_en": "long (dragon)",
+  "tourist_explanation": "Long means dragon, and also stands for an exceptionally talented person.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) says: “Người xưa nói rồng làm mây và mưa, là một trong bốn giống linh” (the ancients said that the dragon makes clouds and rain and is one of the four spirit creatures). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi: “Người xưa nói rồng làm mây và mưa, là một trong bốn giống linh.” Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9F8D.json",
+    "quote": "5. (Danh) Chỉ người tài giỏi phi thường. ◇Sử Kí 史記: “Ngô kim nhật kiến Lão Tử, kì do long da!” 吾今日見老子, 其猶龍邪 (Lão Tử Hàn Phi truyện 老子韓非傳) Nay ta thấy Lão Tử như con rồng!"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "con rồng,chỉ người tàigiỏi (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-9F8D.json",
+    "quote": "long ((only in compounds) dragon)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "DRAGON (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-9F8D.json",
+    "quote": "long ((only in compounds) dragon)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9F8D.json",
+    "quote": "1. (Danh) Con rồng. § Người xưa nói rồng làm mây và mưa, là một trong bốn giống linh."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed gloss 'con rồng,chỉ người tàigiỏi' has missing spaces; normalised to 'Con rồng; chỉ người tài giỏi'.",
+   "Printed English 'DRAGON' extended to 'Dragon; also a figure for an exceptionally talented person' from his printed Vietnamese 'con rồng,chỉ người tàigiỏi'.",
+   "needs family knowledge: When is Long requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Dragon",
+  "usage": {
+   "vi": "Chữ về con rồng, cũng chỉ người tài giỏi xuất chúng.",
+   "en": "A word for the dragon, also a figure for an exceptionally talented person."
+  }
+ },
+ {
+  "id": "DT-52",
+  "meaning_vi": "Vật trân quý.",
+  "meaning_en": "Precious object.",
+  "literal_en": "bảo (precious)",
+  "tourist_explanation": "Bảo means a precious object, a treasure.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) gives the examples quốc bảo 國寶 ('vật trân quý của nước': a treasure of the nation) and truyền gia chi bảo 傳家之寶 ('vật trân quý gia truyền': a precious object handed down in a family). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn nêu ví dụ quốc bảo 國寶 (vật trân quý của nước) và truyền gia chi bảo 傳家之寶 (vật trân quý gia truyền). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BF6.json",
+    "quote": "1. (Danh) Vật trân quý. ◎Như: “châu bảo” 珠寶 châu báu, “quốc bảo” 國寶 vật trân quý của nước, “truyền gia chi bảo” 傳家之寶 vật trân quý gia truyền."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "vật trân quý (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5BF6.json",
+    "quote": "bảo (precious)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "PRECIOUS OBJCT (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5BF6.json",
+    "quote": "bảo (precious)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BF6.json",
+    "quote": "1. (Danh) Vật trân quý. ◎Như: “châu bảo” 珠寶 châu báu, “quốc bảo” 國寶 vật trân quý của nước, “truyền gia chi bảo” 傳家之寶 vật trân quý gia truyền."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'PRECIOUS OBJCT' is a typo; rendered as 'Precious object'.",
+   "needs family knowledge: When is Bảo requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Treasure",
+  "usage": {
+   "vi": "Chữ về vật quý, điều trân quý.",
+   "en": "A word for a precious object, something to treasure."
+  }
+ },
+ {
+  "id": "DT-53",
+  "meaning_vi": "Chim yến; chim én.",
+  "meaning_en": "The swallow (a bird).",
+  "literal_en": "yến (swallow)",
+  "tourist_explanation": "Yến means the swallow, a bird.",
+  "cultural_note": {
+   "en": "The Nguyễn Quốc Hùng dictionary says that 燕 is the name of a bird, chim én (the swallow), and quotes a folk verse (ca dao): “Yến bay tấp mưa ngập bờ ao, Yến bay cao mưa rào lại tạnh” (when the swallow flies low, rain floods the banks of the pond; when it flies high, the downpour stops). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Nguyễn Quốc Hùng ghi 燕 là tên một loài chim, tức chim én, và dẫn câu ca dao: “Yến bay tấp mưa ngập bờ ao, Yến bay cao mưa rào lại tạnh”. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-71D5.json",
+    "quote": "Tên một loài chim, tức chim én. Ca dao: » Yến bay tấp mưa ngập bờ ao, Yến bay cao mưa rào lại tạnh « — Yên ổn — Uống rượu — Một âm là Yên. Xem Yên."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "chim yến (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-71D5.json",
+    "quote": "én (swallow (bird))"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "THE SWALLOW (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-71D5.json",
+    "quote": "én (swallow (bird))"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-71D5.json",
+    "quote": "Tên một loài chim, tức chim én. Ca dao: » Yến bay tấp mưa ngập bờ ao, Yến bay cao mưa rào lại tạnh « — Yên ổn — Uống rượu — Một âm là Yên. Xem Yên."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed gloss 'chim yến'; the dictionaries gloss 燕 as 'chim én' (swallow). Both names are kept in meaning_vi.",
+   "needs family knowledge: When is Yến requested or displayed, and what did the family say about it?",
+   "needs family knowledge: Did he mean the swallow (chim én) or the swift (chim yến)? Wiktionary lists Vietnamese yến as 'a swift (bird)' and, loosely, a form of én, and the dictionaries give 燕 as chim én; his printed English is 'THE SWALLOW'.",
+   "The dictionary's folk verse prints 'bay tấp', almost certainly a misprint for 'bay thấp' (fly low), as the verse is usually given; quoted here as printed."
+  ],
+  "say_en": "Swallow",
+  "usage": {
+   "vi": "Chữ về loài chim yến, chim én.",
+   "en": "A word for the swallow, a bird."
+  }
+ },
+ {
+  "id": "DT-54",
+  "meaning_vi": "Hanh thông, thuận lợi.",
+  "meaning_en": "Flowing; smooth and unobstructed.",
+  "literal_en": "thông (to go through, to pass through)",
+  "tourist_explanation": "Thông means to pass through without obstruction: things going smoothly. In everyday Vietnamese, thông is also the word for the pine tree, but that is a different word from the one this character (通) writes. The calligrapher's card also prints 'PINE (TREC)' (misspelled) beside 'FLOWING'.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) gives the example “tinh vận hanh thông” 星運亨通 ('số vận trôi chảy thuận lợi': one's fortune runs smoothly and favourably). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn nêu ví dụ “tinh vận hanh thông” 星運亨通: số vận trôi chảy thuận lợi. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-901A.json",
+    "quote": "3. (Tính) Thuận lợi. ◎Như: “tinh vận hanh thông” 星運亨通 số vận trôi chảy thuận lợi."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "hanh thông, thuận lợi (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-901A.json",
+    "quote": "thông (to go through; to pass through)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "quote": "FLOWING; PINE (TREC) (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-901A.json",
+    "quote": "thông (to go through; to pass through)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-901A.json",
+    "quote": "3. (Tính) Thuận lợi. ◎Như: “tinh vận hanh thông” 星運亨通 số vận trôi chảy thuận lợi."
+   },
+   {
+    "field": "tourist_explanation",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%C3%B4ng.json",
+    "quote": "pine (tree of the genus )"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-901A.json",
+    "quote": "② Hiển đạt. Như hanh thông 享通 thanh thản, trôi chảy, làm gì cũng may mắn dễ dàng. Cùng thông 窮通 lúc cùng quẫn, lúc vẻ vang."
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-901A.json",
+    "quote": "② Hiển đạt. Như hanh thông 享通 thanh thản, trôi chảy, làm gì cũng may mắn dễ dàng. Cùng thông 窮通 lúc cùng quẫn, lúc vẻ vang."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'FLOWING; PINE (TREC)' rendered as 'Flowing; smooth and unobstructed': 'PINE (TREC)' (pine tree) is dropped from meaning_en because pine is the sense of the separate Vietnamese word thông, not of 通; it is explained in tourist_explanation.",
+   "needs family knowledge: When is Thông requested or displayed, and what did the family say about it?",
+   "needs family knowledge: Did he print PINE (TREE) as a deliberate play on the homophone thông (pine), and should it be explained to visitors?"
+  ],
+  "say_en": "Flowing",
+  "usage": {
+   "vi": "Lời chúc hanh thông, mọi việc thuận lợi.",
+   "en": "A wish for things to flow smoothly and without obstacles."
+  }
+ }
+]

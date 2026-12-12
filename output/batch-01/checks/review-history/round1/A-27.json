@@ -1,0 +1,16 @@
+{
+ "id": "A-27",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Keep each quotation with its own sense. In hvdic, 'tồn vong chi cơ hội' illustrates sense 1, 'then chốt' (the crucial point), not sense 2, 'Dịp, thời cơ thích đáng'. E.g.: 'hvdic gives two senses: the crucial point, as in the Tam quốc chí (Records of the Three Kingdoms) phrase tồn vong chi cơ hội (the hinge of survival or ruin); and a fitting chance or opportunity.'",
+  "tourist_explanation": "Optional (as in the D-04 pilot): keep his own gloss visible, e.g. 'In this catalog the calligrapher glosses it \"Thời may hội nhập\".' The meaning_vi rewrite is justified and flagged correctly."
+ },
+ "checked_by": "opus"
+}

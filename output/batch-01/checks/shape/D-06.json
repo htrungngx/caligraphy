@@ -1,0 +1,25 @@
+{
+  "id": "D-06",
+  "chars": [
+    {
+      "order": 1,
+      "char": "勤",
+      "codepoint": "U+52E4",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "敏",
+      "codepoint": "U+654F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg"
+  ]
+}

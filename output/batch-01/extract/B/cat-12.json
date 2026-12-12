@@ -1,0 +1,323 @@
+{
+  "page_id": "cat-12",
+  "pass": "B",
+  "images_used": [
+    "1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+    "1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg"
+  ],
+  "section_heading": "B- CUỘC SỐNG - SỨC KHỎE",
+  "entries": [
+    {
+      "number": 1,
+      "reading": "An nhàn",
+      "gloss_vi": "rảnh rỗi vui với cuộc sống",
+      "english_printed": "LEISURED, LEISURELY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "安",
+          "codepoint": "U+5B89",
+          "components": "⿱宀女",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "閑",
+          "codepoint": "U+9591",
+          "components": "⿵門木",
+          "confidence": "high",
+          "candidates": [],
+          "note": "Inner component is 木 (not 月 as in 閒)."
+        }
+      ],
+      "box": [
+        195,
+        190,
+        95,
+        165
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading. Opening parenthesis of the gloss is hidden by the cell border."
+    },
+    {
+      "number": 2,
+      "reading": "An Lạc",
+      "gloss_vi": "yên ổn và Vui vẻ",
+      "english_printed": "PEACE AND CONTENTHENT",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "安",
+          "codepoint": "U+5B89",
+          "components": "⿱宀女",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "樂",
+          "codepoint": "U+6A02",
+          "components": "⿱⿲幺白幺木",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        445,
+        190,
+        90,
+        175
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading. English typo 'CONTENTHENT' kept."
+    },
+    {
+      "number": 3,
+      "reading": "An Khang",
+      "gloss_vi": "bình yên & mạnh khỏe",
+      "english_printed": "HEALTHY END PEACEFUL",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "安",
+          "codepoint": "U+5B89",
+          "components": "⿱宀女",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "康",
+          "codepoint": "U+5EB7",
+          "components": "⿸广隶",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        690,
+        190,
+        95,
+        175
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading. English 'END' (for AND) kept as printed."
+    },
+    {
+      "number": 4,
+      "reading": "Bình An",
+      "gloss_vi": "yên ổn, bình yên",
+      "english_printed": "PEACE AND HAPPINESS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "平",
+          "codepoint": "U+5E73",
+          "components": "⿻干丷",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "安",
+          "codepoint": "U+5B89",
+          "components": "⿱宀女",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        195,
+        500,
+        100,
+        190
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    },
+    {
+      "number": 5,
+      "reading": "Hạnh Phúc",
+      "gloss_vi": "may mắn có phúc",
+      "english_printed": "HAPPINESS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "幸",
+          "codepoint": "U+5E78",
+          "components": "⿱土𢆉",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "福",
+          "codepoint": "U+798F",
+          "components": "⿰礻畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        445,
+        500,
+        95,
+        185
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    },
+    {
+      "number": 6,
+      "reading": "Khang lạc",
+      "gloss_vi": "sống khỏe sống vui",
+      "english_printed": "LIVE HAPPY EVER AFTER",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "康",
+          "codepoint": "U+5EB7",
+          "components": "⿸广隶",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "樂",
+          "codepoint": "U+6A02",
+          "components": "⿱⿲幺白幺木",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        690,
+        500,
+        95,
+        190
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    },
+    {
+      "number": 7,
+      "reading": "Khang Phú",
+      "gloss_vi": "mạnh khỏe & giàu có",
+      "english_printed": "HEALTHY AND WEALTHY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "康",
+          "codepoint": "U+5EB7",
+          "components": "⿸广隶",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "富",
+          "codepoint": "U+5BCC",
+          "components": "⿱宀畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        185,
+        835,
+        100,
+        215
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    },
+    {
+      "number": 8,
+      "reading": "Khang Cường",
+      "gloss_vi": "mạnh khỏe & khí thế cao",
+      "english_printed": "HEAL THY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "康",
+          "codepoint": "U+5EB7",
+          "components": "⿸广隶",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "強",
+          "codepoint": "U+5F37",
+          "components": "⿰弓⿱厶虫",
+          "confidence": "medium",
+          "candidates": [
+            {
+              "char": "强",
+              "codepoint": "U+5F3A"
+            }
+          ],
+          "note": "Upper-right component is inked solid; it looks slanted like 厶 (強) rather than a box 口 (强)."
+        }
+      ],
+      "box": [
+        440,
+        835,
+        95,
+        215
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading. English printed with a space: 'HEAL THY'."
+    },
+    {
+      "number": 9,
+      "reading": "Khang Ninh",
+      "gloss_vi": "mạnh khỏe & yên ổn",
+      "english_printed": "HEALTH AND PEACE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "康",
+          "codepoint": "U+5EB7",
+          "components": "⿸广隶",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "寧",
+          "codepoint": "U+5BE7",
+          "components": "⿳宀心⿱罒丁",
+          "confidence": "high",
+          "candidates": [],
+          "note": "心 is written cursively but the 宀/心/罒/丁 stack is clear."
+        }
+      ],
+      "box": [
+        695,
+        835,
+        100,
+        215
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    }
+  ]
+}

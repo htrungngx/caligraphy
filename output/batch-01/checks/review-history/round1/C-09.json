@@ -1,0 +1,15 @@
+{
+ "id": "C-09",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "Rules 8 and 16: the English cultural_note leaves the work title Chinh phụ ngâm khúc and the quoted line 'Chàng tuổi trẻ vốn dòng hào kiệt' unglossed. 'Tài sức hơn đời' rendered as 'talent beyond the age' drops sức (strength). Meaning, sources and the Wiktionary 'archaic' label are accurate.",
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Both characters are Hán (Sino-Vietnamese) characters. The dictionary hvdic defines the word as 'Tài sức hơn đời' (talent and strength beyond one's generation) and quotes a line from the Vietnamese verse translation of Chinh phụ ngâm khúc (The Song of a Soldier's Wife): 'Chàng tuổi trẻ vốn dòng hào kiệt' (young as he is, he comes of heroic stock). Wiktionary labels the word archaic: 'a man with outstanding abilities, a hero'. It appears in the section 'Chúc thọ – Sức mạnh – Ý thức' (Wishes for long life – strength – will) of the catalog."
+ },
+ "checked_by": "opus"
+}

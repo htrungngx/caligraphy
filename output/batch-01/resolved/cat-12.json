@@ -1,0 +1,693 @@
+[
+  {
+    "id": "B-01",
+    "page": "cat-12",
+    "number": 1,
+    "reading": "An nhàn",
+    "characters": [
+      {
+        "char": "安",
+        "codepoint": "U+5B89",
+        "reading": "an",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "閑",
+        "codepoint": "U+9591",
+        "reading": "nhàn",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "An nhàn",
+      "gloss_vi": "rảnh rỗi vui với cuộc sống",
+      "english": "LEISURED, LEISURELY",
+      "english_pass_a": "LEISURED, LEISURELY",
+      "gloss_vi_pass_a": "rảnh rỗi vui với cuộc sống"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+        "box": [
+          195,
+          190,
+          95,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-12"
+      },
+      {
+        "image": "1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      },
+      {
+        "image": "1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom.",
+      "Vertical: top character = first syllable, bottom = second; order matches the reading. Opening parenthesis of the gloss is hidden by the cell border."
+    ],
+    "flags": [],
+    "resolved": true,
+    "resolution": "Pass A read 閒 and pass B read 閑. Zoomed print: inside 門 is a horizontal stroke and a vertical with a left and a right sweep, which is 木, not 月/日. So the printed form is 閑 U+9591, and the older printing (alternate photo) shows the same form. Both are standard variants, so no lookup_char is needed. check_char: 閑 nhàn has 4 sources (hvdic, unihan, vnpf, wiktionary)."
+  },
+  {
+    "id": "B-02",
+    "page": "cat-12",
+    "number": 2,
+    "reading": "An Lạc",
+    "characters": [
+      {
+        "char": "安",
+        "codepoint": "U+5B89",
+        "reading": "an",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "樂",
+        "codepoint": "U+6A02",
+        "reading": "lạc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "An Lạc",
+      "gloss_vi": "yên ổn và Vui vẻ",
+      "english": "PEACE AND CONTENTHENT",
+      "english_pass_a": "PEACE AND CONTENTHENT",
+      "gloss_vi_pass_a": "yên ổn và Vui vẻ"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+        "box": [
+          445,
+          190,
+          90,
+          175
+        ],
+        "kind": "catalog",
+        "page": "cat-12"
+      },
+      {
+        "image": "1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      },
+      {
+        "image": "1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom.",
+      "Vertical: top character = first syllable, bottom = second; order matches the reading. English typo 'CONTENTHENT' kept."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-03",
+    "page": "cat-12",
+    "number": 3,
+    "reading": "An Khang",
+    "characters": [
+      {
+        "char": "安",
+        "codepoint": "U+5B89",
+        "reading": "an",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "康",
+        "codepoint": "U+5EB7",
+        "reading": "khang",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "An Khang",
+      "gloss_vi": "bình yên & mạnh khỏe",
+      "english": "HEALTHY END PEACEFUL",
+      "english_pass_a": "HEALTHY END PEACEFUL",
+      "gloss_vi_pass_a": "bình yên & mạnh khỏe"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+        "box": [
+          690,
+          190,
+          95,
+          175
+        ],
+        "kind": "catalog",
+        "page": "cat-12"
+      },
+      {
+        "image": "1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      },
+      {
+        "image": "1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom.",
+      "Vertical: top character = first syllable, bottom = second; order matches the reading. English 'END' (for AND) kept as printed."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-04",
+    "page": "cat-12",
+    "number": 4,
+    "reading": "Bình An",
+    "characters": [
+      {
+        "char": "平",
+        "codepoint": "U+5E73",
+        "reading": "bình",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "安",
+        "codepoint": "U+5B89",
+        "reading": "an",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Bình An",
+      "gloss_vi": "yên ổn, bình yên",
+      "english": "PEACE AND HAPPINESS",
+      "english_pass_a": "PEACE AND HAPPINESS",
+      "gloss_vi_pass_a": "yên ổn, bình yên"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+        "box": [
+          195,
+          500,
+          100,
+          190
+        ],
+        "kind": "catalog",
+        "page": "cat-12"
+      },
+      {
+        "image": "1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      },
+      {
+        "image": "1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom.",
+      "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-05",
+    "page": "cat-12",
+    "number": 5,
+    "reading": "Hạnh Phúc",
+    "characters": [
+      {
+        "char": "幸",
+        "codepoint": "U+5E78",
+        "reading": "hạnh",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "福",
+        "codepoint": "U+798F",
+        "reading": "phúc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Hạnh Phúc",
+      "gloss_vi": "may mắn có phúc",
+      "english": "HAPPINESS",
+      "english_pass_a": "HAPPINESS",
+      "gloss_vi_pass_a": "may mắn có phúc"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+        "box": [
+          445,
+          500,
+          95,
+          185
+        ],
+        "kind": "catalog",
+        "page": "cat-12"
+      },
+      {
+        "image": "1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      },
+      {
+        "image": "1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom.",
+      "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-06",
+    "page": "cat-12",
+    "number": 6,
+    "reading": "Khang lạc",
+    "characters": [
+      {
+        "char": "康",
+        "codepoint": "U+5EB7",
+        "reading": "khang",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "樂",
+        "codepoint": "U+6A02",
+        "reading": "lạc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Khang lạc",
+      "gloss_vi": "sống khỏe sống vui",
+      "english": "LIVE HAPPY EVER AFTER",
+      "english_pass_a": "LIVE HAPPY EVER AFTER",
+      "gloss_vi_pass_a": "sống khỏe sống vui"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+        "box": [
+          690,
+          500,
+          95,
+          190
+        ],
+        "kind": "catalog",
+        "page": "cat-12"
+      },
+      {
+        "image": "1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      },
+      {
+        "image": "1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom.",
+      "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-07",
+    "page": "cat-12",
+    "number": 7,
+    "reading": "Khang Phú",
+    "characters": [
+      {
+        "char": "康",
+        "codepoint": "U+5EB7",
+        "reading": "khang",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "富",
+        "codepoint": "U+5BCC",
+        "reading": "phú",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Khang Phú",
+      "gloss_vi": "mạnh khỏe & giàu có",
+      "english": "HEALTHY AND WEALTHY",
+      "english_pass_a": "HEALTHY AND WEALTHY",
+      "gloss_vi_pass_a": "mạnh khỏe & giàu có"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+        "box": [
+          185,
+          835,
+          100,
+          215
+        ],
+        "kind": "catalog",
+        "page": "cat-12"
+      },
+      {
+        "image": "1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      },
+      {
+        "image": "1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom.",
+      "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-08",
+    "page": "cat-12",
+    "number": 8,
+    "reading": "Khang Cường",
+    "characters": [
+      {
+        "char": "康",
+        "codepoint": "U+5EB7",
+        "reading": "khang",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "強",
+        "codepoint": "U+5F37",
+        "reading": "cường",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Khang Cường",
+      "gloss_vi": "mạnh khỏe & khí thế cao",
+      "english": "HEAL THY",
+      "english_pass_a": "HEAL THY",
+      "gloss_vi_pass_a": "mạnh khỏe & khí thế cao"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+        "box": [
+          440,
+          835,
+          95,
+          215
+        ],
+        "kind": "catalog",
+        "page": "cat-12"
+      },
+      {
+        "image": "1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      },
+      {
+        "image": "1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom.",
+      "Vertical: top character = first syllable, bottom = second; order matches the reading. English printed with a space: 'HEAL THY'."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-09",
+    "page": "cat-12",
+    "number": 9,
+    "reading": "Khang Ninh",
+    "characters": [
+      {
+        "char": "康",
+        "codepoint": "U+5EB7",
+        "reading": "khang",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "寧",
+        "codepoint": "U+5BE7",
+        "reading": "ninh",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Khang Ninh",
+      "gloss_vi": "mạnh khỏe & yên ổn",
+      "english": "HEALTH AND PEACE",
+      "english_pass_a": "HEALTH AND PEACE",
+      "gloss_vi_pass_a": "mạnh khỏe & yên ổn"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+        "box": [
+          695,
+          835,
+          100,
+          215
+        ],
+        "kind": "catalog",
+        "page": "cat-12"
+      },
+      {
+        "image": "1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      },
+      {
+        "image": "1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg",
+        "kind": "catalog",
+        "page": "cat-12",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom.",
+      "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    ],
+    "flags": [],
+    "resolved": true
+  }
+]

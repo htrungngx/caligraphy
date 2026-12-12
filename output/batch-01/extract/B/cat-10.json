@@ -1,0 +1,323 @@
+{
+  "page_id": "cat-10",
+  "pass": "B",
+  "images_used": [
+    "1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 10,
+      "reading": "Tài Lộc",
+      "gloss_vi": "có Tài có Lộc",
+      "english_printed": "PROPENIY AND PAOFIT",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "財",
+          "codepoint": "U+8CA1",
+          "components": "⿰貝才",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "禄",
+          "codepoint": "U+7984",
+          "components": "⿰礻录",
+          "confidence": "medium",
+          "candidates": [
+            "U+797F 祿"
+          ],
+          "note": "Right component's lower part is brushed; 录 (禄) vs 彔 (祿) cannot be separated with certainty."
+        }
+      ],
+      "box": [
+        225,
+        200,
+        95,
+        200
+      ],
+      "notes": "Vertical: top 財 = Tài, bottom 禄 = Lộc. English typos kept."
+    },
+    {
+      "number": 11,
+      "reading": "Đắc Lộc",
+      "gloss_vi": "làm ăn được tốt lành",
+      "english_printed": "GET FORTUNE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "得",
+          "codepoint": "U+5F97",
+          "components": "⿰彳㝵",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "禄",
+          "codepoint": "U+7984",
+          "components": "⿰礻录",
+          "confidence": "medium",
+          "candidates": [
+            "U+797F 祿"
+          ],
+          "note": "Same glyph as entry 10; 录 vs 彔 not certain."
+        }
+      ],
+      "box": [
+        470,
+        200,
+        95,
+        210
+      ],
+      "notes": "Vertical: top 得 = Đắc, bottom 禄 = Lộc."
+    },
+    {
+      "number": 12,
+      "reading": "Vận dáo",
+      "gloss_vi": "thời vận đến",
+      "english_printed": "OPPDC TUNITYCOMES",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "運",
+          "codepoint": "U+904B",
+          "components": "⿺辶軍",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "到",
+          "codepoint": "U+5230",
+          "components": "⿰至刂",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        715,
+        210,
+        95,
+        200
+      ],
+      "notes": "Vertical: 運 = Vận, 到 = đáo. Heading printed 'Vận dáo' with plain 'd' (likely typo for 'đáo', kept). English printed on two lines 'OPPDC' / 'TUNITYCOMES' (typo kept)."
+    },
+    {
+      "number": 13,
+      "reading": "Chiêu Tài",
+      "gloss_vi": "mời của cải đến",
+      "english_printed": "INVITING PROPERTY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "招",
+          "codepoint": "U+62DB",
+          "components": "⿰扌召",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "財",
+          "codepoint": "U+8CA1",
+          "components": "⿰貝才",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        230,
+        545,
+        95,
+        190
+      ],
+      "notes": "Vertical: 招 = Chiêu, 財 = Tài."
+    },
+    {
+      "number": 14,
+      "reading": "Đắc Tài",
+      "gloss_vi": "được của cải, tài lộc",
+      "english_printed": "OBTAINING PROPERTY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "得",
+          "codepoint": "U+5F97",
+          "components": "⿰彳㝵",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "財",
+          "codepoint": "U+8CA1",
+          "components": "⿰貝才",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        475,
+        545,
+        90,
+        190
+      ],
+      "notes": "Vertical: 得 = Đắc, 財 = Tài."
+    },
+    {
+      "number": 15,
+      "reading": "Lai Tài",
+      "gloss_vi": "tài lộc đến",
+      "english_printed": "FORTUNE COMES TO THE HOUSE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "来",
+          "codepoint": "U+6765",
+          "components": "⿻一米",
+          "confidence": "medium",
+          "candidates": [
+            "U+4F86 來"
+          ],
+          "note": "Brushed form shows two dots above the 木 (simplified/common form 来) rather than two 人; traditional 來 possible as calligraphic variant."
+        },
+        {
+          "order": 2,
+          "char": "財",
+          "codepoint": "U+8CA1",
+          "components": "⿰貝才",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        720,
+        550,
+        90,
+        185
+      ],
+      "notes": "Vertical: 来 = Lai, 財 = Tài. Older printing gloss: 'Tài Lôc đến'."
+    },
+    {
+      "number": 16,
+      "reading": "Tiến phát",
+      "gloss_vi": "tiến lên và phát triển",
+      "english_printed": "TOWROS DEVLOPMENT",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "進",
+          "codepoint": "U+9032",
+          "components": "⿺辶隹",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "發",
+          "codepoint": "U+767C",
+          "components": "⿱癶⿰弓殳",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        215,
+        890,
+        95,
+        225
+      ],
+      "notes": "Vertical: 進 = Tiến, 發 = phát. English typos kept."
+    },
+    {
+      "number": 17,
+      "reading": "Thành Đạt",
+      "gloss_vi": "thành công đạt kết quả tốt",
+      "english_printed": "SUCCESSFUL CAREER",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "成",
+          "codepoint": "U+6210",
+          "components": "⿵戊丁",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "達",
+          "codepoint": "U+9054",
+          "components": "⿺辶幸",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        475,
+        885,
+        95,
+        215
+      ],
+      "notes": "Vertical: 成 = Thành, 達 = Đạt."
+    },
+    {
+      "number": 18,
+      "reading": "Thành công",
+      "gloss_vi": "hoàn thành tốt công việc",
+      "english_printed": "SUCCESS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "成",
+          "codepoint": "U+6210",
+          "components": "⿵戊丁",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "功",
+          "codepoint": "U+529F",
+          "components": "⿰工力",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        735,
+        875,
+        95,
+        215
+      ],
+      "notes": "Vertical: 成 = Thành, 功 = công."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "DT-30",
+ "chars": [
+  {
+   "order": 1,
+   "char": "盛",
+   "codepoint": "U+76DB",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg"
+ ]
+}

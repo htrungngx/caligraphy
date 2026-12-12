@@ -1,0 +1,19 @@
+{
+ "id": "DT-18",
+ "meaning_ok": false,
+ "meaning_issue": "meaning_vi 'hết lòng thành thật, trung thành' contains the headword trung (circular, rule 3). The typo fix FAITHUL -> faithful is fine but unflagged, unlike DT-24/DT-26.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_vi": "hết lòng thành thật, một lòng với vua, nước và bổn phận",
+  "flags (add)": [
+   "Printed Vietnamese gloss 'hết lòng thành thật, trung thành' contains the headword (circular); 'trung thành' changed to 'một lòng với vua, nước và bổn phận' (hvdic: 'trung thành, làm hết bổn phận').",
+   "Printed English 'LOYAL; FAITHUL' corrected to 'Loyal; faithful' (typo)."
+  ]
+ },
+ "checked_by": "opus"
+}

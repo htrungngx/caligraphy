@@ -1,0 +1,41 @@
+{
+  "id": "TN-06",
+  "chars": [
+    {
+      "order": 1,
+      "char": "飛",
+      "codepoint": "U+98DB",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "黃",
+      "codepoint": "U+9EC3",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "Top is short 廿 then long 一 above 由, i.e. 黃 rather than 黄 U+9EC4; slightly blurred"
+    },
+    {
+      "order": 3,
+      "char": "騰",
+      "codepoint": "U+9A30",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 4,
+      "char": "達",
+      "codepoint": "U+9054",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg"
+  ]
+}

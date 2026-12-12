@@ -1,0 +1,22 @@
+{
+ "id": "E-02",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "The Kiều line is confirmed in the full text, at the poem's ending about the reunited household: 'Một nhà phúc lộc gồm hai, / Ngàn năm dằng dặc quan giai lần lần' (reference/web/voh-truyen-kieu-full-text.md; hvdic's 'nghìn' is a variant of 'ngàn'). The rendering 'one household holds both good fortune and prosperity, and for a thousand long years official rank follows, step by step' is faithful and marked 'roughly'. The Tuổi Trẻ custom keeps its scope (Mùng 2 Tết 2025, Hồ Văn, older people asking for phúc, đức, thọ).",
+  "tourist_explanation": "Style (visitor English): 'A wish for blessing (phúc) and prosperity (lộc): phúc (good fortune, blessing) with lộc (prosperity, official salary).' glosses each syllable twice. Suggest: 'A wish for blessings and prosperity, the phúc and lộc of the traditional three abundances.' The Tam đa claim is sourced in cultural_note.",
+  "evidence_add": {
+   "field": "cultural_note",
+   "source": "web:voh.com.vn",
+   "ref": "reference/web/voh-truyen-kieu-full-text.md",
+   "quote": "Một nhà phúc lộc gồm hai,"
+  }
+ },
+ "checked_by": "opus"
+}

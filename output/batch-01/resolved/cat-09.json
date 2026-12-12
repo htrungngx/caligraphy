@@ -1,0 +1,631 @@
+[
+ {
+  "id": "A-01",
+  "page": "cat-09",
+  "number": 1,
+  "reading": "Hồng Phúc",
+  "characters": [
+   {
+    "char": "洪",
+    "codepoint": "U+6D2A",
+    "reading": "hồng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "福",
+    "codepoint": "U+798F",
+    "reading": "phúc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hồng Phúc",
+   "gloss_vi": "phúc lớn",
+   "english": "GREAT BLESSING",
+   "english_pass_a": "GREAT BLESSING",
+   "gloss_vi_pass_a": "phúc lớn"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "box": [
+     240,
+     205,
+     85,
+     175
+    ],
+    "kind": "catalog",
+    "page": "cat-09"
+   },
+   {
+    "image": "1784889343978_4177010543789007041_4177010543789007041_6e1a7d1201eb4dfe07e0bdc1a8358fb1.jpg",
+    "kind": "catalog",
+    "page": "cat-09",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 洪 = Hồng, 福 = Phúc. English printed with double space 'GREAT  BLESSING'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "A-02",
+  "page": "cat-09",
+  "number": 2,
+  "reading": "Hồng Phúc",
+  "characters": [
+   {
+    "char": "鴻",
+    "codepoint": "U+9D3B",
+    "reading": "hồng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "福",
+    "codepoint": "U+798F",
+    "reading": "phúc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hồng Phúc",
+   "gloss_vi": "phúc lớn, may mắn lớn",
+   "english": "GREAT BLESSING",
+   "english_pass_a": "GREAT BLESSING",
+   "gloss_vi_pass_a": "phúc lớn, may mắn lớn"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "box": [
+     475,
+     210,
+     85,
+     175
+    ],
+    "kind": "catalog",
+    "page": "cat-09"
+   },
+   {
+    "image": "1784889343978_4177010543789007041_4177010543789007041_6e1a7d1201eb4dfe07e0bdc1a8358fb1.jpg",
+    "kind": "catalog",
+    "page": "cat-09",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 鴻 = Hồng, 福 = Phúc. Same reading as entry 1 but a different first character (鴻 vs 洪)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "A-03",
+  "page": "cat-09",
+  "number": 3,
+  "reading": "Hồng Vận",
+  "characters": [
+   {
+    "char": "鴻",
+    "codepoint": "U+9D3B",
+    "reading": "hồng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "運",
+    "codepoint": "U+904B",
+    "reading": "vận",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hồng Vận",
+   "gloss_vi": "vận may, số đỏ",
+   "english": "GOOD FORTUNE",
+   "english_pass_a": "GOOD FORTUNE",
+   "gloss_vi_pass_a": "vận may, số đỏ"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "box": [
+     715,
+     215,
+     80,
+     175
+    ],
+    "kind": "catalog",
+    "page": "cat-09"
+   },
+   {
+    "image": "1784889343978_4177010543789007041_4177010543789007041_6e1a7d1201eb4dfe07e0bdc1a8358fb1.jpg",
+    "kind": "catalog",
+    "page": "cat-09",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 鴻 = Hồng, 運 = Vận."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "A-04",
+  "page": "cat-09",
+  "number": 4,
+  "reading": "Hưng Thịnh",
+  "characters": [
+   {
+    "char": "興",
+    "codepoint": "U+8208",
+    "reading": "hưng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "盛",
+    "codepoint": "U+76DB",
+    "reading": "thịnh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hưng Thịnh",
+   "gloss_vi": "phát triển, giàu có",
+   "english": "WEALTH AND STRENGTH",
+   "english_pass_a": "WEALTH AND STRENGTH",
+   "gloss_vi_pass_a": "phát triển, giàu có"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "box": [
+     235,
+     515,
+     90,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-09"
+   },
+   {
+    "image": "1784889343978_4177010543789007041_4177010543789007041_6e1a7d1201eb4dfe07e0bdc1a8358fb1.jpg",
+    "kind": "catalog",
+    "page": "cat-09",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 興 = Hưng, 盛 = Thịnh. English on two lines with double space 'WEALTH  AND' / 'STRENGTH'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "A-05",
+  "page": "cat-09",
+  "number": 5,
+  "reading": "Thịnh vận",
+  "characters": [
+   {
+    "char": "盛",
+    "codepoint": "U+76DB",
+    "reading": "thịnh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "運",
+    "codepoint": "U+904B",
+    "reading": "vận",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thịnh vận",
+   "gloss_vi": "thời vận thịnh",
+   "english": "GOOD LUCK",
+   "english_pass_a": "GOOD LUCK",
+   "gloss_vi_pass_a": "thời vận thịnh"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "box": [
+     475,
+     520,
+     85,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-09"
+   },
+   {
+    "image": "1784889343978_4177010543789007041_4177010543789007041_6e1a7d1201eb4dfe07e0bdc1a8358fb1.jpg",
+    "kind": "catalog",
+    "page": "cat-09",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 盛 = Thịnh, 運 = vận. Alternate (older printing) has the English typo 'GOOD LUCH'; primary reads 'GOOD LUCK'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "A-06",
+  "page": "cat-09",
+  "number": 6,
+  "reading": "Thịnh Phát",
+  "characters": [
+   {
+    "char": "盛",
+    "codepoint": "U+76DB",
+    "reading": "thịnh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "發",
+    "codepoint": "U+767C",
+    "reading": "phát",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thịnh Phát",
+   "gloss_vi": "làm ăn giàu có",
+   "english": "WEALTHY BUSINESS",
+   "english_pass_a": "WEALTHY BUSINESS",
+   "gloss_vi_pass_a": "làm ăn giàu có"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "box": [
+     715,
+     520,
+     85,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-09"
+   },
+   {
+    "image": "1784889343978_4177010543789007041_4177010543789007041_6e1a7d1201eb4dfe07e0bdc1a8358fb1.jpg",
+    "kind": "catalog",
+    "page": "cat-09",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 盛 = Thịnh, 發 = Phát."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "A-07",
+  "page": "cat-09",
+  "number": 7,
+  "reading": "Thịnh Vượng",
+  "characters": [
+   {
+    "char": "盛",
+    "codepoint": "U+76DB",
+    "reading": "thịnh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "旺",
+    "codepoint": "U+65FA",
+    "reading": "vượng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thịnh Vượng",
+   "gloss_vi": "phát đạt, giàu có",
+   "english": "PROS PERITY",
+   "english_pass_a": "PROS PERITY",
+   "gloss_vi_pass_a": "phát đạt, giàu có"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "box": [
+     235,
+     840,
+     85,
+     215
+    ],
+    "kind": "catalog",
+    "page": "cat-09"
+   },
+   {
+    "image": "1784889343978_4177010543789007041_4177010543789007041_6e1a7d1201eb4dfe07e0bdc1a8358fb1.jpg",
+    "kind": "catalog",
+    "page": "cat-09",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 盛 = Thịnh, 旺 = Vượng. English printed with a space 'PROS PERITY', kept."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "A-08",
+  "page": "cat-09",
+  "number": 8,
+  "reading": "Hiển Vinh",
+  "characters": [
+   {
+    "char": "顯",
+    "codepoint": "U+986F",
+    "reading": "hiển",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "榮",
+    "codepoint": "U+69AE",
+    "reading": "vinh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hiển Vinh",
+   "gloss_vi": "sự vẻ vang sáng chói",
+   "english": "SUCCESSFUL, HONOURED",
+   "english_pass_a": "SUCCESSFUL, HONOURED",
+   "gloss_vi_pass_a": "sự vẻ vang sáng chói"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "box": [
+     475,
+     840,
+     85,
+     210
+    ],
+    "kind": "catalog",
+    "page": "cat-09"
+   },
+   {
+    "image": "1784889343978_4177010543789007041_4177010543789007041_6e1a7d1201eb4dfe07e0bdc1a8358fb1.jpg",
+    "kind": "catalog",
+    "page": "cat-09",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 顯 = Hiển, 榮 = Vinh. English on two lines."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "A-09",
+  "page": "cat-09",
+  "number": 9,
+  "reading": "Phát Tài",
+  "characters": [
+   {
+    "char": "發",
+    "codepoint": "U+767C",
+    "reading": "phát",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "財",
+    "codepoint": "U+8CA1",
+    "reading": "tài",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Phát Tài",
+   "gloss_vi": "của cải nhiều, giàu có ",
+   "english": "WEALTH",
+   "english_pass_a": "WEALTH",
+   "gloss_vi_pass_a": "của cải nhiều, giàu có"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "box": [
+     720,
+     855,
+     95,
+     200
+    ],
+    "kind": "catalog",
+    "page": "cat-09"
+   },
+   {
+    "image": "1784889343978_4177010543789007041_4177010543789007041_6e1a7d1201eb4dfe07e0bdc1a8358fb1.jpg",
+    "kind": "catalog",
+    "page": "cat-09",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 發 = Phát, 財 = Tài. Gloss printed with a space before the closing parenthesis."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

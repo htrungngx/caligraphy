@@ -1,0 +1,220 @@
+[
+  {
+    "id": "BR-03-01",
+    "meaning_vi": "Nhẫn nhịn trăm điều thì muôn việc thành công.",
+    "meaning_en": "Patience in a hundred matters, and ten thousand matters succeed.",
+    "literal_en": "bách (hundred) + nhẫn (to endure) + vạn (ten thousand) + sự (affair) + thành (to accomplish)",
+    "tourist_explanation": "A saying that patience leads to success in all things.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: bách 百, nhẫn 忍, vạn 萬, sự 事, thành 成. Brushed by hand on a calligraphy page of the collection.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): bách 百, nhẫn 忍, vạn 萬, sự 事, thành 成. Là chữ viết tay trên một trang thư pháp của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+        "quote": "Nhẫn nhịn trăm điều thì muôn việc thành công (handwritten Vietnamese gloss; 'trăm điều' hard to read)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+        "quote": "Nhẫn nhịn trăm điều thì muôn việc thành công (handwritten Vietnamese gloss; 'trăm điều' hard to read)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/767E.json",
+        "quote": "trăm, 100"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5FCD.json",
+        "quote": "chịu đựng, nhẫn nhịn"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/842C.json",
+        "quote": "vạn, mười nghìn"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/4E8B.json",
+        "quote": "việc"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6210.json",
+        "quote": "làm xong, hoàn thành"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "family sense: 百忍萬事成 has no matching entry in hvdic (not_found), no English Wiktionary Han or Vietnamese page, no zh.wiktionary page and no zh.wikisource hit as a phrase (reference/web/zh-wikisource-search-2026-12-12.md)",
+      "no English is written for this phrase; meaning_en is translated from the handwritten Vietnamese",
+      "needs family knowledge: please confirm the handwritten words 'trăm điều' and 'sự', and on what occasions it is brushed"
+    ],
+    "say_en": "Patience",
+    "usage": {
+      "vi": "Lời nhắc kiên nhẫn để mọi việc được thành công.",
+      "en": "A reminder that patience helps all undertakings succeed."
+    }
+  },
+  {
+    "id": "BR-03-02",
+    "meaning_vi": "Gia đình hòa thuận thì mọi việc đều tốt đẹp.",
+    "meaning_en": "Family harmony brings prosperity in all undertakings.",
+    "literal_en": "gia (home, family) + hòa (harmony) + vạn (ten thousand) + sự (affair) + hưng (to flourish)",
+    "tourist_explanation": "A saying that when a family lives in harmony, everything prospers.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: gia 家, hòa 和, vạn 萬, sự 事, hưng 興. Brushed by hand on a calligraphy page of the collection.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): gia 家, hòa 和, vạn 萬, sự 事, hưng 興. Là chữ viết tay trên một trang thư pháp của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "harmony in the family leads to prosperity in all undertakings"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+        "quote": "Gia đình hòa thuận thì mọi việc đều tốt đẹp (handwritten Vietnamese gloss); FAMILY HARMONY PROSPEITY (handwritten English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "harmony in the family leads to prosperity in all undertakings"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+        "quote": "Gia đình hòa thuận thì mọi việc đều tốt đẹp (handwritten Vietnamese gloss); FAMILY HARMONY PROSPEITY (handwritten English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/5BB6.json",
+        "quote": "gia (home, family)"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/548C.json",
+        "quote": "hoà (peace, harmony)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/842C.json",
+        "quote": "vạn, mười nghìn"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/4E8B.json",
+        "quote": "việc"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8208.json",
+        "quote": "Thịnh."
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: on what occasions is this phrase brushed or requested?",
+      "his handwritten English 'FAMILY HARMONY PROSPEITY' (typo) is reworded to meaning_en 'Family harmony brings prosperity in all undertakings'"
+    ],
+    "say_en": "Family harmony",
+    "usage": {
+      "vi": "Lời chúc gia đình hòa thuận để mọi việc đều tốt đẹp.",
+      "en": "A wish for a harmonious family so that all goes well."
+    }
+  },
+  {
+    "id": "BR-03-03",
+    "meaning_vi": "Nghĩa tình từ đầu đến cuối; mãi mãi bên nhau.",
+    "meaning_en": "Loyalty: affection and duty from beginning to end; always together.",
+    "literal_en": "nghĩa (righteousness) + tình (feeling) + chung (end) + thủy (beginning)",
+    "tourist_explanation": "A wish for loyal, lasting affection. The calligrapher's handwritten gloss is partly unclear: it reads either “Mãi mải bên nhau” (forever together) or “Ngãi mải bên nhau” (loyal and forever together). His English reads “LOYALTY”.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: nghĩa 義, tình 情, chung 終, thủy 始. Brushed by hand on a calligraphy page of the collection.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): nghĩa 義, tình 情, chung 終, thủy 始. Là chữ viết tay trên một trang thư pháp của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+        "quote": "Mãi mải bên nhau (handwritten Vietnamese gloss); LOYA LTY (handwritten English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+        "quote": "Mãi mải bên nhau (handwritten Vietnamese gloss); LOYA LTY (handwritten English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/7FA9.json",
+        "quote": "nghĩa khí"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/60C5.json",
+        "quote": "tình cảm"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/7D42.json",
+        "quote": "cuối, kết thúc"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/59CB.json",
+        "quote": "thuỷ/thủy (beginning; start; initial)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/w-7D42-59CB.json",
+        "quote": "chung thuỷ (maritally loyal)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/w-7D42-59CB.json",
+        "quote": "chung thuỷ (maritally loyal)"
+      }
+    ],
+    "confidence": "low",
+    "flags": [
+      "family sense: the four-character phrase 義情終始 has no matching entry in hvdic (not_found), no English or Chinese Wiktionary page and no zh.wikisource hit (reference/web/zh-wikisource-search-2026-12-12.md); only the two-character word 終始 (chung thủy) is attested, which English Wiktionary glosses 'maritally loyal' (reference/wiktionary/parsed/w-7D42-59CB.json)",
+      "handwritten gloss: first word unclear (Mãi or Ngãi), second word written mải (= mãi); his English 'LOYA LTY' corrected to 'Loyalty'",
+      "needs family knowledge: please confirm the fourth character is 始 (chung thủy) and not 姑, and on what occasions the phrase is brushed"
+    ],
+    "say_en": "Loyalty",
+    "usage": {
+      "vi": "Lời chúc tình nghĩa trọn vẹn, mãi mãi bên nhau.",
+      "en": "A wish for lasting loyalty and for people to stay together always."
+    }
+  }
+]

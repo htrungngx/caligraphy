@@ -1,0 +1,162 @@
+{
+  "page_id": "brush-02",
+  "pass": "B",
+  "images_used": [
+    "1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+    "1784889344685_4177010543789007041_4177010543789007041_37c566a159fccbe188ec35ba54907713.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": null,
+      "reading": "GiA",
+      "gloss_vi": null,
+      "english_printed": "MY FAMILY LOVE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "家",
+          "codepoint": "U+5BB6",
+          "components": "⿱宀豕",
+          "confidence": "high",
+          "candidates": [],
+          "note": "Large brush character, cursive but all parts (宀, 豕) clear."
+        }
+      ],
+      "box": [
+        340,
+        20,
+        280,
+        280
+      ],
+      "notes": "Main character. Handwritten line under it: 'GiA (MY FAMILY LOVE)' with a lowercase-style dotted i; recorded as written."
+    },
+    {
+      "number": null,
+      "reading": null,
+      "gloss_vi": "Tôi yêu gia đình của tôi",
+      "english_printed": null,
+      "layout": "horizontal",
+      "chars": [
+        {
+          "order": 1,
+          "char": "愛",
+          "codepoint": "U+611B",
+          "components": "⿱⿱爫冖⿱心夂",
+          "confidence": "medium",
+          "candidates": [
+            "U+7231 爱"
+          ],
+          "note": "Small running-script form; 心 is present in the middle, which favours 愛, but the bottom component is written like 友 (as in 爱)."
+        },
+        {
+          "order": 2,
+          "char": "人",
+          "codepoint": "U+4EBA",
+          "components": "人",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 3,
+          "char": "家",
+          "codepoint": "U+5BB6",
+          "components": "⿱宀豕",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        345,
+        385,
+        290,
+        95
+      ],
+      "notes": "Secondary inscription, written left to right under the GiA line: 愛人家. No quốc ngữ reading written for it; the handwritten parenthetical below, '(Tôi yêu gia đình của tôi)', glosses it. Initial T is written in a looped cursive form."
+    },
+    {
+      "number": null,
+      "reading": "Aí",
+      "gloss_vi": "Yêu quý , tình(?) thương",
+      "english_printed": "LOVE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "愛",
+          "codepoint": "U+611B",
+          "components": "⿱⿱爫冖⿱心夂",
+          "confidence": "medium",
+          "candidates": [
+            "U+7231 爱"
+          ],
+          "note": "Large cursive form: ⺈/爫 top, 冖, 心 (three strokes clearly visible), bottom drawn like 友. The presence of 心 points to 愛 U+611B; simplified 爱 U+7231 (no 心) is the alternative."
+        }
+      ],
+      "box": [
+        340,
+        560,
+        310,
+        380
+      ],
+      "notes": "Main character. Handwritten line 'Aí ( LOVE)': the acute accent is written over the i (standard spelling would be Ái). Gloss '(Yêu quý , tình thương' has no closing parenthesis; the first letter of 'tình' is a looped cursive t that resembles a b ('bình' is a possible misreading)."
+    },
+    {
+      "number": null,
+      "reading": null,
+      "gloss_vi": null,
+      "english_printed": null,
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "家",
+          "codepoint": "U+5BB6",
+          "components": "⿱宀豕",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Running script; 宀 and 豕 recognisable."
+        },
+        {
+          "order": 2,
+          "char": "貴",
+          "codepoint": "U+8CB4",
+          "components": "⿱⿻中一貝",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Running script: 中-like top over 貝."
+        },
+        {
+          "order": 3,
+          "char": "祥",
+          "codepoint": "U+7965",
+          "components": "⿰礻羊",
+          "confidence": "low",
+          "candidates": [
+            "U+6837 样"
+          ],
+          "note": "Running script; right side 羊 clear, left radical could be 礻 or 木 (样 U+6837)."
+        },
+        {
+          "order": 4,
+          "char": "和",
+          "codepoint": "U+548C",
+          "components": "⿰禾口",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Running script; 禾 with a small 口 at the right."
+        }
+      ],
+      "box": [
+        140,
+        25,
+        125,
+        390
+      ],
+      "notes": "Small secondary inscription in the upper left margin, one vertical column read top to bottom. No reading or translation is written for it."
+    }
+  ]
+}

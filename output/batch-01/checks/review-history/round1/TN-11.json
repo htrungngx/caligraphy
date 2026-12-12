@@ -1,0 +1,20 @@
+{
+ "id": "TN-11",
+ "meaning_ok": false,
+ "meaning_issue": "The grandfather's printed gloss 'tâm yên ổn, người khỏe mạnh' (a peaceful heart, a healthy body) has been replaced outright; it now appears only in flags, not in any published field. It is his own reading of the phrase, not shown to be wrong (the dictionary sense 'calm, even-tempered' covers its first half; the 'healthy body' half is his extension, plausibly the traditional idea that a calm mind and harmonious qi keep the body well, but no cached source states that). Rules 3/15 say keep an accurate gloss and prefer keeping it; at minimum it must stay visible and attributed. Do not assert a qi/health doctrine without a source.",
+ "english_ok": false,
+ "english_issue": "'A calm heart and an even, gentle temper' drops both his 'HARMONY SOUL' and his 'healthy body'. Keep his sense next to the dictionary sense.",
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_vi": "Tâm yên ổn, khí hòa; lòng bình tĩnh, tính khí điềm đạm, và (theo lời chú của bộ chữ) người khỏe mạnh.",
+  "meaning_en": "A calm heart and a harmonious spirit: even-tempered and calm, and, in the calligrapher's own gloss, a healthy body.",
+  "tourist_explanation": "A wish for a calm heart and a harmonious spirit; the calligrapher's own gloss adds good health.",
+  "cultural_note.en": "Dictionaries give the sense 'even-tempered and calm' (English Wiktionary). The catalog's own Vietnamese gloss reads 'tâm yên ổn, người khỏe mạnh' (a peaceful heart, a healthy body). All characters are Sino-Vietnamese (Hán) characters: tâm 心, bình 平, khí 氣, hòa 和. Page of four-character idioms in the catalog.",
+  "cultural_note.vi": "Từ điển giải nghĩa là bình tĩnh, ôn hòa (Wiktionary tiếng Anh). Lời chú in trên trang của bộ chữ là 'tâm yên ổn, người khỏe mạnh'. Tất cả đều là chữ Hán (âm Hán Việt): tâm 心, bình 平, khí 氣, hòa 和. Nằm trong trang các thành ngữ bốn chữ của bộ chữ.",
+  "flags": "Update the rewrite flag to describe the new output (dictionary sense added, printed gloss kept and attributed); keep the needs-family-knowledge question about health."
+ },
+ "checked_by": "opus"
+}

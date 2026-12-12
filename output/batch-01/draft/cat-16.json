@@ -1,0 +1,632 @@
+[
+  {
+    "id": "C-10",
+    "meaning_vi": "Coi trọng việc nghĩa.",
+    "meaning_en": "Valuing righteousness; having a sense of honour.",
+    "literal_en": "trọng (to value, to hold in high regard) + nghĩa (righteousness, what is right)",
+    "tourist_explanation": "Holding righteousness in high regard. The Tale of Kiều has a line that sets this word beside scorning wealth (khinh tài).",
+    "cultural_note": {
+      "en": "In this catalog, Trọng nghĩa belongs to the section \"Chúc thọ – Sức mạnh – Ý thức\" (Longevity wishes – strength – awareness). The Nguyễn Quốc Hùng dictionary illustrates the word with a line it marks \"ĐTTT\", the abbreviation of Đoạn trường tân thanh (The Tale of Kiều, a classic Vietnamese verse novel): \"Mà lòng trọng nghĩa khinh tài xiết bao\" (how greatly the heart values righteousness and scorns wealth).",
+      "vi": "Trong bộ chữ này, Trọng nghĩa thuộc mục Chúc thọ – Sức mạnh – Ý thức. Từ điển Nguyễn Quốc Hùng minh họa từ này bằng một câu mang ký hiệu ĐTTT, viết tắt của Đoạn trường tân thanh (Truyện Kiều): \"Mà lòng trọng nghĩa khinh tài xiết bao\" (lòng quý trọng việc nghĩa và coi nhẹ của cải biết bao)."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "coi trọng việc nghĩa (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-91CD-7FA9.json",
+        "quote": "Đặt nặng việc phải ở đời."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "HAVING A SENCEOF HONDUL (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-91CD-7FA9.json",
+        "quote": "Đặt nặng việc phải ở đời."
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/91CD.json",
+        "quote": "coi trọng, kính trọng"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/7FA9.json",
+        "quote": "Đường lối cư xử theo lẽ phải."
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-91CD-7FA9.json",
+        "quote": "ĐTTT: » Mà lòng trọng nghĩa khinh tài xiết bao «."
+      },
+      {
+        "field": "tourist_explanation",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-91CD-7FA9.json",
+        "quote": "Mà lòng trọng nghĩa khinh tài xiết bao"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'HAVING A SENCEOF HONDUL' (garbled) read as 'having a sense of honour'; the lead gloss 'Valuing righteousness' is added from the Nguyễn Quốc Hùng dictionary 'Đặt nặng việc phải ở đời.' (written 'Valuing righteousness; having a sense of honour'). Wiktionary has no entry for 重義 or trọng nghĩa.",
+      "The English rendering of the Kiều line is the drafter's own approximation; a Vietnamese reader should confirm it.",
+      "needs family knowledge: Is Trọng nghĩa written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Honour",
+    "usage": {
+      "vi": "Lời nhắc sống trọng việc nghĩa và giữ danh dự; hợp để tặng người coi trọng lẽ phải.",
+      "en": "A reminder to value what is right and live with honour; suits someone who prizes fairness."
+    }
+  },
+  {
+    "id": "C-11",
+    "meaning_vi": "Khẳng khái vì lẽ phải.",
+    "meaning_en": "Chivalrous, knightly.",
+    "literal_en": "nghĩa (righteousness, what is right) + hiệp (chivalrous, heroic)",
+    "tourist_explanation": "The spirit of a chivalrous knight: nghĩa (righteousness, what is right) joined with hiệp (chivalrous, heroic).",
+    "cultural_note": {
+      "en": "In this catalog, Nghĩa hiệp belongs to the section \"Chúc thọ – Sức mạnh – Ý thức\" (Longevity wishes – strength – awareness).",
+      "vi": "Trong bộ chữ này, Nghĩa hiệp thuộc mục Chúc thọ – Sức mạnh – Ý thức."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "khẳng khái vì lẽ phải (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-7FA9-4FE0.json",
+        "quote": "Kẻ ăn ở theo đạo phải, thường ra tay cứu giúp người khốn khó."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "CHIVALROUS, KNIGHTLY (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-ngh%C4%A9a_hi%E1%BB%87p.json",
+        "quote": "chivalrous"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/7FA9.json",
+        "quote": "Đường lối cư xử theo lẽ phải."
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/4FE0.json",
+        "quote": "hào hiệp"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: Is Nghĩa hiệp written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Brave and kind",
+    "usage": {
+      "vi": "Chữ ca ngợi người khẳng khái, dám đứng về lẽ phải; dành tặng người có tính hào hiệp.",
+      "en": "Praises a person who bravely stands up for what is right; a gift for someone chivalrous."
+    }
+  },
+  {
+    "id": "C-12",
+    "meaning_vi": "Việc làm theo lẽ phải, hành động vì lợi ích quần chúng.",
+    "meaning_en": "A righteous act; action for the good of the public.",
+    "literal_en": "nghĩa (righteousness, what is right) + cử (act, deed)",
+    "tourist_explanation": "A righteous deed, an act done because it is right: nghĩa (righteousness, what is right) with cử (act, deed).",
+    "cultural_note": {
+      "en": "In this catalog, Nghĩa cử belongs to the section \"Chúc thọ – Sức mạnh – Ý thức\" (Longevity wishes – strength – awareness).",
+      "vi": "Trong bộ chữ này, Nghĩa cử thuộc mục Chúc thọ – Sức mạnh – Ý thức."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "hành động vì lợi ích quần chúng (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-7FA9-8209.json",
+        "quote": "Việc làm theo lẽ phải. Việc phải làm."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "AC TION FOR THE GOOD OF THE PUBLIC (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-7FA9-8209.json",
+        "quote": "Việc làm theo lẽ phải. Việc phải làm."
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/7FA9.json",
+        "quote": "Đường lối cư xử theo lẽ phải."
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8209.json",
+        "quote": "(Danh) Hành vi, động tác. ◎Như: “nghĩa cử” 義舉 việc làm vì nghĩa"
+      },
+      {
+        "field": "tourist_explanation",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8209.json",
+        "quote": "“nghĩa cử” 義舉 việc làm vì nghĩa"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'AC TION FOR THE GOOD OF THE PUBLIC' (split word) is kept as the second half of 'A righteous act; action for the good of the public'; the lead gloss 'A righteous act' is added from the Nguyễn Quốc Hùng dictionary 'Việc làm theo lẽ phải. Việc phải làm.' His printed Vietnamese gloss 'hành động vì lợi ích quần chúng' is kept and joined with it. Wiktionary has no Vietnamese entry for 義舉.",
+      "needs family knowledge: Is Nghĩa cử written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Good deed",
+    "usage": {
+      "vi": "Chữ nói về việc làm đúng lẽ phải, vì lợi ích chung; hợp để khích lệ lòng tốt với cộng đồng.",
+      "en": "Honours a right action done for the public good; encourages kindness toward others."
+    }
+  },
+  {
+    "id": "C-13",
+    "meaning_vi": "Trong sáng, cao thượng.",
+    "meaning_en": "Noble and pure.",
+    "literal_en": "thanh (clear, pure) + cao (high, lofty)",
+    "tourist_explanation": "A word for a person of pure, lofty character: thanh (clear, pure) with cao (high, lofty).",
+    "cultural_note": {
+      "en": "In this catalog, Thanh cao belongs to the section \"Chúc thọ – Sức mạnh – Ý thức\" (Longevity wishes – strength – awareness). The Nguyễn Quốc Hùng dictionary illustrates the word with a line from Đoạn trường tân thanh (The Tale of Kiều, a classic Vietnamese verse novel), from its closing reflection that all things rest with Heaven: \"Cho thanh cao mới được phần thanh cao\" (roughly: only those whom Heaven grants purity and loftiness receive a pure, lofty fate).",
+      "vi": "Trong bộ chữ này, Thanh cao thuộc mục Chúc thọ – Sức mạnh – Ý thức. Từ điển Nguyễn Quốc Hùng minh họa từ này bằng một câu trong Đoạn trường tân thanh (Truyện Kiều), ở đoạn kết bàn về lẽ muôn sự đều tại trời: \"Cho thanh cao mới được phần thanh cao\" (đại ý: Trời cho thanh cao thì người ta mới được phần số thanh cao)."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "trong sáng cao thượng (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-6E05-9AD8.json",
+        "quote": "Trong sạch, vượt người thường"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "NOBLE AND PURE (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-thanh_cao.json",
+        "quote": "honest and noble"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6E05.json",
+        "quote": "trong sạch (nước)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9AD8.json",
+        "quote": "cao thượng, thanh cao"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-6E05-9AD8.json",
+        "quote": "Cho thanh cao mới được phần thanh cao"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:voh.com.vn",
+        "ref": "reference/web/voh-truyen-kieu-full-text.md",
+        "quote": "Ngẫm hay muôn sự tại trời, … Cho thanh cao mới được phần thanh cao."
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: Is Thanh cao written or chosen on particular occasions, and what did the word mean to him?",
+      "The English rendering of the Kiều line (\"roughly: only those whom Heaven grants purity and loftiness receive a pure, lofty fate\") is the drafter's own approximation; a Vietnamese reader should confirm it."
+    ],
+    "say_en": "Pure heart",
+    "usage": {
+      "vi": "Chữ chúc một tâm hồn trong sáng, cao thượng; hợp để tặng người sống thanh sạch.",
+      "en": "A wish for a pure, noble spirit; suits someone who values a clean, honest life."
+    }
+  },
+  {
+    "id": "C-14",
+    "meaning_vi": "Mong chờ, ước mong, trông mong.",
+    "meaning_en": "Hope.",
+    "literal_en": "hy (to hope) + vọng (to look out for, to hope)",
+    "tourist_explanation": "Hope, the looking forward to something one wants: both hy (to hope) and vọng (to look out for, to hope) carry that sense.",
+    "cultural_note": {
+      "en": "In this catalog, Hy vọng belongs to the section \"Chúc thọ – Sức mạnh – Ý thức\" (Longevity wishes – strength – awareness).",
+      "vi": "Trong bộ chữ này, Hy vọng thuộc mục Chúc thọ – Sức mạnh – Ý thức."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "mong chờ, ước mong, trông mong (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5E0C-671B.json",
+        "quote": "Mong mỏi."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "HOPE (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/w-5E0C-671B.json",
+        "quote": "hi vọng (hope)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5E0C.json",
+        "quote": "mong muốn"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/671B.json",
+        "quote": "mong ước"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: Is Hy vọng written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Hope",
+    "usage": {
+      "vi": "Lời gửi gắm niềm mong ước vào tương lai; hợp cho ai đang chờ một điều tốt đẹp.",
+      "en": "A word of hope for the future; suits anyone looking forward to something good."
+    }
+  },
+  {
+    "id": "C-15",
+    "meaning_vi": "Hiền từ, hòa nhã.",
+    "meaning_en": "Meek and affable; mild and gentle.",
+    "literal_en": "hiền (good, gentle) + hòa (harmony, peace)",
+    "tourist_explanation": "A gentle, mild-mannered nature: hiền (good, gentle) with hòa (harmony, peace).",
+    "cultural_note": {
+      "en": "In this catalog, Hiền hòa belongs to the section \"Chúc thọ – Sức mạnh – Ý thức\" (Longevity wishes – strength – awareness).",
+      "vi": "Trong bộ chữ này, Hiền hòa thuộc mục Chúc thọ – Sức mạnh – Ý thức."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "hiền từ hòa nhã (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "MEEK AND AFFABLE (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8CE2.json",
+        "quote": "(Tính) Tốt lành, có tài đức"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/548C.json",
+        "quote": "hoà (peace, harmony)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-hi%E1%BB%81n_ho%C3%A0.json",
+        "quote": "mild; gentle; meek and affable"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-hi%E1%BB%81n_ho%C3%A0.json",
+        "quote": "mild; gentle; meek and affable"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-hi%E1%BB%81n_ho%C3%A0.json",
+        "quote": "mild; gentle; meek and affable"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'MEEK AND AFFABLE' is kept as the lead; 'mild and gentle' is added from Wiktionary 'hiền hoà' ('mild; gentle; meek and affable'). Wiktionary lists the word under the spelling hiền hoà; the entry for hiền hòa only points to it.",
+      "needs family knowledge: Is Hiền hòa written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Gentle",
+    "usage": {
+      "vi": "Chữ chúc người hiền từ, hòa nhã; hợp để tặng người có tính ôn hòa hoặc nhắc mình sống nhẹ nhàng.",
+      "en": "Wishes a kind, mild nature; suits a gentle person or a reminder to live calmly."
+    }
+  },
+  {
+    "id": "C-16",
+    "meaning_vi": "Trong sạch, liêm khiết.",
+    "meaning_en": "Probity; honesty and incorruptibility.",
+    "literal_en": "thanh (clear, pure) + liêm (upright, incorruptible)",
+    "tourist_explanation": "Being honest and incorruptible: thanh (clear, pure) with liêm (upright, incorruptible).",
+    "cultural_note": {
+      "en": "In this catalog, Thanh liêm belongs to the section \"Chúc thọ – Sức mạnh – Ý thức\" (Longevity wishes – strength – awareness).",
+      "vi": "Trong bộ chữ này, Thanh liêm thuộc mục Chúc thọ – Sức mạnh – Ý thức."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "trong sạch liêm khiết (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-6E05-5EC9.json",
+        "quote": "Trong sạch, chính trực."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "PROBITY (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-thanh_li%C3%AAm.json",
+        "quote": "incorruptible or upright"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6E05.json",
+        "quote": "trong sạch (nước)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5EC9.json",
+        "quote": "Ngay thẳng, không tham lam"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'PROBITY' written as 'Probity; honesty and incorruptibility.' (typo fixed, or a clarifying phrase added to his word).",
+      "needs family knowledge: Is Thanh liêm written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Honest",
+    "usage": {
+      "vi": "Chữ khuyên giữ lòng trong sạch, liêm khiết; hợp để tặng người làm việc ngay thẳng.",
+      "en": "Encourages a clean, incorruptible character; suits someone who values honest work."
+    }
+  },
+  {
+    "id": "C-17",
+    "meaning_vi": "Thật lòng, thành khẩn; thật tâm mình.",
+    "meaning_en": "Sincerity; being genuine and heartfelt.",
+    "literal_en": "chân (true, genuine) + thành (sincere)",
+    "tourist_explanation": "Being genuine and heartfelt: chân (true, genuine) with thành (sincere).",
+    "cultural_note": {
+      "en": "In this catalog, Chân thành belongs to the section \"Chúc thọ – Sức mạnh – Ý thức\" (Longevity wishes – strength – awareness).",
+      "vi": "Trong bộ chữ này, Chân thành thuộc mục Chúc thọ – Sức mạnh – Ý thức."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "thật tâm mình (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-771F-8AA0.json",
+        "quote": "chân thực, thành khẩn, thật lòng"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "SINCERITY (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-ch%C3%A2n_th%C3%A0nh.json",
+        "quote": "sincere; genuine; heartfelt; honest"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/771F.json",
+        "quote": "thật, thực"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8AA0.json",
+        "quote": "thật thà, thành thật"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'SINCERITY' written as 'Sincerity; being genuine and heartfelt.' (typo fixed, or a clarifying phrase added to his word).",
+      "needs family knowledge: Is Chân thành written or chosen on particular occasions, and what did the word mean to him?",
+      "His printed Vietnamese gloss 'thật tâm mình' is kept after the dictionary wording 'Thật lòng, thành khẩn'."
+    ],
+    "say_en": "Sincere",
+    "usage": {
+      "vi": "Chữ nhắc sống thật lòng, chân thành với mọi người; hợp để tặng bạn bè, người thân.",
+      "en": "A reminder to be genuine and heartfelt with others; suits a friend or family member."
+    }
+  },
+  {
+    "id": "C-18",
+    "meaning_vi": "Tỉnh ra mà hiểu rõ; luôn tìm chân lý.",
+    "meaning_en": "To enlighten; to awaken to understanding.",
+    "literal_en": "giác (to awaken) + ngộ (to understand, to realise)",
+    "tourist_explanation": "Awakening to understanding: giác (to awaken) with ngộ (to understand, to realise).",
+    "cultural_note": {
+      "en": "In this catalog, Giác ngộ belongs to the section \"Chúc thọ – Sức mạnh – Ý thức\" (Longevity wishes – strength – awareness).",
+      "vi": "Trong bộ chữ này, Giác ngộ thuộc mục Chúc thọ – Sức mạnh – Ý thức."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "luôn tìm chân lý (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-89BA-609F.json",
+        "quote": "Tỉnh ra mà hiểu rõ."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+        "quote": "TO ENLIGHTEN (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/w-89BA-609F.json",
+        "quote": "giác ngộ (to rouse, to enlighten, to make conscious)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/89BA.json",
+        "quote": "thức dậy, tỉnh dậy"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/609F.json",
+        "quote": "hiểu"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "His printed gloss 'luôn tìm chân lý' kept and joined with hvdic 'Tỉnh ra mà hiểu rõ.'; printed English 'TO ENLIGHTEN' kept in 'To enlighten; to awaken to understanding'.",
+      "needs family knowledge: Is Giác ngộ written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Awakening",
+    "usage": {
+      "vi": "Chữ nói về sự tỉnh ngộ, hiểu rõ chân lý; hợp cho người đang tìm đạo lý và hiểu biết.",
+      "en": "About waking up to understanding and truth; suits someone seeking insight."
+    }
+  }
+]

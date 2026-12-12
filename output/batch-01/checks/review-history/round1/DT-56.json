@@ -1,0 +1,15 @@
+{
+ "id": "DT-56",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence_note": "'the colour of fresh grass' in tourist_explanation is supported by hvdic 9752 sense 2 ('Cỏ xanh...') and sense 1 ('Thảo sắc nhập liêm thanh'); cite one of them."
+ },
+ "checked_by": "opus"
+}

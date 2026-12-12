@@ -1,0 +1,109 @@
+{
+ "file": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": null,
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 25,
+   "reading": "Tiền Tài",
+   "gloss_vi": null,
+   "english": "HAVE MONEY ON ONE(?)",
+   "char_count": 1,
+   "position": "r1c1"
+  },
+  {
+   "number": 26,
+   "reading": "Tài năng",
+   "gloss_vi": null,
+   "english": "A PERSON OF TALANT",
+   "char_count": 1,
+   "position": "r1c2"
+  },
+  {
+   "number": 27,
+   "reading": "Thuận",
+   "gloss_vi": "(Thuận theo, thuận lợi)",
+   "english": "ADVANTAGE",
+   "char_count": 1,
+   "position": "r1c3"
+  },
+  {
+   "number": 28,
+   "reading": "Vinh",
+   "gloss_vi": "(Giàu sang, hiển đạt, vẻ vang)",
+   "english": "EMINENCE",
+   "char_count": 1,
+   "position": "r2c1"
+  },
+  {
+   "number": 29,
+   "reading": "Quang",
+   "gloss_vi": "(Ánh sáng, sáng sủa, rực rỡ)",
+   "english": "GLORY",
+   "char_count": 1,
+   "position": "r2c2"
+  },
+  {
+   "number": 30,
+   "reading": "Thịnh",
+   "gloss_vi": "(Hưng vượng, phồn vinh, phong phú)",
+   "english": "PROSPEROUS",
+   "char_count": 1,
+   "position": "r2c3"
+  },
+  {
+   "number": 31,
+   "reading": "Thành",
+   "gloss_vi": "(Hoàn thành, đã xong)",
+   "english": "SUCCEED",
+   "char_count": 1,
+   "position": "r3c1"
+  },
+  {
+   "number": 32,
+   "reading": "Đạt",
+   "gloss_vi": "(Hoàn thành mục đích)",
+   "english": "SUCCEED",
+   "char_count": 1,
+   "position": "r3c2"
+  },
+  {
+   "number": 33,
+   "reading": "Phát",
+   "gloss_vi": "(Khai mở, hưng thịnh)",
+   "english": "GROWTH",
+   "char_count": 1,
+   "position": "r3c3"
+  },
+  {
+   "number": 34,
+   "reading": "Hưng",
+   "gloss_vi": "(Nổi lên, làm cho thịnh vượng)",
+   "english": "PROSPEROUS",
+   "char_count": 1,
+   "position": "r4c1"
+  },
+  {
+   "number": 35,
+   "reading": "Huy",
+   "gloss_vi": "(Ánh sáng rực rỡ)",
+   "english": "BRIGHT LIGHT",
+   "char_count": 1,
+   "position": "r4c2"
+  },
+  {
+   "number": 36,
+   "reading": "Hoàng",
+   "gloss_vi": "(Sáng sủa, tương lai tươi sáng)",
+   "english": "BRIGHT FUYURE",
+   "char_count": 1,
+   "position": "r4c3"
+  }
+ ],
+ "partial_entries_visible": "Left: fragment of adjacent page.",
+ "legibility": "fair",
+ "legibility_notes": "Top row washed out by glare. No page number seen."
+}

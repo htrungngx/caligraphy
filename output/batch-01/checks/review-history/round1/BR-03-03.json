@@ -1,0 +1,16 @@
+{
+ "id": "BR-03-03",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence": "chung thủy 終始 is attested as a word (refcache word 終始 chung thủy: Wiktionary Han and qn pages found). Cite the qn page for the 'faithful from beginning to end' part of meaning_en/meaning_vi and narrow the 'family sense' flag to the four-character phrase.",
+  "flags": "The 'family sense' flag says the compound is not attested in hvdic, but `refcache.py word` returns 'unexpected hvdic page' (a fetch/parse error) for 義情終始, not a not-found. Reword to: 'family sense: compound not found in Wiktionary (Chinese and Vietnamese entries) or the web search made; hvdic lookup failed (unexpected page)'."
+ },
+ "checked_by": "opus"
+}

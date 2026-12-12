@@ -1,0 +1,17 @@
+{
+ "id": "DT-43",
+ "chars": [
+  {
+   "order": 1,
+   "char": "緣",
+   "codepoint": "U+7DE3",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "Left 糹 (traditional), right 彖; not 缘. 緣 vs Japanese 縁 not meaningfully distinguishable in this brush form."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg"
+ ]
+}

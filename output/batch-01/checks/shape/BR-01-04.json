@@ -1,0 +1,25 @@
+{
+ "id": "BR-01-04",
+ "chars": [
+  {
+   "order": 1,
+   "char": "順",
+   "codepoint": "U+9806",
+   "confidence": "medium",
+   "matches_ids": null,
+   "note": "Hand-brushed: 川 + 頁 with inner horizontals in the box (頁, traditional), legs written as a loop; not 顺."
+  },
+  {
+   "order": 2,
+   "char": "科",
+   "codepoint": "U+79D1",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg"
+ ]
+}

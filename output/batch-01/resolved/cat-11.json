@@ -1,0 +1,585 @@
+[
+  {
+    "id": "A-19",
+    "page": "cat-11",
+    "number": 19,
+    "reading": "Thuận phát",
+    "characters": [
+      {
+        "char": "順",
+        "codepoint": "U+9806",
+        "reading": "thuận",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "發",
+        "codepoint": "U+767C",
+        "reading": "phát",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Thuận phát(?)",
+      "gloss_vi": "Làm ăn thuận(?) lợi(?)",
+      "english": "FAVORABLE(?) AND PROSPEROUS",
+      "english_pass_a": "FAVORABLE AND PROSPEROUS",
+      "gloss_vi_pass_a": "(Lớn ơn thuận lợi)(?)"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+        "box": [
+          105,
+          140,
+          105,
+          195
+        ],
+        "kind": "catalog",
+        "page": "cat-11"
+      }
+    ],
+    "notes": [
+      "Top row (19-21) is under heavy glare/laminate texture; no alternate image. Characters read from faint strokes. Page bottom row is cropped.",
+      "Vertical, read top to bottom: 順 (thuận) 發 (phát). Heading and gloss text partly unreadable due to glare; no alternate image available."
+    ],
+    "flags": [
+      "needs-human: glare covers the gloss line; we read it as '(Làm ăn thuận lợi)' and the English as 'FAVORABLE AND PROSPEROUS'. Please check against the physical sheet that the gloss words are right, and that the characters are 順發."
+    ],
+    "resolved": true,
+    "resolution": "No alternate photo exists. Under the glare, the heading 'Thuận phát' and both characters can still be read in the full-page view: 順 (川+頁) on top, 發 (癶 over 弓/殳) below. 順發 is the standard compound for thuận phát, so the heading and the characters agree. check_char: 順 thuận and 發 phát each have 4 sources. The gloss is too faint to read with certainty, so it is left to the family."
+  },
+  {
+    "id": "A-20",
+    "page": "cat-11",
+    "number": 20,
+    "reading": "Hanh thông",
+    "characters": [
+      {
+        "char": "亨",
+        "codepoint": "U+4EA8",
+        "reading": "hanh",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "通",
+        "codepoint": "U+901A",
+        "reading": "thông",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Hanh(?) thông(?)",
+      "gloss_vi": "Mọi(?) việc(?) đều(?) thuận(?) lợi(?)",
+      "english": "EVERYTHINGS(?) GOES SMOOTHLY(?)",
+      "english_pass_a": "EVERYTHINGS GOES SMOOTHLY(?)",
+      "gloss_vi_pass_a": "(Mọi việc đều thuận lợi)(?)"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+        "box": [
+          400,
+          160,
+          105,
+          190
+        ],
+        "kind": "catalog",
+        "page": "cat-11"
+      }
+    ],
+    "notes": [
+      "Top row (19-21) is under heavy glare/laminate texture; no alternate image. Characters read from faint strokes. Page bottom row is cropped.",
+      "Vertical, top to bottom: 亨 (hanh) 通 (thông). Glare across whole cell."
+    ],
+    "flags": [
+      "needs-human: glare covers the heading and gloss; we read '20. Hanh thông (Mọi việc đều thuận lợi)' and 'EVERYTHINGS GOES SMOOTHLY' (sic). Please confirm the gloss words and the characters 亨通 against the physical sheet."
+    ],
+    "resolved": true,
+    "resolution": "No alternate photo exists. The full-page view shows 亨 (亠/口/了) over 通 (辶+甬), and the faint heading reads 'Hanh thông'. 亨通 is the standard compound for hanh thông ('everything goes smoothly'), which matches the English. check_char: 亨 hanh and 通 thông each have 4 sources. The gloss line is mostly lost to glare and is left for the family to confirm."
+  },
+  {
+    "id": "A-21",
+    "page": "cat-11",
+    "number": 21,
+    "reading": "Hiển hách",
+    "characters": [
+      {
+        "char": "顯",
+        "codepoint": "U+986F",
+        "reading": "hiển",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "赫",
+        "codepoint": "U+8D6B",
+        "reading": "hách",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Hiển hách",
+      "gloss_vi": "Hiển đạt(?), vẻ vang chói(?) lọi(?)",
+      "english": "GLORIOUS(?); BRILLIANT(?)",
+      "english_pass_a": "GLORIOUS; BRILLIANT(?)",
+      "gloss_vi_pass_a": "(Hiển đạt, và vững chắc lợi)(?)"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+        "box": [
+          680,
+          165,
+          110,
+          215
+        ],
+        "kind": "catalog",
+        "page": "cat-11"
+      }
+    ],
+    "notes": [
+      "Top row (19-21) is under heavy glare/laminate texture; no alternate image. Characters read from faint strokes. Page bottom row is cropped.",
+      "Vertical, top to bottom: 顯 (hiển) 赫 (hách). Glare across whole cell."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "A-22",
+    "page": "cat-11",
+    "number": 22,
+    "reading": "Hưng Long",
+    "characters": [
+      {
+        "char": "興",
+        "codepoint": "U+8208",
+        "reading": "hưng",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "隆",
+        "codepoint": "U+9686",
+        "reading": "long",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Hưng Long",
+      "gloss_vi": "Phát đạt, giàu có",
+      "english": "PROSPERITY",
+      "english_pass_a": "PROSPERITY",
+      "gloss_vi_pass_a": "(Phát đạt, giàu có)"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+        "box": [
+          85,
+          530,
+          105,
+          230
+        ],
+        "kind": "catalog",
+        "page": "cat-11"
+      }
+    ],
+    "notes": [
+      "Vertical, top to bottom: 興 (hưng) 隆 (long)."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "A-23",
+    "page": "cat-11",
+    "number": 23,
+    "reading": "Cường Thịnh",
+    "characters": [
+      {
+        "char": "強",
+        "codepoint": "U+5F37",
+        "reading": "cường",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "盛",
+        "codepoint": "U+76DB",
+        "reading": "thịnh",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Cường Thịnh",
+      "gloss_vi": "Lớn mạnh, thịnh vượng",
+      "english": "PROSVERITY",
+      "english_pass_a": "PROSVERITY",
+      "gloss_vi_pass_a": "(Lớn mạnh, thịnh vượng)"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+        "box": [
+          395,
+          545,
+          105,
+          215
+        ],
+        "kind": "catalog",
+        "page": "cat-11"
+      }
+    ],
+    "notes": [
+      "Vertical, top to bottom: 強 (cường) 盛 (thịnh)."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "A-24",
+    "page": "cat-11",
+    "number": 24,
+    "reading": "Lạc Nghiệp",
+    "characters": [
+      {
+        "char": "樂",
+        "codepoint": "U+6A02",
+        "reading": "lạc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "業",
+        "codepoint": "U+696D",
+        "reading": "nghiệp",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Lạc Nghiệp",
+      "gloss_vi": "Vui với nghề nghiệp",
+      "english": "MADPINESS IN PROPESSION",
+      "english_pass_a": "MADPINESS IN PROPESSION",
+      "gloss_vi_pass_a": "(Vui với nghề nghiệp)"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+        "box": [
+          690,
+          550,
+          100,
+          215
+        ],
+        "kind": "catalog",
+        "page": "cat-11"
+      }
+    ],
+    "notes": [
+      "Vertical, top to bottom: 樂 (lạc) 業 (nghiệp)."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "A-25",
+    "page": "cat-11",
+    "number": 25,
+    "reading": "Thời cơ",
+    "characters": [
+      {
+        "char": "時",
+        "codepoint": "U+6642",
+        "reading": "thời",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "機",
+        "codepoint": "U+6A5F",
+        "reading": "cơ",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Thời cơ",
+      "gloss_vi": "Cơ hội thuận lợi",
+      "english": "OPPORTUNITY ...(?)",
+      "english_pass_a": "OPPORTUNITY (rest cut off at page edge)",
+      "gloss_vi_pass_a": "(Cơ hội thuận lợi)"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+        "box": [
+          55,
+          955,
+          110,
+          260
+        ],
+        "kind": "catalog",
+        "page": "cat-11"
+      }
+    ],
+    "notes": [
+      "Vertical, top to bottom: 時 (thời) 機 (cơ). English text runs off the bottom of the photo; a second line is cut off."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "A-26",
+    "page": "cat-11",
+    "number": 26,
+    "reading": "Khởi nghiệp",
+    "characters": [
+      {
+        "char": "起",
+        "codepoint": "U+8D77",
+        "reading": "khởi",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "業",
+        "codepoint": "U+696D",
+        "reading": "nghiệp",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Khởi nghiệp",
+      "gloss_vi": "Dấy lên sự nghiệpcủa mình",
+      "english": "STATINH CAREER",
+      "english_pass_a": "STATINH CAREER",
+      "gloss_vi_pass_a": "(Dấy lên sự nghiệpcủa mình)"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+        "box": [
+          385,
+          955,
+          100,
+          255
+        ],
+        "kind": "catalog",
+        "page": "cat-11"
+      }
+    ],
+    "notes": [
+      "Vertical, top to bottom: 起 (khởi) 業 (nghiệp)."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "A-27",
+    "page": "cat-11",
+    "number": 27,
+    "reading": "Cơ hội",
+    "characters": [
+      {
+        "char": "機",
+        "codepoint": "U+6A5F",
+        "reading": "cơ",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "會",
+        "codepoint": "U+6703",
+        "reading": "hội",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Cơ hội",
+      "gloss_vi": "Thời may hội nhập",
+      "english": "OPPORTUNITY",
+      "english_pass_a": "OPPORTUNITY",
+      "gloss_vi_pass_a": "(Thời may hội nhập)"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+        "box": [
+          700,
+          955,
+          105,
+          265
+        ],
+        "kind": "catalog",
+        "page": "cat-11"
+      }
+    ],
+    "notes": [
+      "Vertical, top to bottom: 機 (cơ) 會 (hội). Bottom of English text may be cut off."
+    ],
+    "flags": [],
+    "resolved": true
+  }
+]

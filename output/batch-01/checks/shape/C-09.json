@@ -1,0 +1,26 @@
+{
+  "id": "C-09",
+  "chars": [
+    {
+      "order": 1,
+      "char": "豪",
+      "codepoint": "U+8C6A",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "傑",
+      "codepoint": "U+5091",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+    "source/batch-01/1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg"
+  ]
+}

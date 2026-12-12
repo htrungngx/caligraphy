@@ -1,0 +1,41 @@
+{
+  "id": "TN-04",
+  "chars": [
+    {
+      "order": 1,
+      "char": "聰",
+      "codepoint": "U+8070",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "明",
+      "codepoint": "U+660E",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "睿",
+      "codepoint": "U+777F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 4,
+      "char": "智",
+      "codepoint": "U+667A",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg"
+  ]
+}

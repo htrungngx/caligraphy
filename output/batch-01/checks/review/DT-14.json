@@ -1,0 +1,15 @@
+{
+ "id": "DT-14",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 failure fixed: the flag quotes both versions, and 'meaning' and 'affection' have quotes. Style: in tourist_explanation, 'it also means meaning' is clumsy; try 'it can also mean the sense of a word, or the bond of affection between people'."
+ },
+ "checked_by": "opus"
+}

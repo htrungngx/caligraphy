@@ -1,0 +1,16 @@
+{
+ "id": "B-06",
+ "meaning_ok": false,
+ "meaning_issue": "The flag 'family sense: compound not attested in hvdic, Wiktionary' is false for hvdic. hvdic's 康 page lists '“khang lạc” 康樂 yên vui', and the entry's own cultural_note quotes it. hvdic has no word page, but it does attest the compound. The flag must describe what was found (rules 2 and 18).",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "Reword: 'family sense: no word page for 康樂 in hvdic or Wiktionary; hvdic lists it only as an example under 康 (“khang lạc” 康樂 yên vui), which is a character-level ref and can't be cited for meaning.'",
+  "meaning_en": "Style: 'To live healthily and happily ever after' (his 'LIVE HAPPY EVER AFTER' plus the health in his Vietnamese gloss)."
+ },
+ "checked_by": "opus"
+}

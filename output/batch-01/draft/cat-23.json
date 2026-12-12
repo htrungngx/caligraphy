@@ -1,0 +1,654 @@
+[
+  {
+    "id": "TN-10",
+    "meaning_vi": "Mọi việc đều thành công.",
+    "meaning_en": "Success in everything, and at once: instant success.",
+    "literal_en": "mã (horse) + đáo (to arrive) + thành (to accomplish) + công (merit)",
+    "tourist_explanation": "A wish for success as soon as you set out.",
+    "cultural_note": {
+      "en": "English Wiktionary gives the literal gloss in its entry header as: [As soon as] the horse arrives [to the battlefield], there is success. All characters are Sino-Vietnamese (Hán) characters: mã 馬, đáo 到, thành 成, công 功. Page of four-character idioms in the catalog.",
+      "vi": "Wiktionary tiếng Anh nêu nghĩa đen ở đầu mục từ: [As soon as] the horse arrives [to the battlefield], there is success. (ngựa vừa đến [chiến trường] là thành công ngay). Tất cả đều là chữ Hán (âm Hán Việt): mã 馬, đáo 到, thành 成, công 功. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/w-99AC-5230-6210-529F.json",
+        "quote": "mã đáo thành công (to instantly succeed)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "mọi việc đều thành công (printed Vietnamese gloss); EVERYTHING GOTO SUCCESS (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/w-99AC-5230-6210-529F.json",
+        "quote": "mã đáo thành công (to instantly succeed)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "mọi việc đều thành công (printed Vietnamese gloss); EVERYTHING GOTO SUCCESS (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/99AC.json",
+        "quote": "con ngựa"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5230.json",
+        "quote": "đến nơi"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6210.json",
+        "quote": "làm xong, hoàn thành"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/529F.json",
+        "quote": "công lao, thành tích"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "[As soon as] the horse arrives [to the battlefield], there is success."
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "printed English 'EVERYTHING GOTO SUCCESS' reworded to 'Success in everything, and at once: instant success'"
+    ],
+    "say_en": "Quick success",
+    "usage": {
+      "vi": "Lời chúc mọi việc thành công ngay; hợp cho người làm ăn và học sinh.",
+      "en": "A wish for success right away; suits people in business and students."
+    }
+  },
+  {
+    "id": "TN-11",
+    "meaning_vi": "Lòng bình tĩnh, tính khí điềm đạm, hòa nhã (nghĩa trong từ điển). Người viết chú giải: “tâm yên ổn, người khỏe mạnh”.",
+    "meaning_en": "A calm heart and an even, gentle temper (the dictionary sense). The calligrapher's own gloss reads “tâm yên ổn, người khỏe mạnh” (a peaceful heart, a healthy person), and his printed English reads “CALM HEART AND HARMONYSOUL”.",
+    "literal_en": "tâm (heart) + bình (peaceful) + khí (breath, spirit) + hòa (harmony)",
+    "tourist_explanation": "A wish for a calm heart and a gentle, even temper. The calligrapher glosses it “tâm yên ổn, người khỏe mạnh” (a peaceful heart, a healthy person) and prints “CALM HEART AND HARMONYSOUL”.",
+    "cultural_note": {
+      "en": "English Wiktionary gives the sense “even-tempered and good-humored; calm” (English Wiktionary). The calligrapher's own Vietnamese gloss, printed on the page, reads “tâm yên ổn, người khỏe mạnh” (a peaceful heart, a healthy person); his printed English reads “CALM HEART AND HARMONYSOUL”. All characters are Sino-Vietnamese (Hán) characters: tâm 心, bình 平, khí 氣, hòa 和. Page of four-character idioms in the catalog.",
+      "vi": "Wiktionary tiếng Anh giải nghĩa là “even-tempered and good-humored; calm” (bình tĩnh, hòa nhã). Lời chú tiếng Việt của chính người viết, in trên trang, là “tâm yên ổn, người khỏe mạnh”; tiếng Anh in là “CALM HEART AND HARMONYSOUL”. Tất cả đều là chữ Hán (âm Hán Việt): tâm 心, bình 平, khí 氣, hòa 和. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "even-tempered and good-humored; calm"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "tâm yên ổn, người khỏe mạnh (printed Vietnamese gloss); CALM HEART AND HARMONYSOUL (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "even-tempered and good-humored; calm"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "tâm yên ổn, người khỏe mạnh (printed Vietnamese gloss); CALM HEART AND HARMONYSOUL (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5FC3.json",
+        "quote": "lòng"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/5E73.json",
+        "quote": "bình (level, flat, peaceful (in compounds))"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/6C23.json",
+        "quote": "khí (gas; air; spirit)"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/548C.json",
+        "quote": "hoà (peace, harmony)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6C23.json",
+        "quote": "Hơi thở."
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "dictionary sense (Wiktionary: 'even-tempered and good-humored; calm') added next to his printed Vietnamese gloss 'tâm yên ổn, người khỏe mạnh' and printed English 'CALM HEART AND HARMONYSOUL', both kept in the published text and credited to him; no source states a link to qi or health, so none is asserted",
+      "needs family knowledge: does the family read the phrase as including good health, as the printed gloss says, and on what occasions is it brushed?"
+    ],
+    "say_en": "Calm heart",
+    "usage": {
+      "vi": "Lời chúc lòng yên ổn, người khỏe mạnh; hợp để treo trong nhà.",
+      "en": "A wish for a peaceful heart and good health; suits the home."
+    }
+  },
+  {
+    "id": "TN-12",
+    "meaning_vi": "Công danh, sự nghiệp đạt được theo ý muốn.",
+    "meaning_en": "Achieve success and fame: merits accomplished and fame obtained.",
+    "literal_en": "công (merit) + thành (to accomplish) + danh (fame) + toại (to fulfil)",
+    "tourist_explanation": "A wish that one's efforts bring the success and good name one hoped for.",
+    "cultural_note": {
+      "en": "English Wiktionary notes that the phrase appears in the Daodejing (an ancient Chinese classic): when the work is done and one's name is distinguished, to withdraw into obscurity is the way of Heaven; it also quotes a passage from the Mozi (another ancient Chinese classic). All characters are Sino-Vietnamese (Hán) characters: công 功, thành 成, danh 名, toại 遂. Page of four-character idioms in the catalog.",
+      "vi": "Wiktionary tiếng Anh cho biết cụm này xuất hiện trong Đạo Đức Kinh (Daodejing), và trích thêm một đoạn từ sách Mặc Tử (Mozi). Ở Đạo Đức Kinh, câu đầy đủ nói công thành danh toại thì thân lui, đó là đạo của Trời. Tất cả đều là chữ Hán (âm Hán Việt): công 功, thành 成, danh 名, toại 遂. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-c%C3%B4ng_th%C3%A0nh_danh_to%E1%BA%A1i.json",
+        "quote": "(literal) merits accomplished, fame/honor achieved"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "công danh,sự nghiệp đạt được theo ý muốn (printed Vietnamese gloss); ACHIEVE SUCCESS AND FAME (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-c%C3%B4ng_th%C3%A0nh_danh_to%E1%BA%A1i.json",
+        "quote": "(literal) merits accomplished, fame/honor achieved"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "công danh,sự nghiệp đạt được theo ý muốn (printed Vietnamese gloss); ACHIEVE SUCCESS AND FAME (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/529F.json",
+        "quote": "công lao, thành tích"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6210.json",
+        "quote": "làm xong, hoàn thành"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/540D.json",
+        "quote": "danh tiếng"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/9042.json",
+        "quote": "toại (to fulfill; to complete)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "功成、名遂、身退，天之道。 When the work is done, and one's name is becoming distinguished, to withdraw oneself into obscurity is the way of Heaven."
+      }
+    ],
+    "confidence": "high",
+    "flags": [],
+    "say_en": "Success and fame",
+    "usage": {
+      "vi": "Lời chúc công danh, sự nghiệp đạt như ý; hợp cho người đi làm.",
+      "en": "A wish for career success and a good name; suits people at work."
+    }
+  },
+  {
+    "id": "TN-13",
+    "meaning_vi": "Trời giúp đỡ người cần cù.",
+    "meaning_en": "Heaven rewards diligent people; God helps those who help themselves.",
+    "literal_en": "thiên (heaven) + đạo (way) + thù (to repay) + cần (diligent)",
+    "tourist_explanation": "A saying that hard work is rewarded.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: thiên 天, đạo 道, thù 酬, cần 勤. Page of four-character idioms in the catalog.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): thiên 天, đạo 道, thù 酬, cần 勤. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "God rewards those who work hard; God helps those who help themselves"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "trời giúp đỡ người cần cù (printed Vietnamese gloss); HEAVEN REWARDS DILIGENT PEOPLE; GOD HELPS THOSE WHO HELP THEMSELVES (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "God rewards those who work hard; God helps those who help themselves"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "trời giúp đỡ người cần cù (printed Vietnamese gloss); HEAVEN REWARDS DILIGENT PEOPLE; GOD HELPS THOSE WHO HELP THEMSELVES (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5929.json",
+        "quote": "trời, bầu trời"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9053.json",
+        "quote": "1. (Danh) Đường, dòng."
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/916C.json",
+        "quote": "đền đáp lại"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/52E4.json",
+        "quote": "cố hết sức, chăm chỉ, cần cù"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: on what occasions is this phrase brushed or requested?"
+    ],
+    "say_en": "God helps workers",
+    "usage": {
+      "vi": "Lời nhắc rằng trời giúp người cần cù; hợp để khích lệ học trò và người làm việc.",
+      "en": "A reminder that heaven helps the diligent; encourages students and workers."
+    }
+  },
+  {
+    "id": "TN-14",
+    "meaning_vi": "Có tấm lòng trong sáng thì luôn vui vẻ.",
+    "meaning_en": "If you keep a pure heart, you will always be happy.",
+    "literal_en": "thanh (pure) + tâm (heart) + thường (constant) + lạc (joyful)",
+    "tourist_explanation": "A saying that a pure heart brings lasting happiness.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: thanh 清, tâm 心, thường 常, lạc 樂. Compare the related saying 知足常樂 (tri túc thường lạc, “know when you have enough, and the heart is happy for long”), which a Sino-Vietnamese dictionary gives as an example under the character 常. Page of four-character idioms in the catalog.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): thanh 清, tâm 心, thường 常, lạc 樂. Có thể so với câu 知足常樂 (tri túc thường lạc, “biết đủ thì lòng vui lâu mãi”), được một từ điển Hán Việt nêu làm ví dụ ở chữ 常. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "có tấm lòng trong sáng thì luôn vui vẻ (printed Vietnamese gloss); IF YOU APURE HEART, YOU WILL ALWAYS BE HAPPY (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "có tấm lòng trong sáng thì luôn vui vẻ (printed Vietnamese gloss); IF YOU APURE HEART, YOU WILL ALWAYS BE HAPPY (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6E05.json",
+        "quote": "trong sạch (nước)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5FC3.json",
+        "quote": "lòng"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/5E38.json",
+        "quote": "thường (frequent; usual)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6A02.json",
+        "quote": "Vui, thích."
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5E38.json",
+        "quote": "知足常樂 biết đủ thì lòng vui lâu mãi"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "family sense: 清心常樂 has no matching entry in hvdic (not_found), no English Wiktionary Han or Vietnamese page, no zh.wiktionary page and no zh.wikisource hit as a phrase (reference/web/zh-wikisource-search-2026-12-12.md)",
+      "printed English 'IF YOU APURE HEART' corrected to 'If you keep a pure heart'",
+      "needs family knowledge: on what occasions is this phrase brushed or requested?"
+    ],
+    "say_en": "Pure and happy",
+    "usage": {
+      "vi": "Lời nhắc giữ lòng trong sáng thì luôn vui vẻ; hợp để treo trong nhà.",
+      "en": "A reminder that a pure heart stays happy; suits the home."
+    }
+  },
+  {
+    "id": "TN-15",
+    "meaning_vi": "Một điều nhịn, chín sự lành.",
+    "meaning_en": "Patience in one matter brings many good things.",
+    "literal_en": "bách (hundred) + nhẫn (to endure) + thái (peaceful) + hòa (harmony)",
+    "tourist_explanation": "A saying that patience and forbearance bring good things.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: bách 百, nhẫn 忍, thái 泰, hòa 和. Page of four-character idioms in the catalog.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): bách 百, nhẫn 忍, thái 泰, hòa 和. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "một điều nhịn, chín sự lành (printed Vietnamese gloss); A PATIENT THING BRINGS GOODTHINGS (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "một điều nhịn, chín sự lành (printed Vietnamese gloss); A PATIENT THING BRINGS GOODTHINGS (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/767E.json",
+        "quote": "trăm, 100"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5FCD.json",
+        "quote": "chịu đựng, nhẫn nhịn"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6CF0.json",
+        "quote": "bình yên, thản nhiên"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/548C.json",
+        "quote": "hoà (peace, harmony)"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "family sense: 百忍泰和 has no matching entry in hvdic (not_found), no English Wiktionary Han or Vietnamese page, no zh.wiktionary page and no zh.wikisource hit as a phrase (reference/web/zh-wikisource-search-2026-12-12.md)",
+      "printed English 'A PATIENT THING BRINGS GOODTHINGS' reworded to 'Patience in one matter brings many good things' to follow the printed Vietnamese saying 'một điều nhịn, chín sự lành' (one forbearance, nine goods)",
+      "needs family knowledge: on what occasions is this phrase brushed or requested, and is the Vietnamese saying a gloss or an equivalent proverb?"
+    ],
+    "say_en": "Patience pays",
+    "usage": {
+      "vi": "Lời nhắc một điều nhịn là chín điều lành; hợp để treo trong nhà.",
+      "en": "A reminder that patience brings good things; suits the home."
+    }
+  },
+  {
+    "id": "TN-16",
+    "meaning_vi": "Cùng nhau sống đến già trăm tuổi.",
+    "meaning_en": "To live together to a hundred years old: to grow old together.",
+    "literal_en": "bách (hundred) + niên (year) + giai (all, together) + lão (old)",
+    "tourist_explanation": "A wish for a lifelong marriage: to grow old together over a hundred years.",
+    "cultural_note": {
+      "en": "The Nguyễn Quốc Hùng dictionary describes this phrase, written with the character 偕 (giai, 'together'), as an expression of lasting marital love, commonly used as a wish at weddings. The catalog prints 皆 (giai, 'all') in its place; the two characters share the same Sino-Vietnamese reading. All characters are Sino-Vietnamese (Hán) characters: bách 百, niên 年, giai 皆, lão 老. Page of four-character idioms in the catalog.",
+      "vi": "Từ điển Nguyễn Quốc Hùng mô tả cụm này, viết với chữ 偕 (giai, cùng), là chỉ tình vợ chồng bền chặt, thường dùng làm lời chúc trong đám cưới. Bộ chữ viết chữ 皆 (giai, “đều”), có cùng âm Hán Việt. Tất cả đều là chữ Hán (âm Hán Việt): bách 百, niên 年, giai 皆, lão 老. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-b%C3%A1ch_ni%C3%AAn_giai_l%C3%A3o.json",
+        "quote": "to grow old together"
+      },
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-767E-5E74-5055-8001.json",
+        "quote": "Trăm năm cùng già. Chỉ tình vợ chồng bền chặt."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "cùng nhau sống đến già trăm tuổi (printed Vietnamese gloss); LIVING TOGETHER TO BE A HUNDRED YEARS OLD (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-b%C3%A1ch_ni%C3%AAn_giai_l%C3%A3o.json",
+        "quote": "to grow old together"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-767E-5E74-5055-8001.json",
+        "quote": "Trăm năm cùng già. Chỉ tình vợ chồng bền chặt."
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "cùng nhau sống đến già trăm tuổi (printed Vietnamese gloss); LIVING TOGETHER TO BE A HUNDRED YEARS OLD (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/767E.json",
+        "quote": "trăm, 100"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5E74.json",
+        "quote": "năm"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/7686.json",
+        "quote": "Đều, cùng, khắp"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8001.json",
+        "quote": "già, nhiều tuổi"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-767E-5E74-5055-8001.json",
+        "quote": "Trăm năm cùng già. Chỉ tình vợ chồng bền chặt. Thường dùng lời chúc trong đám cưới."
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "printed English 'LIVING TOGETHER TO BE A HUNDRED YEARS OLD' reworded to 'To live together to a hundred years old: to grow old together' (his Vietnamese gloss is kept)",
+      "printed character 皆 (giai; hvdic: 'cùng, đồng thời') kept as printed; the dictionary entries found for this phrase (hvdic, Wiktionary) are written 百年偕老 with 偕 (hvdic: 'đều, cùng'), so the meaning is taken from them",
+      "needs family knowledge: printed 皆 (giai) kept as brushed; should it be corrected to 偕 as in the dictionary entries, and on what occasions is the phrase brushed or requested?"
+    ],
+    "say_en": "Grow old together",
+    "usage": {
+      "vi": "Lời chúc vợ chồng bền chặt, sống đến già bên nhau; thường dùng làm lời chúc trong đám cưới.",
+      "en": "A wish for a couple to grow old together; commonly used as a wedding blessing."
+    }
+  },
+  {
+    "id": "TN-17",
+    "meaning_vi": "Phúc tốt đầy nhà.",
+    "meaning_en": "Good blessings fill the house.",
+    "literal_en": "mãn (full) + đường (hall) + cát (auspicious) + khánh (celebration)",
+    "tourist_explanation": "A wish that good fortune and joy fill the whole house.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: mãn 滿, đường 堂, cát 吉, khánh 慶. Page of four-character idioms in the catalog.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): mãn 滿, đường 堂, cát 吉, khánh 慶. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "Phúc tốt đầy nhà (printed Vietnamese gloss); GOOD BLESSINGS FILL THE HOUSE (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "Phúc tốt đầy nhà (printed Vietnamese gloss); GOOD BLESSINGS FILL THE HOUSE (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6EFF.json",
+        "quote": "đầy"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5802.json",
+        "quote": "nhà chính, gian nhà giữa"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5409.json",
+        "quote": "tốt lành"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6176.json",
+        "quote": "mừng, chúc mừng"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "family sense: 滿堂吉慶 has no matching entry in hvdic (not_found), no English Wiktionary Han or Vietnamese page and no zh.wiktionary page; on zh.wikisource it occurs without a definition, e.g. in a 1947 Shenbao newspaper essay recalling a household altar ('從前貼着的「滿堂吉慶」', reference/web/zh-wikisource-search-2026-12-12.md); the meaning rests on the printed gloss",
+      "needs family knowledge: on what occasions is this phrase brushed or requested?"
+    ],
+    "say_en": "Blessings at home",
+    "usage": {
+      "vi": "Lời chúc phúc lành đầy nhà; hợp làm lời chúc đầu năm cho gia đình.",
+      "en": "A wish for good blessings to fill the house; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "TN-18",
+    "meaning_vi": "Lấy sự hòa thuận làm trọng.",
+    "meaning_en": "Take harmony as most important; to prize and maintain harmony.",
+    "literal_en": "dĩ (to take) + hòa (harmony) + vi (to make, to regard as) + quý (valuable)",
+    "tourist_explanation": "A saying that living in harmony is what matters most.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: dĩ 以, hòa 和, vi 為, quý 貴. Page of four-character idioms in the catalog.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): dĩ 以, hòa 和, vi 為, quý 貴. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "to prize and maintain harmony"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "lấy sự hòa thuận làm trọng (printed Vietnamese gloss); TAKE HARMONY WITH EACH OTHER AS IMPORTANT THINGS (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "to prize and maintain harmony"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+        "quote": "lấy sự hòa thuận làm trọng (printed Vietnamese gloss); TAKE HARMONY WITH EACH OTHER AS IMPORTANT THINGS (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/4EE5.json",
+        "quote": "dùng, sử dụng"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/548C.json",
+        "quote": "hoà (peace, harmony)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/70BA.json",
+        "quote": "(Động) Làm."
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8CB4.json",
+        "quote": "quý giá"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "printed English 'TAKE HARMONY WITH EACH OTHER AS IMPORTANT THINGS' tightened to 'Take harmony as most important'",
+      "needs family knowledge: on what occasions is this phrase brushed or requested?"
+    ],
+    "say_en": "Harmony first",
+    "usage": {
+      "vi": "Lời nhắc lấy hòa thuận làm trọng; hợp để treo trong nhà.",
+      "en": "A reminder to value harmony above all; suits the home."
+    }
+  }
+]

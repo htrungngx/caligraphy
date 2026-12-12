@@ -1,0 +1,85 @@
+{
+ "file": "1784889343337_4177010543789007041_4177010543789007041_44497a27ee546a2394f2d07df4e4e777.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": "16",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 10,
+   "reading": "Kiên định",
+   "gloss_vi": "Vững vàng",
+   "english": "FIRMNESS",
+   "char_count": 2,
+   "position": "row1/col1"
+  },
+  {
+   "number": 11,
+   "reading": "Khát vọng",
+   "gloss_vi": "Sự trông ngóng(?) ...ao(?)",
+   "english": "ASPIRATION",
+   "char_count": 2,
+   "position": "row1/col2"
+  },
+  {
+   "number": 12,
+   "reading": "Minh tuệ",
+   "gloss_vi": "Trí sáng",
+   "english": "INTERLIGENT",
+   "char_count": 2,
+   "position": "row1/col3"
+  },
+  {
+   "number": 13,
+   "reading": "Hiếu Thuận",
+   "gloss_vi": "Hiếu thuận với cha mẹ",
+   "english": "DUTIFUN TO MIENTS",
+   "char_count": 2,
+   "position": "row2/col1"
+  },
+  {
+   "number": 14,
+   "reading": "Toàn thắng",
+   "gloss_vi": "Thắng toàn vẹn",
+   "english": "COMPLETE VICTORY",
+   "char_count": 2,
+   "position": "row2/col2"
+  },
+  {
+   "number": 15,
+   "reading": "Thành Công",
+   "gloss_vi": "Hoàn thành công việc",
+   "english": "SUCCESS",
+   "char_count": 2,
+   "position": "row2/col3"
+  },
+  {
+   "number": 16,
+   "reading": "Như ý",
+   "gloss_vi": "Được như ý muốn",
+   "english": "YOUR LIKING",
+   "char_count": 2,
+   "position": "row3/col1"
+  },
+  {
+   "number": 17,
+   "reading": "Ý chí",
+   "gloss_vi": "Chí cao,có ý thức&bền chí",
+   "english": "STRONG WILL",
+   "char_count": 2,
+   "position": "row3/col2"
+  },
+  {
+   "number": 18,
+   "reading": "Chiết quế",
+   "gloss_vi": "Quyết chí khi đi thi",
+   "english": "PASSING EXAMINATIONS",
+   "char_count": 2,
+   "position": "row3/col3"
+  }
+ ],
+ "partial_entries_visible": "Adjacent page edge at right.",
+ "legibility": "good",
+ "legibility_notes": "Duplicate shot of page 16, cropped at bottom: row 3 English text cut off (partially visible). Glare on entries 11, 12."
+}

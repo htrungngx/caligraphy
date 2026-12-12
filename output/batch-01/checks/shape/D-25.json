@@ -1,0 +1,25 @@
+{
+  "id": "D-25",
+  "chars": [
+    {
+      "order": 1,
+      "char": "家",
+      "codepoint": "U+5BB6",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "教",
+      "codepoint": "U+6559",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "Cursive form; left component reads as 孝-type (土+丿+子), i.e. 教 rather than 敎 U+654E"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg"
+  ]
+}

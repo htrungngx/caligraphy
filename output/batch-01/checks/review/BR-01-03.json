@@ -1,0 +1,15 @@
+{
+ "id": "BR-01-03",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 failure fixed: May mắn (good luck) and Trạng nguyên (first laureate of the old palace examination) are glossed. Build-level, not a draft fault: the auto-added calligrapher_gloss.legibility text from tools/build.py (UNSURE_VI 'Bản in chưa đọc rõ (ảnh bị lóa/khuất)…') does not fit this page. The page is handwritten, so 'bản in' (the print) is wrong. The brush-01 photo has no glare. The only doubt is one accent mark in 'cầu'. Suggest a brush-page wording such as 'Một chữ viết tay chưa rõ dấu; chờ gia đình xác nhận.' / 'One handwritten word is not fully clear; awaiting the family's reading.'"
+ },
+ "checked_by": "opus"
+}

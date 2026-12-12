@@ -1,0 +1,41 @@
+{
+  "id": "TN-12",
+  "chars": [
+    {
+      "order": 1,
+      "char": "功",
+      "codepoint": "U+529F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "成",
+      "codepoint": "U+6210",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "名",
+      "codepoint": "U+540D",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 4,
+      "char": "遂",
+      "codepoint": "U+9042",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg"
+  ]
+}

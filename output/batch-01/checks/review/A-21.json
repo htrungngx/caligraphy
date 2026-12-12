@@ -1,0 +1,15 @@
+{
+ "id": "A-21",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 fixes confirmed. The glare-covered lines are withheld with the legibility note. The cultural_note now keeps to hiển hách (Nôm Foundation lookup, plus the Nguyễn Quốc Hùng definition, which is cited). The new flag correctly records that the VNPF evidence quote keeps the source's typos verbatim."
+ },
+ "checked_by": "opus"
+}

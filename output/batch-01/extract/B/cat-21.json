@@ -1,0 +1,318 @@
+{
+  "page_id": "cat-21",
+  "pass": "B",
+  "images_used": [
+    "1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 1,
+      "reading": "Vinh hoa",
+      "gloss_vi": "vinh quang rạng rỡ",
+      "english_printed": "EMINENCE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "榮",
+          "codepoint": "U+69AE",
+          "components": "⿱𤇾木",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "華",
+          "codepoint": "U+83EF",
+          "components": "⿱艹𠌶",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        210,
+        140,
+        75,
+        180
+      ],
+      "notes": "Top to bottom: 榮 = Vinh, 華 = hoa."
+    },
+    {
+      "number": 2,
+      "reading": "Phúc lộc",
+      "gloss_vi": "chúc được Phúc và Lộc",
+      "english_printed": "BLESSING AND PROFIT",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "福",
+          "codepoint": "U+798F",
+          "components": "⿰礻畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "禄",
+          "codepoint": "U+7984",
+          "components": "⿰礻录",
+          "confidence": "medium",
+          "candidates": [
+            "U+797F 祿"
+          ],
+          "note": "Left radical drawn as 礻 (ネ shape), matching U+7984; traditional 祿 U+797F differs only in radical/phonetic styling."
+        }
+      ],
+      "box": [
+        440,
+        145,
+        75,
+        165
+      ],
+      "notes": "Top to bottom: 福 = Phúc, 禄 = lộc. English on two lines."
+    },
+    {
+      "number": 3,
+      "reading": "Chấn hưng",
+      "gloss_vi": "phát đạt lên, giàu lên",
+      "english_printed": "IMPROVING WEALTH",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "振",
+          "codepoint": "U+632F",
+          "components": "⿰扌辰",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "興",
+          "codepoint": "U+8208",
+          "components": "⿳⿲𦥑同一八",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        665,
+        145,
+        80,
+        160
+      ],
+      "notes": "Top to bottom: 振 = Chấn, 興 = hưng. English on two lines."
+    },
+    {
+      "number": 4,
+      "reading": "Vinh quang",
+      "gloss_vi": "vẻ vang việc làm",
+      "english_printed": "GLORY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "榮",
+          "codepoint": "U+69AE",
+          "components": "⿱𤇾木",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "光",
+          "codepoint": "U+5149",
+          "components": "⿱⺌兀",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        205,
+        440,
+        80,
+        170
+      ],
+      "notes": "Top to bottom: 榮 = Vinh, 光 = quang."
+    },
+    {
+      "number": 5,
+      "reading": "Phú quý",
+      "gloss_vi": "giàu có và sang trọng",
+      "english_printed": "RICHES AND HONOURS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "富",
+          "codepoint": "U+5BCC",
+          "components": "⿱宀畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "貴",
+          "codepoint": "U+8CB4",
+          "components": "⿱⿻中一貝",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        445,
+        430,
+        70,
+        165
+      ],
+      "notes": "Top to bottom: 富 = Phú, 貴 = quý. English on two lines, double space 'RICHES  AND'."
+    },
+    {
+      "number": 6,
+      "reading": "Dư dật",
+      "gloss_vi": "của cải dồi dào",
+      "english_printed": "ABUNDANT PROPERTY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "餘",
+          "codepoint": "U+9918",
+          "components": "⿰飠余",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "溢",
+          "codepoint": "U+6EA2",
+          "components": "⿰氵益",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        670,
+        435,
+        80,
+        165
+      ],
+      "notes": "Top to bottom: 餘 = Dư, 溢 = dật. English on two lines."
+    },
+    {
+      "number": 7,
+      "reading": "Mãn nguyện",
+      "gloss_vi": "vừa lòng",
+      "english_printed": "HAVE ONES WISHES FULFILLED BE FULYSATISFIED",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "滿",
+          "codepoint": "U+6EFF",
+          "components": "⿰氵㒼",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "愿",
+          "codepoint": "U+613F",
+          "components": "⿱原心",
+          "confidence": "high",
+          "candidates": [],
+          "note": "Clearly 原 over 心 (not 願 with 頁 as in entry 8)."
+        }
+      ],
+      "box": [
+        195,
+        745,
+        75,
+        170
+      ],
+      "notes": "Top to bottom: 滿 = Mãn, 愿 = nguyện. English on three lines, typos 'ONES' and 'FULYSATISFIED' kept as printed."
+    },
+    {
+      "number": 8,
+      "reading": "Toại nguyện",
+      "gloss_vi": "đạt được niềm mong ước",
+      "english_printed": "FULY ONES WISHES (SATISFACTION)",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "遂",
+          "codepoint": "U+9042",
+          "components": "⿺辶㒸",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "願",
+          "codepoint": "U+9858",
+          "components": "⿰原頁",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        440,
+        750,
+        80,
+        170
+      ],
+      "notes": "Top to bottom: 遂 = Toại, 願 = nguyện. English on two lines; typo 'FULY' kept."
+    },
+    {
+      "number": 9,
+      "reading": "Vinh hạnh",
+      "gloss_vi": "vẻ vang và may mắn",
+      "english_printed": "GLORY AND LUCK",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "榮",
+          "codepoint": "U+69AE",
+          "components": "⿱𤇾木",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "幸",
+          "codepoint": "U+5E78",
+          "components": "⿱土𢆉",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        690,
+        750,
+        80,
+        190
+      ],
+      "notes": "Top to bottom: 榮 = Vinh, 幸 = hạnh. English printed with double space 'AND  LUCK'."
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+[
+  {
+    "id": "B-10",
+    "page": "cat-13",
+    "number": 10,
+    "reading": "Diễm Phúc",
+    "characters": [
+      {
+        "char": "艷",
+        "codepoint": "U+8277",
+        "reading": "diễm",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "福",
+        "codepoint": "U+798F",
+        "reading": "phúc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Diễm Phúc",
+      "gloss_vi": "có phúc tuyệt đẹp",
+      "english": "FELICITY",
+      "english_pass_a": "FELICITY",
+      "gloss_vi_pass_a": "có phúc tuyệt đẹp"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+        "box": [
+          210,
+          170,
+          85,
+          160
+        ],
+        "kind": "catalog",
+        "page": "cat-13"
+      },
+      {
+        "image": "1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg",
+        "kind": "catalog",
+        "page": "cat-13",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 艷 = Diễm, 福 = Phúc."
+    ],
+    "flags": [],
+    "resolved": true,
+    "resolution": "Pass A read 豔 and pass B read 艷. The calligraphic glyph has 豐 (dense 丰丰 inside 曲, over 豆) at the left and top, and 色 at the right: ⺈ on top, with 巴's long 乚 hook sweeping under the whole character. There is no 盍 (去 over 皿), so it is not 豔. The full 豐 top rules out 艶 (豊+色). Compared with a Songti TC rendering of 艷/豔. Printed form 艷 U+8277. check_char: diễm has 4 sources. The older printing (alternate photo) is consistent but under glare."
+  },
+  {
+    "id": "B-11",
+    "page": "cat-13",
+    "number": 11,
+    "reading": "Toại tâm",
+    "characters": [
+      {
+        "char": "遂",
+        "codepoint": "U+9042",
+        "reading": "toại",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "心",
+        "codepoint": "U+5FC3",
+        "reading": "tâm",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Toại tâm",
+      "gloss_vi": "bằng lòng của mình",
+      "english": "SATISFACTION",
+      "english_pass_a": "SATISFACTION",
+      "gloss_vi_pass_a": "bằng lòng của mình"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+        "box": [
+          435,
+          180,
+          75,
+          145
+        ],
+        "kind": "catalog",
+        "page": "cat-13"
+      },
+      {
+        "image": "1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg",
+        "kind": "catalog",
+        "page": "cat-13",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 遂 = Toại, 心 = tâm."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-12",
+    "page": "cat-13",
+    "number": 12,
+    "reading": "Phúc lai",
+    "characters": [
+      {
+        "char": "福",
+        "codepoint": "U+798F",
+        "reading": "phúc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "来",
+        "codepoint": "U+6765",
+        "reading": "lai",
+        "script": "han",
+        "lookup_char": "來",
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Phúc lai",
+      "gloss_vi": "sự tốt lành lại đến",
+      "english": "HAPPINESS COMES",
+      "english_pass_a": "HAPPINESS COMES",
+      "gloss_vi_pass_a": "sự tốt lành lại đến"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+        "box": [
+          640,
+          170,
+          80,
+          160
+        ],
+        "kind": "catalog",
+        "page": "cat-13"
+      },
+      {
+        "image": "1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg",
+        "kind": "catalog",
+        "page": "cat-13",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 福 = Phúc, 来 = lai."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-13",
+    "page": "cat-13",
+    "number": 13,
+    "reading": "Lương duyên",
+    "characters": [
+      {
+        "char": "良",
+        "codepoint": "U+826F",
+        "reading": "lương",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "缘",
+        "codepoint": "U+7F18",
+        "reading": "duyên",
+        "script": "han",
+        "lookup_char": "緣",
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Lương duyên",
+      "gloss_vi": "hôn nhân tốt đẹp",
+      "english": "HAPPY MARRIAGE",
+      "english_pass_a": "HAPPY MARRIAGE",
+      "gloss_vi_pass_a": "hôn nhân tốt đẹp"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+        "box": [
+          210,
+          445,
+          80,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-13"
+      },
+      {
+        "image": "1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg",
+        "kind": "catalog",
+        "page": "cat-13",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 良 = Lương, 缘 = duyên."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-14",
+    "page": "cat-13",
+    "number": 14,
+    "reading": "Hồng dực",
+    "characters": [
+      {
+        "char": "鴻",
+        "codepoint": "U+9D3B",
+        "reading": "hồng",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "翼",
+        "codepoint": "U+7FFC",
+        "reading": "dực",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Hồng dực",
+      "gloss_vi": "chim Hồng bay cao",
+      "english": "PLAMINGO FLYING HIGH",
+      "english_pass_a": "PLAMINGO FLYING HIGH",
+      "gloss_vi_pass_a": "chim Hồng bay cao"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+        "box": [
+          440,
+          445,
+          80,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-13"
+      },
+      {
+        "image": "1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg",
+        "kind": "catalog",
+        "page": "cat-13",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 鴻 = Hồng, 翼 = dực. 'PLAMINGO' (typo for FLAMINGO) kept as printed; English on two lines."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-15",
+    "page": "cat-13",
+    "number": 15,
+    "reading": "Đại Lợi",
+    "characters": [
+      {
+        "char": "大",
+        "codepoint": "U+5927",
+        "reading": "đại",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "利",
+        "codepoint": "U+5229",
+        "reading": "lợi",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Đại Lợi",
+      "gloss_vi": "có được lợi lớn",
+      "english": "GREAT ADVANTAGE",
+      "english_pass_a": "GREAT ADVANTAGE",
+      "gloss_vi_pass_a": "có được lợi lớn"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+        "box": [
+          655,
+          440,
+          75,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-13"
+      },
+      {
+        "image": "1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg",
+        "kind": "catalog",
+        "page": "cat-13",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 大 = Đại, 利 = Lợi."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-16",
+    "page": "cat-13",
+    "number": 16,
+    "reading": "Tích thiện",
+    "characters": [
+      {
+        "char": "積",
+        "codepoint": "U+7A4D",
+        "reading": "tích",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "善",
+        "codepoint": "U+5584",
+        "reading": "thiện",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Tích thiện",
+      "gloss_vi": "luôn làm điều tốt",
+      "english": "DOING GOOD THINGS",
+      "english_pass_a": "DOING GOOD THINGS",
+      "gloss_vi_pass_a": "luôn làm điều tốt"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+        "box": [
+          205,
+          750,
+          75,
+          195
+        ],
+        "kind": "catalog",
+        "page": "cat-13"
+      },
+      {
+        "image": "1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg",
+        "kind": "catalog",
+        "page": "cat-13",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 積 = Tích, 善 = thiện. English on two lines."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-17",
+    "page": "cat-13",
+    "number": 17,
+    "reading": "Thiện chí",
+    "characters": [
+      {
+        "char": "善",
+        "codepoint": "U+5584",
+        "reading": "thiện",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "志",
+        "codepoint": "U+5FD7",
+        "reading": "chí",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Thiện chí",
+      "gloss_vi": "có chí hướng tốt lành",
+      "english": "GOODWILL",
+      "english_pass_a": "GOODWILL",
+      "gloss_vi_pass_a": "có chí hướng tốt lành"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+        "box": [
+          440,
+          750,
+          80,
+          180
+        ],
+        "kind": "catalog",
+        "page": "cat-13"
+      },
+      {
+        "image": "1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg",
+        "kind": "catalog",
+        "page": "cat-13",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 善 = Thiện, 志 = chí."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-18",
+    "page": "cat-13",
+    "number": 18,
+    "reading": "Thiện Tâm",
+    "characters": [
+      {
+        "char": "善",
+        "codepoint": "U+5584",
+        "reading": "thiện",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "心",
+        "codepoint": "U+5FC3",
+        "reading": "tâm",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Thiện Tâm",
+      "gloss_vi": "có tấm lòng từ thiện",
+      "english": "KIND HEART",
+      "english_pass_a": "KIND HEART",
+      "gloss_vi_pass_a": "có tấm lòng từ thiện"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+        "box": [
+          670,
+          750,
+          80,
+          175
+        ],
+        "kind": "catalog",
+        "page": "cat-13"
+      },
+      {
+        "image": "1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg",
+        "kind": "catalog",
+        "page": "cat-13",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 善 = Thiện, 心 = Tâm."
+    ],
+    "flags": [],
+    "resolved": true
+  }
+]

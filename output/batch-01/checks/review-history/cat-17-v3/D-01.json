@@ -1,0 +1,16 @@
+{
+ "id": "D-01",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "Rule 8: the English cultural_note leaves Vietnamese terms unglossed: 'Đăng khoa' and 'Đậu' in 'asked for words such as Đỗ đạt, Đăng khoa or Đậu'.",
+ "cultural_ok": true,
+ "cultural_issue": "Claims re-verified verbatim against the live Tiền Phong (2011-07-03) and Tuổi Trẻ (2025-01-30) pages (saved to reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md). Minor: the 'resolved' evidence quote is a paraphrase, not the exact text of resolved/cat-17.json; quote the resolution string exactly.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "... asked for words such as Đỗ đạt, Đăng khoa ('to pass the examinations') or Đậu ('pass') ...",
+  "evidence[resolved].quote": "杜 marked nom: used for the sound of Vietnamese đỗ \"to pass an exam\"; its Hán meaning is a pear tree / to block."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "D-05",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "The 'family sense' flag is not strictly required: hvdic (Nguyễn Quốc Hùng) and the catalog give two sources. Rewording it to 'compound attested only in hvdic (NQH) and the catalog; absent from Wiktionary' would be more accurate. This is a style point, not a failure."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "D-10",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "None required. Style only: the tourist_explanation repeats meaning_en and literal_en mechanically; a short natural sentence (as in the D-05 pilot) would read better."
+ },
+ "checked_by": "opus"
+}

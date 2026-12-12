@@ -1,0 +1,25 @@
+{
+  "id": "A-25",
+  "chars": [
+    {
+      "order": 1,
+      "char": "時",
+      "codepoint": "U+6642",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "機",
+      "codepoint": "U+6A5F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg"
+  ]
+}

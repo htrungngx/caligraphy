@@ -1,0 +1,481 @@
+[
+ {
+  "id": "DT-64",
+  "page": "cat-08",
+  "number": 64,
+  "reading": "Huệ",
+  "characters": [
+   {
+    "char": "惠",
+    "codepoint": "U+60E0",
+    "reading": "huệ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Huệ",
+   "gloss_vi": "lòng nhân ái, ơn huệ",
+   "english": "COMPASSION",
+   "english_pass_a": "COMPASSION",
+   "gloss_vi_pass_a": "lòng nhân ái, ơn huệ"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "box": [
+     215,
+     195,
+     115,
+     125
+    ],
+    "kind": "catalog",
+    "page": "cat-08"
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-08",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-65",
+  "page": "cat-08",
+  "number": 65,
+  "reading": "Vĩ",
+  "characters": [
+   {
+    "char": "偉",
+    "codepoint": "U+5049",
+    "reading": "vĩ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Vĩ",
+   "gloss_vi": "lớn, quý báu hiếm có",
+   "english": "GREAT; HIGHLY VALUABLE",
+   "english_pass_a": "GREAT; HIGHLY VALUABLE",
+   "gloss_vi_pass_a": "lớn, quý báu hiếm có"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "box": [
+     455,
+     215,
+     100,
+     120
+    ],
+    "kind": "catalog",
+    "page": "cat-08"
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-08",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-66",
+  "page": "cat-08",
+  "number": 66,
+  "reading": "Mẫn",
+  "characters": [
+   {
+    "char": "敏",
+    "codepoint": "U+654F",
+    "reading": "mẫn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Mẫn",
+   "gloss_vi": "nhanh nhẹn, thông minh",
+   "english": "AGILE AND SMART",
+   "english_pass_a": "AGILE AND SMART",
+   "gloss_vi_pass_a": "nhanh nhẹn, thông minh"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "box": [
+     690,
+     220,
+     120,
+     115
+    ],
+    "kind": "catalog",
+    "page": "cat-08"
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-08",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-67",
+  "page": "cat-08",
+  "number": 67,
+  "reading": "Hoa",
+  "characters": [
+   {
+    "char": "華",
+    "codepoint": "U+83EF",
+    "reading": "hoa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hoa",
+   "gloss_vi": "(tốt đẹp, rực rỡ) phồn thịnh",
+   "english": "BRILLIANTLY NICE",
+   "english_pass_a": "BRILLIANTLY NICE",
+   "gloss_vi_pass_a": "tốt đẹp, rực rỡ phồn thịnh"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "box": [
+     210,
+     560,
+     115,
+     125
+    ],
+    "kind": "catalog",
+    "page": "cat-08"
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-08",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Gloss printed as '(tốt đẹp, rực rỡ)' with 'phồn thịnh' on the next line outside the parentheses; kept as printed."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-68",
+  "page": "cat-08",
+  "number": 68,
+  "reading": "Hỉ",
+  "characters": [
+   {
+    "char": "喜",
+    "codepoint": "U+559C",
+    "reading": "hỉ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hỉ",
+   "gloss_vi": "việc tốt lành, vui mừng",
+   "english": "REJOISING",
+   "english_pass_a": "REJOISING",
+   "gloss_vi_pass_a": "việc tốt lành, vui mừng"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "box": [
+     450,
+     555,
+     115,
+     120
+    ],
+    "kind": "catalog",
+    "page": "cat-08"
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-08",
+    "box": null
+   }
+  ],
+  "notes": [
+   "English typo 'REJOISING' kept as printed."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-69",
+  "page": "cat-08",
+  "number": 69,
+  "reading": "Hinh",
+  "characters": [
+   {
+    "char": "馨",
+    "codepoint": "U+99A8",
+    "reading": "hinh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hinh",
+   "gloss_vi": "mùi hương bay xa, tiếng thơm truyền mãi mãi",
+   "english": "THE FRAGRANCE SPREADS FOREVER",
+   "english_pass_a": "THE FRAGRANCE SPREADS FOREVER",
+   "gloss_vi_pass_a": "mùi hương bay xa, tiếng thơm truyền mãi mãi"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "box": [
+     695,
+     550,
+     120,
+     120
+    ],
+    "kind": "catalog",
+    "page": "cat-08"
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-08",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-70",
+  "page": "cat-08",
+  "number": 70,
+  "reading": "Khôi",
+  "characters": [
+   {
+    "char": "魁",
+    "codepoint": "U+9B41",
+    "reading": "khôi",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Khôi",
+   "gloss_vi": "đầu sỏ, người đỗ đầu",
+   "english": "TOP THE EXAM",
+   "english_pass_a": "TOP THE EXAM",
+   "gloss_vi_pass_a": "đầu sỏ, người đỗ đầu"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "box": [
+     200,
+     860,
+     125,
+     125
+    ],
+    "kind": "catalog",
+    "page": "cat-08"
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-08",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-71",
+  "page": "cat-08",
+  "number": 71,
+  "reading": "Gia",
+  "characters": [
+   {
+    "char": "嘉",
+    "codepoint": "U+5609",
+    "reading": "gia",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Gia",
+   "gloss_vi": "tốt đẹp, phúc lành",
+   "english": "GOOD;  BLESSING",
+   "english_pass_a": "GOOD; BLESSING",
+   "gloss_vi_pass_a": "tốt đẹp, phúc lành"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "box": [
+     450,
+     870,
+     115,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-08"
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-08",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-72",
+  "page": "cat-08",
+  "number": 72,
+  "reading": "Nhã",
+  "characters": [
+   {
+    "char": "雅",
+    "codepoint": "U+96C5",
+    "reading": "nhã",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Nhã",
+   "gloss_vi": "thanh cao, lịch sự,nhã nhặn",
+   "english": "COURTEOUS; MODEST",
+   "english_pass_a": "COURTEOUS; MODEST",
+   "gloss_vi_pass_a": "thanh cao, lịch sự,nhã nhặn"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "box": [
+     705,
+     870,
+     125,
+     125
+    ],
+    "kind": "catalog",
+    "page": "cat-08"
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-08",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Gloss lacks the closing parenthesis and the space after the second comma in print; kept."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

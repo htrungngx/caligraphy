@@ -1,0 +1,56 @@
+[
+ {
+  "id": "BR-03-01",
+  "cell_number": null,
+  "reading": "Bách nhẫn Vạn sự thành",
+  "title_printed": null,
+  "n_chars": 5,
+  "layout": "horizontal",
+  "primary_image": "source/batch-01/1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+  "approx_box": [
+   240,
+   85,
+   530,
+   110
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343801_4177010543789007041_4177010543789007041_07453c341a59f15c0e066654b1a6282a.jpg"
+  ]
+ },
+ {
+  "id": "BR-03-02",
+  "cell_number": null,
+  "reading": "Gia hòa vạn sự hưng",
+  "title_printed": null,
+  "n_chars": 5,
+  "layout": "horizontal",
+  "primary_image": "source/batch-01/1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+  "approx_box": [
+   195,
+   340,
+   665,
+   150
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343801_4177010543789007041_4177010543789007041_07453c341a59f15c0e066654b1a6282a.jpg"
+  ]
+ },
+ {
+  "id": "BR-03-03",
+  "cell_number": null,
+  "reading": "Nghĩa tình chung thủy",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "horizontal",
+  "primary_image": "source/batch-01/1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+  "approx_box": [
+   210,
+   670,
+   650,
+   170
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343801_4177010543789007041_4177010543789007041_07453c341a59f15c0e066654b1a6282a.jpg"
+  ]
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "id": "D-05",
+ "meaning_ok": false,
+ "meaning_issue": "The meaning is plausible and matches the printed gloss 'ý chí vững vàng'. However, 堅志 kiên chí is barely attested as a fixed word. Its only word-level source is hvdic w-5805-5FD7 (Nguyễn Quốc Hùng: 'Giữ vững lòng mong muốn cao cả'); Wiktionary has neither 堅志 nor 'kiên chí'. The draft cites only per-character refs and doesn't say that the compound itself rests on one dictionary plus the grandfather's own gloss. Under the rule, the entry should be marked as the family's sense and the compositional reading stated as such.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "The cultural note is a placeholder ('No sourced custom found for this word.') and should be replaced with a cautious general line. The tourist explanation is acceptable: it describes the meaning and claims no custom.",
+ "pronunciation_ok": false,
+ "pronunciation_issue": "'kee-uhn' has a hyphen inside one syllable and will be read as two syllables (see D-03). vnphon CLOSED['iê'] should add a one-syllable note or use a single token.",
+ "suggested_fix": {
+  "evidence": "meaning_vi: hvdic/w-5805-5FD7.json + the grandfather's printed gloss (as_printed.gloss_vi); meaning_en: hvdic/5805.json (kiên = bền vững) + wiktionary/5FD7 or vnpf/5FD7 (chí = will). Drop unihan.",
+  "flags": "Add: 'Compound 堅志 attested only in hvdic (Nguyễn Quốc Hùng); meaning follows the grandfather's gloss ý chí vững vàng and the characters' own senses.'",
+  "cultural_note.en": "In this catalog, Kiên chí belongs to the section on study and diligence: a firm will is seen as the root of success in learning.",
+  "cultural_note.vi": "Trong bộ chữ này, Kiên chí thuộc mục Học hành thi cử – Cần mẫn thành công.",
+  "pronunciation.syllables[0].notes": [
+   "one syllable: glide the vowels together, don't split it in two"
+  ]
+ },
+ "checked_by": "opus"
+}

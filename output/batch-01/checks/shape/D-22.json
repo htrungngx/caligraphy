@@ -1,0 +1,25 @@
+{
+  "id": "D-22",
+  "chars": [
+    {
+      "order": 1,
+      "char": "德",
+      "codepoint": "U+5FB7",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "Same as D-19: 德, the 一 above 心 not clearly visible; alternative 徳 U+5FB3"
+    },
+    {
+      "order": 2,
+      "char": "度",
+      "codepoint": "U+5EA6",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg"
+  ]
+}

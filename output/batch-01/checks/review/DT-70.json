@@ -1,0 +1,16 @@
+{
+ "id": "DT-70",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 fix confirmed: the gloss is added and kinh khôi is gone from cultural_note.en.",
+  "cultural_note.vi": "Style: en and vi now differ, because vi still has 'với ví dụ kinh khôi 經魁'. Either drop it from vi ('Từ điển trích dẫn ghi nghĩa “người đỗ đầu đời khoa cử”. Ở nghĩa đầu, ...') or restore it in en with a gloss (the top candidate in one of the five Classics)."
+ },
+ "checked_by": "opus"
+}

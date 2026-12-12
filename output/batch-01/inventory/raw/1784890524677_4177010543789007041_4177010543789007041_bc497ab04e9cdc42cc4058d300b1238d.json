@@ -1,0 +1,85 @@
+{
+ "file": "1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": "1",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Phúc",
+   "gloss_vi": "những sự tốt lành,số may",
+   "english": "HAPPINESS",
+   "char_count": 1,
+   "position": "r1c1"
+  },
+  {
+   "number": 2,
+   "reading": "Lộc",
+   "gloss_vi": "phúc, tốt lành, bổng lộc",
+   "english": "FORTUNATE",
+   "char_count": 1,
+   "position": "r1c2"
+  },
+  {
+   "number": 3,
+   "reading": "Thọ",
+   "gloss_vi": "lâu dài, sống lâu",
+   "english": "LONGEVITY",
+   "char_count": 1,
+   "position": "r1c3"
+  },
+  {
+   "number": 4,
+   "reading": "Khang",
+   "gloss_vi": "mạnh khỏe",
+   "english": "GOOD HEALTH",
+   "char_count": 1,
+   "position": "r2c1"
+  },
+  {
+   "number": 5,
+   "reading": "Ninh",
+   "gloss_vi": "yên ổn",
+   "english": "SAFE AND SOUND",
+   "char_count": 1,
+   "position": "r2c2"
+  },
+  {
+   "number": 6,
+   "reading": "Đức",
+   "gloss_vi": "phẩm hạnh, đạo đức",
+   "english": "MORALITY (VIRTUOUS)",
+   "char_count": 1,
+   "position": "r2c3"
+  },
+  {
+   "number": 7,
+   "reading": "Phú",
+   "gloss_vi": "giàu có của cải,tiền bạc",
+   "english": "RICH (WEALTH)",
+   "char_count": 1,
+   "position": "r3c1"
+  },
+  {
+   "number": 8,
+   "reading": "Quý",
+   "gloss_vi": "người được tôn kính, coi trọng, địa vị sang trọng",
+   "english": "LUXURIOUS (NOBLE)",
+   "char_count": 1,
+   "position": "r3c2"
+  },
+  {
+   "number": 9,
+   "reading": "An",
+   "gloss_vi": "ổn định, yên ổn",
+   "english": "TRANQUILLITY; PEACEFUL(SAFE)",
+   "char_count": 1,
+   "position": "r3c3"
+  }
+ ],
+ "partial_entries_visible": null,
+ "legibility": "good",
+ "legibility_notes": "Page number tiny '1' at top; another sheet edge at top."
+}

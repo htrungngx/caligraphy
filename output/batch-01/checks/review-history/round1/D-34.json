@@ -1,0 +1,22 @@
+{
+ "id": "D-34",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Rule 16: the proper name Nguyễn Đình Chiểu is not glossed for foreign readers. 'Red stele' is opaque as well, and 'the dictionary hvdic' does not name the dictionary the quote comes from (Từ điển Nguyễn Quốc Hùng). The attribution and the quote themselves are correct (hvdic w-5FE0-7FA9: 'Thơ Nguyễn Đình Chiểu: » Làm người trung nghĩa đáng bia son «').",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "In this catalog, Trung nghĩa belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success). The Nguyễn Quốc Hùng dictionary (on hvdic.thivien.net) quotes a line by Nguyễn Đình Chiểu (1822–1888, a Vietnamese poet known for his nationalist and anti-colonial writings): \"Làm người trung nghĩa đáng bia son\" (one who is loyal and righteous deserves a vermilion stele, a stone tablet of honour).",
+  "evidence_add": {
+   "field": "cultural_note",
+   "source": "web:wikipedia",
+   "ref": "reference/web/enwiki-nguyen-dinh-chieu.md",
+   "quote": "was a Vietnamese poet who was known for his nationalist and anti-colonial writings."
+  },
+  "note": "Saved the Wikipedia source to reference/web/enwiki-nguyen-dinh-chieu.md. If 'a stone tablet of honour' is felt to need its own source, keep just 'deserves a vermilion stele'. Make the same change to cultural_note.vi: 'Từ điển Nguyễn Quốc Hùng (trên hvdic) dẫn câu thơ của Nguyễn Đình Chiểu…'."
+ },
+ "checked_by": "opus"
+}

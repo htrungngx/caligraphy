@@ -1,0 +1,15 @@
+{
+ "id": "C-13",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 failure fixed. The Kiều line now reads '(roughly: only those whom Heaven grants purity and loftiness receive a pure, lofty fate)', set in the closing reflection that all things rest with Heaven. This matches the passage in reference/web/voh-truyen-kieu-full-text.md, which is now cited, and the quote is verbatim. The Vietnamese note's 'đại ý' gloss matches. The flag is updated to the new rendering. The tourist_explanation is now a natural line."
+ },
+ "checked_by": "opus"
+}

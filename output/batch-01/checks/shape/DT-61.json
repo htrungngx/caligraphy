@@ -1,0 +1,17 @@
+{
+ "id": "DT-61",
+ "chars": [
+  {
+   "order": 1,
+   "char": "強",
+   "codepoint": "U+5F37",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "Top right is 厶 (open, no enclosed box), so 強 U+5F37, not 强 U+5F3A."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg"
+ ]
+}

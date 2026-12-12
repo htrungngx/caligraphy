@@ -1,0 +1,15 @@
+{
+ "id": "A-26",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "tourist_explanation": "Optional: tie 'or starting up a business' to its source. Wiktionary gives a second, modern sense, 'startup company'. Otherwise, leave it out and stay with his 'starting career'."
+ },
+ "checked_by": "opus"
+}

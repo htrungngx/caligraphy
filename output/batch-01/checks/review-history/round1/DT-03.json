@@ -1,0 +1,23 @@
+{
+ "id": "DT-03",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en (append)": "At the 2025 Spring Calligraphy Festival (Hội chữ Xuân 2025) at Hồ Văn (the lake beside the Temple of Literature in Hanoi), the calligrapher (ông đồ) Nguyễn Đức Vọng told Tuổi Trẻ newspaper on the second day of Tết (Lunar New Year) that older people ask for phúc, đức and thọ (blessing, virtue, longevity).",
+  "cultural_note.vi (append)": "Tại Hội chữ Xuân 2025 ở Hồ Văn (Văn Miếu – Quốc Tử Giám), ngày mùng 2 Tết, ông đồ Nguyễn Đức Vọng cho báo Tuổi Trẻ biết: người già xin chữ phúc, đức, thọ.",
+  "evidence (add)": {
+   "field": "cultural_note",
+   "source": "web:tuoitre",
+   "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+   "quote": "người già xin phúc, đức, thọ"
+  },
+  "flags": "Replace the generic family-knowledge flag for Thọ with a narrower one (e.g. other occasions and pairings), since one sourced custom now exists."
+ },
+ "checked_by": "opus"
+}

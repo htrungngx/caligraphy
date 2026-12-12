@@ -1,0 +1,902 @@
+[
+ {
+  "id": "TN-10",
+  "page": "cat-23",
+  "number": 10,
+  "reading": "Mã đáo thành công",
+  "characters": [
+   {
+    "char": "馬",
+    "codepoint": "U+99AC",
+    "reading": "mã",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "到",
+    "codepoint": "U+5230",
+    "reading": "đáo",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "成",
+    "codepoint": "U+6210",
+    "reading": "thành",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "功",
+    "codepoint": "U+529F",
+    "reading": "công",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Mã đáo thành công",
+   "gloss_vi": "mọi việc đều thành công",
+   "english": "EVERYTHING GOTO SUCCESS",
+   "english_pass_a": "EVERYTHING GOTO SUCCESS",
+   "gloss_vi_pass_a": "(mọi việc đều thành công)"
+  },
+  "layout": "2x2",
+  "appearances": [
+   {
+    "image": "1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+    "box": [
+     135,
+     190,
+     195,
+     165
+    ],
+    "kind": "catalog",
+    "page": "cat-23"
+   },
+   {
+    "image": "1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg",
+    "kind": "catalog",
+    "page": "cat-23",
+    "box": null
+   }
+  ],
+  "notes": [
+   "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables.",
+   "Left column 馬 (mã) 到 (đáo), right column 成 (thành) 功 (công). 2x2 grid, but in the primary image the reading order is LEFT column top to bottom, then RIGHT column top to bottom (not the traditional right-first order); this matches the quốc ngữ reading syllable by syllable. The alternate (older printing) lays the same four characters out row by row: top row left to right, then bottom row."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "TN-11",
+  "page": "cat-23",
+  "number": 11,
+  "reading": "Tâm bình khí hòa",
+  "characters": [
+   {
+    "char": "心",
+    "codepoint": "U+5FC3",
+    "reading": "tâm",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "平",
+    "codepoint": "U+5E73",
+    "reading": "bình",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "氣",
+    "codepoint": "U+6C23",
+    "reading": "khí",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "和",
+    "codepoint": "U+548C",
+    "reading": "hòa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Tâm bình khí hòa",
+   "gloss_vi": "tâm yên ổn, người khỏe mạnh",
+   "english": "CALM HEART AND HARMONYSOUL",
+   "english_pass_a": "CALM HEART AND HARMONYSOUL",
+   "gloss_vi_pass_a": "(tâm yên ổn, người khỏe mạnh)"
+  },
+  "layout": "2x2",
+  "appearances": [
+   {
+    "image": "1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+    "box": [
+     375,
+     190,
+     195,
+     160
+    ],
+    "kind": "catalog",
+    "page": "cat-23"
+   },
+   {
+    "image": "1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg",
+    "kind": "catalog",
+    "page": "cat-23",
+    "box": null
+   }
+  ],
+  "notes": [
+   "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables.",
+   "Left column 心 (tâm) 平 (bình), right column 氣 (khí) 和 (hòa). 2x2 grid, but in the primary image the reading order is LEFT column top to bottom, then RIGHT column top to bottom (not the traditional right-first order); this matches the quốc ngữ reading syllable by syllable. The alternate (older printing) lays the same four characters out row by row: top row left to right, then bottom row."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "TN-12",
+  "page": "cat-23",
+  "number": 12,
+  "reading": "Công thành danh toại",
+  "characters": [
+   {
+    "char": "功",
+    "codepoint": "U+529F",
+    "reading": "công",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "成",
+    "codepoint": "U+6210",
+    "reading": "thành",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "名",
+    "codepoint": "U+540D",
+    "reading": "danh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "遂",
+    "codepoint": "U+9042",
+    "reading": "toại",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Công thành danh toại",
+   "gloss_vi": "công danh,sự nghiệp đạt được theo ý muốn",
+   "english": "ACHIEVE SUCCESS AND FAME",
+   "english_pass_a": "ACHIEVE SUCCESS AND FAME",
+   "gloss_vi_pass_a": "(công danh,sự nghiệp đạt được theo ý muốn)"
+  },
+  "layout": "2x2",
+  "appearances": [
+   {
+    "image": "1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+    "box": [
+     610,
+     190,
+     195,
+     160
+    ],
+    "kind": "catalog",
+    "page": "cat-23"
+   },
+   {
+    "image": "1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg",
+    "kind": "catalog",
+    "page": "cat-23",
+    "box": null
+   }
+  ],
+  "notes": [
+   "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables.",
+   "Left column 功 (công) 成 (thành), right column 名 (danh) 遂 (toại). Gloss printed with no space after the comma. 2x2 grid, but in the primary image the reading order is LEFT column top to bottom, then RIGHT column top to bottom (not the traditional right-first order); this matches the quốc ngữ reading syllable by syllable. The alternate (older printing) lays the same four characters out row by row: top row left to right, then bottom row."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "TN-13",
+  "page": "cat-23",
+  "number": 13,
+  "reading": "Thiên đạo thù cần",
+  "characters": [
+   {
+    "char": "天",
+    "codepoint": "U+5929",
+    "reading": "thiên",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "道",
+    "codepoint": "U+9053",
+    "reading": "đạo",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "酬",
+    "codepoint": "U+916C",
+    "reading": "thù",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "勤",
+    "codepoint": "U+52E4",
+    "reading": "cần",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thiên đạo thù cần",
+   "gloss_vi": "trời giúp đỡ người cần cù",
+   "english": "HEAVEN REWARDS DILIGENT PEOPLE; GOD HELPS THOSE WHO HELP THEMSELVES",
+   "english_pass_a": "HEAVEN REWARDS DILIGENT PEOPLE; GOD HELPS THOSE WHO HELP THEMSELVES",
+   "gloss_vi_pass_a": "trời giúp đỡ người cần cù)"
+  },
+  "layout": "2x2",
+  "appearances": [
+   {
+    "image": "1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+    "box": [
+     135,
+     495,
+     195,
+     175
+    ],
+    "kind": "catalog",
+    "page": "cat-23"
+   },
+   {
+    "image": "1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg",
+    "kind": "catalog",
+    "page": "cat-23",
+    "box": null
+   }
+  ],
+  "notes": [
+   "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables.",
+   "Left column 天 (thiên) 道 (đạo), right column 酬 (thù) 勤 (cần). Gloss in primary has a closing parenthesis but the opening one is not visible (cell edge). 2x2 grid, but in the primary image the reading order is LEFT column top to bottom, then RIGHT column top to bottom (not the traditional right-first order); this matches the quốc ngữ reading syllable by syllable. The alternate (older printing) lays the same four characters out row by row: top row left to right, then bottom row."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "TN-14",
+  "page": "cat-23",
+  "number": 14,
+  "reading": "Thanh tâm thường lạc",
+  "characters": [
+   {
+    "char": "清",
+    "codepoint": "U+6E05",
+    "reading": "thanh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "心",
+    "codepoint": "U+5FC3",
+    "reading": "tâm",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "常",
+    "codepoint": "U+5E38",
+    "reading": "thường",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "樂",
+    "codepoint": "U+6A02",
+    "reading": "lạc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thanh tâm thường lạc",
+   "gloss_vi": "có tấm lòng trong sáng thì luôn vui vẻ",
+   "english": "IF YOU APURE HEART, YOU WILL ALWAYS BE HAPPY",
+   "english_pass_a": "IF YOU APURE HEART, YOU WILL ALWAYS BE HAPPY",
+   "gloss_vi_pass_a": "(có tấm lòng trong sáng thì luôn vui vẻ)"
+  },
+  "layout": "2x2",
+  "appearances": [
+   {
+    "image": "1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+    "box": [
+     380,
+     500,
+     190,
+     165
+    ],
+    "kind": "catalog",
+    "page": "cat-23"
+   },
+   {
+    "image": "1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg",
+    "kind": "catalog",
+    "page": "cat-23",
+    "box": null
+   }
+  ],
+  "notes": [
+   "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables.",
+   "Left column 清 (thanh) 心 (tâm), right column 常 (thường) 樂 (lạc). 2x2 grid, but in the primary image the reading order is LEFT column top to bottom, then RIGHT column top to bottom (not the traditional right-first order); this matches the quốc ngữ reading syllable by syllable. The alternate (older printing) lays the same four characters out row by row: top row left to right, then bottom row."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "TN-15",
+  "page": "cat-23",
+  "number": 15,
+  "reading": "Bách nhẫn thái hòa",
+  "characters": [
+   {
+    "char": "百",
+    "codepoint": "U+767E",
+    "reading": "bách",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "忍",
+    "codepoint": "U+5FCD",
+    "reading": "nhẫn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "泰",
+    "codepoint": "U+6CF0",
+    "reading": "thái",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "和",
+    "codepoint": "U+548C",
+    "reading": "hòa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Bách nhẫn thái hòa",
+   "gloss_vi": "một điều nhịn, chín sự lành",
+   "english": "A PATIENT THING BRINGS GOODTHINGS",
+   "english_pass_a": "A PATIENT THING BRINGS GOODTHINGS",
+   "gloss_vi_pass_a": "một điều nhịn, chín sự lành"
+  },
+  "layout": "2x2",
+  "appearances": [
+   {
+    "image": "1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+    "box": [
+     620,
+     485,
+     200,
+     170
+    ],
+    "kind": "catalog",
+    "page": "cat-23"
+   },
+   {
+    "image": "1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg",
+    "kind": "catalog",
+    "page": "cat-23",
+    "box": null
+   }
+  ],
+  "notes": [
+   "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables.",
+   "Left column 百 (bách) 忍 (nhẫn), right column 泰 (thái) 和 (hòa). Gloss printed without parentheses. 2x2 grid, but in the primary image the reading order is LEFT column top to bottom, then RIGHT column top to bottom (not the traditional right-first order); this matches the quốc ngữ reading syllable by syllable. The alternate (older printing) lays the same four characters out row by row: top row left to right, then bottom row."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "TN-16",
+  "page": "cat-23",
+  "number": 16,
+  "reading": "Bách niên giai lão",
+  "characters": [
+   {
+    "char": "百",
+    "codepoint": "U+767E",
+    "reading": "bách",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "年",
+    "codepoint": "U+5E74",
+    "reading": "niên",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "皆",
+    "codepoint": "U+7686",
+    "reading": "giai",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "老",
+    "codepoint": "U+8001",
+    "reading": "lão",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Bách niên giai lão",
+   "gloss_vi": "cùng nhau sống đến già trăm tuổi",
+   "english": "LIVING TOGETHER TO BE A HUNDRED YEARS OLD",
+   "english_pass_a": "LIVING TOGETHER TO BE A HUNDRED YEARS OLD",
+   "gloss_vi_pass_a": "(cùng nhau sống đến già trăm tuổi)"
+  },
+  "layout": "2x2",
+  "appearances": [
+   {
+    "image": "1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+    "box": [
+     130,
+     845,
+     190,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-23"
+   },
+   {
+    "image": "1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg",
+    "kind": "catalog",
+    "page": "cat-23",
+    "box": null
+   }
+  ],
+  "notes": [
+   "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables.",
+   "Left column 百 (bách) 年 (niên), right column 皆 (giai) 老 (lão). 2x2 grid, but in the primary image the reading order is LEFT column top to bottom, then RIGHT column top to bottom (not the traditional right-first order); this matches the quốc ngữ reading syllable by syllable. The alternate (older printing) lays the same four characters out row by row: top row left to right, then bottom row."
+  ],
+  "flags": [
+   "needs-human: printed 百年皆老 uses 皆 (giai, 'all'); the standard idiom is 百年偕老 with 偕 (giai, 'together'). Same sound, different character. Keep as printed, or correct to 偕?"
+  ],
+  "resolved": true
+ },
+ {
+  "id": "TN-17",
+  "page": "cat-23",
+  "number": 17,
+  "reading": "Mãn đường cát khánh",
+  "characters": [
+   {
+    "char": "滿",
+    "codepoint": "U+6EFF",
+    "reading": "mãn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "堂",
+    "codepoint": "U+5802",
+    "reading": "đường",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "吉",
+    "codepoint": "U+5409",
+    "reading": "cát",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "慶",
+    "codepoint": "U+6176",
+    "reading": "khánh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Mãn đường cát khánh",
+   "gloss_vi": "Phúc tốt đầy nhà",
+   "english": "GOOD BLESSINGS FILL THE HOUSE",
+   "english_pass_a": "GOOD BLESSINGS FILL THE HOUSE",
+   "gloss_vi_pass_a": "(Phúc tốt đầy nhà)"
+  },
+  "layout": "2x2",
+  "appearances": [
+   {
+    "image": "1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+    "box": [
+     375,
+     840,
+     200,
+     185
+    ],
+    "kind": "catalog",
+    "page": "cat-23"
+   },
+   {
+    "image": "1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg",
+    "kind": "catalog",
+    "page": "cat-23",
+    "box": null
+   }
+  ],
+  "notes": [
+   "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables.",
+   "Left column 滿 (mãn) 堂 (đường), right column 吉 (cát) 慶 (khánh). 2x2 grid, but in the primary image the reading order is LEFT column top to bottom, then RIGHT column top to bottom (not the traditional right-first order); this matches the quốc ngữ reading syllable by syllable. The alternate (older printing) lays the same four characters out row by row: top row left to right, then bottom row."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "TN-18",
+  "page": "cat-23",
+  "number": 18,
+  "reading": "Dĩ hòa vi quý",
+  "characters": [
+   {
+    "char": "以",
+    "codepoint": "U+4EE5",
+    "reading": "dĩ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "和",
+    "codepoint": "U+548C",
+    "reading": "hòa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "為",
+    "codepoint": "U+70BA",
+    "reading": "vi",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "貴",
+    "codepoint": "U+8CB4",
+    "reading": "quý",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Dĩ hòa vi quý",
+   "gloss_vi": "lấy sự hòa thuận làm trọng",
+   "english": "TAKE HARMONY WITH EACH OTHER AS IMPORTANT THINGS",
+   "english_pass_a": "TAKE HARMONY WITH EACH OTHER AS IMPORTANT THINGS",
+   "gloss_vi_pass_a": "lấy sự hòa thuận làm trọng"
+  },
+  "layout": "2x2",
+  "appearances": [
+   {
+    "image": "1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+    "box": [
+     625,
+     845,
+     210,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-23"
+   },
+   {
+    "image": "1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg",
+    "kind": "catalog",
+    "page": "cat-23",
+    "box": null
+   }
+  ],
+  "notes": [
+   "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables.",
+   "Left column 以 (dĩ) 和 (hòa), right column 為 (vi) 貴 (quý). Gloss printed without parentheses. 2x2 grid, but in the primary image the reading order is LEFT column top to bottom, then RIGHT column top to bottom (not the traditional right-first order); this matches the quốc ngữ reading syllable by syllable. The alternate (older printing) lays the same four characters out row by row: top row left to right, then bottom row."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

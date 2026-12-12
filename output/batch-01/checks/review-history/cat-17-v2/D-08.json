@@ -1,0 +1,23 @@
+{
+ "id": "D-08",
+ "meaning_ok": false,
+ "meaning_issue": "The VNPF quotes for meaning_vi are bare contexts ('chăm chút, chăm nom, chăm sóc, chăm chỉ'; 'ngoan ngoãn'). The first lists four different words, so it doesn't state the sense. Quote the English fields: 'to nurse, to care for, to be studious' and 'docile, obedient'. VNPF rows for 𢟙 and 頑 count as one source. With the catalog that makes 2. The typo correction chăn → chăm is right and flagged. The character identity is consistent: Unihan kVietnamese chăm, kRSUnicode 61.10 = 忄 + a 10-stroke component (針 châm). The shape check note says '忄 + 斟', which doesn't match 61.10. That is a shape-note error, not an entry error.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "The tourist_explanation says 'A wish for a child to be ...'. That states who it is for, with no custom source (rule 6). Wiktionary's '(especially kids)' describes the word ngoan, not how the calligraphy is given. The cultural note itself is accurate and sourced: both characters are Nôm per resolved, and 頑 means 'stubborn' in Hán. Better wording: 'in Hán (Classical Chinese) it means stupid or stubborn'.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence[meaning_vi vnpf 227D9].quote": "\"context\": \"chăm chút, chăm nom, chăm sóc, chăm chỉ\", \"english\": \"to nurse, to care for, to be studious\"",
+  "evidence[meaning_vi vnpf 9811].quote": "\"context\": \"ngoan ngoãn\", \"english\": \"docile, obedient\"",
+  "tourist_explanation": "A wish to be hard-working and well-behaved. Ngoan is said especially of children.",
+  "evidence[+tourist_explanation]": {
+   "field": "tourist_explanation",
+   "source": "wiktionary",
+   "ref": "reference/wiktionary/parsed/qn-ngoan.json",
+   "quote": "(especially kids) good; well-behaved; well-mannered; submissive"
+  }
+ },
+ "checked_by": "opus"
+}

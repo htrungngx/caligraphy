@@ -1,0 +1,15 @@
+{
+ "id": "TN-14",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Optional (rule 25): name the dictionary instead of 'a Sino-Vietnamese dictionary'. The example 知足常樂 is in the 'Từ điển trích dẫn' section of the hvdic page for 常, so write e.g. 'which the Thi Viện Hán-Việt dictionary gives as an example under the character 常'."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BR-03-01",
+  "chars": [
+    {
+      "order": 1,
+      "char": "百",
+      "codepoint": "U+767E",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "忍",
+      "codepoint": "U+5FCD",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "萬",
+      "codepoint": "U+842C",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 4,
+      "char": "事",
+      "codepoint": "U+4E8B",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 5,
+      "char": "成",
+      "codepoint": "U+6210",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "Handwritten cursive 成"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+ "file": "1784889343400_4177010543789007041_4177010543789007041_3bd9f206fc7948acdcb1f1d77613cee4.jpg",
+ "kind": "catalog",
+ "section_heading": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG",
+ "section_letter": "D",
+ "page_number": "15",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Đỗ đạt",
+   "gloss_vi": "Ý hợp(?)",
+   "english": "PASS EXAMINATIONS",
+   "char_count": 2,
+   "position": "row1/col1"
+  },
+  {
+   "number": 2,
+   "reading": "Đăng Khoa",
+   "gloss_vi": "Được chọn thông(?)",
+   "english": "PATSSING EXAMS",
+   "char_count": 2,
+   "position": "row1/col2"
+  },
+  {
+   "number": 3,
+   "reading": "Hiếu học",
+   "gloss_vi": "Chăm học, học tốt nhất(?)",
+   "english": "FOND OF LEARNING",
+   "char_count": 2,
+   "position": "row1/col3"
+  },
+  {
+   "number": 4,
+   "reading": "Ý chí",
+   "gloss_vi": "Quyết định hướng đi",
+   "english": "WILLED",
+   "char_count": 2,
+   "position": "row2/col1"
+  },
+  {
+   "number": 5,
+   "reading": "Kiên chí",
+   "gloss_vi": "Ý chí vững vàng",
+   "english": "STRONG WILL",
+   "char_count": 2,
+   "position": "row2/col2"
+  },
+  {
+   "number": 6,
+   "reading": "Cần mẫn",
+   "gloss_vi": "Cần cù siêng năng",
+   "english": "DILIGENCE",
+   "char_count": 2,
+   "position": "row2/col3"
+  },
+  {
+   "number": 7,
+   "reading": "Học giỏi",
+   "gloss_vi": "Học tốt",
+   "english": "GOOD LEARNER",
+   "char_count": 2,
+   "position": "row3/col1"
+  },
+  {
+   "number": 8,
+   "reading": "Chăm ngoan",
+   "gloss_vi": "Chăn chỉ ngoan ngoãn",
+   "english": "DILIGENT AND OBEDIENT",
+   "char_count": 2,
+   "position": "row3/col2"
+  },
+  {
+   "number": 9,
+   "reading": "Chí cao",
+   "gloss_vi": "Ý chí cao cả",
+   "english": "NOBLE WILL",
+   "char_count": 2,
+   "position": "row3/col3"
+  }
+ ],
+ "partial_entries_visible": null,
+ "legibility": "fair",
+ "legibility_notes": "Top row degraded by glare/wrinkles; glosses for 1-3 mostly unreadable. Heading partly obscured."
+}

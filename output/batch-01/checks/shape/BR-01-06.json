@@ -1,0 +1,25 @@
+{
+ "id": "BR-01-06",
+ "chars": [
+  {
+   "order": 1,
+   "char": "亨",
+   "codepoint": "U+4EA8",
+   "confidence": "medium",
+   "matches_ids": null,
+   "note": "Hand-brushed: 亠 + box (looks 日-like in the brush) + 了 with a long sweeping hook; no crossing horizontal of 子, so 亨 rather than 享; matches reading hanh."
+  },
+  {
+   "order": 2,
+   "char": "通",
+   "codepoint": "U+901A",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg"
+ ]
+}

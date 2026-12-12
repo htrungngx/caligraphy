@@ -1,0 +1,632 @@
+[
+ {
+  "id": "D-10",
+  "meaning_vi": "Vững vàng, không dao động.",
+  "meaning_en": "Firmness; steadfastness.",
+  "literal_en": "kiên (firm, steadfast) + định (to settle, to fix)",
+  "tourist_explanation": "Staying firm and unwavering: kiên (firm, steadfast) with định (to settle, to fix).",
+  "cultural_note": {
+   "en": "In this catalog, Kiên định belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Kiên định thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "vững vàng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5805-5B9A.json",
+    "quote": "(Lập trường, chủ trương, ý chí...) vững chắc, không dao động."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "FIRMNESS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ki%C3%AAn_%C4%91%E1%BB%8Bnh.json",
+    "quote": "steadfast (firmly loyal or constant)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5805.json",
+    "quote": "bền vững"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5B9A.json",
+    "quote": "Quyết chắc, không thay đổi."
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'FIRMNESS' written as 'Firmness; steadfastness.' (typo fixed, or a clarifying phrase added to his word).",
+   "needs family knowledge: Is Kiên định written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Firm",
+  "usage": {
+   "vi": "Chữ nhắc sự vững vàng, không dao động; hợp để tặng người cần giữ vững lập trường.",
+   "en": "A word for staying steady and unshaken; suits someone who needs to hold firm."
+  }
+ },
+ {
+  "id": "D-11",
+  "meaning_vi": "Sự trông ngóng, ước ao.",
+  "meaning_en": "Aspiration; strong longing.",
+  "literal_en": "khát (thirsty, to long for) + vọng (to look out for, to hope)",
+  "tourist_explanation": "A strong longing or ambition: khát (thirsty, to long for) with vọng (to look out for, to hope).",
+  "cultural_note": {
+   "en": "In this catalog, Khát vọng belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Khát vọng thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "sự trông ngóng, ước ao (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6E34-671B.json",
+    "quote": "Thèm muốn trông mong."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "ASPIRATION (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-6E34-671B.json",
+    "quote": "khát vọng (great ambition or aspiration)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6E34.json",
+    "quote": "khát (nước)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/671B.json",
+    "quote": "mong ước"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'ASPIRATION' written as 'Aspiration; strong longing.' (typo fixed, or a clarifying phrase added to his word).",
+   "needs family knowledge: Is Khát vọng written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Strong hope",
+  "usage": {
+   "vi": "Chữ nói về ước mơ lớn trong lòng; hợp để tặng người đang nuôi một mục tiêu cao.",
+   "en": "About a deep longing for something great; suits someone with a big dream."
+  }
+ },
+ {
+  "id": "D-12",
+  "meaning_vi": "Trí sáng.",
+  "meaning_en": "Intelligent; of a bright mind.",
+  "literal_en": "minh (bright, clear) + tuệ (intelligent, wise)",
+  "tourist_explanation": "A bright, clear mind: minh (bright, clear) with tuệ (intelligent, wise).",
+  "cultural_note": {
+   "en": "In this catalog, Minh tuệ belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Minh tuệ thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "Trí sáng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "INTERLIGENT (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/660E.json",
+    "quote": "sáng"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6167.json",
+    "quote": "Đầu óc sáng suốt, hiểu biết mau lẹ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'INTERLIGENT' (typo) written as 'Intelligent'; 'of a bright mind' follows his gloss 'Trí sáng'.",
+   "family sense: compound not attested in hvdic (no result for 明慧), Wiktionary (no Vietnamese entry for 明慧 or minh tuệ); sense follows his printed gloss 'Trí sáng' and English.",
+   "needs family knowledge: Is Minh tuệ written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Bright mind",
+  "usage": {
+   "vi": "Lời chúc trí sáng, thông tuệ; hợp để tặng học sinh và người cần sự minh mẫn.",
+   "en": "A wish for a clear, bright mind; suits students and anyone who needs clear thinking."
+  }
+ },
+ {
+  "id": "D-13",
+  "meaning_vi": "Hết lòng với cha mẹ và biết vâng lời.",
+  "meaning_en": "Dutiful to one's parents.",
+  "literal_en": "hiếu (filial piety) + thuận (to follow, to comply)",
+  "tourist_explanation": "Devotion to one's parents together with obedience: hiếu (filial piety) and thuận (to follow, to comply).",
+  "cultural_note": {
+   "en": "In this catalog, Hiếu thuận belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Hiếu thuận thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "hiếu thuận với cha mẹ (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B5D-9806.json",
+    "quote": "Hết lòng với cha mẹ và biết vâng lời."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "DUTIFUN TO MIENTS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-hi%E1%BA%BFu_thu%E1%BA%ADn.json",
+    "quote": "filial (to one's parents); dutiful"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5B5D.json",
+    "quote": "Hết lòng với cha mẹ"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9806.json",
+    "quote": "thuận theo, hàng phục"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "His printed gloss 'hiếu thuận với cha mẹ' repeats the headword, so meaning_vi uses hvdic 'Hết lòng với cha mẹ và biết vâng lời.'; printed English 'DUTIFUN TO MIENTS' read as 'dutiful to parents'.",
+   "needs family knowledge: Is Hiếu Thuận written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Respect parents",
+  "usage": {
+   "vi": "Chữ khen con cái hết lòng với cha mẹ, biết vâng lời; hợp để nhắc đạo hiếu.",
+   "en": "Praises a child devoted and obedient to parents; a reminder of respect for family."
+  }
+ },
+ {
+  "id": "D-14",
+  "meaning_vi": "Thắng toàn vẹn; thắng lợi hoàn toàn.",
+  "meaning_en": "Complete victory.",
+  "literal_en": "toàn (whole, complete) + thắng (to win, to overcome)",
+  "tourist_explanation": "A complete victory: toàn (whole, complete) with thắng (to win, to overcome).",
+  "cultural_note": {
+   "en": "In this catalog, Toàn thắng belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Toàn thắng thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "thắng toàn vẹn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5168-52DD.json",
+    "quote": "Thắng lợi hoàn toàn."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "COMPLETE VICTORY (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5168-52DD.json",
+    "quote": "toàn thắng (to achieve a complete victory)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5168.json",
+    "quote": "Trọn vẹn, không hư hao sứt mẻ."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/52DD.json",
+    "quote": "được, thắng lợi"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: Is Toàn thắng written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Full victory",
+  "usage": {
+   "vi": "Lời chúc thắng lợi trọn vẹn; hợp để khích lệ người đang cố gắng đạt mục tiêu.",
+   "en": "A wish for complete victory; encourages someone working toward a goal."
+  }
+ },
+ {
+  "id": "D-15",
+  "meaning_vi": "Nên việc, xong việc một cách tốt đẹp; hoàn tất công việc.",
+  "meaning_en": "Success.",
+  "literal_en": "thành (to accomplish, to become) + công (achievement, merit)",
+  "tourist_explanation": "Success, a task brought to a good end: thành (to accomplish, to become) with công (achievement, merit).",
+  "cultural_note": {
+   "en": "In this catalog, Thành công belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success). On the second day of Tết (Lunar New Year) 2025, at the Spring Calligraphy Fair (Hội chữ Xuân) by Hồ Văn (Văn Lake), part of the Temple of Literature site in Hanoi, another calligrapher (ông đồ, not the author of this catalog) said that children ask for words of success and exam-passing (thành công, đỗ đạt). The Từ điển trích dẫn (a dictionary of quoted passages) quotes a line from Tam quốc diễn nghĩa (Romance of the Three Kingdoms): \"Công chí nhược kiên, tất năng thành công\" (if you are firm in purpose, you will surely succeed).",
+   "vi": "Trong bộ chữ này, Thành công thuộc mục Học hành thi cử – Cần mẫn thành công. Mùng 2 Tết năm 2025, tại Hội chữ Xuân ở Hồ Văn (Văn Miếu – Quốc Tử Giám), một ông đồ cho biết các bạn nhỏ xin chữ thành công, đỗ đạt. Từ điển trích dẫn dẫn một câu trong Tam quốc diễn nghĩa: \"Công chí nhược kiên, tất năng thành công\" (nếu ông bền chí, thì tất cũng thành công)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "hoàn thành công việc (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6210-529F.json",
+    "quote": "Nên việc. Xong việc một cách tốt đẹp."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "SUCCESS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%C3%A0nh_c%C3%B4ng.json",
+    "quote": "success"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6210.json",
+    "quote": "làm xong, hoàn thành"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/529F.json",
+    "quote": "công lao, thành tích"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6210-529F.json",
+    "quote": "Công chí nhược kiên, tất năng thành công"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/tuoitre-hoi-chu-xuan-2025.md",
+    "quote": "các bạn nhỏ thì xin chữ thành công, đỗ đạt"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/tuoitre-hoi-chu-xuan-2025-review.md",
+    "quote": "Mùng 2 Tết, tại Hội chữ Xuân 2025, rất đông người dân, du khách đã đến để xin chữ ông đồ."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "His printed gloss 'hoàn thành công việc' contains the headword; kept as 'hoàn tất công việc' and joined with hvdic 'Nên việc. Xong việc một cách tốt đẹp.'"
+  ],
+  "say_en": "Success",
+  "usage": {
+   "vi": "Lời chúc nên việc, thành công; hợp cho học sinh và người đi làm.",
+   "en": "A wish for success; suits students and people at work."
+  }
+ },
+ {
+  "id": "D-16",
+  "meaning_vi": "Hợp với điều mình mong muốn, vừa lòng.",
+  "meaning_en": "To one's liking; as one wishes.",
+  "literal_en": "như (as, like) + ý (intention, wish)",
+  "tourist_explanation": "Things turning out as one wishes: như (as, like) with ý (intention, wish).",
+  "cultural_note": {
+   "en": "In this catalog, Như ý belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Như ý thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "được như ý muốn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-nh%C6%B0_%C3%BD.json",
+    "quote": "to be in accordance with one's wish; to be to one's liking"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "YOUR LIKING (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-nh%C6%B0_%C3%BD.json",
+    "quote": "to be in accordance with one's wish; to be to one's liking"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5982.json",
+    "quote": "bằng, giống, như"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/610F.json",
+    "quote": "ý, ý nghĩ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "His printed gloss 'được như ý muốn' contains the headword; meaning_vi restates it from Wiktionary \"to be in accordance with one's wish; to be to one's liking\". Printed English 'YOUR LIKING' written as 'To one's liking; as one wishes'. 如意 not found in hvdic.",
+   "needs family knowledge: Is Như ý written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "As you wish",
+  "usage": {
+   "vi": "Lời chúc mọi việc đúng như ý muốn; hợp làm lời chúc đầu năm.",
+   "en": "A wish that things go as you hope; suits a new-year blessing."
+  }
+ },
+ {
+  "id": "D-17",
+  "meaning_vi": "Lòng muốn mạnh mẽ, nhất định thực hiện cho bằng được; chí cao, có ý thức và bền chí.",
+  "meaning_en": "Strong will; willpower.",
+  "literal_en": "ý (intention, wish) + chí (will, aspiration)",
+  "tourist_explanation": "Strength of will, the drive to see something through: ý (intention, wish) with chí (will, aspiration).",
+  "cultural_note": {
+   "en": "In this catalog, Ý chí belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Ý chí thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "chí cao,có ý thức&bền chí (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-610F-5FD7.json",
+    "quote": "Cái lòng muốn mạnh mẽ, nhất định phải thực hiện cho bằng được."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "STRONG WILL (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-%C3%BD_ch%C3%AD.json",
+    "quote": "will; volition; determination; willpower"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/610F.json",
+    "quote": "ý, ý nghĩ"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FD7.json",
+    "quote": "Cái ý muốn to lớn mạnh mẽ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'STRONG WILL' written as 'Strong will; willpower.' (typo fixed, or a clarifying phrase added to his word).",
+   "His printed gloss 'Chí cao,có ý thức&bền chí' kept and joined with hvdic 'Cái lòng muốn mạnh mẽ, nhất định phải thực hiện cho bằng được.'",
+   "needs family knowledge: Is Ý chí written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Strong will",
+  "usage": {
+   "vi": "Chữ nhắc ý chí mạnh, bền bỉ làm cho bằng được; hợp để tặng người đang theo đuổi mục tiêu.",
+   "en": "A word for strong, lasting determination; suits someone pursuing a goal."
+  }
+ },
+ {
+  "id": "D-18",
+  "meaning_vi": "Bẻ cành quế, chỉ việc thi đậu; quyết chí khi đi thi.",
+  "meaning_en": "To pass examinations.",
+  "literal_en": "chiết (to break off) + quế (cassia, a cinnamon-type tree)",
+  "tourist_explanation": "To pass the examinations. Breaking off a branch of the cassia tree (chiết quế) is an old figure of speech for passing exams.",
+  "cultural_note": {
+   "en": "In this catalog, Chiết quế belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success). The Từ điển trích dẫn (a dictionary of quoted passages) quotes a verse by Ôn Đình Quân (Wen Tingyun, c. 812–866), a Chinese poet of the Tang dynasty, written to a friend who had just passed the examinations: \"Do hỉ cố nhân tiên chiết quế\" (still glad that an old friend was first to break the cassia branch).",
+   "vi": "Trong bộ chữ này, Chiết quế thuộc mục Học hành thi cử – Cần mẫn thành công. Từ điển trích dẫn dẫn một câu thơ của Ôn Đình Quân (溫庭筠, khoảng 812–866, nhà thơ đời Đường, Trung Quốc), gửi cho một người bạn vừa thi đậu: \"Do hỉ cố nhân tiên chiết quế\" (vẫn mừng người bạn cũ đã bẻ cành quế trước)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "quyết chí khi đi thi (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6298-6842.json",
+    "quote": "Bẻ cành quế. Chỉ sự thi đậu."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "quote": "PASSING EXAMINATIONS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6298-6842.json",
+    "quote": "Bẻ cành quế. Chỉ sự thi đậu."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6298.json",
+    "quote": "bẻ gãy"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6842.json",
+    "quote": "cây quế"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6298-6842.json",
+    "quote": "Do hỉ cố nhân tiên chiết quế"
+   },
+   {
+    "field": "tourist_explanation",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6298-6842.json",
+    "quote": "Bẻ cành quế. Tỉ dụ thi đậu, cập đệ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wikipedia",
+    "ref": "reference/web/enwiki-wen-tingyun.md",
+    "quote": "He was an important Chinese lyricist of the late Tang dynasty."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wikipedia",
+    "ref": "reference/web/enwiki-wen-tingyun.md",
+    "quote": "812–866"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6298-6842.json",
+    "quote": "Xuân nhật tương dục đông quy kí tân cập đệ miêu thân tiên bối"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "His printed gloss 'quyết chí khi đi thi' (resolve when sitting exams) kept and joined with hvdic 'Bẻ cành quế. Chỉ sự thi đậu.'; his English 'PASSING EXAMINATIONS' matches hvdic. Compound not found in Wiktionary.",
+   "needs family knowledge: Is Chiết quế written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Pass exams",
+  "usage": {
+   "vi": "Lời chúc thi đậu, quyết chí khi đi thi; hợp cho học trò trước kỳ thi.",
+   "en": "A wish to pass exams with firm resolve; suits students before a test."
+  }
+ }
+]

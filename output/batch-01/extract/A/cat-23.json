@@ -1,0 +1,478 @@
+{
+ "page_id": "cat-23",
+ "pass": "A",
+ "images_used": [
+  "1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 10,
+   "reading": "Mã đáo thành công",
+   "gloss_vi": "(mọi việc đều thành công)",
+   "english_printed": "EVERYTHING GOTO SUCCESS",
+   "layout": "2x2",
+   "chars": [
+    {
+     "order": 1,
+     "char": "馬",
+     "codepoint": "U+99AC",
+     "components": "馬",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "到",
+     "codepoint": "U+5230",
+     "components": "⿰至刂",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "成",
+     "codepoint": "U+6210",
+     "components": "⿵戊丁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "功",
+     "codepoint": "U+529F",
+     "components": "⿰工力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    105,
+    190,
+    225,
+    165
+   ],
+   "notes": "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables."
+  },
+  {
+   "number": 11,
+   "reading": "Tâm bình khí hòa",
+   "gloss_vi": "(tâm yên ổn, người khỏe mạnh)",
+   "english_printed": "CALM HEART AND HARMONYSOUL",
+   "layout": "2x2",
+   "chars": [
+    {
+     "order": 1,
+     "char": "心",
+     "codepoint": "U+5FC3",
+     "components": "心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "平",
+     "codepoint": "U+5E73",
+     "components": "平",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "氣",
+     "codepoint": "U+6C23",
+     "components": "⿹气米",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "和",
+     "codepoint": "U+548C",
+     "components": "⿰禾口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    360,
+    190,
+    235,
+    165
+   ],
+   "notes": "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables."
+  },
+  {
+   "number": 12,
+   "reading": "Công thành danh toại",
+   "gloss_vi": "(công danh,sự nghiệp đạt được theo ý muốn)",
+   "english_printed": "ACHIEVE SUCCESS AND FAME",
+   "layout": "2x2",
+   "chars": [
+    {
+     "order": 1,
+     "char": "功",
+     "codepoint": "U+529F",
+     "components": "⿰工力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "成",
+     "codepoint": "U+6210",
+     "components": "⿵戊丁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "名",
+     "codepoint": "U+540D",
+     "components": "⿱夕口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "遂",
+     "codepoint": "U+9042",
+     "components": "⿺辶㒸",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    625,
+    190,
+    230,
+    165
+   ],
+   "notes": "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables."
+  },
+  {
+   "number": 13,
+   "reading": "Thiên đạo thù cần",
+   "gloss_vi": "trời giúp đỡ người cần cù)",
+   "english_printed": "HEAVEN REWARDS DILIGENT PEOPLE; GOD HELPS THOSE WHO HELP THEMSELVES",
+   "layout": "2x2",
+   "chars": [
+    {
+     "order": 1,
+     "char": "天",
+     "codepoint": "U+5929",
+     "components": "⿱一大",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "道",
+     "codepoint": "U+9053",
+     "components": "⿺辶首",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "酬",
+     "codepoint": "U+916C",
+     "components": "⿰酉州",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "勤",
+     "codepoint": "U+52E4",
+     "components": "⿰堇力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    105,
+    495,
+    225,
+    170
+   ],
+   "notes": "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables."
+  },
+  {
+   "number": 14,
+   "reading": "Thanh tâm thường lạc",
+   "gloss_vi": "(có tấm lòng trong sáng thì luôn vui vẻ)",
+   "english_printed": "IF YOU APURE HEART, YOU WILL ALWAYS BE HAPPY",
+   "layout": "2x2",
+   "chars": [
+    {
+     "order": 1,
+     "char": "清",
+     "codepoint": "U+6E05",
+     "components": "⿰氵青",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "心",
+     "codepoint": "U+5FC3",
+     "components": "心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "常",
+     "codepoint": "U+5E38",
+     "components": "⿱⿱⺌冖口巾",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "樂",
+     "codepoint": "U+6A02",
+     "components": "⿱⿲白幺白木",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    360,
+    495,
+    235,
+    170
+   ],
+   "notes": "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables."
+  },
+  {
+   "number": 15,
+   "reading": "Bách nhẫn thái hòa",
+   "gloss_vi": "một điều nhịn, chín sự lành",
+   "english_printed": "A PATIENT THING BRINGS GOODTHINGS",
+   "layout": "2x2",
+   "chars": [
+    {
+     "order": 1,
+     "char": "百",
+     "codepoint": "U+767E",
+     "components": "⿱一白",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "忍",
+     "codepoint": "U+5FCD",
+     "components": "⿱刃心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "泰",
+     "codepoint": "U+6CF0",
+     "components": "⿱⿻大二水",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "和",
+     "codepoint": "U+548C",
+     "components": "⿰禾口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    625,
+    495,
+    230,
+    170
+   ],
+   "notes": "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables."
+  },
+  {
+   "number": 16,
+   "reading": "Bách niên giai lão",
+   "gloss_vi": "(cùng nhau sống đến già trăm tuổi)",
+   "english_printed": "LIVING TOGETHER TO BE A HUNDRED YEARS OLD",
+   "layout": "2x2",
+   "chars": [
+    {
+     "order": 1,
+     "char": "百",
+     "codepoint": "U+767E",
+     "components": "⿱一白",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "年",
+     "codepoint": "U+5E74",
+     "components": "年",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "皆",
+     "codepoint": "U+7686",
+     "components": "⿱⿰比比白",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "老",
+     "codepoint": "U+8001",
+     "components": "⿱耂匕",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    105,
+    845,
+    225,
+    165
+   ],
+   "notes": "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables."
+  },
+  {
+   "number": 17,
+   "reading": "Mãn đường cát khánh",
+   "gloss_vi": "(Phúc tốt đầy nhà)",
+   "english_printed": "GOOD BLESSINGS FILL THE HOUSE",
+   "layout": "2x2",
+   "chars": [
+    {
+     "order": 1,
+     "char": "滿",
+     "codepoint": "U+6EFF",
+     "components": "⿰氵㒲",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "堂",
+     "codepoint": "U+5802",
+     "components": "⿱尚土",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "吉",
+     "codepoint": "U+5409",
+     "components": "⿱士口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "慶",
+     "codepoint": "U+6176",
+     "components": "⿸广⿱心⿻夂文",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    360,
+    845,
+    235,
+    165
+   ],
+   "notes": "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables."
+  },
+  {
+   "number": 18,
+   "reading": "Dĩ hòa vi quý",
+   "gloss_vi": "lấy sự hòa thuận làm trọng",
+   "english_printed": "TAKE HARMONY WITH EACH OTHER AS IMPORTANT THINGS",
+   "layout": "2x2",
+   "chars": [
+    {
+     "order": 1,
+     "char": "以",
+     "codepoint": "U+4EE5",
+     "components": "以",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "和",
+     "codepoint": "U+548C",
+     "components": "⿰禾口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "為",
+     "codepoint": "U+70BA",
+     "components": "為",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "貴",
+     "codepoint": "U+8CB4",
+     "components": "⿱⿵口一貝",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    625,
+    845,
+    230,
+    165
+   ],
+   "notes": "2x2 grid; printed reading follows left column top to bottom, then right column top to bottom (not the usual right-first order); chars listed in that order to match the quốc ngữ syllables."
+  }
+ ]
+}

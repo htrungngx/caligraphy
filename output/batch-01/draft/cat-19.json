@@ -1,0 +1,663 @@
+[
+ {
+  "id": "D-19",
+  "meaning_vi": "Các nết tốt nói chung; nết na tốt đẹp.",
+  "meaning_en": "Virtue and good character; righteous conduct.",
+  "literal_en": "đức (virtue) + hạnh (conduct)",
+  "tourist_explanation": "Good character shown in one's conduct: đức (virtue) with hạnh (conduct).",
+  "cultural_note": {
+   "en": "In this catalog, Đức hạnh belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Đức hạnh thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "đức hạnh nết na (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FB7-884C.json",
+    "quote": "Chỉ chung các nết tốt."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "RIGHTEOUSNESS AND CHARACTER (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-%C4%91%E1%BB%A9c_h%E1%BA%A1nh.json",
+    "quote": "virtue; morality; honorable conduct"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FB7.json",
+    "quote": "đạo đức, thiện"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/884C.json",
+    "quote": "Nết tốt"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "His printed gloss 'đức hạnh nết na' repeats the headword; meaning_vi uses hvdic 'Chỉ chung các nết tốt.' and keeps 'nết na'. Printed English 'RIGHTEOUSNESS AND CHARACTER' written as 'Virtue and good character; righteous conduct' (Wiktionary: 'virtue; morality; honorable conduct').",
+   "needs family knowledge: Is Đức hạnh written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Good character",
+  "usage": {
+   "vi": "Chữ khuyên sống có đức, nết na tốt đẹp; hợp để tặng trẻ em và cả gia đình.",
+   "en": "Encourages a life of virtue and good conduct; suits children and families."
+  }
+ },
+ {
+  "id": "D-20",
+  "meaning_vi": "Biết vâng lời, dễ bảo, cư xử đúng mực.",
+  "meaning_en": "Obedient, docile, well-behaved.",
+  "literal_en": "ngoan (docile, obedient) + ngoãn (docile, obedient)",
+  "tourist_explanation": "Obedient and well-behaved. Each of the two syllables, ngoan and ngoãn, carries the sense of docile and obedient, and both are written with Chinese characters used in the Nôm manner for their sound.",
+  "cultural_note": {
+   "en": "In this catalog, Ngoan ngoãn belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success). Both syllables are written with Chinese characters used in the Nôm manner, for their sound rather than their Chinese meaning: ngoan 頑 is a character whose Chinese sense is \"dull; stubborn\", and ngoãn 阮 is normally the surname Nguyễn. The Nôm dictionary of the Vietnamese Nôm Preservation Foundation lists both with the reading and sense \"docile, obedient\" in the word ngoan ngoãn. The Nguyễn Quốc Hùng dictionary adds that this Chinese ngoan (stubborn) should not be mistaken for the ngoan of ngoan ngoãn.",
+   "vi": "Trong bộ chữ này, Ngoan ngoãn thuộc mục Học hành thi cử – Cần mẫn thành công. Cả hai âm tiết được viết bằng chữ Hán dùng theo lối chữ Nôm, mượn âm chứ không mang nghĩa Hán: ngoan 頑 theo nghĩa Hán là ngu dốt, ngoan cố, còn ngoãn 阮 thường là họ Nguyễn. Bảng tra chữ Nôm của Vietnamese Nôm Preservation Foundation ghi cả hai chữ với âm đọc và nghĩa \"docile, obedient\" (ngoan, vâng lời) trong từ ngoan ngoãn. Từ điển Nguyễn Quốc Hùng lưu ý không nên hiểu lầm chữ ngoan này với tiếng ngoan trong ngoan ngoãn."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ngoan_ngo%C3%A3n.json",
+    "quote": "obedient; docile; well-behaved"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9811.json",
+    "quote": "\"context\": \"ngoan ngoãn\", \"source\": \"vhn\", \"english\": \"docile, obedient\""
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "OBEDIENT, DOCILE, WELL - BEHAED (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ngoan_ngo%C3%A3n.json",
+    "quote": "obedient; docile; well-behaved"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9811.json",
+    "quote": "\"context\": \"ngoan ngoãn\", \"source\": \"vhn\", \"english\": \"docile, obedient\""
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9811.json",
+    "quote": "\"context\": \"ngoan ngoãn\", \"source\": \"vhn\", \"english\": \"docile, obedient\""
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/962E.json",
+    "quote": "\"context\": \"ngoan ngoãn\", \"source\": \"btcn\", \"english\": \"docile, obedient\""
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9811.json",
+    "quote": "Ngu dốt, đần độn"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/962E.json",
+    "quote": "họ Nguyễn"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9811.json",
+    "quote": "\"context\": \"ngoan ngoãn\", \"source\": \"vhn\", \"english\": \"docile, obedient\""
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/962E.json",
+    "quote": "\"context\": \"ngoan ngoãn\", \"source\": \"btcn\", \"english\": \"docile, obedient\""
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9811.json",
+    "quote": "2. ngoan cố, bảo thủ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9811.json",
+    "quote": "không nên hiểu lầm với tiếng ngoan như ngoan ngoãn, khôn ngoan"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "No Vietnamese gloss is printed for this entry; meaning_vi is restated from Wiktionary 'obedient; docile; well-behaved' and the Nôm lookup rows 'docile, obedient'.",
+   "Printed English 'OBEDIENT, DOCILE, WELL - BEHAED' (typo 'BEHAED') written as 'Obedient, docile, well-behaved'.",
+   "needs family knowledge: Is Ngoan ngoãn written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Well-behaved",
+  "usage": {
+   "vi": "Chữ khen đứa trẻ biết vâng lời, cư xử đúng mực; hợp để tặng trẻ em.",
+   "en": "Praises a child who listens and behaves well; a gift for children."
+  }
+ },
+ {
+  "id": "D-21",
+  "meaning_vi": "Thông minh, hiểu rộng.",
+  "meaning_en": "Wisdom.",
+  "literal_en": "trí (wisdom, intellect) + tuệ (intelligent, wise)",
+  "tourist_explanation": "A wise, intelligent mind: trí (wisdom, intellect) with tuệ (intelligent, wise).",
+  "cultural_note": {
+   "en": "In this catalog, Trí tuệ belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Trí tuệ thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "thông minh hiểu rộng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-667A-6167.json",
+    "quote": "Thông minh tài trí."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "WISDOM (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-tr%C3%AD_tu%E1%BB%87.json",
+    "quote": "wisdom; intelligence"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/667A.json",
+    "quote": "Sự hiểu biết."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6167.json",
+    "quote": "Đầu óc sáng suốt, hiểu biết mau lẹ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: Is Trí tuệ written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Wisdom",
+  "usage": {
+   "vi": "Lời chúc thông minh, hiểu rộng; hợp để tặng học sinh và người ham học hỏi.",
+   "en": "A wish for intelligence and broad understanding; suits students and curious minds."
+  }
+ },
+ {
+  "id": "D-22",
+  "meaning_vi": "Có đức và độ lượng.",
+  "meaning_en": "Righteousness and generosity.",
+  "literal_en": "đức (virtue) + độ (magnanimity)",
+  "tourist_explanation": "Virtue joined with a generous, tolerant nature: đức (virtue) with độ (magnanimity).",
+  "cultural_note": {
+   "en": "In this catalog, Đức độ belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Đức độ thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "có đức và độ lượng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "RIGTH EOLISNESS AND GENEROSITY (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FB7.json",
+    "quote": "đạo đức, thiện"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EA6.json",
+    "quote": "(Danh) Khí lượng (của người). ◎Như: “khoát đạt đại độ” 豁達大度 ý nói người có độ lượng lớn bao dong cả được mọi người."
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "family sense: compound not attested in hvdic (no result for 德度), Wiktionary (no Vietnamese entry for 德度 or đức độ); sense follows his printed gloss 'có đức và độ lượng' and English 'RIGTH EOLISNESS AND GENEROSITY' (read as 'RIGHTEOUSNESS AND GENEROSITY', written 'Righteousness and generosity').",
+   "needs family knowledge: Is Đức độ written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Generous",
+  "usage": {
+   "vi": "Chữ chúc người có đức và rộng lượng; hợp để tặng người sống tử tế.",
+   "en": "Wishes virtue and a generous nature; suits someone kind to others."
+  }
+ },
+ {
+  "id": "D-23",
+  "meaning_vi": "Chăm chỉ, siêng năng.",
+  "meaning_en": "Laborious; industrious.",
+  "literal_en": "cần (diligent) + cù (toiling, laborious)",
+  "tourist_explanation": "Hard-working and diligent: cần (diligent) with cù (toiling, laborious).",
+  "cultural_note": {
+   "en": "In this catalog, Cần cù belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Cần cù thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "chăm chỉ, siêng năng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-52E4-52AC.json",
+    "quote": "Siêng năng chịu khó."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "LABORIOUS; INDUSTRIOUS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-c%E1%BA%A7n_c%C3%B9.json",
+    "quote": "industrious; hard-working; diligent"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/52E4.json",
+    "quote": "chăm chỉ"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/52AC.json",
+    "quote": "nhọc nhằn"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: Is Cần cù written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Hard work",
+  "usage": {
+   "vi": "Chữ khuyên chăm chỉ, siêng năng; hợp để khích lệ học trò và người đang làm việc.",
+   "en": "Encourages industry and effort; suits students and people at work."
+  }
+ },
+ {
+  "id": "D-24",
+  "meaning_vi": "Đầu óc sáng suốt, mau hiểu.",
+  "meaning_en": "Intelligent.",
+  "literal_en": "thông (sharp-witted, clever) + minh (bright, clear)",
+  "tourist_explanation": "A quick, bright mind: thông (sharp-witted, clever) with minh (bright, clear).",
+  "cultural_note": {
+   "en": "In this catalog, Thông minh belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success). The Nguyễn Quốc Hùng dictionary illustrates the word with a line from Đoạn trường tân thanh (The Tale of Kiều, a classic Vietnamese verse novel): \"Thông minh vốn sẵn tư trời\" (intelligence is a gift from heaven).",
+   "vi": "Trong bộ chữ này, Thông minh thuộc mục Học hành thi cử – Cần mẫn thành công. Từ điển Nguyễn Quốc Hùng minh họa từ này bằng một câu trong Đoạn trường tân thanh (Truyện Kiều): \"Thông minh vốn sẵn tư trời\"."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8070-660E.json",
+    "quote": "Đầu óc sáng suốt, mau hiểu."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%C3%B4ng_minh.json",
+    "quote": "clever, intelligent, smart"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "INTELLIGENT (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%C3%B4ng_minh.json",
+    "quote": "clever, intelligent, smart"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/8070.json",
+    "quote": "sáng suốt"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/660E.json",
+    "quote": "sáng"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8070-660E.json",
+    "quote": "Thông minh vốn sẵn tư trời"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "No Vietnamese gloss is printed for this entry; meaning_vi follows hvdic 'Đầu óc sáng suốt, mau hiểu.' and Wiktionary 'clever, intelligent, smart'.",
+   "needs family knowledge: Is Thông minh written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Smart",
+  "usage": {
+   "vi": "Lời chúc đầu óc sáng suốt, mau hiểu; hợp để tặng học sinh.",
+   "en": "A wish for a quick, clear mind; a gift for students."
+  }
+ },
+ {
+  "id": "D-25",
+  "meaning_vi": "Nhà có giáo dục tốt; sự dạy dỗ trong nhà.",
+  "meaning_en": "Good family education (upbringing).",
+  "literal_en": "gia (home, family) + giáo (to teach)",
+  "tourist_explanation": "A household that brings up its children well: gia (home, family) with giáo (to teach).",
+  "cultural_note": {
+   "en": "In this catalog, Gia giáo belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Gia giáo thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "nhà có giáo dục tốt (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BB6-6559.json",
+    "quote": "Sự dạy dỗ trong nhà. Phép nhà."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "GOOD PAMILY EDUCATION (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BB6-6559.json",
+    "quote": "Lễ phép trong nhà hoặc chỉ sự dạy dỗ con cái trong gia đình."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5BB6.json",
+    "quote": "nhà"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6559.json",
+    "quote": "dạy dỗ, truyền thụ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'GOOD PAMILY EDUCATION' read as 'good family education'. Compound not found in Wiktionary.",
+   "needs family knowledge: Is Gia giáo written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Good family",
+  "usage": {
+   "vi": "Chữ nói về nhà có giáo dục tốt, dạy dỗ con cái nề nếp; hợp để treo trong gia đình.",
+   "en": "About a family that raises children well; suits a family home."
+  }
+ },
+ {
+  "id": "D-26",
+  "meaning_vi": "Có phúc dày; ăn ở tốt đẹp, được hưởng nhiều may mắn.",
+  "meaning_en": "Abundant good fortune; kindly and good-natured.",
+  "literal_en": "phúc (good fortune, blessing) + hậu (thick, generous)",
+  "tourist_explanation": "Great good fortune together with kindly, good-natured conduct: phúc (good fortune, blessing) with hậu (thick, generous).",
+  "cultural_note": {
+   "en": "In this catalog, Phúc hậu belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success). The Nguyễn Quốc Hùng dictionary cites a line from Hoa Tiên (The Story of the Flower Letter, a Vietnamese verse tale written in Nôm by Nguyễn Huy Tự, 1743–1790): \"Đã dày phúc hậu lai bền hiển vinh\" (roughly: rich in blessings, and lasting in honour as well). It adds that the word is also used of a full, kindly face.",
+   "vi": "Trong bộ chữ này, Phúc hậu thuộc mục Học hành thi cử – Cần mẫn thành công. Từ điển Nguyễn Quốc Hùng dẫn một câu trong Hoa Tiên (truyện thơ Nôm của Nguyễn Huy Tự, 1743–1790): \"Đã dày phúc hậu lai bền hiển vinh\" (đã dày phúc hậu, lại bền vinh hiển). Sách còn cho biết từ này chỉ cả khuôn mặt đầy đặn hiền lành."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "có phúc dày (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-798F-539A.json",
+    "quote": "Ăn ở tốt đẹp và được hưởng nhiều may mắn tốt lành."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "LONGTERM FOR TUNE (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ph%C3%BAc_h%E1%BA%ADu.json",
+    "quote": "good-natured, kindly"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-798F-539A.json",
+    "quote": "Ăn ở tốt đẹp và được hưởng nhiều may mắn tốt lành."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/798F.json",
+    "quote": "phúc, may mắn"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/539A.json",
+    "quote": "dày dặn"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-798F-539A.json",
+    "quote": "Đã dày phúc hậu lai bền hiển vinh"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-798F-539A.json",
+    "quote": "Ta còn chỉ khuôn mặt đầy đặn hiền lành"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wikipedia",
+    "ref": "reference/web/enwiki-hoa-tien.md",
+    "quote": "It was written by Nguyễn Huy Tự (1743–1790) and revised by Nguyễn Thiện (1763–1818)."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wikipedia",
+    "ref": "reference/web/enwiki-hoa-tien.md",
+    "quote": "is a famous vernacular Vietnamese poem written in chữ Nôm."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'LONGTERM FOR TUNE' (long-term fortune) widened to 'Abundant good fortune; kindly and good-natured' following hvdic and Wiktionary 'good-natured, kindly'.",
+   "needs family knowledge: Is Phúc hậu written or chosen on particular occasions, and what did the word mean to him?",
+   "hvdic prints 'lai' where the Hoa Tiên line probably reads 'lại'; the note quotes it as printed there. The English rendering of the line is the drafter's approximation; a Vietnamese reader should confirm it."
+  ],
+  "say_en": "Good fortune",
+  "usage": {
+   "vi": "Chữ chúc người có phúc dày, ăn ở tốt đẹp, nhiều may mắn; hợp làm lời chúc đầu năm.",
+   "en": "Wishes a kind nature and plenty of good luck; suits a new-year blessing."
+  }
+ },
+ {
+  "id": "D-27",
+  "meaning_vi": "Đáng yêu, dễ thương.",
+  "meaning_en": "Lovable.",
+  "literal_en": "khả (can, worthy of) + ái (to love)",
+  "tourist_explanation": "Lovable, worthy of being loved: khả (can, worthy of) with ái (to love).",
+  "cultural_note": {
+   "en": "In this catalog, Khả ái belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Khả ái thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "con người đáng yêu (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-53EF-611B.json",
+    "quote": "Đáng yêu."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "quote": "LOVEABLE (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-53EF-611B.json",
+    "quote": "khả ái (lovable, likable, nice)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/53EF.json",
+    "quote": "có thể"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/611B.json",
+    "quote": "yêu, thích, quý"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'LOVEABLE' written as 'Lovable.' (typo fixed, or a clarifying phrase added to his word).",
+   "His printed gloss 'con người đáng yêu' kept and shortened to 'Đáng yêu, dễ thương' following hvdic.",
+   "needs family knowledge: Is Khả ái written or chosen on particular occasions, and what did the word mean to him?"
+  ],
+  "say_en": "Lovable",
+  "usage": {
+   "vi": "Chữ khen người đáng yêu, dễ thương; hợp để tặng trẻ em hoặc người thân.",
+   "en": "Praises someone lovable and sweet; a gift for a child or loved one."
+  }
+ }
+]

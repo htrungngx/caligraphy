@@ -1,0 +1,17 @@
+{
+ "id": "A-09",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Page-9 heading citation is correct (the photo shows the heading). Style (rule 28, not a failure): the tourist line is meaning + syllable glosses; consider one natural visitor sentence.",
+  "meaning_en": "Optional: his 'WEALTH' was moved to second place; the flag says 'kept'. Say 'kept, after the dictionary sense' (rule 26 reordering)."
+ },
+ "checked_by": "opus",
+ "round": 2
+}

@@ -1,0 +1,625 @@
+[
+ {
+  "id": "D-19",
+  "page": "cat-19",
+  "number": 19,
+  "reading": "Đức hạnh",
+  "characters": [
+   {
+    "char": "德",
+    "codepoint": "U+5FB7",
+    "reading": "đức",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "行",
+    "codepoint": "U+884C",
+    "reading": "hạnh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đức hạnh",
+   "gloss_vi": "đức hạnh nết na",
+   "english": "RIGHTEOUSNESS AND CHARACTER",
+   "english_pass_a": "RIGHTEOUSNESS AND CHARACTER",
+   "gloss_vi_pass_a": "(đức hạnh nết na)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "box": [
+     200,
+     170,
+     90,
+     170
+    ],
+    "kind": "catalog",
+    "page": "cat-19"
+   },
+   {
+    "image": "1784889343165_4177010543789007041_4177010543789007041_71e17c8e3c672aa2283835a4739a0427.jpg",
+    "kind": "catalog",
+    "page": "cat-19",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 德 (đức) 行 (hạnh)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-20",
+  "page": "cat-19",
+  "number": 20,
+  "reading": "Ngoan ngoãn",
+  "characters": [
+   {
+    "char": "頑",
+    "codepoint": "U+9811",
+    "reading": "ngoan",
+    "script": "nom",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "阮",
+    "codepoint": "U+962E",
+    "reading": "ngoãn",
+    "script": "nom",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Ngoan ngoãn",
+   "gloss_vi": null,
+   "english": "OBEDIENT, DOCILE, WELL - BEHAED",
+   "english_pass_a": "OBEDIENT, DOCILE, WELL - BEHAED",
+   "gloss_vi_pass_a": null
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "box": [
+     440,
+     160,
+     85,
+     170
+    ],
+    "kind": "catalog",
+    "page": "cat-19"
+   },
+   {
+    "image": "1784889343165_4177010543789007041_4177010543789007041_71e17c8e3c672aa2283835a4739a0427.jpg",
+    "kind": "catalog",
+    "page": "cat-19",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 頑 (ngoan) 阮 (ngoãn). No gloss line printed."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-21",
+  "page": "cat-19",
+  "number": 21,
+  "reading": "Trí tuệ",
+  "characters": [
+   {
+    "char": "智",
+    "codepoint": "U+667A",
+    "reading": "trí",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "慧",
+    "codepoint": "U+6167",
+    "reading": "tuệ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Trí tuệ",
+   "gloss_vi": "thông minh hiểu rộng",
+   "english": "WISDOM",
+   "english_pass_a": "WISDOM",
+   "gloss_vi_pass_a": "(thông minh hiểu rộng)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "box": [
+     675,
+     175,
+     90,
+     175
+    ],
+    "kind": "catalog",
+    "page": "cat-19"
+   },
+   {
+    "image": "1784889343165_4177010543789007041_4177010543789007041_71e17c8e3c672aa2283835a4739a0427.jpg",
+    "kind": "catalog",
+    "page": "cat-19",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 智 (trí) 慧 (tuệ)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-22",
+  "page": "cat-19",
+  "number": 22,
+  "reading": "Đức độ",
+  "characters": [
+   {
+    "char": "德",
+    "codepoint": "U+5FB7",
+    "reading": "đức",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "度",
+    "codepoint": "U+5EA6",
+    "reading": "độ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đức độ",
+   "gloss_vi": "có đức và độ lượng",
+   "english": "RIGTH EOLISNESS AND GENEROSITY",
+   "english_pass_a": "RIGTH EOLISNESS AND GENEROSITY",
+   "gloss_vi_pass_a": "(có đức và độ lượng)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "box": [
+     200,
+     475,
+     90,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-19"
+   },
+   {
+    "image": "1784889343165_4177010543789007041_4177010543789007041_71e17c8e3c672aa2283835a4739a0427.jpg",
+    "kind": "catalog",
+    "page": "cat-19",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 德 (đức) 度 (độ)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-23",
+  "page": "cat-19",
+  "number": 23,
+  "reading": "Cần cù",
+  "characters": [
+   {
+    "char": "勤",
+    "codepoint": "U+52E4",
+    "reading": "cần",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "劬",
+    "codepoint": "U+52AC",
+    "reading": "cù",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Cần cù",
+   "gloss_vi": "chăm chỉ, siêng năng",
+   "english": "LABORIOUS; INDUSTRIOUS",
+   "english_pass_a": "LABORIOUS; INDUSTRIOUS",
+   "gloss_vi_pass_a": "(chăm chỉ, siêng năng)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "box": [
+     440,
+     490,
+     85,
+     165
+    ],
+    "kind": "catalog",
+    "page": "cat-19"
+   },
+   {
+    "image": "1784889343165_4177010543789007041_4177010543789007041_71e17c8e3c672aa2283835a4739a0427.jpg",
+    "kind": "catalog",
+    "page": "cat-19",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 勤 (cần) 劬 (cù)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-24",
+  "page": "cat-19",
+  "number": 24,
+  "reading": "Thông minh",
+  "characters": [
+   {
+    "char": "聰",
+    "codepoint": "U+8070",
+    "reading": "thông",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "明",
+    "codepoint": "U+660E",
+    "reading": "minh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thông minh",
+   "gloss_vi": null,
+   "english": "INTELLIGENT",
+   "english_pass_a": "INTELLIGENT",
+   "gloss_vi_pass_a": null
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "box": [
+     680,
+     480,
+     95,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-19"
+   },
+   {
+    "image": "1784889343165_4177010543789007041_4177010543789007041_71e17c8e3c672aa2283835a4739a0427.jpg",
+    "kind": "catalog",
+    "page": "cat-19",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 聰 (thông) 明 (minh). No gloss line printed."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-25",
+  "page": "cat-19",
+  "number": 25,
+  "reading": "Gia giáo",
+  "characters": [
+   {
+    "char": "家",
+    "codepoint": "U+5BB6",
+    "reading": "gia",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "教",
+    "codepoint": "U+6559",
+    "reading": "giáo",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Gia giáo",
+   "gloss_vi": "nhà có giáo dục tốt",
+   "english": "GOOD PAMILY EDUCATION",
+   "english_pass_a": "GOOD PAMILY EDUCATION",
+   "gloss_vi_pass_a": "(nhà có giáo dục tốt)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "box": [
+     175,
+     800,
+     100,
+     215
+    ],
+    "kind": "catalog",
+    "page": "cat-19"
+   },
+   {
+    "image": "1784889343165_4177010543789007041_4177010543789007041_71e17c8e3c672aa2283835a4739a0427.jpg",
+    "kind": "catalog",
+    "page": "cat-19",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 家 (gia) 教 (giáo)."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Pass A read 敎 and pass B read 教. The cursive left component opens with a crossing 十 (土), then a long 丿 and 子 below. That is 孝 as in 教, not the 乂-over-子 of 敎. Compared with a Songti TC rendering of 教/敎. Printed form 教 U+6559; the older printing (alternate photo) has the same form. check_char: giáo has 4 sources."
+ },
+ {
+  "id": "D-26",
+  "page": "cat-19",
+  "number": 26,
+  "reading": "Phúc hậu",
+  "characters": [
+   {
+    "char": "福",
+    "codepoint": "U+798F",
+    "reading": "phúc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "厚",
+    "codepoint": "U+539A",
+    "reading": "hậu",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Phúc hậu",
+   "gloss_vi": "có phúc dày",
+   "english": "LONGTERM FOR TUNE",
+   "english_pass_a": "LONGTERM FOR TUNE",
+   "gloss_vi_pass_a": "(có phúc dày)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "box": [
+     440,
+     805,
+     95,
+     205
+    ],
+    "kind": "catalog",
+    "page": "cat-19"
+   },
+   {
+    "image": "1784889343165_4177010543789007041_4177010543789007041_71e17c8e3c672aa2283835a4739a0427.jpg",
+    "kind": "catalog",
+    "page": "cat-19",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 福 (phúc) 厚 (hậu)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-27",
+  "page": "cat-19",
+  "number": 27,
+  "reading": "Khả ái",
+  "characters": [
+   {
+    "char": "可",
+    "codepoint": "U+53EF",
+    "reading": "khả",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "愛",
+    "codepoint": "U+611B",
+    "reading": "ái",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Khả ái",
+   "gloss_vi": "con người đáng yêu",
+   "english": "LOVEABLE",
+   "english_pass_a": "LOVEABLE",
+   "gloss_vi_pass_a": "(con người đáng yêu)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "box": [
+     700,
+     810,
+     90,
+     200
+    ],
+    "kind": "catalog",
+    "page": "cat-19"
+   },
+   {
+    "image": "1784889343165_4177010543789007041_4177010543789007041_71e17c8e3c672aa2283835a4739a0427.jpg",
+    "kind": "catalog",
+    "page": "cat-19",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 可 (khả) 愛 (ái)."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

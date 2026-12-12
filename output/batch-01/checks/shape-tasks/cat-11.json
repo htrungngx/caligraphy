@@ -1,0 +1,146 @@
+[
+ {
+  "id": "A-19",
+  "cell_number": 19,
+  "reading": "Thuận phát",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+  "approx_box": [
+   105,
+   140,
+   105,
+   195
+  ],
+  "alternate_images": []
+ },
+ {
+  "id": "A-20",
+  "cell_number": 20,
+  "reading": "Hanh thông",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+  "approx_box": [
+   400,
+   160,
+   105,
+   190
+  ],
+  "alternate_images": []
+ },
+ {
+  "id": "A-21",
+  "cell_number": 21,
+  "reading": "Hiển hách",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+  "approx_box": [
+   680,
+   165,
+   110,
+   215
+  ],
+  "alternate_images": []
+ },
+ {
+  "id": "A-22",
+  "cell_number": 22,
+  "reading": "Hưng Long",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+  "approx_box": [
+   85,
+   530,
+   105,
+   230
+  ],
+  "alternate_images": []
+ },
+ {
+  "id": "A-23",
+  "cell_number": 23,
+  "reading": "Cường Thịnh",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+  "approx_box": [
+   395,
+   545,
+   105,
+   215
+  ],
+  "alternate_images": []
+ },
+ {
+  "id": "A-24",
+  "cell_number": 24,
+  "reading": "Lạc Nghiệp",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+  "approx_box": [
+   690,
+   550,
+   100,
+   215
+  ],
+  "alternate_images": []
+ },
+ {
+  "id": "A-25",
+  "cell_number": 25,
+  "reading": "Thời cơ",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+  "approx_box": [
+   55,
+   955,
+   110,
+   260
+  ],
+  "alternate_images": []
+ },
+ {
+  "id": "A-26",
+  "cell_number": 26,
+  "reading": "Khởi nghiệp",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+  "approx_box": [
+   385,
+   955,
+   100,
+   255
+  ],
+  "alternate_images": []
+ },
+ {
+  "id": "A-27",
+  "cell_number": 27,
+  "reading": "Cơ hội",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+  "approx_box": [
+   700,
+   955,
+   105,
+   265
+  ],
+  "alternate_images": []
+ }
+]

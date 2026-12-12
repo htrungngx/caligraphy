@@ -1,0 +1,41 @@
+{
+  "id": "TN-03",
+  "chars": [
+    {
+      "order": 1,
+      "char": "天",
+      "codepoint": "U+5929",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "官",
+      "codepoint": "U+5B98",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "賜",
+      "codepoint": "U+8CDC",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 4,
+      "char": "福",
+      "codepoint": "U+798F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg"
+  ]
+}

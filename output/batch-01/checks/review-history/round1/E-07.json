@@ -1,0 +1,22 @@
+{
+ "id": "E-07",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence_add": {
+   "field": "meaning_vi",
+   "source": "hvdic",
+   "ref": "reference/hvdic/parsed/w-6EFF-9858.json",
+   "quote": "Đầy đủ như lòng mong mỏi."
+  },
+  "flags": "Replace '滿愿 not found in hvdic' with: 'Printed 愿 is the simplified form of 願; hvdic lists 滿願 as \"Đầy đủ như lòng mong mỏi.\"' Consider setting lookup_char 願 for 愿 (a resolver decision).",
+  "note": "The meaning is correct. The flag is misleading as it stands: refcache word 滿願 does find the word in hvdic. Section heading: 'What the heart wishes comes true' is an accurate rendering of Tâm tưởng sự thành 心想事成 (Wiktionary: 'may your dreams come true, wish you the best!; to have one's wishes come true', reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json; the parsed file has no definition, so cite the raw file). Optional: the phrase is a wish, so 'May what the heart wishes come true' keeps its blessing mood."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "DT-39",
+ "chars": [
+  {
+   "order": 1,
+   "char": "愛",
+   "codepoint": "U+611B",
+   "confidence": "medium",
+   "matches_ids": null,
+   "note": "爫 + 冖 + compressed middle + 夂 with an isolated right dot (心 remnant); reads as traditional 愛 rather than 爱 (友 bottom), but the middle is brush-abbreviated."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg"
+ ]
+}

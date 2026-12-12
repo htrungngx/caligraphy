@@ -1,0 +1,240 @@
+{
+  "page_id": "cat-06",
+  "pass": "B",
+  "images_used": [
+    "1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 46,
+      "reading": "Tuệ",
+      "gloss_vi": "thông minh, sáng trí",
+      "english_printed": "WISDOM",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "慧",
+          "codepoint": "U+6167",
+          "components": "⿱彗心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        185,
+        240,
+        100,
+        125
+      ],
+      "notes": "Older printing (alternate) capitalises gloss: 'Thông minh, sáng trí'."
+    },
+    {
+      "number": 47,
+      "reading": "Hòa",
+      "gloss_vi": "êm thuận, yên ổn",
+      "english_printed": "HARMONY",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "和",
+          "codepoint": "U+548C",
+          "components": "⿰禾口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        415,
+        250,
+        125,
+        120
+      ],
+      "notes": null
+    },
+    {
+      "number": 48,
+      "reading": "Minh",
+      "gloss_vi": "sáng suốt, có trí tuệ",
+      "english_printed": "JUDIC IOUS (ENLGHTEN MENT)",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "明",
+          "codepoint": "U+660E",
+          "components": "⿰日月",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        675,
+        245,
+        100,
+        120
+      ],
+      "notes": "English printed with spaces and typo: 'JUDIC IOUS (ENLGHTEN MENT)'."
+    },
+    {
+      "number": 49,
+      "reading": "Phật",
+      "gloss_vi": null,
+      "english_printed": "BUDDHA",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "佛",
+          "codepoint": "U+4F5B",
+          "components": "⿰亻弗",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        170,
+        540,
+        120,
+        125
+      ],
+      "notes": "No Vietnamese gloss printed."
+    },
+    {
+      "number": 50,
+      "reading": "Thần",
+      "gloss_vi": null,
+      "english_printed": "CONSECRTE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "神",
+          "codepoint": "U+795E",
+          "components": "⿰礻申",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        415,
+        550,
+        115,
+        130
+      ],
+      "notes": "No Vietnamese gloss printed. English 'CONSECRTE' (typo kept)."
+    },
+    {
+      "number": 51,
+      "reading": "Long",
+      "gloss_vi": "con rồng,chỉ người tàigiỏi",
+      "english_printed": "DRAGON",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "龍",
+          "codepoint": "U+9F8D",
+          "components": "⿰⿱立月⿹𠃌三",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        665,
+        545,
+        125,
+        135
+      ],
+      "notes": "Gloss printed without spaces after the comma and between 'tài' and 'giỏi'."
+    },
+    {
+      "number": 52,
+      "reading": "Bảo",
+      "gloss_vi": "vật trân quý",
+      "english_printed": "PRECIOUS OBJCT",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "寶",
+          "codepoint": "U+5BF6",
+          "components": "⿱宀⿱⿰王缶貝",
+          "confidence": "medium",
+          "candidates": [
+            "U+5BF3 寳",
+            "U+5B9D 宝"
+          ],
+          "note": "Brushed form: 宀 top, 王 at left of middle and 貝 at bottom are clear; the middle-right element is written cursively and could be 缶 (寶) or 尔 (寳). Read as 缶."
+        }
+      ],
+      "box": [
+        160,
+        880,
+        110,
+        145
+      ],
+      "notes": "English 'PRECIOUS OBJCT' (typo kept; extra spacing between words)."
+    },
+    {
+      "number": 53,
+      "reading": "Yến",
+      "gloss_vi": "chim yến",
+      "english_printed": "THE SWALLOW",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "燕",
+          "codepoint": "U+71D5",
+          "components": "⿱廿⿰⿱口灬北",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        420,
+        890,
+        105,
+        130
+      ],
+      "notes": "Older printing gloss reads 'Chim yến'."
+    },
+    {
+      "number": 54,
+      "reading": "Thông",
+      "gloss_vi": "hanh thông, thuận lợi",
+      "english_printed": "FLOWING; PINE (TREC)",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "通",
+          "codepoint": "U+901A",
+          "components": "⿺辶甬",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        680,
+        890,
+        110,
+        130
+      ],
+      "notes": "English 'PINE (TREC)' (typo kept)."
+    }
+  ]
+}

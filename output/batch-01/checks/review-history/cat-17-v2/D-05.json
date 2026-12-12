@@ -1,0 +1,17 @@
+{
+ "id": "D-05",
+ "meaning_ok": false,
+ "meaning_issue": "meaning_en cites vnpf/5FD7 ('have the will-power'), a single-character row for 志, for the meaning of the whole word (rule 1). Drop it. That leaves hvdic Nguyễn Quốc Hùng ('Giữ vững lòng mong muốn cao cả') plus the catalog, which is 2 sources. Sense is correct. The cautionary 'family sense' flag can stay but should say the compound is attested only in hvdic (Nguyễn Quốc Hùng) and the catalog.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": "Minor: cite the printed section heading on the page image rather than inventory-summary.md.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": "Output 'kyen chee' is correct. A stale flag about 'kee-uhn' still claims a hyphen problem.",
+ "suggested_fix": {
+  "evidence[-]": "meaning_en vnpf reference/vnpf/parsed/5FD7.json",
+  "flags[-]": "remove 'Pronunciation (vnphon): kee-uhn ...' flag",
+  "evidence[cultural_note].ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg"
+ },
+ "checked_by": "opus"
+}

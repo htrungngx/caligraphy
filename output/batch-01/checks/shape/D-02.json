@@ -1,0 +1,25 @@
+{
+  "id": "D-02",
+  "chars": [
+    {
+      "order": 1,
+      "char": "登",
+      "codepoint": "U+767B",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "科",
+      "codepoint": "U+79D1",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg"
+  ]
+}

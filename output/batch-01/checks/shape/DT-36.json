@@ -1,0 +1,17 @@
+{
+ "id": "DT-36",
+ "chars": [
+  {
+   "order": 1,
+   "char": "煌",
+   "codepoint": "U+714C",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "火 + 皇."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg"
+ ]
+}

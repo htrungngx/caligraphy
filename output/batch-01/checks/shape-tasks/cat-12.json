@@ -1,0 +1,173 @@
+[
+ {
+  "id": "B-01",
+  "cell_number": 1,
+  "reading": "An nhàn",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+  "approx_box": [
+   195,
+   190,
+   95,
+   165
+  ],
+  "alternate_images": [
+   "source/batch-01/1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+   "source/batch-01/1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg"
+  ]
+ },
+ {
+  "id": "B-02",
+  "cell_number": 2,
+  "reading": "An Lạc",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+  "approx_box": [
+   445,
+   190,
+   90,
+   175
+  ],
+  "alternate_images": [
+   "source/batch-01/1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+   "source/batch-01/1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg"
+  ]
+ },
+ {
+  "id": "B-03",
+  "cell_number": 3,
+  "reading": "An Khang",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+  "approx_box": [
+   690,
+   190,
+   95,
+   175
+  ],
+  "alternate_images": [
+   "source/batch-01/1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+   "source/batch-01/1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg"
+  ]
+ },
+ {
+  "id": "B-04",
+  "cell_number": 4,
+  "reading": "Bình An",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+  "approx_box": [
+   195,
+   500,
+   100,
+   190
+  ],
+  "alternate_images": [
+   "source/batch-01/1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+   "source/batch-01/1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg"
+  ]
+ },
+ {
+  "id": "B-05",
+  "cell_number": 5,
+  "reading": "Hạnh Phúc",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+  "approx_box": [
+   445,
+   500,
+   95,
+   185
+  ],
+  "alternate_images": [
+   "source/batch-01/1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+   "source/batch-01/1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg"
+  ]
+ },
+ {
+  "id": "B-06",
+  "cell_number": 6,
+  "reading": "Khang lạc",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+  "approx_box": [
+   690,
+   500,
+   95,
+   190
+  ],
+  "alternate_images": [
+   "source/batch-01/1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+   "source/batch-01/1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg"
+  ]
+ },
+ {
+  "id": "B-07",
+  "cell_number": 7,
+  "reading": "Khang Phú",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+  "approx_box": [
+   185,
+   835,
+   100,
+   215
+  ],
+  "alternate_images": [
+   "source/batch-01/1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+   "source/batch-01/1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg"
+  ]
+ },
+ {
+  "id": "B-08",
+  "cell_number": 8,
+  "reading": "Khang Cường",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+  "approx_box": [
+   440,
+   835,
+   95,
+   215
+  ],
+  "alternate_images": [
+   "source/batch-01/1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+   "source/batch-01/1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg"
+  ]
+ },
+ {
+  "id": "B-09",
+  "cell_number": 9,
+  "reading": "Khang Ninh",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+  "approx_box": [
+   695,
+   835,
+   100,
+   215
+  ],
+  "alternate_images": [
+   "source/batch-01/1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+   "source/batch-01/1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg"
+  ]
+ }
+]

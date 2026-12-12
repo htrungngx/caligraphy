@@ -1,0 +1,25 @@
+{
+  "id": "D-36",
+  "chars": [
+    {
+      "order": 1,
+      "char": "懷",
+      "codepoint": "U+61F7",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "Right part 褱; cannot fully rule out Japanese 懐 U+61D0 at this resolution"
+    },
+    {
+      "order": 2,
+      "char": "抱",
+      "codepoint": "U+62B1",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg"
+  ]
+}

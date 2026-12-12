@@ -1,0 +1,638 @@
+[
+ {
+  "id": "C-10",
+  "page": "cat-16",
+  "number": 10,
+  "reading": "Trọng nghĩa",
+  "characters": [
+   {
+    "char": "重",
+    "codepoint": "U+91CD",
+    "reading": "trọng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "義",
+    "codepoint": "U+7FA9",
+    "reading": "nghĩa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Trọng nghĩa",
+   "gloss_vi": "coi trọng việc nghĩa",
+   "english": "HAVING A SENCEOF HONDUL",
+   "english_pass_a": "HAVING A SENCEOF HONDUL",
+   "gloss_vi_pass_a": "coi trọng việc nghĩa"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "box": [
+     215,
+     185,
+     90,
+     170
+    ],
+    "kind": "catalog",
+    "page": "cat-16"
+   },
+   {
+    "image": "1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg",
+    "kind": "catalog",
+    "page": "cat-16",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading. English typos 'SENCEOF HONDUL' kept as printed."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-11",
+  "page": "cat-16",
+  "number": 11,
+  "reading": "Nghĩa hiệp",
+  "characters": [
+   {
+    "char": "義",
+    "codepoint": "U+7FA9",
+    "reading": "nghĩa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "侠",
+    "codepoint": "U+4FA0",
+    "reading": "hiệp",
+    "script": "han",
+    "lookup_char": "俠",
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Nghĩa hiệp",
+   "gloss_vi": "khẳng khái vì lẽ phải",
+   "english": "CHIVALROUS, KNIGHTLY",
+   "english_pass_a": "CHIVALROUS, KNIGHTLY",
+   "gloss_vi_pass_a": "khẳng khái vì lẽ phải"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "box": [
+     455,
+     190,
+     90,
+     175
+    ],
+    "kind": "catalog",
+    "page": "cat-16"
+   },
+   {
+    "image": "1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg",
+    "kind": "catalog",
+    "page": "cat-16",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Blind Opus re-read gave 侠; orchestrator confirmed at high zoom: right side is the 夹 shape (two dots, 一, 大), not 夾 (人人). Stored as printed 侠, looked up as 俠."
+ },
+ {
+  "id": "C-12",
+  "page": "cat-16",
+  "number": 12,
+  "reading": "Nghĩa cử",
+  "characters": [
+   {
+    "char": "義",
+    "codepoint": "U+7FA9",
+    "reading": "nghĩa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "舉",
+    "codepoint": "U+8209",
+    "reading": "cử",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Nghĩa cử",
+   "gloss_vi": "hành động vì lợi ích quần chúng",
+   "english": "AC TION FOR THE GOOD OF THE PUBLIC",
+   "english_pass_a": "AC TION FOR THE GOOD OF THE PUBLIC",
+   "gloss_vi_pass_a": "hành động vì lợi ích quần chúng"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "box": [
+     695,
+     190,
+     90,
+     175
+    ],
+    "kind": "catalog",
+    "page": "cat-16"
+   },
+   {
+    "image": "1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg",
+    "kind": "catalog",
+    "page": "cat-16",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading. English printed 'AC TION' with a space; kept."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-13",
+  "page": "cat-16",
+  "number": 13,
+  "reading": "Thanh cao",
+  "characters": [
+   {
+    "char": "清",
+    "codepoint": "U+6E05",
+    "reading": "thanh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "高",
+    "codepoint": "U+9AD8",
+    "reading": "cao",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thanh cao",
+   "gloss_vi": "trong sáng cao thượng",
+   "english": "NOBLE AND PURE",
+   "english_pass_a": "NOBLE AND PURE",
+   "gloss_vi_pass_a": "trong sáng cao thượng"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "box": [
+     205,
+     510,
+     95,
+     185
+    ],
+    "kind": "catalog",
+    "page": "cat-16"
+   },
+   {
+    "image": "1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg",
+    "kind": "catalog",
+    "page": "cat-16",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-14",
+  "page": "cat-16",
+  "number": 14,
+  "reading": "Hy vọng",
+  "characters": [
+   {
+    "char": "希",
+    "codepoint": "U+5E0C",
+    "reading": "hy",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "望",
+    "codepoint": "U+671B",
+    "reading": "vọng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hy vọng",
+   "gloss_vi": "mong chờ, ước mong, trông mong",
+   "english": "HOPE",
+   "english_pass_a": "HOPE",
+   "gloss_vi_pass_a": "mong chờ, ước mong, trông mong"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "box": [
+     455,
+     505,
+     90,
+     185
+    ],
+    "kind": "catalog",
+    "page": "cat-16"
+   },
+   {
+    "image": "1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg",
+    "kind": "catalog",
+    "page": "cat-16",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading. The alternate (older) printing has a different entry 14 (Chúc tuệ 燭慧, AS A FLAMING TORCH) in this cell; the primary image is transcribed."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-15",
+  "page": "cat-16",
+  "number": 15,
+  "reading": "Hiền hòa",
+  "characters": [
+   {
+    "char": "賢",
+    "codepoint": "U+8CE2",
+    "reading": "hiền",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "和",
+    "codepoint": "U+548C",
+    "reading": "hòa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hiền hòa",
+   "gloss_vi": "hiền từ hòa nhã",
+   "english": "MEEK AND AFFABLE",
+   "english_pass_a": "MEEK AND AFFABLE",
+   "gloss_vi_pass_a": "hiền từ hòa nhã"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "box": [
+     695,
+     505,
+     90,
+     190
+    ],
+    "kind": "catalog",
+    "page": "cat-16"
+   },
+   {
+    "image": "1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg",
+    "kind": "catalog",
+    "page": "cat-16",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-16",
+  "page": "cat-16",
+  "number": 16,
+  "reading": "Thanh liêm",
+  "characters": [
+   {
+    "char": "清",
+    "codepoint": "U+6E05",
+    "reading": "thanh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "廉",
+    "codepoint": "U+5EC9",
+    "reading": "liêm",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thanh liêm",
+   "gloss_vi": "trong sạch liêm khiết",
+   "english": "PROBITY",
+   "english_pass_a": "PROBITY",
+   "gloss_vi_pass_a": "trong sạch liêm khiết"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "box": [
+     180,
+     830,
+     95,
+     205
+    ],
+    "kind": "catalog",
+    "page": "cat-16"
+   },
+   {
+    "image": "1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg",
+    "kind": "catalog",
+    "page": "cat-16",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-17",
+  "page": "cat-16",
+  "number": 17,
+  "reading": "Chân thành",
+  "characters": [
+   {
+    "char": "真",
+    "codepoint": "U+771F",
+    "reading": "chân",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "誠",
+    "codepoint": "U+8AA0",
+    "reading": "thành",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Chân thành",
+   "gloss_vi": "thật tâm mình",
+   "english": "SINCERITY",
+   "english_pass_a": "SINCERITY",
+   "gloss_vi_pass_a": "thật tâm mình"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "box": [
+     445,
+     830,
+     100,
+     205
+    ],
+    "kind": "catalog",
+    "page": "cat-16"
+   },
+   {
+    "image": "1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg",
+    "kind": "catalog",
+    "page": "cat-16",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-18",
+  "page": "cat-16",
+  "number": 18,
+  "reading": "Giác ngộ",
+  "characters": [
+   {
+    "char": "覺",
+    "codepoint": "U+89BA",
+    "reading": "giác",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "悟",
+    "codepoint": "U+609F",
+    "reading": "ngộ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Giác ngộ",
+   "gloss_vi": "luôn tìm chân lý",
+   "english": "TO ENLIGHTEN",
+   "english_pass_a": "TO ENLIGHTEN",
+   "gloss_vi_pass_a": "luôn tìm chân lý"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "box": [
+     705,
+     830,
+     95,
+     210
+    ],
+    "kind": "catalog",
+    "page": "cat-16"
+   },
+   {
+    "image": "1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg",
+    "kind": "catalog",
+    "page": "cat-16",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

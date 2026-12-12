@@ -1,0 +1,799 @@
+[
+ {
+  "id": "B-01",
+  "meaning_vi": "Rảnh rỗi vui với cuộc sống.",
+  "meaning_en": "Leisured, leisurely.",
+  "literal_en": "an (safe, secure) + nhàn (leisurely)",
+  "tourist_explanation": "At ease and carefree: an means safe or peaceful and nhàn means leisurely, so the phrase paints a life lived without hurry.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. English Wiktionary describes the word as literary: 'peaceful and carefree; leisurely'. The second character is printed in the form 閑, which Thiều Chửu's dictionary says has the same meaning as 閒 in the sense of leisure. It appears in the section 'Cuộc sống – Sức khỏe' (Life and health) of the catalog.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Wiktionary tiếng Anh mô tả từ này là từ văn chương, nghĩa là thanh thản, nhàn nhã. Chữ thứ hai in dạng 閑, mà từ điển Thiều Chửu ghi là cùng nghĩa với chữ nhàn 閒 (theo nghĩa nhàn hạ). Cụm từ nằm trong mục 'Cuộc sống – Sức khỏe' của danh mục."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "rảnh rỗi vui với cuộc sống (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-an_nh%C3%A0n.json",
+    "quote": "(literary) peaceful and carefree; leisurely"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "LEISURED, LEISURELY (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-an_nh%C3%A0n.json",
+    "quote": "(literary) peaceful and carefree; leisurely"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-an_nh%C3%A0n.json",
+    "quote": "(literary) peaceful and carefree; leisurely"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "B- CUỘC SỐNG - SỨC KHỎE (printed section heading)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5B89.json",
+    "quote": "an (safe; secure)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9591.json",
+    "quote": "nhàn hạ, rảnh rỗi"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5B89.json",
+    "quote": "an (safe; secure)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9591.json",
+    "quote": "nhàn hạ, rảnh rỗi"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9591.json",
+    "quote": "cùng nghĩa với chữ nhàn 閒"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Easy life",
+  "usage": {
+   "vi": "Lời chúc cuộc sống thong thả, nhàn nhã.",
+   "en": "A wish for a relaxed and carefree life."
+  }
+ },
+ {
+  "id": "B-02",
+  "meaning_vi": "Yên ổn và vui vẻ.",
+  "meaning_en": "Peace and contentment.",
+  "literal_en": "an (safe, secure) + lạc (joyful)",
+  "tourist_explanation": "Peaceful and content: an means safe or peaceful and lạc means joyful, a phrase for a life that is both calm and happy.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển phổ thông (a general Sino-Vietnamese dictionary) glosses the word 'an lạc, yên vui' (peaceful and happy). The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) quotes a line that appears in the Sử Kí (Records of the Grand Historian): 'nhân nhân tự an lạc, vô chiến tranh chi hoạn' (everyone lives at ease and happy, with no worry of war). It appears in the section 'Cuộc sống – Sức khỏe' (Life and health) of the catalog.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển phổ thông ghi từ này là 'an lạc, yên vui'. Từ điển trích dẫn dẫn một câu xuất hiện trong Sử Kí: 'nhân nhân tự an lạc, vô chiến tranh chi hoạn' (người người tự yên vui, không lo chiến tranh). Cụm từ nằm trong mục 'Cuộc sống – Sức khỏe' của danh mục."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "yên ổn và Vui vẻ (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B89-6A02.json",
+    "quote": "an lạc, yên vui"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "PEACE AND CONTENTHENT (printed English, misspelt)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-an_l%E1%BA%A1c.json",
+    "quote": "(literary) peaceful and content"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "B- CUỘC SỐNG - SỨC KHỎE (printed section heading)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5B89.json",
+    "quote": "an (safe; secure)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6A02.json",
+    "quote": "Một âm là “lạc”. (Tính) Vui, thích."
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5B89.json",
+    "quote": "an (safe; secure)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6A02.json",
+    "quote": "Một âm là “lạc”. (Tính) Vui, thích."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B89-6A02.json",
+    "quote": "1. Yên vui. ◇Sử Kí 史記: “Dĩ chư hầu vi quận huyện, nhân nhân tự an lạc, vô chiến tranh chi hoạn"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B89-6A02.json",
+    "quote": "an lạc, yên vui"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "meaning_en: printed 'CONTENTHENT' is read as 'CONTENTMENT' (a typo for his word).",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Peace and joy",
+  "usage": {
+   "vi": "Lời chúc cuộc sống yên ổn, vui vẻ cho gia đình.",
+   "en": "A wish for a peaceful and happy life at home."
+  }
+ },
+ {
+  "id": "B-03",
+  "meaning_vi": "Bình yên và mạnh khỏe.",
+  "meaning_en": "Healthy and peaceful.",
+  "literal_en": "an (safe, secure) + khang (healthy)",
+  "tourist_explanation": "Healthy and at peace: an means safe or peaceful and khang means healthy. English Wiktionary notes the word is literary and formal, and is used in wishes.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. English Wiktionary glosses the word as 'safe and sound' and labels it literary and formal, used in wishes. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) gives 安康 (an khang) as an example under 康 (khang), explained as 'yên ổn' (calm and secure). It appears in the section 'Cuộc sống – Sức khỏe' (Life and health) of the catalog.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Wiktionary tiếng Anh giải nghĩa từ này là 'safe and sound' (bình an vô sự), mang sắc thái văn chương, trang trọng, dùng trong lời chúc. Từ điển trích dẫn nêu 安康 (an khang) làm ví dụ ở chữ 康 (khang), giải thích là 'yên ổn'. Cụm từ nằm trong mục 'Cuộc sống – Sức khỏe' của danh mục."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "bình yên & mạnh khỏe (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B89-5EB7.json",
+    "quote": "an khang, khoẻ mạnh"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "HEALTHY END PEACEFUL (printed English; END is read as AND)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-an_khang.json",
+    "quote": "safe and sound"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-an_khang.json",
+    "quote": "(literary, formal, _, when used in wishes) safe and sound"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "B- CUỘC SỐNG - SỨC KHỎE (printed section heading)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5B89.json",
+    "quote": "an (safe; secure)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "khoẻ mạnh"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5B89.json",
+    "quote": "an (safe; secure)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "“an khang” 安康 yên ổn"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "khoẻ mạnh"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "meaning_en: printed 'HEALTHY END PEACEFUL' is read as 'HEALTHY AND PEACEFUL' (END for AND).",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Health and peace",
+  "usage": {
+   "vi": "Lời chúc cả nhà bình yên, mạnh khỏe.",
+   "en": "A wish for a family to be safe, healthy and at peace."
+  }
+ },
+ {
+  "id": "B-04",
+  "meaning_vi": "Yên ổn, bình yên.",
+  "meaning_en": "Peace and happiness; safe and tranquil.",
+  "literal_en": "bình (peaceful) + an (safe, secure)",
+  "tourist_explanation": "Peace and safety: bình means peaceful and an means safe or secure, the wish that no harm comes.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) defines the word as 'Không xảy ra hoạn nạn, không có gì nguy hiểm' (no misfortune occurs, no danger) and quotes a line it attributes to Sầm Tham (岑參), a Chinese writer, from a piece titled 'Phùng nhập kinh sứ' (Meeting an envoy to the capital): 'Bằng quân truyền ngữ báo bình an' (please pass the word that all is well). It appears in the section 'Cuộc sống – Sức khỏe' (Life and health) of the catalog.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn giải nghĩa từ này là 'Không xảy ra hoạn nạn, không có gì nguy hiểm' và dẫn một câu mà từ điển gán cho Sầm Tham (岑參), một tác giả Trung Hoa, trong bài 'Phùng nhập kinh sứ' (Gặp sứ giả vào kinh): 'Bằng quân truyền ngữ báo bình an' (nhờ anh chuyển lời báo tin bình an). Cụm từ nằm trong mục 'Cuộc sống – Sức khỏe' của danh mục."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "yên ổn, bình yên (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5E73-5B89.json",
+    "quote": "Không xảy ra hoạn nạn, không có gì nguy hiểm"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "PEACE AND HAPPINESS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5E73-5B89.json",
+    "quote": "bình an (tranquil; peaceful)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5E73-5B89.json",
+    "quote": "Bằng quân truyền ngữ báo bình an"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "B- CUỘC SỐNG - SỨC KHỎE (printed section heading)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5E73.json",
+    "quote": "bình (level, flat, peaceful (in compounds))"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5B89.json",
+    "quote": "an (safe; secure)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5E73.json",
+    "quote": "bình (level, flat, peaceful (in compounds))"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5B89.json",
+    "quote": "an (safe; secure)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5E73-5B89.json",
+    "quote": "Sầm Tham 岑參"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "meaning_en: his printed 'PEACE AND HAPPINESS' is kept; 'safe and tranquil' is added from his Vietnamese gloss 'yên ổn, bình yên' and Wiktionary 'bình an (tranquil; peaceful)'.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Peace",
+  "usage": {
+   "vi": "Lời chúc cuộc sống bình yên; người đi làm thường xin chữ bình an đầu năm.",
+   "en": "A wish for a safe, peaceful life; working people often ask for bình an at the new year."
+  }
+ },
+ {
+  "id": "B-05",
+  "meaning_vi": "May mắn có phúc.",
+  "meaning_en": "Happiness.",
+  "literal_en": "hạnh (fortunate) + phúc (good fortune)",
+  "tourist_explanation": "Happiness, in the old sense of being fortunate and blessed: hạnh means fortunate and phúc means good fortune.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) gives senses including: hoping to enjoy good things such as wealth, rank, long life and good health, the sense it illustrates with a line by Ngụy Nguyên (魏源, Wei Yuan, 1794–1857), a Chinese scholar of the Qing dynasty; and a life and circumstances that leave a person feeling comfortable and pleased. It appears in the section 'Cuộc sống – Sức khỏe' (Life and health) of the catalog.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn nêu các nghĩa, trong đó có: mong được hưởng những điều tốt lành (giàu, sang, sống thọ, khỏe mạnh), nghĩa mà từ điển minh họa bằng một câu của Ngụy Nguyên (魏源, 1794–1857), học giả đời Thanh, Trung Quốc; và đời sống, cảnh ngộ làm cho tâm tình dễ chịu, thư sướng. Cụm từ nằm trong mục 'Cuộc sống – Sức khỏe' của danh mục."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "may mắn có phúc (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5E78-798F.json",
+    "quote": "hạnh phúc, sung sướng, vui sướng"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "HAPPINESS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-h%E1%BA%A1nh_ph%C3%BAc.json",
+    "quote": "happiness"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5E78-798F.json",
+    "quote": "Mong chờ được hưởng những sự tốt lành (phú, quý, thọ khảo, khang kiện, v.v.) ◇Ngụy Nguyên 魏源"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5E78-798F.json",
+    "quote": "Đời sống và cảnh ngộ làm cho tâm tình người ta dễ chịu thư sướng."
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "B- CUỘC SỐNG - SỨC KHỎE (printed section heading)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5E78.json",
+    "quote": "1. may mắn"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5E78.json",
+    "quote": "1. may mắn"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:enwikipedia",
+    "ref": "reference/web/enwiki-wei-yuan.md",
+    "quote": "Wei Yuan (Chinese: 魏源; pinyin: Wèi Yuán; April 23, 1794 – March 26, 1857)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:enwikipedia",
+    "ref": "reference/web/enwiki-wei-yuan.md",
+    "quote": "was a Chinese scholar-official, historian, geographer, and a major reformist thinker of the late Qing Dynasty of China."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Happiness",
+  "usage": {
+   "vi": "Lời chúc hạnh phúc, may mắn có phúc cho gia đình.",
+   "en": "A wish for happiness and good fortune for a family."
+  }
+ },
+ {
+  "id": "B-06",
+  "meaning_vi": "Sống khỏe, sống vui.",
+  "meaning_en": "To live healthily and happily ever after.",
+  "literal_en": "khang (healthy) + lạc (joyful)",
+  "tourist_explanation": "Living in good health and good spirits: khang means healthy and lạc means joyful.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) lists 康樂 (khang lạc) as an example under 康 (khang), explained as 'yên vui' (peaceful and happy). It appears in the section 'Cuộc sống – Sức khỏe' (Life and health) of the catalog.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn nêu 康樂 (khang lạc) làm ví dụ ở chữ 康 (khang), giải thích là 'yên vui'. Cụm từ nằm trong mục 'Cuộc sống – Sức khỏe' của danh mục."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "sống khỏe sống vui (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "LIVE HAPPY EVER AFTER (printed English)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "“khang lạc” 康樂 yên vui"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "B- CUỘC SỐNG - SỨC KHỎE (printed section heading)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "khoẻ mạnh"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6A02.json",
+    "quote": "Một âm là “lạc”. (Tính) Vui, thích."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6A02.json",
+    "quote": "Một âm là “lạc”. (Tính) Vui, thích."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "“khang lạc” 康樂 yên vui"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "“khang lạc” 康樂 yên vui"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_vi/meaning_en: the dictionary (Từ điển trích dẫn, under 康) gives 康樂 as 'yên vui' (peaceful and happy); the health sense ('sống khỏe', 'healthily') rests only on his printed gloss 'sống khỏe sống vui'.",
+   "meaning_en: printed 'LIVE HAPPY EVER AFTER' is kept; 'healthily' is added from his Vietnamese gloss 'sống khỏe sống vui'.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Health and joy",
+  "usage": {
+   "vi": "Lời chúc sống khỏe, sống vui.",
+   "en": "A wish to live in good health and happiness."
+  }
+ },
+ {
+  "id": "B-07",
+  "meaning_vi": "Mạnh khỏe và giàu có.",
+  "meaning_en": "Healthy and wealthy.",
+  "literal_en": "khang (healthy) + phú (wealth)",
+  "tourist_explanation": "Good health together with prosperity: khang means healthy and phú means wealth.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) lists several senses of 康 (khang), among them 'giàu có, đầy đủ' (rich, well supplied) and 'thân thể mạnh khỏe' (a strong, healthy body). It appears in the section 'Cuộc sống – Sức khỏe' (Life and health) of the catalog.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn nêu nhiều nghĩa của 康 (khang), trong đó có 'giàu có, đầy đủ' và 'thân thể mạnh khỏe'. Cụm từ nằm trong mục 'Cuộc sống – Sức khỏe' của danh mục."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "mạnh khỏe & giàu có (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "HEALTHY AND WEALTHY (printed English)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "(Tính) Giàu có, đầy đủ, phú dụ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "(Tính) Thân thể mạnh khỏe."
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "B- CUỘC SỐNG - SỨC KHỎE (printed section heading)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "khoẻ mạnh"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5BCC.json",
+    "quote": "phú (wealth)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "khoẻ mạnh"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5BCC.json",
+    "quote": "phú (wealth)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound 康富 (khang phú) not attested: no hvdic word page, no Wiktionary page for the Hán or quốc ngữ form, and no 康富 among the examples on hvdic's 康 page.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Healthy and wealthy",
+  "usage": {
+   "vi": "Lời chúc mạnh khỏe và giàu có.",
+   "en": "A wish for good health and wealth."
+  }
+ },
+ {
+  "id": "B-08",
+  "meaning_vi": "Mạnh khỏe và khí thế cao.",
+  "meaning_en": "Healthy, strong and high-spirited.",
+  "literal_en": "khang (healthy) + cường (strong)",
+  "tourist_explanation": "Healthy and strong: khang means healthy and cường means strong, with high spirits added in his Vietnamese gloss.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) lists 康強 (khang cường) as an example under 康 (khang), explained as 'khỏe mạnh' (healthy and strong). It appears in the section 'Cuộc sống – Sức khỏe' (Life and health) of the catalog.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn nêu 康強 (khang cường) làm ví dụ ở chữ 康 (khang), giải thích là 'khỏe mạnh'. Cụm từ nằm trong mục 'Cuộc sống – Sức khỏe' của danh mục."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "mạnh khỏe & khí thế cao (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "HEAL THY (printed English, split across the line)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "“khang cường” 康強 khỏe mạnh"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "B- CUỘC SỐNG - SỨC KHỎE (printed section heading)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "khoẻ mạnh"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5F37.json",
+    "quote": "cường (strong)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5F37.json",
+    "quote": "cường (strong)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "“khang cường” 康強 khỏe mạnh"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "“khang cường” 康強 khỏe mạnh"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_vi/meaning_en: the dictionary (Từ điển trích dẫn, under 康) gives 康強 as 'khỏe mạnh'; 'khí thế cao' / 'high-spirited' rests only on his printed gloss 'mạnh khỏe & khí thế cao'.",
+   "meaning_en: printed 'HEAL THY' is read as 'HEALTHY' (split across the line); 'strong and high-spirited' is added from his Vietnamese gloss 'mạnh khỏe & khí thế cao'.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Healthy and strong",
+  "usage": {
+   "vi": "Lời chúc mạnh khỏe và tinh thần vững vàng.",
+   "en": "A wish for good health and high spirits."
+  }
+ },
+ {
+  "id": "B-09",
+  "meaning_vi": "Mạnh khỏe và yên ổn.",
+  "meaning_en": "Health and peace.",
+  "literal_en": "khang (healthy) + ninh (peaceful)",
+  "tourist_explanation": "Health and peace: khang means healthy and ninh means peaceful.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Nguyễn Quốc Hùng dictionary defines 康寜 (khang ninh; 寜 is a variant of 寧) as 'Yên ổn bình thường' (calm, secure and ordinary). The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) defines 寧 (ninh) as 'Yên ổn' (calm and secure), with the example 安寧 (an ninh), and defines 康 (khang), among other senses, as 'Yên ổn, bình an, an định'. It appears in the section 'Cuộc sống – Sức khỏe' (Life and health) of the catalog.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển Nguyễn Quốc Hùng giải nghĩa 康寜 (khang ninh; 寜 là dạng biến thể của 寧) là 'Yên ổn bình thường'. Từ điển trích dẫn giải nghĩa 寧 (ninh) là 'Yên ổn', ví dụ 安寧 (an ninh), và giải nghĩa 康 (khang), trong số các nghĩa khác, là 'Yên ổn, bình an, an định'. Cụm từ nằm trong mục 'Cuộc sống – Sức khỏe' của danh mục."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "mạnh khỏe & yên ổn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "HEALTH AND PEACE (printed English)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5BE7.json",
+    "quote": "(Tính) Yên ổn. ◎Như: “an ninh” 安寧"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "(Tính) Yên ổn, bình an, an định."
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "quote": "B- CUỘC SỐNG - SỨC KHỎE (printed section heading)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "khoẻ mạnh"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5BE7.json",
+    "quote": "anh ninh (yên ổn) | peaceful, safe"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5EB7.json",
+    "quote": "khoẻ mạnh"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5BE7.json",
+    "quote": "anh ninh (yên ổn) | peaceful, safe"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5EB7-5BDC.json",
+    "quote": "Yên ổn bình thường."
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5EB7-5BDC.json",
+    "quote": "Yên ổn bình thường."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5EB7-5BDC.json",
+    "quote": "Yên ổn bình thường."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5BDC.json",
+    "quote": "Như chữ Ninh 寧."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Health and peace",
+  "usage": {
+   "vi": "Lời chúc mạnh khỏe và yên ổn.",
+   "en": "A wish for good health and a peaceful life."
+  }
+ }
+]

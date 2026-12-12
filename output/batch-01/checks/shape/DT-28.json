@@ -1,0 +1,17 @@
+{
+ "id": "DT-28",
+ "chars": [
+  {
+   "order": 1,
+   "char": "榮",
+   "codepoint": "U+69AE",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "Top 火火 + 冖 + 木; traditional, not 荣."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg"
+ ]
+}

@@ -1,0 +1,629 @@
+[
+  {
+    "id": "E-01",
+    "page": "cat-21",
+    "number": 1,
+    "reading": "Vinh hoa",
+    "characters": [
+      {
+        "char": "榮",
+        "codepoint": "U+69AE",
+        "reading": "vinh",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "華",
+        "codepoint": "U+83EF",
+        "reading": "hoa",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Vinh hoa",
+      "gloss_vi": "vinh quang rạng rỡ",
+      "english": "EMINENCE",
+      "english_pass_a": "EMINENCE",
+      "gloss_vi_pass_a": "vinh quang rạng rỡ"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "box": [
+          210,
+          140,
+          75,
+          180
+        ],
+        "kind": "catalog",
+        "page": "cat-21"
+      },
+      {
+        "image": "1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "kind": "catalog",
+        "page": "cat-21",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 榮 = Vinh, 華 = hoa."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "E-02",
+    "page": "cat-21",
+    "number": 2,
+    "reading": "Phúc lộc",
+    "characters": [
+      {
+        "char": "福",
+        "codepoint": "U+798F",
+        "reading": "phúc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "祿",
+        "codepoint": "U+797F",
+        "reading": "lộc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Phúc lộc",
+      "gloss_vi": "chúc được Phúc và Lộc",
+      "english": "BLESSING AND PROFIT",
+      "english_pass_a": "BLESSING AND PROFIT",
+      "gloss_vi_pass_a": "chúc được Phúc và Lộc"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "box": [
+          440,
+          145,
+          75,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-21"
+      },
+      {
+        "image": "1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "kind": "catalog",
+        "page": "cat-21",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 福 = Phúc, 禄 = lộc. English on two lines."
+    ],
+    "flags": [],
+    "resolved": true,
+    "resolution": "Pass A read 祿 and pass B read 禄. At high zoom, the top of the right component is 彑: a slanted 丿 closes a single enclosed counter on the left, with one horizontal below. That is 彔 (祿), not the open-left 彐 of 录 (禄). The radical is drawn as 礻, as is 福 next to it, which is normal font styling for 祿. Compared with a Songti TC rendering of 禄/祿. Printed form 祿 U+797F, traditional, so no lookup_char is needed. check_char: 祿 lộc has 4 sources."
+  },
+  {
+    "id": "E-03",
+    "page": "cat-21",
+    "number": 3,
+    "reading": "Chấn hưng",
+    "characters": [
+      {
+        "char": "振",
+        "codepoint": "U+632F",
+        "reading": "chấn",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "興",
+        "codepoint": "U+8208",
+        "reading": "hưng",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Chấn hưng",
+      "gloss_vi": "phát đạt lên, giàu lên",
+      "english": "IMPROVING WEALTH",
+      "english_pass_a": "IMPROVING WEALTH",
+      "gloss_vi_pass_a": "phát đạt lên, giàu lên"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "box": [
+          665,
+          145,
+          80,
+          160
+        ],
+        "kind": "catalog",
+        "page": "cat-21"
+      },
+      {
+        "image": "1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "kind": "catalog",
+        "page": "cat-21",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 振 = Chấn, 興 = hưng. English on two lines."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "E-04",
+    "page": "cat-21",
+    "number": 4,
+    "reading": "Vinh quang",
+    "characters": [
+      {
+        "char": "榮",
+        "codepoint": "U+69AE",
+        "reading": "vinh",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "光",
+        "codepoint": "U+5149",
+        "reading": "quang",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Vinh quang",
+      "gloss_vi": "vẻ vang việc làm",
+      "english": "GLORY",
+      "english_pass_a": "GLORY",
+      "gloss_vi_pass_a": "vẻ vang việc làm"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "box": [
+          205,
+          440,
+          80,
+          170
+        ],
+        "kind": "catalog",
+        "page": "cat-21"
+      },
+      {
+        "image": "1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "kind": "catalog",
+        "page": "cat-21",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 榮 = Vinh, 光 = quang."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "E-05",
+    "page": "cat-21",
+    "number": 5,
+    "reading": "Phú quý",
+    "characters": [
+      {
+        "char": "富",
+        "codepoint": "U+5BCC",
+        "reading": "phú",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "貴",
+        "codepoint": "U+8CB4",
+        "reading": "quý",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Phú quý",
+      "gloss_vi": "giàu có và sang trọng",
+      "english": "RICHES AND HONOURS",
+      "english_pass_a": "RICHES AND HONOURS",
+      "gloss_vi_pass_a": "giàu có và sang trọng"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "box": [
+          445,
+          430,
+          70,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-21"
+      },
+      {
+        "image": "1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "kind": "catalog",
+        "page": "cat-21",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 富 = Phú, 貴 = quý. English on two lines, double space 'RICHES  AND'."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "E-06",
+    "page": "cat-21",
+    "number": 6,
+    "reading": "Dư dật",
+    "characters": [
+      {
+        "char": "餘",
+        "codepoint": "U+9918",
+        "reading": "dư",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "溢",
+        "codepoint": "U+6EA2",
+        "reading": "dật",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Dư dật",
+      "gloss_vi": "của cải dồi dào",
+      "english": "ABUNDANT PROPERTY",
+      "english_pass_a": "ABUNDANT PROPERTY",
+      "gloss_vi_pass_a": "của cải dồi dào"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "box": [
+          670,
+          435,
+          80,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-21"
+      },
+      {
+        "image": "1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "kind": "catalog",
+        "page": "cat-21",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 餘 = Dư, 溢 = dật. English on two lines."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "E-07",
+    "page": "cat-21",
+    "number": 7,
+    "reading": "Mãn nguyện",
+    "characters": [
+      {
+        "char": "滿",
+        "codepoint": "U+6EFF",
+        "reading": "mãn",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "愿",
+        "codepoint": "U+613F",
+        "reading": "nguyện",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Mãn nguyện",
+      "gloss_vi": "vừa lòng",
+      "english": "HAVE ONES WISHES FULFILLED BE FULYSATISFIED",
+      "english_pass_a": "HAVE ONES WISHES FULFILLED BE FULYSATISFIED",
+      "gloss_vi_pass_a": "vừa lòng"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "box": [
+          195,
+          745,
+          75,
+          170
+        ],
+        "kind": "catalog",
+        "page": "cat-21"
+      },
+      {
+        "image": "1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "kind": "catalog",
+        "page": "cat-21",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 滿 = Mãn, 愿 = nguyện. English on three lines, typos 'ONES' and 'FULYSATISFIED' kept as printed."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "E-08",
+    "page": "cat-21",
+    "number": 8,
+    "reading": "Toại nguyện",
+    "characters": [
+      {
+        "char": "遂",
+        "codepoint": "U+9042",
+        "reading": "toại",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "願",
+        "codepoint": "U+9858",
+        "reading": "nguyện",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Toại nguyện",
+      "gloss_vi": "đạt được niềm mong ước",
+      "english": "FULY ONES WISHES (SATISFACTION)",
+      "english_pass_a": "FULY ONES WISHES (SATISFACTION)",
+      "gloss_vi_pass_a": "đạt được niềm mong ước"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "box": [
+          440,
+          750,
+          80,
+          170
+        ],
+        "kind": "catalog",
+        "page": "cat-21"
+      },
+      {
+        "image": "1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "kind": "catalog",
+        "page": "cat-21",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 遂 = Toại, 願 = nguyện. English on two lines; typo 'FULY' kept."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "E-09",
+    "page": "cat-21",
+    "number": 9,
+    "reading": "Vinh hạnh",
+    "characters": [
+      {
+        "char": "榮",
+        "codepoint": "U+69AE",
+        "reading": "vinh",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "幸",
+        "codepoint": "U+5E78",
+        "reading": "hạnh",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Vinh hạnh",
+      "gloss_vi": "vẻ vang và may mắn",
+      "english": "GLORY AND LUCK",
+      "english_pass_a": "GLORY AND LUCK",
+      "gloss_vi_pass_a": "vẻ vang và may mắn"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "box": [
+          690,
+          750,
+          80,
+          190
+        ],
+        "kind": "catalog",
+        "page": "cat-21"
+      },
+      {
+        "image": "1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "kind": "catalog",
+        "page": "cat-21",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Top to bottom: 榮 = Vinh, 幸 = hạnh. English printed with double space 'AND  LUCK'."
+    ],
+    "flags": [],
+    "resolved": true
+  }
+]

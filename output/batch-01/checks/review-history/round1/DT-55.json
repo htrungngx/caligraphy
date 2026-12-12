@@ -1,0 +1,16 @@
+{
+ "id": "DT-55",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_vi": "Systemic: meaning_vi repeats the single-syllable headword inside a compound (verify.py exempts one-syllable headwords). Not failed here, but consider: 'Thu nhận hiểu biết, nghiên cứu.'",
+  "cultural_note.en": "Optional: hvdic's example 學而不厭 is from the Analects (Luận Ngữ); say so only if the cited hvdic line names it."
+ },
+ "checked_by": "opus"
+}

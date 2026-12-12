@@ -1,0 +1,15 @@
+{
+ "id": "D-06",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Rule 7: fallback cultural_note (section title) without the required 'needs family knowledge: <question>' flag.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags+": "needs family knowledge: Why did he name the section 'Cần mẫn thành công', and is Cần mẫn given or displayed on any particular occasion?"
+ },
+ "checked_by": "opus"
+}

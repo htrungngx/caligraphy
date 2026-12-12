@@ -1,0 +1,25 @@
+{
+ "id": "BR-01-03",
+ "chars": [
+  {
+   "order": 1,
+   "char": "首",
+   "codepoint": "U+9996",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  },
+  {
+   "order": 2,
+   "char": "科",
+   "codepoint": "U+79D1",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg"
+ ]
+}

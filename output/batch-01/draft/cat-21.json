@@ -1,0 +1,705 @@
+[
+  {
+    "id": "E-01",
+    "meaning_vi": "Vinh quang rạng rỡ; vẻ vang đẹp đẽ.",
+    "meaning_en": "Eminence; splendour and honour.",
+    "literal_en": "vinh (glory, honour) + hoa (splendid, glorious)",
+    "tourist_explanation": "Glory and splendour, a distinguished standing: vinh (glory, honour) with hoa (splendid, glorious).",
+    "cultural_note": {
+      "en": "In this catalog, Vinh hoa belongs to the section \"Tâm tưởng sự thành\" (May what the heart wishes come true).",
+      "vi": "Trong bộ chữ này, Vinh hoa thuộc mục Tâm tưởng sự thành."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "vinh quang rạng rỡ (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-69AE-83EF.json",
+        "quote": "Vẻ vang đẹp đẽ."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "EMINENCE (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-69AE-83EF.json",
+        "quote": "Vẻ vang đẹp đẽ."
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/69AE.json",
+        "quote": "vinh, vinh dự, vinh hoa"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/83EF.json",
+        "quote": "Vẻ vang, vinh hiển"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "quote": "E. TÂM TƯỞNG SỰ THÀNH (printed section heading)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json",
+        "quote": "may your dreams come true, wish you the best!; to have one's wishes come true"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'EMINENCE' written as 'Eminence; splendour and honour.' (typo fixed, or a clarifying phrase added to his word).",
+      "Compound not found in Wiktionary.",
+      "needs family knowledge: Is Vinh hoa written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Honour",
+    "usage": {
+      "vi": "Lời chúc vinh quang, vẻ vang; hợp làm lời chúc đầu năm.",
+      "en": "A wish for honour and splendour; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "E-02",
+    "meaning_vi": "Điều may mắn tốt lành và tiền của trong nhà; chúc được Phúc và Lộc.",
+    "meaning_en": "Blessings and prosperity.",
+    "literal_en": "phúc (good fortune, blessing) + lộc (prosperity, official salary)",
+    "tourist_explanation": "A wish for blessing (phúc) and prosperity (lộc): phúc (good fortune, blessing) with lộc (prosperity, official salary).",
+    "cultural_note": {
+      "en": "In this catalog, Phúc lộc belongs to the section \"Tâm tưởng sự thành\" (May what the heart wishes come true). The Nguyễn Quốc Hùng dictionary describes Phúc and Lộc as two of the Tam đa (the \"three abundances\"): Phúc refers to many children and grandchildren, Lộc to high office with much wealth, and Thọ to long life. It also quotes a line from Đoạn trường tân thanh (The Tale of Kiều, a classic Vietnamese verse novel): \"Một nhà phúc lộc gồm hai, nghìn năm dằng dặc quan giai lần lần\" (roughly: one household holds both good fortune and prosperity, and for a thousand long years official rank follows, step by step). At the Spring Calligraphy Fair (Hội chữ Xuân) by Hồ Văn (Văn Lake), part of the Temple of Literature site in Hanoi, on the second day of Tết (Lunar New Year) 2025, another calligrapher (ông đồ, not the author of this catalog) said that older people ask for phúc, đức and thọ (good fortune, virtue and long life).",
+      "vi": "Trong bộ chữ này, Phúc lộc thuộc mục Tâm tưởng sự thành. Từ điển Nguyễn Quốc Hùng mô tả Phúc và Lộc là hai trong Tam đa: Phúc chỉ sự đông con cháu, Lộc chỉ sự làm quan cao có nhiều tiền của, còn Thọ là sống lâu. Sách còn dẫn một câu trong Đoạn trường tân thanh (Truyện Kiều): \"Một nhà phúc lộc gồm hai, nghìn năm dằng dặc quan giai lần lần\". Mùng 2 Tết năm 2025, tại Hội chữ Xuân ở Hồ Văn (Văn Miếu – Quốc Tử Giám), một ông đồ cho biết người già xin phúc, đức, thọ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "chúc được Phúc và Lộc (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-798F-797F.json",
+        "quote": "Điều may mắn tốt lành và tiền của trong nhà"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "BLESSING AND PROFIT (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-798F-797F.json",
+        "quote": "Điều may mắn tốt lành và tiền của trong nhà"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/798F.json",
+        "quote": "phúc, may mắn"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/797F.json",
+        "quote": "bổng lộc"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "quote": "E. TÂM TƯỞNG SỰ THÀNH (printed section heading)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-798F-797F.json",
+        "quote": "Hai trong Tam đa. Phúc chỉ sự đông con cháu. Lộc chỉ sự làm quan cao có nhiều tiền của ( còn Thọ là sống lâu )"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json",
+        "quote": "may your dreams come true, wish you the best!; to have one's wishes come true"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-798F-797F.json",
+        "quote": "Đoạn trường tân thanh  có câu:   » Một nhà phúc lộc gồm hai, nghìn năm dằng dặc quan giai lần lần «"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:tuoitre",
+        "ref": "reference/web/tuoitre-hoi-chu-xuan-2025.md",
+        "quote": "người già xin phúc, đức, thọ"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:tuoitre",
+        "ref": "reference/web/tuoitre-hoi-chu-xuan-2025-review.md",
+        "quote": "Mùng 2 Tết, tại Hội chữ Xuân 2025, rất đông người dân, du khách đã đến để xin chữ ông đồ."
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'BLESSING AND PROFIT' written as 'Blessings and prosperity': hvdic 'Điều may mắn tốt lành và tiền của trong nhà' describes good fortune and wealth, not business profit. Compound not found in Wiktionary.",
+      "The English rendering of the Kiều line is the drafter's approximation; a Vietnamese reader should confirm it."
+    ],
+    "say_en": "Blessings",
+    "usage": {
+      "vi": "Lời chúc phúc và lộc đầy nhà; hợp làm lời chúc đầu năm cho cả gia đình.",
+      "en": "A wish for blessings and prosperity in the home; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "E-03",
+    "meaning_vi": "Phát đạt lên, giàu lên; làm cho hưng thịnh.",
+    "meaning_en": "To revive and bring prosperity; growing wealth.",
+    "literal_en": "chấn (to stir, to rouse) + hưng (to flourish, to raise up)",
+    "tourist_explanation": "Reviving something so that it thrives again: chấn (to stir, to rouse) with hưng (to flourish, to raise up).",
+    "cultural_note": {
+      "en": "In this catalog, Chấn hưng belongs to the section \"Tâm tưởng sự thành\" (May what the heart wishes come true).",
+      "vi": "Trong bộ chữ này, Chấn hưng thuộc mục Tâm tưởng sự thành."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "phát đạt lên, giàu lên (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-632F-8208.json",
+        "quote": "Làm cho hưng thịnh."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "IMPROVING WEALTH (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-ch%E1%BA%A5n_h%C6%B0ng.json",
+        "quote": "(transitive) to revitalize; to reinvigorate; to rejuvenate; to revive (especially to make prosperous)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/632F.json",
+        "quote": "rung động"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8208.json",
+        "quote": "Làm cho thịnh vượng, phát triển."
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "quote": "E. TÂM TƯỞNG SỰ THÀNH (printed section heading)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json",
+        "quote": "may your dreams come true, wish you the best!; to have one's wishes come true"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: Is Chấn hưng written or chosen on particular occasions, and what did the word mean to him?",
+      "Printed English 'IMPROVING WEALTH' written as 'growing wealth'; 'To revive and bring prosperity' is added from Wiktionary chấn hưng 'to revive (especially to make prosperous)'."
+    ],
+    "say_en": "More wealth",
+    "usage": {
+      "vi": "Lời chúc làm ăn phát đạt, giàu lên; hợp cho người kinh doanh.",
+      "en": "A wish to grow and prosper; suits a business or trade."
+    }
+  },
+  {
+    "id": "E-04",
+    "meaning_vi": "Vẻ vang chói lọi; vẻ vang việc làm.",
+    "meaning_en": "Glory.",
+    "literal_en": "vinh (glory, honour) + quang (light, radiance)",
+    "tourist_explanation": "Glory that shines brightly: vinh (glory, honour) with quang (light, radiance).",
+    "cultural_note": {
+      "en": "In this catalog, Vinh quang belongs to the section \"Tâm tưởng sự thành\" (May what the heart wishes come true).",
+      "vi": "Trong bộ chữ này, Vinh quang thuộc mục Tâm tưởng sự thành."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "vẻ vang việc làm (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-69AE-5149.json",
+        "quote": "Vẻ vang chói lọi."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "GLORY (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/w-69AE-5149.json",
+        "quote": "vinh quang (honor; glory)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/69AE.json",
+        "quote": "vinh, vinh dự, vinh hoa"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5149.json",
+        "quote": "Ánh sáng"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "quote": "E. TÂM TƯỞNG SỰ THÀNH (printed section heading)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json",
+        "quote": "may your dreams come true, wish you the best!; to have one's wishes come true"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: Is Vinh quang written or chosen on particular occasions, and what did the word mean to him?",
+      "His printed gloss 'vẻ vang việc làm' is kept in full and joined with the Nguyễn Quốc Hùng dictionary wording 'Vẻ vang chói lọi.'"
+    ],
+    "say_en": "Glory",
+    "usage": {
+      "vi": "Lời chúc vẻ vang, rạng rỡ; hợp để tặng người đang cố gắng vươn lên.",
+      "en": "A wish for glory and bright achievement; suits someone striving to rise."
+    }
+  },
+  {
+    "id": "E-05",
+    "meaning_vi": "Giàu có và sang trọng.",
+    "meaning_en": "Riches and honours.",
+    "literal_en": "phú (rich, wealthy) + quý (noble, precious)",
+    "tourist_explanation": "Wealth together with high standing: phú (rich, wealthy) with quý (noble, precious).",
+    "cultural_note": {
+      "en": "In this catalog, Phú quý belongs to the section \"Tâm tưởng sự thành\" (May what the heart wishes come true). The Nguyễn Quốc Hùng dictionary quotes a line from Lục Vân Tiên (a 19th-century Vietnamese epic poem by the poet Nguyễn Đình Chiểu, 1822–1888): \"Công danh phú quý màng chi, cho bằng thong thả mặc khi vui lòng\" (roughly: why care for fame, rank and riches, better to live at ease and do as one's heart pleases).",
+      "vi": "Trong bộ chữ này, Phú quý thuộc mục Tâm tưởng sự thành. Từ điển Nguyễn Quốc Hùng dẫn một câu trong Lục Vân Tiên (truyện thơ của Nguyễn Đình Chiểu): \"Công danh phú quý màng chi, cho bằng thong thả mặc khi vui lòng\"."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "giàu có và sang trọng (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5BCC-8CB4.json",
+        "quote": "Giàu sang, tức có nhiều tiền của và có địa vị chức tước."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "RICHES AND HONOURS (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-ph%C3%BA_qu%C3%BD.json",
+        "quote": "rich and of noble rank"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-ph%C3%BA_qu%C3%BD.json",
+        "quote": "wealth and opulence"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5BCC.json",
+        "quote": "giàu có"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8CB4.json",
+        "quote": "quý giá"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "quote": "E. TÂM TƯỞNG SỰ THÀNH (printed section heading)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json",
+        "quote": "may your dreams come true, wish you the best!; to have one's wishes come true"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5BCC-8CB4.json",
+        "quote": "» Công danh phú quý màng chi, cho bằng thong thả mặc khi vui lòng « ( Lục Vân Tiên )"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:wikipedia",
+        "ref": "reference/web/enwiki-luc-van-tien.md",
+        "quote": "is a 19th-century Vietnamese-language epic poem written in vernacular Chữ Nôm script by the blind poet Nguyễn Đình Chiểu (1822–1888)."
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: Is Phú quý written or chosen on particular occasions, and what did the word mean to him?",
+      "The English rendering of the Lục Vân Tiên line is the drafter's approximation; a Vietnamese reader should confirm it."
+    ],
+    "say_en": "Wealth",
+    "usage": {
+      "vi": "Lời chúc giàu có, sang trọng; hợp làm lời chúc đầu năm.",
+      "en": "A wish for riches and honour; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "E-06",
+    "meaning_vi": "Của cải dồi dào; thừa thãi, no đủ.",
+    "meaning_en": "Abundant property (plenty to spare).",
+    "literal_en": "dư (surplus, remainder) + dật (to overflow)",
+    "tourist_explanation": "More than enough, wealth to spare: dư (surplus, remainder) with dật (to overflow).",
+    "cultural_note": {
+      "en": "In this catalog, Dư dật belongs to the section \"Tâm tưởng sự thành\" (May what the heart wishes come true).",
+      "vi": "Trong bộ chữ này, Dư dật thuộc mục Tâm tưởng sự thành."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "của cải dồi dào (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-9918-6EA2.json",
+        "quote": "Chỉ cuộc sống no đủ, thừa chút ít tiền bạc."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "ABUNDANT PROPERTY (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-d%C6%B0_d%E1%BA%ADt.json",
+        "quote": "abundant; ample; superfluous"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9918.json",
+        "quote": "Thừa ra"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6EA2.json",
+        "quote": "Đầy tràn ra ngoài"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "quote": "E. TÂM TƯỞNG SỰ THÀNH (printed section heading)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json",
+        "quote": "may your dreams come true, wish you the best!; to have one's wishes come true"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'ABUNDANT PROPERTY' written as 'Abundant property (plenty to spare).' (typo fixed, or a clarifying phrase added to his word).",
+      "needs family knowledge: Is Dư dật written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Plenty",
+    "usage": {
+      "vi": "Lời chúc của cải dồi dào, no đủ; hợp làm lời chúc đầu năm cho gia đình.",
+      "en": "A wish for plenty and having enough; suits a family at new year."
+    }
+  },
+  {
+    "id": "E-07",
+    "meaning_vi": "Vừa lòng; đầy đủ như lòng mong mỏi.",
+    "meaning_en": "To have one's wishes fulfilled and be fully satisfied.",
+    "literal_en": "mãn (full) + nguyện (to wish)",
+    "tourist_explanation": "Feeling fully content because one's wishes have been met: mãn (full) with nguyện (to wish).",
+    "cultural_note": {
+      "en": "In this catalog, Mãn nguyện belongs to the section \"Tâm tưởng sự thành\" (May what the heart wishes come true).",
+      "vi": "Trong bộ chữ này, Mãn nguyện thuộc mục Tâm tưởng sự thành."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "vừa lòng (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-m%C3%A3n_nguy%E1%BB%87n.json",
+        "quote": "satisfied; with one's wishes fulfilled"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "HAVE ONES WISHES FULFILLED BE FULYSATISFIED (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-m%C3%A3n_nguy%E1%BB%87n.json",
+        "quote": "satisfied; with one's wishes fulfilled"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6EFF.json",
+        "quote": "Đầy"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/613F.json",
+        "quote": "mong muốn"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "quote": "E. TÂM TƯỞNG SỰ THÀNH (printed section heading)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json",
+        "quote": "may your dreams come true, wish you the best!; to have one's wishes come true"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-6EFF-9858.json",
+        "quote": "Đầy đủ như lòng mong mỏi."
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'HAVE ONES WISHES FULFILLED BE FULYSATISFIED' (typos) read as 'have one's wishes fulfilled, be fully satisfied'. Printed 愿 is the simplified form of 願; hvdic lists 滿願 as 'Đầy đủ như lòng mong mỏi.'",
+      "needs family knowledge: Is Mãn nguyện written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Satisfied",
+    "usage": {
+      "vi": "Lời chúc mọi điều vừa lòng, đầy đủ như mong muốn; hợp làm lời chúc đầu năm.",
+      "en": "A wish to be fully content, with hopes fulfilled; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "E-08",
+    "meaning_vi": "Đạt được niềm mong ước; thỏa lòng mong ước.",
+    "meaning_en": "To have one's wishes fulfilled; satisfaction.",
+    "literal_en": "toại (to fulfil, to accomplish) + nguyện (to wish, to hope)",
+    "tourist_explanation": "Having what one hoped for come to pass: toại (to fulfil, to accomplish) with nguyện (to wish, to hope).",
+    "cultural_note": {
+      "en": "In this catalog, Toại nguyện belongs to the section \"Tâm tưởng sự thành\" (May what the heart wishes come true).",
+      "vi": "Trong bộ chữ này, Toại nguyện thuộc mục Tâm tưởng sự thành."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "đạt được niềm mong ước (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-9042-9858.json",
+        "quote": "Thoả lòng mong ước."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "FULY ONES WISHES (SATISFACTION) (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-to%E1%BA%A1i_nguy%E1%BB%87n.json",
+        "quote": "to fulfil your own wish or desire and be happy or satisfied"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9042.json",
+        "quote": "Nên việc. Thành công"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9858.json",
+        "quote": "Mong mỏi, trông đợi."
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "quote": "E. TÂM TƯỞNG SỰ THÀNH (printed section heading)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json",
+        "quote": "may your dreams come true, wish you the best!; to have one's wishes come true"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: Is Toại nguyện written or chosen on particular occasions, and what did the word mean to him?",
+      "Printed English 'FULY ONES WISHES (SATISFACTION)' (typo 'FULY') may be 'fully one's wishes' or a cut-off 'fulfil one's wishes'; written 'To have one's wishes fulfilled; satisfaction', following Wiktionary 'to fulfil your own wish or desire and be happy or satisfied'."
+    ],
+    "say_en": "Wish come true",
+    "usage": {
+      "vi": "Lời chúc đạt được điều mong ước; hợp cho ai đang ấp ủ một nguyện vọng.",
+      "en": "A wish that your hopes come true; suits anyone holding a dream."
+    }
+  },
+  {
+    "id": "E-09",
+    "meaning_vi": "Vẻ vang và may mắn.",
+    "meaning_en": "Glory and good fortune; an honour, a privilege.",
+    "literal_en": "vinh (glory, honour) + hạnh (fortunate, luck)",
+    "tourist_explanation": "An honour and a piece of good fortune: vinh (glory, honour) with hạnh (fortunate, luck).",
+    "cultural_note": {
+      "en": "In this catalog, Vinh hạnh belongs to the section \"Tâm tưởng sự thành\" (May what the heart wishes come true).",
+      "vi": "Trong bộ chữ này, Vinh hạnh thuộc mục Tâm tưởng sự thành."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "vẻ vang và may mắn (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-69AE-5E78.json",
+        "quote": "Vẻ vang may mắn."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg",
+        "quote": "GLORY AND LUCK (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-vinh_h%E1%BA%A1nh.json",
+        "quote": "honor (privilege)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/69AE.json",
+        "quote": "vinh, vinh dự, vinh hoa"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5E78.json",
+        "quote": "May mắn"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784889344478_4177010543789007041_4177010543789007041_ffdebd2675a1e3fa07d12fbd990536ed.jpg",
+        "quote": "E. TÂM TƯỞNG SỰ THÀNH (printed section heading)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json",
+        "quote": "may your dreams come true, wish you the best!; to have one's wishes come true"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-vinh_h%E1%BA%A1nh.json",
+        "quote": "honored thanks to betowed privilege"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: Is Vinh hạnh written or chosen on particular occasions, and what did the word mean to him?",
+      "Printed English 'GLORY AND LUCK' written as 'Glory and good fortune; an honour, a privilege'; 'an honour, a privilege' is added from Wiktionary vinh hạnh 'honor (privilege)'."
+    ],
+    "say_en": "Honour",
+    "usage": {
+      "vi": "Chữ nói về niềm vinh dự và may mắn; hợp để tặng người được trân trọng.",
+      "en": "About the joy of an honour and good fortune; a gift for someone esteemed."
+    }
+  }
+]

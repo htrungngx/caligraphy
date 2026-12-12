@@ -1,0 +1,18 @@
+{
+  "id": "BR-02-01",
+  "chars": [
+    {
+      "order": 1,
+      "char": "家",
+      "codepoint": "U+5BB6",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+    "source/batch-01/1784889344685_4177010543789007041_4177010543789007041_37c566a159fccbe188ec35ba54907713.jpg"
+  ]
+}

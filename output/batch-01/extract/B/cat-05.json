@@ -1,0 +1,238 @@
+{
+  "page_id": "cat-05",
+  "pass": "B",
+  "images_used": [
+    "1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 37,
+      "reading": "Tâm",
+      "gloss_vi": "trái tim, tư tưởng, lòng dạ",
+      "english_printed": "MIND, HEART",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "心",
+          "codepoint": "U+5FC3",
+          "components": "心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        195,
+        300,
+        105,
+        70
+      ],
+      "notes": "Single character. Gloss wraps over two lines."
+    },
+    {
+      "number": 38,
+      "reading": "Lạc",
+      "gloss_vi": "vui, thích",
+      "english_printed": "JOYFUL; OPTIMISTIC",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "樂",
+          "codepoint": "U+6A02",
+          "components": "⿱⿲幺白幺木",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        430,
+        265,
+        100,
+        110
+      ],
+      "notes": "Single character."
+    },
+    {
+      "number": 39,
+      "reading": "Ái",
+      "gloss_vi": "yêu quý, thích",
+      "english_printed": "LOVE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "愛",
+          "codepoint": "U+611B",
+          "components": "⿱⿱爫冖⿱心夂",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        665,
+        285,
+        100,
+        110
+      ],
+      "notes": "Single character."
+    },
+    {
+      "number": 40,
+      "reading": "Tình",
+      "gloss_vi": "lòng yêu mến, sự thân ái",
+      "english_printed": "LOVE; SENTIMENT; CORDIALITY",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "情",
+          "codepoint": "U+60C5",
+          "components": "⿰忄青",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        180,
+        570,
+        115,
+        110
+      ],
+      "notes": "Single character. English on two lines. Alternate (older printing) gloss: 'Lòng yêu mến,sự thân ái'."
+    },
+    {
+      "number": 41,
+      "reading": "Chân",
+      "gloss_vi": "thật, thành thật",
+      "english_printed": "PRANK, CANDID",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "真",
+          "codepoint": "U+771F",
+          "components": "⿱十⿱目⿱一八",
+          "confidence": "high",
+          "candidates": [],
+          "note": "Top is 十 over 目-shaped box, matching 真 rather than 眞."
+        }
+      ],
+      "box": [
+        425,
+        570,
+        115,
+        120
+      ],
+      "notes": "Single character. 'PRANK' (likely for FRANK) kept as printed; same in alternate image."
+    },
+    {
+      "number": 42,
+      "reading": "Đạo",
+      "gloss_vi": "đường đi, đạo lí",
+      "english_printed": "VIRTUE, MORAL",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "道",
+          "codepoint": "U+9053",
+          "components": "⿺辶首",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        665,
+        570,
+        105,
+        110
+      ],
+      "notes": "Single character."
+    },
+    {
+      "number": 43,
+      "reading": "Duyên",
+      "gloss_vi": "nhân duyên, cơ duyên",
+      "english_printed": "FATE; PREDESTINED AFFINITY",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "缘",
+          "codepoint": "U+7F18",
+          "components": "⿰纟彖",
+          "confidence": "medium",
+          "candidates": [
+            "U+7DE3 緣"
+          ],
+          "note": "Brush form: left side drawn as the cursive silk radical (纟 shape), right 彖. Brush writers routinely write 糸 this way, so the traditional 緣 U+7DE3 is equally plausible; visually the glyph matches 缘 U+7F18."
+        }
+      ],
+      "box": [
+        160,
+        875,
+        120,
+        135
+      ],
+      "notes": "Single character. In the primary photo a small stray mark sits above the 'u' of the heading ('Dủyên'-like); alternate image shows a clean 'Duyên', so recorded as Duyên. English on three lines."
+    },
+    {
+      "number": 44,
+      "reading": "Cát",
+      "gloss_vi": "tốt lành, việc vui mừng",
+      "english_printed": "GOOD AND LUCKY THINGS",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "吉",
+          "codepoint": "U+5409",
+          "components": "⿱士口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        420,
+        910,
+        100,
+        105
+      ],
+      "notes": "Single character. Gloss wraps over two lines; English on two lines (printed with a double space 'GOOD  AND')."
+    },
+    {
+      "number": 45,
+      "reading": "Tường",
+      "gloss_vi": "phúc lành, điềm lành",
+      "english_printed": "GOOD OMEN",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "祥",
+          "codepoint": "U+7965",
+          "components": "⿰礻羊",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        670,
+        900,
+        110,
+        130
+      ],
+      "notes": "Single character. English printed with a double space 'GOOD  OMEN'."
+    }
+  ]
+}

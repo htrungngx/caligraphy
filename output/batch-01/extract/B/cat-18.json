@@ -1,0 +1,319 @@
+{
+  "page_id": "cat-18",
+  "pass": "B",
+  "images_used": [
+    "1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg",
+    "1784889343263_4177010543789007041_4177010543789007041_dd0a726d01ab8c03afeda81cd6c61972.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 10,
+      "reading": "Kiên định",
+      "gloss_vi": "vững vàng",
+      "english_printed": "FIRMNESS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "堅",
+          "codepoint": "U+5805",
+          "components": "⿱臤土",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "定",
+          "codepoint": "U+5B9A",
+          "components": "⿱宀疋",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        225,
+        235,
+        85,
+        180
+      ],
+      "notes": "Vertical: 堅 = Kiên, 定 = định."
+    },
+    {
+      "number": 11,
+      "reading": "Khát vọng",
+      "gloss_vi": "sự trông ngóng, ước ao",
+      "english_printed": "ASPIRATION",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "渴",
+          "codepoint": "U+6E34",
+          "components": "⿰氵曷",
+          "confidence": "medium",
+          "candidates": [
+            "U+6E07 渇"
+          ],
+          "note": "Water radical and 日 top are clear; the inner element of the lower 匃 (人 for 渴 vs ヒ for 渇) is not distinguishable in the brushed form."
+        },
+        {
+          "order": 2,
+          "char": "望",
+          "codepoint": "U+671B",
+          "components": "⿱⿰亡月王",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        465,
+        240,
+        90,
+        180
+      ],
+      "notes": "Vertical: 渴 = Khát, 望 = vọng."
+    },
+    {
+      "number": 12,
+      "reading": "Minh tuệ",
+      "gloss_vi": "Trí sáng",
+      "english_printed": "INTERLIGENT",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "明",
+          "codepoint": "U+660E",
+          "components": "⿰日月",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "慧",
+          "codepoint": "U+6167",
+          "components": "⿱彗心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        705,
+        255,
+        75,
+        180
+      ],
+      "notes": "Vertical: 明 = Minh, 慧 = tuệ. English 'INTERLIGENT' (typo kept)."
+    },
+    {
+      "number": 13,
+      "reading": "Hiếu Thuận",
+      "gloss_vi": "hiếu thuận với cha mẹ",
+      "english_printed": "DUTIFUN TO MIENTS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "孝",
+          "codepoint": "U+5B5D",
+          "components": "⿱耂子",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "順",
+          "codepoint": "U+9806",
+          "components": "⿰川頁",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        210,
+        540,
+        85,
+        185
+      ],
+      "notes": "Vertical: 孝 = Hiếu, 順 = Thuận. English typos kept."
+    },
+    {
+      "number": 14,
+      "reading": "Toàn thắng",
+      "gloss_vi": "thắng toàn vẹn",
+      "english_printed": "COMPLETE VICTORY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "全",
+          "codepoint": "U+5168",
+          "components": "⿱人王",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "勝",
+          "codepoint": "U+52DD",
+          "components": "⿰月劵",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        450,
+        545,
+        95,
+        185
+      ],
+      "notes": "Vertical: 全 = Toàn, 勝 = thắng. Gloss printed without closing parenthesis: '(thắng toàn vẹn'."
+    },
+    {
+      "number": 15,
+      "reading": "Thành Công",
+      "gloss_vi": "hoàn thành công việc",
+      "english_printed": "SUCCESS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "成",
+          "codepoint": "U+6210",
+          "components": "⿵戊丁",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "功",
+          "codepoint": "U+529F",
+          "components": "⿰工力",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        695,
+        555,
+        90,
+        185
+      ],
+      "notes": "Vertical: 成 = Thành, 功 = Công."
+    },
+    {
+      "number": 16,
+      "reading": "Như ý",
+      "gloss_vi": "được như ý muốn",
+      "english_printed": "YOUR LIKING",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "如",
+          "codepoint": "U+5982",
+          "components": "⿰女口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "意",
+          "codepoint": "U+610F",
+          "components": "⿱⿱立日心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        185,
+        870,
+        100,
+        200
+      ],
+      "notes": "Vertical: 如 = Như, 意 = ý."
+    },
+    {
+      "number": 17,
+      "reading": "Ý chí",
+      "gloss_vi": "chí cao,có ý thức&bền chí",
+      "english_printed": "STRONG WILL",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "意",
+          "codepoint": "U+610F",
+          "components": "⿱⿱立日心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "志",
+          "codepoint": "U+5FD7",
+          "components": "⿱士心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        440,
+        870,
+        95,
+        210
+      ],
+      "notes": "Vertical: 意 = Ý, 志 = chí. Gloss printed without parentheses and without spaces around ',' and '&'."
+    },
+    {
+      "number": 18,
+      "reading": "Chiết quế",
+      "gloss_vi": "quyết chí khi đi thi",
+      "english_printed": "PASSING EXAMINATIONS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "折",
+          "codepoint": "U+6298",
+          "components": "⿰扌斤",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "桂",
+          "codepoint": "U+6842",
+          "components": "⿰木圭",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        705,
+        875,
+        90,
+        200
+      ],
+      "notes": "Vertical: 折 = Chiết, 桂 = quế."
+    }
+  ]
+}

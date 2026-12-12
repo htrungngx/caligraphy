@@ -1,0 +1,17 @@
+{
+ "id": "A-19",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "The cultural_note says the Nôm Foundation tool gives 順 the senses 'convenient, advantage, to live in peace', but the evidence for that claim is hvdic 9806 '1. suôn sẻ', which says none of this (rule 1). The VNPF 9806 row does say it ('thuận lòng; thuận lợi; thuận tiện; hoà thuận' / 'to consent (to something); advantage; convenient; to live in peace'), but it isn't cited. Also, tourist_explanation states as fact that 'Làm ăn ... is the catalog's own Vietnamese gloss'. That line is under glare: pass A read it as 'Lớn ơn thuận lợi', and the resolution says the gloss 'is too faint to read with certainty'. An uncertain reading is asserted in published text instead of only being flagged.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence": "Replace the cultural_note item hvdic 9806 '1. suôn sẻ' with VNPF 9806, quoting its context and English: 'thuận lòng; thuận lợi; thuận tiện; hoà thuận' … 'to consent (to something); advantage; convenient; to live in peace'. Keep hvdic '1. suôn sẻ' under literal_en only.",
+  "tourist_explanation": "The phrase means favorable and prosperous. The first syllable, thuận, means smooth or favorable; the second, phát, means to prosper.",
+  "flags": "Remove the duplicated needs-human flag (it appears twice). Keep the needs-human flag on the gloss 'Làm ăn thuận lợi' (meaning_vi depends on it)."
+ },
+ "checked_by": "opus"
+}

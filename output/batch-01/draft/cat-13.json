@@ -1,0 +1,702 @@
+[
+ {
+  "id": "B-10",
+  "meaning_vi": "Có phúc tuyệt đẹp.",
+  "meaning_en": "Felicity; blissful good fortune.",
+  "literal_en": "diễm (charming) + phúc (good fortune)",
+  "tourist_explanation": "A word for blessed good fortune: diễm means charming or beautiful and phúc means good fortune, and Wiktionary glosses the pair 'felicity; bliss'.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Vietnamese Nôm Preservation Foundation's Nôm lookup lists 艷 (diễm) with the words 'diễm lệ; diễm phúc; kiều diễm', glossed 'charming; felicity; graceful'. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) notes that 艷 is the same character as 豔.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Công cụ tra cứu chữ Nôm của Quỹ Bảo tồn Di sản Nôm Việt Nam ghi 艷 (diễm) với các từ 'diễm lệ; diễm phúc; kiều diễm' (nghĩa tiếng Anh theo thứ tự: charming, felicity, graceful; tức duyên dáng, phúc lớn, yêu kiều). Từ điển trích dẫn ghi 艷 cùng nghĩa với 豔."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "có phúc tuyệt đẹp (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-di%E1%BB%85m_ph%C3%BAc.json",
+    "quote": "felicity; bliss"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "FELICITY (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-di%E1%BB%85m_ph%C3%BAc.json",
+    "quote": "felicity; bliss"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/8277.json",
+    "quote": "Cũng như “diễm” 豔."
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/8277.json",
+    "quote": "diễm lệ; diễm phúc; kiều diễm | charming; felicity; graceful"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/8277.json",
+    "quote": "diễm lệ; diễm phúc; kiều diễm | charming; felicity; graceful"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "meaning_en: his printed 'FELICITY' is kept; 'blissful good fortune' is added from his Vietnamese gloss 'có phúc tuyệt đẹp' and Wiktionary 'felicity; bliss'.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Good fortune",
+  "usage": {
+   "vi": "Lời chúc được phúc lành tuyệt đẹp trong cuộc sống.",
+   "en": "A wish for wonderful good fortune in life."
+  }
+ },
+ {
+  "id": "B-11",
+  "meaning_vi": "Bằng lòng của mình.",
+  "meaning_en": "Satisfaction.",
+  "literal_en": "toại (to fulfill) + tâm (heart)",
+  "tourist_explanation": "Satisfaction: the heart's wish fulfilled. Toại means to fulfill and tâm means heart.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) defines 遂 (toại) as 'Vừa lòng, thỏa thích' (satisfied, delighted) and quotes a line from the novel Hồng Lâu Mộng (Dream of the Red Chamber): 'nhĩ dã toại liễu tâm', which its Vietnamese translation renders 'chị thì được thỏa lòng' (you, addressed as chị, a woman, have your heart's wish).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn giải nghĩa 遂 (toại) là 'Vừa lòng, thỏa thích' và dẫn câu 'nhĩ dã toại liễu tâm' (chị thì được thỏa lòng) trong tiểu thuyết Hồng Lâu Mộng."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "bằng lòng của mình (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "SATISFACTION (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/9042.json",
+    "quote": "toại (to fulfill; to complete)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5FC3.json",
+    "quote": "tâm (heart; feeling)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/9042.json",
+    "quote": "toại (to fulfill; to complete)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5FC3.json",
+    "quote": "tâm (heart; feeling)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9042.json",
+    "quote": "(Động) Vừa lòng, thỏa thích."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9042.json",
+    "quote": "Ngã dã đa cá tác bạn đích, nhĩ dã toại liễu tâm” 我也多個作伴的, 你也遂了心 (Đệ tứ thập bát hồi) Tôi thì có thêm bạn, chị thì được thỏa lòng."
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound 遂心 (toại tâm) not attested: no hvdic word page, no Vietnamese entry in Wiktionary, and no 遂心 among the examples on hvdic's 遂 page.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Happy heart",
+  "usage": {
+   "vi": "Lời chúc mọi việc vừa lòng, toại ý.",
+   "en": "A wish for things to turn out as one hopes."
+  }
+ },
+ {
+  "id": "B-12",
+  "meaning_vi": "Sự tốt lành lại đến.",
+  "meaning_en": "Happiness comes.",
+  "literal_en": "phúc (good fortune) + lai (to come)",
+  "tourist_explanation": "Good fortune arriving: phúc means good fortune and lai means to come.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The second is printed as 来, a way of writing 來 (lai, to come); it is also the form used in simplified Chinese.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Chữ thứ hai in dạng 来, một cách viết của chữ 來 (lai, đến), cũng là dạng giản thể."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "sự tốt lành lại đến (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "HAPPINESS COMES (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/4F86.json",
+    "quote": "lai (to come)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/4F86.json",
+    "quote": "lai (to come)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6765.json",
+    "quote": "Giản thể của chữ 來."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6765.json",
+    "quote": "Một cách viết của chữ Lai 來."
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound 福來 (phúc lai) not attested: no hvdic word page, and no Wiktionary page for the Hán or quốc ngữ form.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Happiness",
+  "usage": {
+   "vi": "Lời chúc điều tốt lành đến với gia đình.",
+   "en": "A wish for happiness to come to one's home."
+  }
+ },
+ {
+  "id": "B-13",
+  "meaning_vi": "Hôn nhân tốt đẹp.",
+  "meaning_en": "Happy marriage.",
+  "literal_en": "lương (good) + duyên (fated bond)",
+  "tourist_explanation": "A happy marriage: lương means good and duyên means a fated bond, the bond that brings a couple together.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The second character is printed in the form 缘, the simplified form of 緣. The Nguyễn Quốc Hùng dictionary defines the word as a good bond fated beforehand between two people, referring to the bond of husband and wife, and quotes a verse from Hoa Tiên (Story of the flower-letter, a Vietnamese verse tale in chữ Nôm, the old Vietnamese script built from Chinese characters, written by Nguyễn Huy Tự, 1743–1790, and revised by Nguyễn Thiện, 1763–1818, according to English Wikipedia): 'tiên hoa chép chữ lương duyên đến già' (the flowered paper records the words 'good bond' until old age).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt); chữ thứ hai in dạng 缘, dạng giản thể của 緣. Từ điển Nguyễn Quốc Hùng giải nghĩa là mối ràng buộc tốt lành định sẵn giữa hai người, chỉ duyên vợ chồng, và dẫn câu trong Hoa Tiên (truyện thơ Nôm do Nguyễn Huy Tự, 1743–1790, soạn và Nguyễn Thiện, 1763–1818, chỉnh sửa, theo Wikipedia tiếng Anh): 'tiên hoa chép chữ lương duyên đến già'."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "hôn nhân tốt đẹp (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-826F-7DE3.json",
+    "quote": "Chỉ duyên vợ chồng."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "HAPPY MARRIAGE (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-826F-7DE3.json",
+    "quote": "Chỉ duyên vợ chồng."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-826F-7DE3.json",
+    "quote": "tiên hoa chép chữ lương duyên đến già"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/826F.json",
+    "quote": "lương thiện | good, virtuous, respectable"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/7DE3.json",
+    "quote": "duyên (spiritual thread that binds people, animals, and things that are fated to come together; fate to meet a romantic partner)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/826F.json",
+    "quote": "lương thiện | good, virtuous, respectable"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/7DE3.json",
+    "quote": "duyên (spiritual thread that binds people, animals, and things that are fated to come together; fate to meet a romantic partner)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:enwikipedia",
+    "ref": "reference/web/enwiki-hoa-tien.md",
+    "quote": "is a famous vernacular Vietnamese poem written in chữ Nôm."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:enwikipedia",
+    "ref": "reference/web/enwiki-hoa-tien.md",
+    "quote": "It was written by Nguyễn Huy Tự (1743–1790) and revised by Nguyễn Thiện (1763–1818)."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/7F18.json",
+    "quote": "Giản thể của chữ 緣."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Happy marriage",
+  "usage": {
+   "vi": "Lời chúc hôn nhân tốt đẹp.",
+   "en": "A wish for a happy marriage."
+  }
+ },
+ {
+  "id": "B-14",
+  "meaning_vi": "Chim hồng bay cao.",
+  "meaning_en": "A hồng (a great wild goose) flying high.",
+  "literal_en": "hồng (great wild goose) + dực (wing)",
+  "tourist_explanation": "A hồng bird flying high. Hồng is a great wild goose (the Nôm lookup says a species of wild swan); the second syllable, dực, means wing.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) describes 鴻 (hồng) as a bird living by the water, larger than the mòng (a bird name the dictionary does not explain), and Thiều Chửu's dictionary adds 'Hồng là con nhạn lớn' (the hồng is a large wild goose). The Vietnamese Nôm Preservation Foundation's Nôm lookup glosses it 'species of wild swan; vast'. The Từ điển trích dẫn defines 翼 (dực) as the wing of a bird, an insect, and so on.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn mô tả 鴻 (hồng) là loài chim ở ven nước, to hơn con mòng; từ điển Thiều Chửu thêm 'Hồng là con nhạn lớn'. Công cụ tra cứu chữ Nôm của Quỹ Bảo tồn Di sản Nôm Việt Nam giải nghĩa là 'species of wild swan; vast' (một loài thiên nga hoang dã; rộng lớn). Từ điển trích dẫn giải nghĩa 翼 (dực) là cánh (chim, sâu, v.v.)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "chim Hồng bay cao (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "PLAMINGO FLYING HIGH (printed English; PLAMINGO is read as FLAMINGO)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9D3B.json",
+    "quote": "(Danh) Chim hồng, một loài chim ở ven nước, to hơn con mòng"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/7FFC.json",
+    "quote": "(Danh) Cánh (chim, sâu, v.v.)."
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9D3B.json",
+    "quote": "chim hồng | species of wild swan; vast"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/7FFC.json",
+    "quote": "Cánh (chim, sâu, v.v.)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9D3B.json",
+    "quote": "chim hồng | species of wild swan; vast"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/7FFC.json",
+    "quote": "Cánh (chim, sâu, v.v.)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9D3B.json",
+    "quote": "Hồng là con nhạn lớn."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9D3B.json",
+    "quote": "Hồng là con nhạn lớn."
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_en rewritten: printed 'PLAMINGO FLYING HIGH' (read as 'FLAMINGO') vs 'A hồng (a great wild goose) flying high'; Thiều Chửu's dictionary says 'Hồng là con nhạn lớn' and none of the dictionaries ties 鴻 to the flamingo.",
+   "family sense: compound 鴻翼 (hồng dực) not attested: no hvdic word page, and no Wiktionary page for the Hán or quốc ngữ form.",
+   "needs family knowledge: The printed English says flamingo; is the hồng bird here meant as a flamingo, or as the great wild goose (or wild swan) of the dictionaries? And who asks for 鴻翼 (Hồng dực), and on what occasions?"
+  ],
+  "say_en": "Fly high",
+  "usage": {
+   "vi": "Lời chúc cao bay như chim hồng; hợp để khích lệ người trẻ.",
+   "en": "A wish to soar like a great wild goose; an encouragement to rise high."
+  }
+ },
+ {
+  "id": "B-15",
+  "meaning_vi": "Có được lợi lớn.",
+  "meaning_en": "Great advantage.",
+  "literal_en": "đại (great) + lợi (profit)",
+  "tourist_explanation": "A great advantage: đại means big or great and lợi means profit.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. English Wiktionary glosses 大 (đại) as 'big; great' and 利 (lợi) as 'profit'. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) gives, under 利, the set phrase 'đại cát đại lợi' 大吉大利, 'rất tốt lành và thuận lợi' (very fortunate and favorable).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Wiktionary tiếng Anh giải nghĩa 大 (đại) là lớn và 利 (lợi) là lợi, lời. Từ điển trích dẫn nêu ở chữ 利 cụm 'đại cát đại lợi' 大吉大利, 'rất tốt lành và thuận lợi'."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "có được lợi lớn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "GREAT ADVANTAGE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5927.json",
+    "quote": "đại (big; great)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5229.json",
+    "quote": "lợi (profit)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5927.json",
+    "quote": "đại (big; great)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5229.json",
+    "quote": "lợi (profit)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5229.json",
+    "quote": "“đại cát đại lợi” 大吉大利 rất tốt lành và thuận lợi."
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound 大利 (đại lợi) not attested as a word: no hvdic word page and no Wiktionary page for the Hán or quốc ngữ form; hvdic's 利 page shows 大利 only inside the set phrase 大吉大利, a character-level source that cannot be cited for meaning.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Great gain",
+  "usage": {
+   "vi": "Lời chúc được lợi lớn.",
+   "en": "A wish for great advantage and gain."
+  }
+ },
+ {
+  "id": "B-16",
+  "meaning_vi": "Luôn làm điều tốt.",
+  "meaning_en": "Doing good things; storing up good deeds.",
+  "literal_en": "tích (to accumulate) + thiện (good, virtuous)",
+  "tourist_explanation": "Doing good, again and again: tích means to accumulate and thiện means good or virtuous, so goodness is stored up like savings.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Nguyễn Quốc Hùng dictionary defines the word as 'Chất chứa điều lành. Làm nhiều điều tốt.' (storing up good deeds; doing many good things).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển Nguyễn Quốc Hùng giải nghĩa là 'Chất chứa điều lành. Làm nhiều điều tốt.'"
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "luôn làm điều tốt (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7A4D-5584.json",
+    "quote": "Chất chứa điều lành. Làm nhiều điều tốt."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "DOING GOOD THINGS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7A4D-5584.json",
+    "quote": "Chất chứa điều lành. Làm nhiều điều tốt."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7A4D-5584.json",
+    "quote": "Chất chứa điều lành."
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/7A4D.json",
+    "quote": "tích lại | to accumulate"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5584.json",
+    "quote": "thiện (kind, virtue, good)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/7A4D.json",
+    "quote": "tích lại | to accumulate"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5584.json",
+    "quote": "thiện (kind, virtue, good)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "meaning_en: his printed 'DOING GOOD THINGS' is kept; 'storing up good deeds' is added from the dictionary's 'Chất chứa điều lành'.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Good deeds",
+  "usage": {
+   "vi": "Lời nhắc luôn làm điều tốt, tích thiện.",
+   "en": "A reminder to keep doing good and store up good deeds."
+  }
+ },
+ {
+  "id": "B-17",
+  "meaning_vi": "Có chí hướng tốt lành.",
+  "meaning_en": "Goodwill.",
+  "literal_en": "thiện (good, virtuous) + chí (will)",
+  "tourist_explanation": "Goodwill: thiện means good or virtuous and chí means will or aspiration, a good purpose held in the heart.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. English Wiktionary glosses the word as 'goodwill or good faith'. The Vietnamese Nôm Preservation Foundation's Nôm lookup lists 善 (thiện) with the words 'thiện tâm; thiện chí', glossed 'kind heart; good will'.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Wiktionary tiếng Anh giải nghĩa từ này là thiện chí, thiện ý. Công cụ tra cứu chữ Nôm của Quỹ Bảo tồn Di sản Nôm Việt Nam ghi 善 (thiện) với các từ 'thiện tâm; thiện chí' (nghĩa tiếng Anh: kind heart; good will, tức lòng tốt; ý tốt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "có chí hướng tốt lành (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-thi%E1%BB%87n_ch%C3%AD.json",
+    "quote": "goodwill or good faith"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "GOODWILL (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-thi%E1%BB%87n_ch%C3%AD.json",
+    "quote": "goodwill or good faith"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5584.json",
+    "quote": "thiện tâm; thiện chí | kind heart; good will"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5584.json",
+    "quote": "thiện (kind, virtue, good)"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5FD7.json",
+    "quote": "có chí, chí khí; tiêu chí; chí hiếu | have the will-power; criterion; very pious"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5584.json",
+    "quote": "thiện (kind, virtue, good)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5FD7.json",
+    "quote": "có chí, chí khí; tiêu chí; chí hiếu | have the will-power; criterion; very pious"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Goodwill",
+  "usage": {
+   "vi": "Lời nhắc sống có chí hướng tốt lành.",
+   "en": "A reminder to live with good intentions toward others."
+  }
+ },
+ {
+  "id": "B-18",
+  "meaning_vi": "Có tấm lòng từ thiện.",
+  "meaning_en": "Kind heart.",
+  "literal_en": "thiện (good, virtuous) + tâm (heart)",
+  "tourist_explanation": "A kind heart: thiện means good or virtuous and tâm means heart.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Nguyễn Quốc Hùng dictionary defines the word as 'Lòng lành. Tốt lành.' (a good heart; goodness). The Vietnamese Nôm Preservation Foundation's Nôm lookup lists 善 (thiện) with the words 'thiện tâm; thiện chí', glossed 'kind heart; good will'.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển Nguyễn Quốc Hùng giải nghĩa là 'Lòng lành. Tốt lành.' Công cụ tra cứu chữ Nôm của Quỹ Bảo tồn Di sản Nôm Việt Nam ghi 善 (thiện) với các từ 'thiện tâm; thiện chí' (nghĩa tiếng Anh: kind heart; good will, tức lòng tốt; ý tốt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "có tấm lòng từ thiện (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5584-5FC3.json",
+    "quote": "Lòng lành. Tốt lành."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "quote": "KIND HEART (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5584-5FC3.json",
+    "quote": "Lòng lành. Tốt lành."
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5584.json",
+    "quote": "thiện tâm; thiện chí | kind heart; good will"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5584.json",
+    "quote": "thiện (kind, virtue, good)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5FC3.json",
+    "quote": "tâm (heart; feeling)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5584.json",
+    "quote": "thiện (kind, virtue, good)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5FC3.json",
+    "quote": "tâm (heart; feeling)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Kind heart",
+  "usage": {
+   "vi": "Lời nhắc giữ tấm lòng nhân hậu.",
+   "en": "A reminder to keep a kind heart."
+  }
+ }
+]

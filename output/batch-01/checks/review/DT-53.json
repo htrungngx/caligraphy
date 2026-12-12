@@ -1,0 +1,17 @@
+{
+ "id": "DT-53",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 fix confirmed: the verse is now translated, and the translation is right. Swallow vs swift: 燕 is the swallow (hvdic NQH 'tức chim én'; Wiktionary én 'swallow'), which matches his English 'THE SWALLOW'. In modern Vietnamese, 'chim yến' usually means the swiftlet (Wiktionary yến: 'a swift (bird)', '(loosely) form of én'). meaning_en and tourist_explanation correctly say swallow; the family flag on his 'chim yến' is the right handling.",
+  "flags": "Add: \"The Nguyễn Quốc Hùng dictionary prints the verse as 'Yến bay tấp …'; 'tấp' is presumably a typo for 'thấp' (low), as in the common ca dao 'Én bay thấp mưa ngập bờ ao, én bay cao mưa rào lại tạnh' (reference/web/ca-dao-en-bay-thap-search-2026-12-12.md; open a page before citing it); translated as 'flies low'.\"",
+  "tourist_explanation": "Optional, only with the Wiktionary qn-yến citation: 'In everyday Vietnamese, chim yến usually names the swiftlet, while the character 燕 means the swallow.'"
+ },
+ "checked_by": "opus"
+}

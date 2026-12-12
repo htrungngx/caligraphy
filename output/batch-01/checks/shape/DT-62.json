@@ -1,0 +1,17 @@
+{
+ "id": "DT-62",
+ "chars": [
+  {
+   "order": 1,
+   "char": "泰",
+   "codepoint": "U+6CF0",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg"
+ ]
+}

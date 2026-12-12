@@ -1,0 +1,621 @@
+[
+ {
+  "id": "D-01",
+  "page": "cat-17",
+  "number": 1,
+  "reading": "Đỗ đạt",
+  "characters": [
+   {
+    "char": "杜",
+    "codepoint": "U+675C",
+    "reading": "đỗ",
+    "script": "nom",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "達",
+    "codepoint": "U+9054",
+    "reading": "đạt",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đỗ đạt",
+   "gloss_vi": "thi đỗ",
+   "english": "PASS EXAMINATIONS",
+   "english_pass_a": "PASS EXAMINATIONS",
+   "gloss_vi_pass_a": "thi đỗ"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "box": [
+     215,
+     215,
+     85,
+     170
+    ],
+    "kind": "catalog",
+    "page": "cat-17"
+   },
+   {
+    "image": "1784889343400_4177010543789007041_4177010543789007041_3bd9f206fc7948acdcb1f1d77613cee4.jpg",
+    "kind": "catalog",
+    "page": "cat-17",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, top to bottom: 杜 = Đỗ, 達 = đạt."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "杜 marked nom: used for the sound of Vietnamese đỗ \"to pass an exam\"; its Hán meaning is a pear tree / to block. Readings đỗ confirmed in unihan, vnpf, wiktionary."
+ },
+ {
+  "id": "D-02",
+  "page": "cat-17",
+  "number": 2,
+  "reading": "Đăng Khoa",
+  "characters": [
+   {
+    "char": "登",
+    "codepoint": "U+767B",
+    "reading": "đăng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "科",
+    "codepoint": "U+79D1",
+    "reading": "khoa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đăng Khoa",
+   "gloss_vi": "được đỗ khoa cử",
+   "english": "PATSSING EXAMS",
+   "english_pass_a": "PATSSING EXAMS",
+   "gloss_vi_pass_a": "được đỗ khoa cử"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "box": [
+     450,
+     225,
+     90,
+     165
+    ],
+    "kind": "catalog",
+    "page": "cat-17"
+   },
+   {
+    "image": "1784889343400_4177010543789007041_4177010543789007041_3bd9f206fc7948acdcb1f1d77613cee4.jpg",
+    "kind": "catalog",
+    "page": "cat-17",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 登 = Đăng, 科 = Khoa. English typo 'PATSSING' kept as printed."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-03",
+  "page": "cat-17",
+  "number": 3,
+  "reading": "Hiếu học",
+  "characters": [
+   {
+    "char": "好",
+    "codepoint": "U+597D",
+    "reading": "hiếu",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "學",
+    "codepoint": "U+5B78",
+    "reading": "học",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hiếu học",
+   "gloss_vi": "ham học,học tốt nhất",
+   "english": "FOND OF LEARNING",
+   "english_pass_a": "FOND OF LEARNING",
+   "gloss_vi_pass_a": "ham học,học tốt nhất"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "box": [
+     680,
+     230,
+     90,
+     170
+    ],
+    "kind": "catalog",
+    "page": "cat-17"
+   },
+   {
+    "image": "1784889343400_4177010543789007041_4177010543789007041_3bd9f206fc7948acdcb1f1d77613cee4.jpg",
+    "kind": "catalog",
+    "page": "cat-17",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 好 = Hiếu, 學 = học. Gloss printed with no space after the comma."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-04",
+  "page": "cat-17",
+  "number": 4,
+  "reading": "Ý chí",
+  "characters": [
+   {
+    "char": "意",
+    "codepoint": "U+610F",
+    "reading": "ý",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "志",
+    "codepoint": "U+5FD7",
+    "reading": "chí",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Ý chí",
+   "gloss_vi": "quyết định hướng đi",
+   "english": "WILLED",
+   "english_pass_a": "WILLED",
+   "gloss_vi_pass_a": "quyết định hướng đi"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "box": [
+     205,
+     500,
+     85,
+     185
+    ],
+    "kind": "catalog",
+    "page": "cat-17"
+   },
+   {
+    "image": "1784889343400_4177010543789007041_4177010543789007041_3bd9f206fc7948acdcb1f1d77613cee4.jpg",
+    "kind": "catalog",
+    "page": "cat-17",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 意 = Ý, 志 = chí. Alternate (older printing) capitalises the gloss: 'Quyết định hướng đi'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-05",
+  "page": "cat-17",
+  "number": 5,
+  "reading": "Kiên chí",
+  "characters": [
+   {
+    "char": "堅",
+    "codepoint": "U+5805",
+    "reading": "kiên",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "志",
+    "codepoint": "U+5FD7",
+    "reading": "chí",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Kiên chí",
+   "gloss_vi": "ý chí vững vàng",
+   "english": "STRONG WILL",
+   "english_pass_a": "STRONG WILL",
+   "gloss_vi_pass_a": "ý chí vững vàng"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "box": [
+     450,
+     510,
+     80,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-17"
+   },
+   {
+    "image": "1784889343400_4177010543789007041_4177010543789007041_3bd9f206fc7948acdcb1f1d77613cee4.jpg",
+    "kind": "catalog",
+    "page": "cat-17",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 堅 = Kiên, 志 = chí."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-06",
+  "page": "cat-17",
+  "number": 6,
+  "reading": "Cần mẫn",
+  "characters": [
+   {
+    "char": "勤",
+    "codepoint": "U+52E4",
+    "reading": "cần",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "敏",
+    "codepoint": "U+654F",
+    "reading": "mẫn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Cần mẫn",
+   "gloss_vi": "cần cù siêng năng",
+   "english": "DILIGENCE",
+   "english_pass_a": "DILIGENCE",
+   "gloss_vi_pass_a": "cần cù siêng năng"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "box": [
+     680,
+     525,
+     95,
+     175
+    ],
+    "kind": "catalog",
+    "page": "cat-17"
+   },
+   {
+    "image": "1784889343400_4177010543789007041_4177010543789007041_3bd9f206fc7948acdcb1f1d77613cee4.jpg",
+    "kind": "catalog",
+    "page": "cat-17",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 勤 = Cần, 敏 = mẫn."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-07",
+  "page": "cat-17",
+  "number": 7,
+  "reading": "Học giỏi",
+  "characters": [
+   {
+    "char": "學",
+    "codepoint": "U+5B78",
+    "reading": "học",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "𡤟",
+    "codepoint": "U+2191F",
+    "reading": "giỏi",
+    "script": "nom",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   }
+  ],
+  "as_printed": {
+   "reading": "Học giỏi",
+   "gloss_vi": "học tốt",
+   "english": "GOOD LEARNER",
+   "english_pass_a": "GOOD LEARNER",
+   "gloss_vi_pass_a": "học tốt"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "box": [
+     185,
+     815,
+     90,
+     200
+    ],
+    "kind": "catalog",
+    "page": "cat-17"
+   },
+   {
+    "image": "1784889343400_4177010543789007041_4177010543789007041_3bd9f206fc7948acdcb1f1d77613cee4.jpg",
+    "kind": "catalog",
+    "page": "cat-17",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 學 = Học, 𡤟 = giỏi (Nôm)."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Pass A left char 2 blank (IDS 好 over stacked 石); pass B read 𡤟 U+2191F high. Opus orchestrator compared the print with Nom Na Tong v5.20 rendering of U+2191F: 好 over 石 over 石石, match. check_char: unihan+vnpf give giỏi (2 sources). Rejected look-alike 䶪 U+4DAA (no Vietnamese reading)."
+ },
+ {
+  "id": "D-08",
+  "page": "cat-17",
+  "number": 8,
+  "reading": "Chăm ngoan",
+  "characters": [
+   {
+    "char": "𢟙",
+    "codepoint": "U+227D9",
+    "reading": "chăm",
+    "script": "nom",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "頑",
+    "codepoint": "U+9811",
+    "reading": "ngoan",
+    "script": "nom",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Chăm ngoan",
+   "gloss_vi": "chăn chỉ ngoan ngoãn",
+   "english": "DILIGENT AND OBEDIENT",
+   "english_pass_a": "DILIGENT AND OBEDIENT",
+   "gloss_vi_pass_a": "chăn chỉ ngoan ngoãn"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "box": [
+     440,
+     815,
+     90,
+     200
+    ],
+    "kind": "catalog",
+    "page": "cat-17"
+   },
+   {
+    "image": "1784889343400_4177010543789007041_4177010543789007041_3bd9f206fc7948acdcb1f1d77613cee4.jpg",
+    "kind": "catalog",
+    "page": "cat-17",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 𢟙 = Chăm (Nôm), 頑 = ngoan. Gloss 'chăn chỉ' printed as is (likely typo for 'chăm chỉ'), kept."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Pass A left char 1 blank (IDS 忄+針); pass B read 𢟙 U+227D9 high. Matches Nom Na Tong rendering of U+227D9 (忄+針). check_char: unihan+vnpf give chăm. Rejected look-alike 𢠩 U+22829 (reads mơ). 頑 marked nom: Vietnamese ngoan \"well-behaved\" borrows the sound of Hán 頑 \"stubborn\"."
+ },
+ {
+  "id": "D-09",
+  "page": "cat-17",
+  "number": 9,
+  "reading": "Chí cao",
+  "characters": [
+   {
+    "char": "志",
+    "codepoint": "U+5FD7",
+    "reading": "chí",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "高",
+    "codepoint": "U+9AD8",
+    "reading": "cao",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Chí cao",
+   "gloss_vi": "Ý chí cao cả",
+   "english": "NOBLE WILL",
+   "english_pass_a": "NOBLE WILL",
+   "gloss_vi_pass_a": "Ý chí cao cả"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "box": [
+     700,
+     830,
+     85,
+     205
+    ],
+    "kind": "catalog",
+    "page": "cat-17"
+   },
+   {
+    "image": "1784889343400_4177010543789007041_4177010543789007041_3bd9f206fc7948acdcb1f1d77613cee4.jpg",
+    "kind": "catalog",
+    "page": "cat-17",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom: 志 = Chí, 高 = cao."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

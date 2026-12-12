@@ -1,0 +1,15 @@
+{
+ "id": "DT-57",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 fixes confirmed: the sense line is now cited under cultural_note, and the three compounds are glossed collectively by Thiều Chửu's line ('Sạch, không thèm làm những sự không đáng làm gọi là thanh bạch …, thanh tháo …, thanh tiết')."
+ },
+ "checked_by": "opus"
+}

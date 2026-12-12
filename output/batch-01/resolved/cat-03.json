@@ -1,0 +1,539 @@
+[
+ {
+  "id": "DT-19",
+  "page": "cat-03",
+  "number": 19,
+  "reading": "Hiền",
+  "characters": [
+   {
+    "char": "賢",
+    "codepoint": "U+8CE2",
+    "reading": "hiền",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hiền",
+   "gloss_vi": "người có đức hạnh, tài năng",
+   "english": "TALENTED AND RIGHTOUS",
+   "english_pass_a": "TALENTED AND RIGHTOUS",
+   "gloss_vi_pass_a": "(người có đức hạnh, tài năng)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "box": [
+     170,
+     245,
+     110,
+     135
+    ],
+    "kind": "catalog",
+    "page": "cat-03"
+   },
+   {
+    "image": "1784889344343_4177010543789007041_4177010543789007041_5afa4c8986da2bc6d9c5b0656fd21115.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-20",
+  "page": "cat-03",
+  "number": 20,
+  "reading": "Thiện",
+  "characters": [
+   {
+    "char": "善",
+    "codepoint": "U+5584",
+    "reading": "thiện",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thiện",
+   "gloss_vi": "việc tốt lành, người có đức hạnh",
+   "english": "GOOD KIND",
+   "english_pass_a": "GOOD KIND",
+   "gloss_vi_pass_a": "(việc tốt lành, người có đức hạnh)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "box": [
+     415,
+     250,
+     125,
+     140
+    ],
+    "kind": "catalog",
+    "page": "cat-03"
+   },
+   {
+    "image": "1784889344343_4177010543789007041_4177010543789007041_5afa4c8986da2bc6d9c5b0656fd21115.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-21",
+  "page": "cat-03",
+  "number": 21,
+  "reading": "Hiếu",
+  "characters": [
+   {
+    "char": "孝",
+    "codepoint": "U+5B5D",
+    "reading": "hiếu",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hiếu",
+   "gloss_vi": "hiếu thảo với bề trên",
+   "english": "PIOUS (PARENT)",
+   "english_pass_a": "PIOUS (PARENT)",
+   "gloss_vi_pass_a": "(hiếu thảo với bề trên)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "box": [
+     670,
+     255,
+     120,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-03"
+   },
+   {
+    "image": "1784889344343_4177010543789007041_4177010543789007041_5afa4c8986da2bc6d9c5b0656fd21115.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-22",
+  "page": "cat-03",
+  "number": 22,
+  "reading": "Nhẫn",
+  "characters": [
+   {
+    "char": "忍",
+    "codepoint": "U+5FCD",
+    "reading": "nhẫn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Nhẫn",
+   "gloss_vi": "nhịn, chịu đựng",
+   "english": "PATIENCE",
+   "english_pass_a": "PATIENCE",
+   "gloss_vi_pass_a": "(nhịn, chịu đựng)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "box": [
+     170,
+     560,
+     125,
+     135
+    ],
+    "kind": "catalog",
+    "page": "cat-03"
+   },
+   {
+    "image": "1784889344343_4177010543789007041_4177010543789007041_5afa4c8986da2bc6d9c5b0656fd21115.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-23",
+  "page": "cat-03",
+  "number": 23,
+  "reading": "Cần",
+  "characters": [
+   {
+    "char": "勤",
+    "codepoint": "U+52E4",
+    "reading": "cần",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Cần",
+   "gloss_vi": "siêng năng, chăm chỉ làm",
+   "english": "LABORIOUS, INDUSTRIOUS",
+   "english_pass_a": "LABORIOUS, INDUSTRIOUS",
+   "gloss_vi_pass_a": "(siêng năng, chăm chỉ làm)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "box": [
+     420,
+     550,
+     130,
+     125
+    ],
+    "kind": "catalog",
+    "page": "cat-03"
+   },
+   {
+    "image": "1784889344343_4177010543789007041_4177010543789007041_5afa4c8986da2bc6d9c5b0656fd21115.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-24",
+  "page": "cat-03",
+  "number": 24,
+  "reading": "Tĩnh",
+  "characters": [
+   {
+    "char": "静",
+    "codepoint": "U+9759",
+    "reading": "tĩnh",
+    "script": "han",
+    "lookup_char": "靜",
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Tĩnh",
+   "gloss_vi": "yên lặng, yên ổn",
+   "english": "KEEP ONES HEAD COOL",
+   "english_pass_a": "KEEP ONES HEAD COOL",
+   "gloss_vi_pass_a": "(yên lặng, yên ổn)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "box": [
+     680,
+     555,
+     120,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-03"
+   },
+   {
+    "image": "1784889344343_4177010543789007041_4177010543789007041_5afa4c8986da2bc6d9c5b0656fd21115.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Printed form is 静 U+9759: the top of the right component is a single ⺈ (ク-like) shape with no separate 爫 dots, seen in both the new photo and the older printing. Stored as printed with lookup_char 靜. check_char: 静 tĩnh 2 sources (hvdic, vnpf); 靜 tĩnh 3 sources (hvdic, vnpf, wiktionary), Hán-Việt."
+ },
+ {
+  "id": "DT-25",
+  "page": "cat-03",
+  "number": 25,
+  "reading": "Tài",
+  "characters": [
+   {
+    "char": "財",
+    "codepoint": "U+8CA1",
+    "reading": "tài",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Tiền Tài",
+   "gloss_vi": null,
+   "english": "HAVE MONEY ON ONE",
+   "english_pass_a": "HAVE MONEY ON ONE",
+   "gloss_vi_pass_a": null
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "box": [
+     150,
+     905,
+     135,
+     140
+    ],
+    "kind": "catalog",
+    "page": "cat-03"
+   },
+   {
+    "image": "1784889344343_4177010543789007041_4177010543789007041_5afa4c8986da2bc6d9c5b0656fd21115.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Printed reading has two syllables (Tiền Tài) but only one character 財 (tài) is shown; no gloss printed."
+  ],
+  "flags": [],
+  "resolved": true,
+  "title_vi": "Tiền Tài",
+  "resolution": "Only one character is printed, 財 (貝+才), under the title 'Tiền Tài' in both printings. 財 is not read tiền in any source (0 sources); 'Tiền Tài' (money and wealth) is a Vietnamese gloss. title_vi keeps the printed title and reading is the character's own syllable Tài. check_char: 財 tài 4 sources, Hán-Việt."
+ },
+ {
+  "id": "DT-26",
+  "page": "cat-03",
+  "number": 26,
+  "reading": "Tài",
+  "characters": [
+   {
+    "char": "才",
+    "codepoint": "U+624D",
+    "reading": "tài",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Tài năng",
+   "gloss_vi": null,
+   "english": "A PESSON OF TALANT",
+   "english_pass_a": "A PESSON OF TALANT",
+   "gloss_vi_pass_a": null
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "box": [
+     440,
+     905,
+     90,
+     145
+    ],
+    "kind": "catalog",
+    "page": "cat-03"
+   },
+   {
+    "image": "1784889344343_4177010543789007041_4177010543789007041_5afa4c8986da2bc6d9c5b0656fd21115.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Printed reading has two syllables (Tài năng) but only one character 才 (tài) is shown; no gloss printed."
+  ],
+  "flags": [],
+  "resolved": true,
+  "title_vi": "Tài năng",
+  "resolution": "Only one character is printed, 才, under the title 'Tài năng' (talent). Following the rule for titles with more syllables than characters, title_vi keeps 'Tài năng' and reading is 才's own syllable Tài. check_char: 才 tài 4 sources, Hán-Việt."
+ },
+ {
+  "id": "DT-27",
+  "page": "cat-03",
+  "number": 27,
+  "reading": "Thuận",
+  "characters": [
+   {
+    "char": "順",
+    "codepoint": "U+9806",
+    "reading": "thuận",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thuận",
+   "gloss_vi": "thuận theo, thuận lợi",
+   "english": "ADVANTAGE",
+   "english_pass_a": "ADVANTAGE",
+   "gloss_vi_pass_a": "(thuận theo, thuận lợi)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "box": [
+     700,
+     900,
+     120,
+     140
+    ],
+    "kind": "catalog",
+    "page": "cat-03"
+   },
+   {
+    "image": "1784889344343_4177010543789007041_4177010543789007041_5afa4c8986da2bc6d9c5b0656fd21115.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-03",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ }
+]

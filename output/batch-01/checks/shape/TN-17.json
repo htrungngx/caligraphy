@@ -1,0 +1,41 @@
+{
+  "id": "TN-17",
+  "chars": [
+    {
+      "order": 1,
+      "char": "滿",
+      "codepoint": "U+6EFF",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "Same glyph as E-07 滿; 満 not fully excluded"
+    },
+    {
+      "order": 2,
+      "char": "堂",
+      "codepoint": "U+5802",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "吉",
+      "codepoint": "U+5409",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 4,
+      "char": "慶",
+      "codepoint": "U+6176",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg"
+  ]
+}

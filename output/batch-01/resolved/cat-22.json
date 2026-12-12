@@ -1,0 +1,904 @@
+[
+  {
+    "id": "TN-01",
+    "page": "cat-22",
+    "number": 1,
+    "reading": "Nhất sinh bình yên",
+    "characters": [
+      {
+        "char": "一",
+        "codepoint": "U+4E00",
+        "reading": "nhất",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "生",
+        "codepoint": "U+751F",
+        "reading": "sinh",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "平",
+        "codepoint": "U+5E73",
+        "reading": "bình",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "安",
+        "codepoint": "U+5B89",
+        "reading": "yên",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "cả đời Bình yên",
+      "gloss_vi": null,
+      "english": "A PEACEFUL LIFE",
+      "english_pass_a": "A PEACEFUL LIFE",
+      "gloss_vi_pass_a": null
+    },
+    "layout": "2x2",
+    "appearances": [
+      {
+        "image": "1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "box": [
+          160,
+          225,
+          195,
+          150
+        ],
+        "kind": "catalog",
+        "page": "cat-22"
+      },
+      {
+        "image": "1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg",
+        "kind": "catalog",
+        "page": "cat-22",
+        "box": null
+      }
+    ],
+    "notes": [
+      "2x2 grid; columns read left to right, each column top to bottom, matching the quốc ngữ reading syllable by syllable (left column first, not the traditional right-first order). Reads 一生平安.",
+      "2x2 grid: left column 一 (top), 生 (bottom); right column 平 (top), 安 (bottom). The printed reading is a Vietnamese rendering, not Sino-Vietnamese: 'cả đời' = 一生 (left column), 'Bình yên' = 平安 (right column). So the reading follows LEFT column top→bottom, then RIGHT column, not the traditional right-first order; chars listed in that matching order. No gloss line printed. Heading begins lowercase 'cả'."
+    ],
+    "flags": [
+      "printed title is a Vietnamese translation of 一生 ('cả đời'), not a reading of the characters",
+      "needs-human: the sheet prints 'cả đời Bình yên', a translation of 一生平安. We store the characters' own Hán-Việt reading 'Nhất sinh bình yên', keeping 'yên' for 安 as printed. Should the display show 'Nhất sinh bình an/yên', or keep 'cả đời bình yên' as the title?"
+    ],
+    "resolved": true,
+    "title_vi": "cả đời Bình yên",
+    "resolution": "The print clearly shows 一生 in the left column and 平安 in the right. 'cả đời' is a translation of 一生 ('a whole life'), not a reading: 一 is not read cả and 生 is not read đời in any source (0 sources; the Nôm character for đời is 𠁀). Following the rule for titles that don't match the characters, title_vi keeps the printed 'cả đời Bình yên' and reading uses the characters' own Hán-Việt syllables. check_char: 一 nhất and 生 sinh each have 4 sources; 安 yên has 3 (hvdic, vnpf, wiktionary), so the printed 'yên' is kept."
+  },
+  {
+    "id": "TN-02",
+    "page": "cat-22",
+    "number": 2,
+    "reading": "Ngũ phúc lâm môn",
+    "characters": [
+      {
+        "char": "五",
+        "codepoint": "U+4E94",
+        "reading": "ngũ",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "福",
+        "codepoint": "U+798F",
+        "reading": "phúc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "臨",
+        "codepoint": "U+81E8",
+        "reading": "lâm",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "門",
+        "codepoint": "U+9580",
+        "reading": "môn",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Ngũ phúc lâm môn",
+      "gloss_vi": "5 phúc đều đến nhà: phú, quý, thọ, khang, ninh",
+      "english": "HAPPY INSEDE OF THE HOUSE",
+      "english_pass_a": "HAPPY INSEDE OF THE HOUSE",
+      "gloss_vi_pass_a": "5 phúc đều đến nhà: phú, quý, thọ, khang, ninh"
+    },
+    "layout": "2x2",
+    "appearances": [
+      {
+        "image": "1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "box": [
+          405,
+          230,
+          200,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-22"
+      },
+      {
+        "image": "1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg",
+        "kind": "catalog",
+        "page": "cat-22",
+        "box": null
+      }
+    ],
+    "notes": [
+      "2x2 grid; columns read left to right, each column top to bottom, matching the quốc ngữ reading syllable by syllable (left column first, not the traditional right-first order). Reads 五福臨門.",
+      "2x2 grid: left column 五 (top), 福 (bottom); right column 臨 (top), 門 (bottom). Reading Ngũ-phúc-lâm-môn matches left column top→bottom then right column (五福臨門), not the traditional right-first order. English 'INSEDE' (typo kept)."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "TN-03",
+    "page": "cat-22",
+    "number": 3,
+    "reading": "Thiên quan tứ phúc",
+    "characters": [
+      {
+        "char": "天",
+        "codepoint": "U+5929",
+        "reading": "thiên",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "官",
+        "codepoint": "U+5B98",
+        "reading": "quan",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf"
+        ]
+      },
+      {
+        "char": "賜",
+        "codepoint": "U+8CDC",
+        "reading": "tứ",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "福",
+        "codepoint": "U+798F",
+        "reading": "phúc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Thiên quan tứ phúc",
+      "gloss_vi": "Trời ban cho phúc lành",
+      "english": "GODS BLESSING YOU",
+      "english_pass_a": "GODS BLESSING YOU",
+      "gloss_vi_pass_a": "Trời ban cho phúc lành"
+    },
+    "layout": "2x2",
+    "appearances": [
+      {
+        "image": "1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "box": [
+          665,
+          240,
+          195,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-22"
+      },
+      {
+        "image": "1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg",
+        "kind": "catalog",
+        "page": "cat-22",
+        "box": null
+      }
+    ],
+    "notes": [
+      "2x2 grid; columns read left to right, each column top to bottom, matching the quốc ngữ reading syllable by syllable (left column first, not the traditional right-first order). Reads 天官賜福.",
+      "2x2 grid: left column 天, 官; right column 賜, 福. Reading Thiên-quan-tứ-phúc matches left column first (天官賜福)."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "TN-04",
+    "page": "cat-22",
+    "number": 4,
+    "reading": "Thông minh duệ trí",
+    "characters": [
+      {
+        "char": "聰",
+        "codepoint": "U+8070",
+        "reading": "thông",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "明",
+        "codepoint": "U+660E",
+        "reading": "minh",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "睿",
+        "codepoint": "U+777F",
+        "reading": "duệ",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "智",
+        "codepoint": "U+667A",
+        "reading": "trí",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Thông minh duệ trí",
+      "gloss_vi": "thông minh sáng suốt",
+      "english": "WISDOM",
+      "english_pass_a": "WISDOM",
+      "gloss_vi_pass_a": "thông minh sáng suốt"
+    },
+    "layout": "2x2",
+    "appearances": [
+      {
+        "image": "1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "box": [
+          155,
+          555,
+          195,
+          170
+        ],
+        "kind": "catalog",
+        "page": "cat-22"
+      },
+      {
+        "image": "1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg",
+        "kind": "catalog",
+        "page": "cat-22",
+        "box": null
+      }
+    ],
+    "notes": [
+      "2x2 grid; columns read left to right, each column top to bottom, matching the quốc ngữ reading syllable by syllable (left column first, not the traditional right-first order). Reads 聰明睿智.",
+      "2x2 grid: left column 聰, 明; right column 睿, 智. Reading Thông-minh-duệ-trí matches left column first (聰明睿智). Heading printed '4.Thông' with no space after the period."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "TN-05",
+    "page": "cat-22",
+    "number": 5,
+    "reading": "Hiếu học thành tài",
+    "characters": [
+      {
+        "char": "好",
+        "codepoint": "U+597D",
+        "reading": "hiếu",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "學",
+        "codepoint": "U+5B78",
+        "reading": "học",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "成",
+        "codepoint": "U+6210",
+        "reading": "thành",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf"
+        ]
+      },
+      {
+        "char": "才",
+        "codepoint": "U+624D",
+        "reading": "tài",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Hiếu học thành tài",
+      "gloss_vi": null,
+      "english": "STUDY HARD",
+      "english_pass_a": "STUDY HARD",
+      "gloss_vi_pass_a": null
+    },
+    "layout": "2x2",
+    "appearances": [
+      {
+        "image": "1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "box": [
+          405,
+          555,
+          205,
+          175
+        ],
+        "kind": "catalog",
+        "page": "cat-22"
+      },
+      {
+        "image": "1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg",
+        "kind": "catalog",
+        "page": "cat-22",
+        "box": null
+      }
+    ],
+    "notes": [
+      "2x2 grid; columns read left to right, each column top to bottom, matching the quốc ngữ reading syllable by syllable (left column first, not the traditional right-first order). Reads 好學成才.",
+      "2x2 grid: left column 好, 學; right column 成, 才. Reading Hiếu-học-thành-tài matches left column first (好學成才). 好 is read 'hiếu' here. No gloss line printed."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "TN-06",
+    "page": "cat-22",
+    "number": 6,
+    "reading": "Phi hoàng đằng đạt",
+    "characters": [
+      {
+        "char": "飛",
+        "codepoint": "U+98DB",
+        "reading": "phi",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "黃",
+        "codepoint": "U+9EC3",
+        "reading": "hoàng",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "騰",
+        "codepoint": "U+9A30",
+        "reading": "đằng",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "達",
+        "codepoint": "U+9054",
+        "reading": "đạt",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Phi hoàng đằng đạt",
+      "gloss_vi": "công danh sự nghiệp thành công",
+      "english": "BRILLIANT CAREER",
+      "english_pass_a": "BRILLIANT CAREER",
+      "gloss_vi_pass_a": "công danh sự nghiệp thành công"
+    },
+    "layout": "2x2",
+    "appearances": [
+      {
+        "image": "1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "box": [
+          665,
+          575,
+          200,
+          170
+        ],
+        "kind": "catalog",
+        "page": "cat-22"
+      },
+      {
+        "image": "1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg",
+        "kind": "catalog",
+        "page": "cat-22",
+        "box": null
+      }
+    ],
+    "notes": [
+      "2x2 grid; columns read left to right, each column top to bottom, matching the quốc ngữ reading syllable by syllable (left column first, not the traditional right-first order). Reads 飛黃騰達.",
+      "2x2 grid: left column 飛, 黃; right column 騰, 達. Reading Phi-hoàng-đằng-đạt matches left column first (飛黃騰達)."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "TN-07",
+    "page": "cat-22",
+    "number": 7,
+    "reading": "Vạn sự như ý",
+    "characters": [
+      {
+        "char": "萬",
+        "codepoint": "U+842C",
+        "reading": "vạn",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "事",
+        "codepoint": "U+4E8B",
+        "reading": "sự",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "如",
+        "codepoint": "U+5982",
+        "reading": "như",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "意",
+        "codepoint": "U+610F",
+        "reading": "ý",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Vạn sự như ý",
+      "gloss_vi": null,
+      "english": "EVERTHING IS AS DESIRED",
+      "english_pass_a": "EVERYTHING IS AS DESIRED",
+      "gloss_vi_pass_a": null
+    },
+    "layout": "2x2",
+    "appearances": [
+      {
+        "image": "1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "box": [
+          150,
+          890,
+          200,
+          190
+        ],
+        "kind": "catalog",
+        "page": "cat-22"
+      },
+      {
+        "image": "1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg",
+        "kind": "catalog",
+        "page": "cat-22",
+        "box": null
+      }
+    ],
+    "notes": [
+      "2x2 grid; columns read left to right, each column top to bottom, matching the quốc ngữ reading syllable by syllable (left column first, not the traditional right-first order). Reads 萬事如意.",
+      "2x2 grid: left column 萬, 事; right column 如, 意. Reading Vạn-sự-như-ý matches left column first (萬事如意). No gloss line printed. English 'EVERTHING' (typo kept)."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "TN-08",
+    "page": "cat-22",
+    "number": 8,
+    "reading": "Nhất phàm phong thuận",
+    "characters": [
+      {
+        "char": "一",
+        "codepoint": "U+4E00",
+        "reading": "nhất",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "帆",
+        "codepoint": "U+5E06",
+        "reading": "phàm",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "風",
+        "codepoint": "U+98A8",
+        "reading": "phong",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "順",
+        "codepoint": "U+9806",
+        "reading": "thuận",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Nhất phàm phong thuận",
+      "gloss_vi": "thuận buồm xuôi gió",
+      "english": "GO SMOOTHLY",
+      "english_pass_a": "GO SMOOTHLY",
+      "gloss_vi_pass_a": "thuận buồm xuôi gió"
+    },
+    "layout": "2x2",
+    "appearances": [
+      {
+        "image": "1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "box": [
+          400,
+          895,
+          215,
+          190
+        ],
+        "kind": "catalog",
+        "page": "cat-22"
+      },
+      {
+        "image": "1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg",
+        "kind": "catalog",
+        "page": "cat-22",
+        "box": null
+      }
+    ],
+    "notes": [
+      "2x2 grid; columns read left to right, each column top to bottom, matching the quốc ngữ reading syllable by syllable (left column first, not the traditional right-first order). Reads 一帆風順.",
+      "2x2 grid: left column 一, 帆; right column 風, 順. Reading Nhất-phàm-phong-thuận matches left column first (一帆風順). Heading printed '8.Nhất' with no space; 'phàm' as printed (for 帆, commonly 'phàm')."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "TN-09",
+    "page": "cat-22",
+    "number": 9,
+    "reading": "Phong điều vũ thuận",
+    "characters": [
+      {
+        "char": "風",
+        "codepoint": "U+98A8",
+        "reading": "phong",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "調",
+        "codepoint": "U+8ABF",
+        "reading": "điều",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "雨",
+        "codepoint": "U+96E8",
+        "reading": "vũ",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "順",
+        "codepoint": "U+9806",
+        "reading": "thuận",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Phong điều vũ thuận",
+      "gloss_vi": "mọi điều đều thuận lợi",
+      "english": "EVERYTHING IS FAVORABLE",
+      "english_pass_a": "EVERYTHING IS FAVORABLE",
+      "gloss_vi_pass_a": "mọi điều đều thuận lợi"
+    },
+    "layout": "2x2",
+    "appearances": [
+      {
+        "image": "1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "box": [
+          665,
+          890,
+          230,
+          200
+        ],
+        "kind": "catalog",
+        "page": "cat-22"
+      },
+      {
+        "image": "1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg",
+        "kind": "catalog",
+        "page": "cat-22",
+        "box": null
+      }
+    ],
+    "notes": [
+      "2x2 grid; columns read left to right, each column top to bottom, matching the quốc ngữ reading syllable by syllable (left column first, not the traditional right-first order). Reads 風調雨順.",
+      "2x2 grid: left column 風, 調; right column 雨, 順. Reading Phong-điều-vũ-thuận matches left column first (風調雨順)."
+    ],
+    "flags": [],
+    "resolved": true
+  }
+]

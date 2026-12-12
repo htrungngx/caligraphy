@@ -1,0 +1,16 @@
+{
+ "id": "A-22",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "tourist_explanation": "Style (rule 28): 'Prosperity, said twice over' is good. Optionally add that the Trần Văn Chánh dictionary glosses 興隆 'Hưng thịnh' (flourishing).",
+  "evidence": "Hygiene (rule 1): the VNPF 8208 and Wiktionary 9686 items under cultural_note support nothing the note says. Move them to literal_en only."
+ },
+ "checked_by": "opus"
+}

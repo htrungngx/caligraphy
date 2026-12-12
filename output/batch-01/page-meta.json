@@ -1,0 +1,146 @@
+[
+ {
+  "id": "brush-02-meta",
+  "kind": "page-meta",
+  "page": "brush-02",
+  "type": "side-inscription",
+  "chars": [
+   {
+    "char": "家",
+    "codepoint": "U+5BB6",
+    "reading": "gia",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "貴",
+    "codepoint": "U+8CB4",
+    "reading": "quý",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "祥",
+    "codepoint": "U+7965",
+    "reading": "tường",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "和",
+    "codepoint": "U+548C",
+    "reading": "hòa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   }
+  ],
+  "reading": "Gia quý tường hòa",
+  "interpretation": "Decorative cursive column in the upper-left margin, top to bottom 家貴祥和 'gia quý tường hòa': a family that is honoured, auspicious and harmonious. Not a dictionary entry: no reading or translation is written for it.",
+  "reason": "Decorative side inscription with no written reading; kept as page information, not an entry.",
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+    "box": [
+     140,
+     25,
+     125,
+     390
+    ],
+    "kind": "brush",
+    "page": "brush-02"
+   },
+   {
+    "image": "1784889344685_4177010543789007041_4177010543789007041_37c566a159fccbe188ec35ba54907713.jpg",
+    "kind": "brush",
+    "page": "brush-02",
+    "box": null
+   }
+  ],
+  "flags": [
+   "needs-human: is the margin column on the 家/愛 page read 家貴祥和 (Gia quý tường hòa)? The third character is very cursive (祥 with 礻, possibly 樣 with 木); what did the grandfather mean by it?"
+  ],
+  "resolved": true,
+  "resolution": "Moved out of the entries as a decorative side inscription (rule 7). Shapes: 家 (宀+豕), 貴 (中/一 over 貝), 祥 (left radical + 羊), 和 (禾+口). check_char: 家 gia 4, 貴 quý 3, 祥 tường 3, 和 hòa 4 sources."
+ },
+ {
+  "id": "brush-03-meta",
+  "kind": "page-meta",
+  "page": "brush-03",
+  "type": "artist-seal",
+  "chars": [
+   {
+    "char": "阮",
+    "codepoint": "U+962E",
+    "reading": "nguyễn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "伯",
+    "codepoint": "U+4F2F",
+    "reading": "bá",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "覺",
+    "codepoint": "U+89BA",
+    "reading": "giác",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "印",
+    "codepoint": "U+5370",
+    "reading": "ấn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   }
+  ],
+  "reading": "Nguyễn Bá Giác ấn",
+  "interpretation": "Red square artist's seal, lower left. Seal-script 2x2, read in traditional order right column top→bottom then left column: 阮 伯 / 覺 印 = 'Nguyễn Bá Giác ấn', 'seal of Nguyễn Bá Giác', presumably the grandfather's name.",
+  "reason": "Artist's seal, not a calligraphy entry; no reading is written for it on the page.",
+  "layout": "2x2",
+  "appearances": [
+   {
+    "image": "1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+    "box": [
+     205,
+     945,
+     100,
+     100
+    ],
+    "kind": "brush",
+    "page": "brush-03"
+   },
+   {
+    "image": "1784889343801_4177010543789007041_4177010543789007041_07453c341a59f15c0e066654b1a6282a.jpg",
+    "kind": "brush",
+    "page": "brush-03",
+    "box": null
+   }
+  ],
+  "flags": [
+   "needs-human: the seal reads 阮伯覺印 'Nguyễn Bá Giác ấn'. Is the grandfather's name Nguyễn Bá Giác (middle name Bá, not Bác)?"
+  ],
+  "resolved": true,
+  "resolution": "Seal reading. Right column: 阮 (阝+元), 伯 (亻+白). Left column: 覺 (symmetric 𦥑 brackets with 爻 over 冖 and 見); rejected 覽, which has 臣 and 𠂉 at the top, not symmetric brackets. Bottom left: seal form of 印. Pass A's '(con dấu đỏ)' was a description, not a reading. check_char: 阮 nguyễn 3, 伯 bá 4, 覺 giác 4, 印 ấn 4 sources."
+ }
+]

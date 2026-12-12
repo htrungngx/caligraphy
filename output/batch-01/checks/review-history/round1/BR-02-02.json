@@ -1,0 +1,15 @@
+{
+ "id": "BR-02-02",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "Remove duplicates: the 'handwritten line … is a translation' flag appears twice, and the needs-human and needs-family-knowledge flags ask the same question. Note also that 人家 by itself means 'household, family' in Chinese, which supports the grandfather's reading; this can go in the needs-human flag."
+ },
+ "checked_by": "opus"
+}

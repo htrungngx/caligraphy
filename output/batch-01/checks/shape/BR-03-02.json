@@ -1,0 +1,49 @@
+{
+  "id": "BR-03-02",
+  "chars": [
+    {
+      "order": 1,
+      "char": "家",
+      "codepoint": "U+5BB6",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "和",
+      "codepoint": "U+548C",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "萬",
+      "codepoint": "U+842C",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 4,
+      "char": "事",
+      "codepoint": "U+4E8B",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 5,
+      "char": "興",
+      "codepoint": "U+8208",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "Handwritten cursive 興"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg"
+  ]
+}

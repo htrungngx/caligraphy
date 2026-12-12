@@ -1,0 +1,26 @@
+{
+  "id": "B-11",
+  "chars": [
+    {
+      "order": 1,
+      "char": "遂",
+      "codepoint": "U+9042",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "心",
+      "codepoint": "U+5FC3",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "source/batch-01/1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg"
+  ]
+}

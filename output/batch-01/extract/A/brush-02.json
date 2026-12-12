@@ -1,0 +1,159 @@
+{
+ "page_id": "brush-02",
+ "pass": "A",
+ "images_used": [
+  "1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": null,
+   "reading": "Gia (MY FAMILY LOVE)",
+   "gloss_vi": null,
+   "english_printed": "GIA (MY FAMILY LOVE)",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "家",
+     "codepoint": "U+5BB6",
+     "components": "⿱宀豕",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    340,
+    0,
+    270,
+    300
+   ],
+   "notes": "Large brush character; handwritten Latin caption beneath."
+  },
+  {
+   "number": null,
+   "reading": "Tôi yêu gia đình của tôi",
+   "gloss_vi": null,
+   "english_printed": "MY FAMILY LOVE",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "愛",
+     "codepoint": "U+611B",
+     "components": "⿱爫⿻冖⿱心夂",
+     "confidence": "medium",
+     "candidates": [
+      "U+7231"
+     ],
+     "note": "cursive form, resembles simplified 爱"
+    },
+    {
+     "order": 2,
+     "char": "人",
+     "codepoint": "U+4EBA",
+     "components": "人",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "家",
+     "codepoint": "U+5BB6",
+     "components": "⿱宀豕",
+     "confidence": "medium",
+     "candidates": [],
+     "note": "cursive"
+    }
+   ],
+   "box": [
+    350,
+    390,
+    290,
+    90
+   ],
+   "notes": "Small secondary line, read left to right as seen: 愛 人 家; handwritten Vietnamese below. Order vs. quốc ngữ not verified."
+  },
+  {
+   "number": null,
+   "reading": "Ái (LOVE)",
+   "gloss_vi": "Yêu quý , bình thường",
+   "english_printed": "LOVE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "爱",
+     "codepoint": "U+7231",
+     "components": "⿱爫⿻冖⿱友",
+     "confidence": "medium",
+     "candidates": [
+      "U+611B"
+     ],
+     "note": "simplified-looking 爱 in brush; traditional 愛 is candidate"
+    }
+   ],
+   "box": [
+    330,
+    560,
+    330,
+    430
+   ],
+   "notes": "Large brush character; caption 'Ái ( LOVE )' and '(Yêu quý , bình thường)'."
+  },
+  {
+   "number": null,
+   "reading": null,
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "家",
+     "codepoint": "U+5BB6",
+     "components": "⿱宀豕",
+     "confidence": "low",
+     "candidates": [],
+     "note": "cursive"
+    },
+    {
+     "order": 2,
+     "char": "貴",
+     "codepoint": "U+8CB4",
+     "components": "⿱𠁧貝",
+     "confidence": "medium",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "祥",
+     "codepoint": "U+7965",
+     "components": "⿰礻羊",
+     "confidence": "low",
+     "candidates": [],
+     "note": "cursive"
+    },
+    {
+     "order": 4,
+     "char": "和",
+     "codepoint": "U+548C",
+     "components": "⿰禾口",
+     "confidence": "medium",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    130,
+    20,
+    140,
+    400
+   ],
+   "notes": "Small secondary inscription top-left, vertical, cursive, top to bottom 家貴祥和; no reading printed."
+  }
+ ]
+}

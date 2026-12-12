@@ -1,0 +1,319 @@
+{
+  "page_id": "cat-09",
+  "pass": "B",
+  "images_used": [
+    "1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "1784889343978_4177010543789007041_4177010543789007041_6e1a7d1201eb4dfe07e0bdc1a8358fb1.jpg"
+  ],
+  "section_heading": "A- KINH DOANH – THƯƠNG MẠI",
+  "entries": [
+    {
+      "number": 1,
+      "reading": "Hồng Phúc",
+      "gloss_vi": "phúc lớn",
+      "english_printed": "GREAT BLESSING",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "洪",
+          "codepoint": "U+6D2A",
+          "components": "⿰氵共",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "福",
+          "codepoint": "U+798F",
+          "components": "⿰礻畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        240,
+        205,
+        85,
+        175
+      ],
+      "notes": "Top to bottom: 洪 = Hồng, 福 = Phúc. English printed with double space 'GREAT  BLESSING'."
+    },
+    {
+      "number": 2,
+      "reading": "Hồng Phúc",
+      "gloss_vi": "phúc lớn, may mắn lớn",
+      "english_printed": "GREAT BLESSING",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "鴻",
+          "codepoint": "U+9D3B",
+          "components": "⿰江鳥",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Brush form: 氵 and 工 are compressed into the left column; 鳥 with four dots clear. No other visual reading found, but 工 is not separately distinct."
+        },
+        {
+          "order": 2,
+          "char": "福",
+          "codepoint": "U+798F",
+          "components": "⿰礻畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        475,
+        210,
+        85,
+        175
+      ],
+      "notes": "Top to bottom: 鴻 = Hồng, 福 = Phúc. Same reading as entry 1 but a different first character (鴻 vs 洪)."
+    },
+    {
+      "number": 3,
+      "reading": "Hồng Vận",
+      "gloss_vi": "vận may, số đỏ",
+      "english_printed": "GOOD FORTUNE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "鴻",
+          "codepoint": "U+9D3B",
+          "components": "⿰江鳥",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Same brush form as entry 2; 工 merged into the 氵 column."
+        },
+        {
+          "order": 2,
+          "char": "運",
+          "codepoint": "U+904B",
+          "components": "⿺辶軍",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        715,
+        215,
+        80,
+        175
+      ],
+      "notes": "Top to bottom: 鴻 = Hồng, 運 = Vận."
+    },
+    {
+      "number": 4,
+      "reading": "Hưng Thịnh",
+      "gloss_vi": "phát triển, giàu có",
+      "english_printed": "WEALTH AND STRENGTH",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "興",
+          "codepoint": "U+8208",
+          "components": "⿳⿲𦥑同一八",
+          "confidence": "medium",
+          "candidates": [
+            "U+8207 與"
+          ],
+          "note": "Heavy ink fills the upper part; the centre shows the 同-like boxes of 興 rather than the 与 of 與, but internal strokes are partly merged."
+        },
+        {
+          "order": 2,
+          "char": "盛",
+          "codepoint": "U+76DB",
+          "components": "⿱成皿",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Calligraphic form with the 皿 tucked inside the 戈 sweep of 成 instead of underneath. Taken as a stylistic form of 盛 U+76DB; no separate code point identified for this arrangement."
+        }
+      ],
+      "box": [
+        235,
+        515,
+        90,
+        180
+      ],
+      "notes": "Top to bottom: 興 = Hưng, 盛 = Thịnh. English on two lines with double space 'WEALTH  AND' / 'STRENGTH'."
+    },
+    {
+      "number": 5,
+      "reading": "Thịnh vận",
+      "gloss_vi": "thời vận thịnh",
+      "english_printed": "GOOD LUCK",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "盛",
+          "codepoint": "U+76DB",
+          "components": "⿱成皿",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Same calligraphic form as entry 4 (皿 inside the 成 sweep)."
+        },
+        {
+          "order": 2,
+          "char": "運",
+          "codepoint": "U+904B",
+          "components": "⿺辶軍",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        475,
+        520,
+        85,
+        180
+      ],
+      "notes": "Top to bottom: 盛 = Thịnh, 運 = vận. Alternate (older printing) has the English typo 'GOOD LUCH'; primary reads 'GOOD LUCK'."
+    },
+    {
+      "number": 6,
+      "reading": "Thịnh Phát",
+      "gloss_vi": "làm ăn giàu có",
+      "english_printed": "WEALTHY BUSINESS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "盛",
+          "codepoint": "U+76DB",
+          "components": "⿱成皿",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Same calligraphic form as entry 4."
+        },
+        {
+          "order": 2,
+          "char": "發",
+          "codepoint": "U+767C",
+          "components": "⿱癶⿰弓殳",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        715,
+        520,
+        85,
+        180
+      ],
+      "notes": "Top to bottom: 盛 = Thịnh, 發 = Phát."
+    },
+    {
+      "number": 7,
+      "reading": "Thịnh Vượng",
+      "gloss_vi": "phát đạt, giàu có",
+      "english_printed": "PROS PERITY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "盛",
+          "codepoint": "U+76DB",
+          "components": "⿱成皿",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Same calligraphic form as entry 4."
+        },
+        {
+          "order": 2,
+          "char": "旺",
+          "codepoint": "U+65FA",
+          "components": "⿰日王",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        235,
+        840,
+        85,
+        215
+      ],
+      "notes": "Top to bottom: 盛 = Thịnh, 旺 = Vượng. English printed with a space 'PROS PERITY', kept."
+    },
+    {
+      "number": 8,
+      "reading": "Hiển Vinh",
+      "gloss_vi": "sự vẻ vang sáng chói",
+      "english_printed": "SUCCESSFUL, HONOURED",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "顯",
+          "codepoint": "U+986F",
+          "components": "⿰㬎頁",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "榮",
+          "codepoint": "U+69AE",
+          "components": "⿱𤇾木",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        475,
+        840,
+        85,
+        210
+      ],
+      "notes": "Top to bottom: 顯 = Hiển, 榮 = Vinh. English on two lines."
+    },
+    {
+      "number": 9,
+      "reading": "Phát Tài",
+      "gloss_vi": "của cải nhiều, giàu có ",
+      "english_printed": "WEALTH",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "發",
+          "codepoint": "U+767C",
+          "components": "⿱癶⿰弓殳",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "財",
+          "codepoint": "U+8CA1",
+          "components": "⿰貝才",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        720,
+        855,
+        95,
+        200
+      ],
+      "notes": "Top to bottom: 發 = Phát, 財 = Tài. Gloss printed with a space before the closing parenthesis."
+    }
+  ]
+}

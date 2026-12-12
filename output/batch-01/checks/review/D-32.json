@@ -1,0 +1,15 @@
+{
+ "id": "D-32",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Style: 'Rising fortune; fortune that develops well' reads more naturally than 'Fortune for development; …'."
+ },
+ "checked_by": "opus"
+}

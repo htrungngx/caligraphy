@@ -1,0 +1,27 @@
+{
+ "id": "D-05",
+ "meaning_ok": false,
+ "meaning_issue": "Meaning text is correct (hvdic NQH 'Giữ vững lòng mong muốn cao cả' + catalog 'ý chí vững vàng' = 2 sources; 堅志/kiên chí truly absent from Wiktionary). Evidence-only failure, Rule 11: VNPF 5FD7 quote 'have the will-power' lacks context and full english, and does not state 'aspiration'. Flag wording: with hvdic + catalog the compound has 2 sources, so 'family sense' is not required; if kept, it should say 'attested only in hvdic (Nguyễn Quốc Hùng)'.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Rule 7: cultural_note is the section-fallback line but the required flag 'needs family knowledge: <question>' is missing.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence[literal_en vnpf 5FD7]": {
+   "field": "literal_en",
+   "source": "vnpf",
+   "ref": "reference/vnpf/parsed/5FD7.json",
+   "quote": "\"context\": \"có chí, chí khí; tiêu chí; chí hiếu\", \"source\": \"vhn\", \"english\": \"have the will-power; criterion; very pious\""
+  },
+  "evidence+literal": {
+   "field": "literal_en",
+   "source": "hvdic",
+   "ref": "reference/hvdic/parsed/5FD7.json",
+   "quote": "① Chí, nơi để tâm vào đấy gọi là chí. Như hữu chí cánh thành 有志竟成 có chí tất nên."
+  },
+  "flags+": "needs family knowledge: What did Kiên chí mean to him (his gloss 'ý chí vững vàng'), and was it given or displayed on any particular occasion?"
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "DT-65",
+ "meaning_ok": false,
+ "meaning_issue": "The flag says 'quý báu hiếm có' / 'HIGHLY VALUABLE' are not stated by hvdic, but hvdic's Thiều Chửu section for 偉 says it is 'dùng để hình dung sự vật gì quý báu, hiếm có'. The flag is false and under-rates his gloss, and the supporting line is not cited, so that half of meaning_vi/meaning_en rests on the catalog alone (rule 2).",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence": "Add under meaning_vi and meaning_en: reference/hvdic/parsed/w-5049.json, quote '① Lạ, lớn, như tú vĩ 秀偉 tuấn tú lạ, vĩ dị 偉異 lớn lao lạ, v.v. đều là dùng để hình dung sự vật gì quý báu, hiếm có, và hình vóc cao lớn khác thường cả.'",
+  "flags": "Remove the 'not stated by hvdic' flag (keep the family-knowledge flag).",
+  "meaning_en": "Great; rare and precious. (Optional and closer to the dictionary; 'Great; highly valuable' is acceptable.)"
+ },
+ "checked_by": "opus"
+}

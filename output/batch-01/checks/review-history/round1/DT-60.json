@@ -1,0 +1,16 @@
+{
+ "id": "DT-60",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "cultural_note names hoa mĩ 華美 as an hvdic example, but the cited quote (sense 2: tiên mĩ, hoàn mĩ, giá liêm vật mĩ) does not contain it; hoa mĩ is in sense 1, which is not cited. hvdic glosses hoa mĩ as 'đẹp đẽ' (beautiful), not 'splendid'.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence": "Add under cultural_note (and meaning_vi, for 'Đẹp'): '1. (Tính) Đẹp, xinh. ◎Như: “hoa mĩ” 華美 đẹp đẽ, “mạo mĩ” 貌美 mặt đẹp…'.",
+  "cultural_note.en": "The dictionary hvdic gives the examples hoa mĩ 華美 (beautiful), hoàn mĩ 完美 (perfect) and giá liêm vật mĩ 價廉物美 (good goods at a low price). It spells the syllable mĩ, another spelling of mỹ."
+ },
+ "checked_by": "opus"
+}

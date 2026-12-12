@@ -1,0 +1,17 @@
+{
+ "id": "E-04",
+ "meaning_ok": false,
+ "meaning_issue": "Rules 3/15: his gloss 'vẻ vang việc làm' (glory earned by one's deeds) is accurate, but the draft replaced it with hvdic 'Vẻ vang chói lọi.' instead of keeping it. Other entries on the page join his gloss with the dictionary's. The flag calls this 'shortened' when the gloss was replaced, and the draft gives no reason it was wrong.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_vi": "Vẻ vang chói lọi; vẻ vang nhờ việc làm.",
+  "flags": "His printed gloss 'vẻ vang việc làm' kept (as 'vẻ vang nhờ việc làm') and joined with hvdic 'Vẻ vang chói lọi.'",
+  "note": "Alternatively keep his exact words: 'Vẻ vang chói lọi; vẻ vang việc làm.' Section heading: 'What the heart wishes comes true' is an accurate rendering of Tâm tưởng sự thành 心想事成 (Wiktionary: 'may your dreams come true, wish you the best!; to have one's wishes come true', reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json; the parsed file has no definition, so cite the raw file). Optional: the phrase is a wish, so 'May what the heart wishes come true' keeps its blessing mood."
+ },
+ "checked_by": "opus"
+}

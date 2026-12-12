@@ -1,0 +1,17 @@
+{
+ "id": "DT-46",
+ "chars": [
+  {
+   "order": 1,
+   "char": "慧",
+   "codepoint": "U+6167",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg"
+ ]
+}

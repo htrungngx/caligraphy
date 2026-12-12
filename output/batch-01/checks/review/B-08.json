@@ -1,0 +1,16 @@
+{
+ "id": "B-08",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 fix confirmed. The hvdic 5EB7 quote '“khang cường” 康強 khỏe mạnh' is verbatim (Từ điển trích dẫn, sense 3 of 康) and is cited under both meaning fields. The family-sense flag is removed, and 'khí thế cao' / 'high-spirited' is flagged as his gloss only.",
+  "confidence": "Optional: 'medium'."
+ },
+ "checked_by": "opus"
+}

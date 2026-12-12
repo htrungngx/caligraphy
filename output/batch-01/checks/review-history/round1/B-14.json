@@ -1,0 +1,18 @@
+{
+ "id": "B-14",
+ "meaning_ok": false,
+ "meaning_issue": "Wrong choice of sense for 鴻. tourist_explanation and meaning_en assert 'a kind of wild swan' ('of the swan kind'), resting only on VNPF. The cited hvdic page (Thiều Chửu) says 'Hồng là con nhạn lớn': a large wild goose. In Hán literature and calligraphy, chim hồng (as in hồng nhạn, hồng hộc) is the great wild goose / swan goose. The draft picks one dictionary over the other without saying so. Rewriting his 'flamingo' is justified and correctly flagged; replacing it with 'swan' is not.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "'larger than a wild duck' renders hvdic's 'to hơn con mòng'. hvdic doesn't say mòng is a wild duck, so this is an unsupported gloss.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "A hồng (a great wild goose) flying high.",
+  "literal_en": "hồng (great wild goose) + dực (wing). Add the hvdic 9D3B quote 'Hồng là con nhạn lớn' under literal_en.",
+  "tourist_explanation": "The phrase means a hồng bird flying high. Hồng is a great wild goose (some dictionaries say a wild swan); the second syllable, dực, means wing.",
+  "cultural_note.en": "…as a bird living by the water, larger than the mòng, with grey back and neck, that flies in a line, and notes 'Hồng là con nhạn lớn' (the hồng is a large wild goose); the Nôm Foundation lookup tool glosses it 'species of wild swan'…"
+ },
+ "checked_by": "opus"
+}

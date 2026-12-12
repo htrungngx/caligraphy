@@ -1,0 +1,22 @@
+{
+ "id": "DT-07",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "hvdic (Thiều Chửu) says 'Kinh Thi chia ra năm phúc', but the five blessings come from the Hồng Phạm chapter of the Kinh Thư (Shangshu, Book of Documents), not the Kinh Thi (Classic of Poetry), and the canonical list reads 壽、富、康寧、攸好德、考終命 (longevity first, then wealth, then 康寧). Repeating the slip under the calligrapher's name, and glossing it as 'an ancient collection of songs', publishes a false statement. Verified on zh.wikisource (saved as reference/web/wikisource-shangshu-hongfan-wufu.md). 'Wealth is the first of the five blessings' is false for the canonical Hồng Phạm text (wealth is second); only a variant cited in the Shuoyuan starts with wealth.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Wealth (富, phú) is one of the 'five blessings' (ngũ phúc) listed in the Hồng Phạm (Great Plan) chapter of the Kinh Thư (Book of Documents, a Chinese classic), together with longevity, health and peace, love of virtue, and a natural end to one's life. This is a single Hán (Sino-Vietnamese) character.",
+  "cultural_note.vi": "Giàu (富, phú) là một trong ngũ phúc ở thiên Hồng Phạm của Kinh Thư, cùng với thọ, khang ninh, yêu điều đức và hết tuổi trời. Đây là một chữ Hán (âm Hán Việt).",
+  "evidence (replace the 福 item)": {
+   "field": "cultural_note",
+   "source": "web:wikisource",
+   "ref": "reference/web/wikisource-shangshu-hongfan-wufu.md",
+   "quote": "九、五福：一曰壽，二曰富[14]，三曰康寧，四曰攸好德，五曰考終命[15]。"
+  }
+ },
+ "checked_by": "opus"
+}

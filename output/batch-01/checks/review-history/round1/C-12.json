@@ -1,0 +1,23 @@
+{
+ "id": "C-12",
+ "meaning_ok": false,
+ "meaning_issue": "literal_en gives cử the wrong sense. In 義舉 cử is a noun meaning 'act, deed', and the cited file says so: hvdic 8209 sense 8 '(Danh) Hành vi, động tác. ◎Như: “nghĩa cử” 義舉 việc làm vì nghĩa'. 'To lift, to raise' is the basic verb sense and does not describe this word. The tourist_explanation repeats the error.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "literal_en": "nghĩa (righteousness, what is right) + cử (act, deed)",
+  "evidence_literal_en_cu": {
+   "field": "literal_en",
+   "source": "hvdic",
+   "ref": "reference/hvdic/parsed/8209.json",
+   "quote": "(Danh) Hành vi, động tác. ◎Như: “nghĩa cử” 義舉 việc làm vì nghĩa"
+  },
+  "tourist_explanation": "A righteous act; action for the good of the public. The two syllables are nghĩa (righteousness, what is right) and cử (act, deed).",
+  "note": "The same hvdic line ('nghĩa cử 義舉 việc làm vì nghĩa') can be added as a meaning_vi source."
+ },
+ "checked_by": "opus"
+}

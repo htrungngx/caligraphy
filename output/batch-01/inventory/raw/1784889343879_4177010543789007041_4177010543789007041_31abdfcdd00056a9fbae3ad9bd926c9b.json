@@ -1,0 +1,85 @@
+{
+ "file": "1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": "8",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 10,
+   "reading": "Tài Lộc",
+   "gloss_vi": "có Tài có Lộc",
+   "english": "PROPENIY AND PAOFIT",
+   "char_count": 2,
+   "position": "row1/col1"
+  },
+  {
+   "number": 11,
+   "reading": "Đắc Lộc",
+   "gloss_vi": "Làm ăn được tốt đẹp(?)",
+   "english": "GET FORTUNE",
+   "char_count": 2,
+   "position": "row1/col2"
+  },
+  {
+   "number": 12,
+   "reading": "Vận đáo",
+   "gloss_vi": "Thời vận đến",
+   "english": "OPPDC TUNITYCOMES",
+   "char_count": 2,
+   "position": "row1/col3"
+  },
+  {
+   "number": 13,
+   "reading": "Chiêu Tài",
+   "gloss_vi": "Mời của cải đến",
+   "english": "INVITING  PROPERTY",
+   "char_count": 2,
+   "position": "row2/col1"
+  },
+  {
+   "number": 14,
+   "reading": "Đắc Tài",
+   "gloss_vi": "Được của cải, tài lộc",
+   "english": "OBTAINING  PROPERTY",
+   "char_count": 2,
+   "position": "row2/col2"
+  },
+  {
+   "number": 15,
+   "reading": "Lai Tài",
+   "gloss_vi": "Tài Lộc đến",
+   "english": "FORTUNE COMES TO THE HOUSE",
+   "char_count": 2,
+   "position": "row2/col3"
+  },
+  {
+   "number": 16,
+   "reading": "Tiến phát",
+   "gloss_vi": "Tiến lên và phát triển",
+   "english": "TOWROS DEVLOPMENT",
+   "char_count": 2,
+   "position": "row3/col1"
+  },
+  {
+   "number": 17,
+   "reading": "Thành Đạt",
+   "gloss_vi": "Thành công đạt kết quả tốt",
+   "english": "SUCCESSFUL CAREER",
+   "char_count": 2,
+   "position": "row3/col2"
+  },
+  {
+   "number": 18,
+   "reading": "Thành công",
+   "gloss_vi": "Hoàn thành tốt công việc",
+   "english": "SUCCESS",
+   "char_count": 2,
+   "position": "row3/col3"
+  }
+ ],
+ "partial_entries_visible": "Next page edge at right.",
+ "legibility": "good",
+ "legibility_notes": "Minor glare top-right."
+}

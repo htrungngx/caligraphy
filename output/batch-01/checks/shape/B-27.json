@@ -1,0 +1,26 @@
+{
+  "id": "B-27",
+  "chars": [
+    {
+      "order": 1,
+      "char": "和",
+      "codepoint": "U+548C",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "氣",
+      "codepoint": "U+6C23",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "气 + 米 (氣)"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "source/batch-01/1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg"
+  ]
+}

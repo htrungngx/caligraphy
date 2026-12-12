@@ -1,0 +1,235 @@
+{
+ "page_id": "cat-02",
+ "pass": "A",
+ "images_used": [
+  "1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 10,
+   "reading": "Chí",
+   "gloss_vi": "ý chí",
+   "english_printed": "FORTITUDE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "志",
+     "codepoint": "U+5FD7",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    135,
+    280,
+    110,
+    130
+   ],
+   "notes": null
+  },
+  {
+   "number": 11,
+   "reading": "Dũng",
+   "gloss_vi": "sức mạnh, bạo dạn",
+   "english_printed": "COURAGE STRONG WILL",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "勇",
+     "codepoint": "U+52C7",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    385,
+    280,
+    110,
+    130
+   ],
+   "notes": null
+  },
+  {
+   "number": 12,
+   "reading": "Hạnh",
+   "gloss_vi": "may mắn, hạnh phúc",
+   "english_printed": "LUCKY; HAPPINESS",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "幸",
+     "codepoint": "U+5E78",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    610,
+    285,
+    100,
+    125
+   ],
+   "notes": null
+  },
+  {
+   "number": 13,
+   "reading": "Lễ",
+   "gloss_vi": "nghi lễ, lễ nghĩa",
+   "english_printed": "POLITENESS, CIVILITY",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "禮",
+     "codepoint": "U+79AE",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    120,
+    590,
+    120,
+    110
+   ],
+   "notes": null
+  },
+  {
+   "number": 14,
+   "reading": "Nghĩa",
+   "gloss_vi": "sự tình hợp với lẽ phải, đúng với đạo lí",
+   "english_printed": "MEANING; AFFECTION",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "義",
+     "codepoint": "U+7FA9",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    375,
+    590,
+    100,
+    120
+   ],
+   "notes": null
+  },
+  {
+   "number": 15,
+   "reading": "Nhân",
+   "gloss_vi": "đức khoan dung, từ ái, thiện lương",
+   "english_printed": "VIRTUE OF TOLERANCE AND KINDNESS",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "仁",
+     "codepoint": "U+4EC1",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    605,
+    590,
+    110,
+    110
+   ],
+   "notes": null
+  },
+  {
+   "number": 16,
+   "reading": "Trí",
+   "gloss_vi": "trí tuệ",
+   "english_printed": "INTELLIGENCE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "智",
+     "codepoint": "U+667A",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    110,
+    975,
+    115,
+    120
+   ],
+   "notes": null
+  },
+  {
+   "number": 17,
+   "reading": "Tín",
+   "gloss_vi": "lòng thành thực, tin theo",
+   "english_printed": "TRUST",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "信",
+     "codepoint": "U+4FE1",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    360,
+    975,
+    115,
+    125
+   ],
+   "notes": null
+  },
+  {
+   "number": 18,
+   "reading": "Trung",
+   "gloss_vi": "hết lòng thành thật, trung thành",
+   "english_printed": "LOYAL; FAITHUL",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "忠",
+     "codepoint": "U+5FE0",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    625,
+    950,
+    110,
+    125
+   ],
+   "notes": null
+  }
+ ]
+}

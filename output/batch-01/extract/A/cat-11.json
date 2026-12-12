@@ -1,0 +1,318 @@
+{
+ "page_id": "cat-11",
+ "pass": "A",
+ "images_used": [
+  "1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 19,
+   "reading": "Thuận phát(?)",
+   "gloss_vi": "(Lớn ơn thuận lợi)(?)",
+   "english_printed": "FAVORABLE AND PROSPEROUS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "順",
+     "codepoint": "U+9806",
+     "components": "⿰川頁",
+     "confidence": "medium",
+     "candidates": [],
+     "note": "glare"
+    },
+    {
+     "order": 2,
+     "char": "發",
+     "codepoint": "U+767C",
+     "components": "⿱癶⿰弓殳",
+     "confidence": "medium",
+     "candidates": [
+      "U+767C 發 (variant form)"
+     ],
+     "note": "glare"
+    }
+   ],
+   "box": [
+    55,
+    140,
+    235,
+    210
+   ],
+   "notes": "Top row (19-21) is under heavy glare/laminate texture; no alternate image. Characters read from faint strokes. Page bottom row is cropped."
+  },
+  {
+   "number": 20,
+   "reading": "Hanh thông",
+   "gloss_vi": "(Mọi việc đều thuận lợi)(?)",
+   "english_printed": "EVERYTHINGS GOES SMOOTHLY(?)",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "亨",
+     "codepoint": "U+4EA8",
+     "components": "⿱⿳亠口了",
+     "confidence": "medium",
+     "candidates": [],
+     "note": "glare"
+    },
+    {
+     "order": 2,
+     "char": "通",
+     "codepoint": "U+901A",
+     "components": "⿺辶甬",
+     "confidence": "medium",
+     "candidates": [],
+     "note": "glare"
+    }
+   ],
+   "box": [
+    320,
+    140,
+    255,
+    210
+   ],
+   "notes": "Top row (19-21) is under heavy glare/laminate texture; no alternate image. Characters read from faint strokes. Page bottom row is cropped."
+  },
+  {
+   "number": 21,
+   "reading": "Hiển hách",
+   "gloss_vi": "(Hiển đạt, và vững chắc lợi)(?)",
+   "english_printed": "GLORIOUS; BRILLIANT(?)",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "顯",
+     "codepoint": "U+986F",
+     "components": "⿰㬎頁",
+     "confidence": "medium",
+     "candidates": [],
+     "note": "glare"
+    },
+    {
+     "order": 2,
+     "char": "赫",
+     "codepoint": "U+8D6B",
+     "components": "⿰赤赤",
+     "confidence": "medium",
+     "candidates": [],
+     "note": "glare"
+    }
+   ],
+   "box": [
+    605,
+    140,
+    270,
+    210
+   ],
+   "notes": "Top row (19-21) is under heavy glare/laminate texture; no alternate image. Characters read from faint strokes. Page bottom row is cropped."
+  },
+  {
+   "number": 22,
+   "reading": "Hưng Long",
+   "gloss_vi": "(Phát đạt, giàu có)",
+   "english_printed": "PROSPERITY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "興",
+     "codepoint": "U+8208",
+     "components": "⿱⿲臼同八",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "隆",
+     "codepoint": "U+9686",
+     "components": "⿰阝降右",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    55,
+    520,
+    235,
+    250
+   ],
+   "notes": null
+  },
+  {
+   "number": 23,
+   "reading": "Cường Thịnh",
+   "gloss_vi": "(Lớn mạnh, thịnh vượng)",
+   "english_printed": "PROSVERITY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "強",
+     "codepoint": "U+5F37",
+     "components": "⿰弘蟲",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "盛",
+     "codepoint": "U+76DB",
+     "components": "⿱成皿",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    320,
+    520,
+    255,
+    250
+   ],
+   "notes": null
+  },
+  {
+   "number": 24,
+   "reading": "Lạc Nghiệp",
+   "gloss_vi": "(Vui với nghề nghiệp)",
+   "english_printed": "MADPINESS IN PROPESSION",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "樂",
+     "codepoint": "U+6A02",
+     "components": "⿱⿲白幺白木",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "業",
+     "codepoint": "U+696D",
+     "components": "⿱丵⿻木一",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    605,
+    520,
+    270,
+    250
+   ],
+   "notes": null
+  },
+  {
+   "number": 25,
+   "reading": "Thời cơ",
+   "gloss_vi": "(Cơ hội thuận lợi)",
+   "english_printed": "OPPORTUNITY (rest cut off at page edge)",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "時",
+     "codepoint": "U+6642",
+     "components": "⿰日寺",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "機",
+     "codepoint": "U+6A5F",
+     "components": "⿰木幾",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    55,
+    950,
+    235,
+    290
+   ],
+   "notes": null
+  },
+  {
+   "number": 26,
+   "reading": "Khởi nghiệp",
+   "gloss_vi": "(Dấy lên sự nghiệpcủa mình)",
+   "english_printed": "STATINH CAREER",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "起",
+     "codepoint": "U+8D77",
+     "components": "⿰走己",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "業",
+     "codepoint": "U+696D",
+     "components": "⿱丵⿻木一",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    320,
+    950,
+    255,
+    290
+   ],
+   "notes": null
+  },
+  {
+   "number": 27,
+   "reading": "Cơ hội",
+   "gloss_vi": "(Thời may hội nhập)",
+   "english_printed": "OPPORTUNITY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "機",
+     "codepoint": "U+6A5F",
+     "components": "⿰木幾",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "會",
+     "codepoint": "U+6703",
+     "components": "⿱亼⿱⿻曰田一",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    605,
+    950,
+    270,
+    290
+   ],
+   "notes": null
+  }
+ ]
+}

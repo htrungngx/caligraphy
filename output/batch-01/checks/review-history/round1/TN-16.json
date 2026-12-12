@@ -1,0 +1,17 @@
+{
+ "id": "TN-16",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "literal_en": "Make the 皆 gloss match the cultural note and hvdic order: 'giai (all, together)'.",
+  "cultural_note.en": "Tone: 'The catalog writes 皆 (giai, \"all\"), which has the same Sino-Vietnamese reading.' reads more respectfully than 'prints 皆 … in its place'.",
+  "tourist_explanation": "'A wish for a lifelong marriage: to grow old together over a hundred years.' (Source: hvdic 'Chỉ tình vợ chồng bền chặt'.)"
+ },
+ "checked_by": "opus"
+}

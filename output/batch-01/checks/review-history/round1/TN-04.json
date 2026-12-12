@@ -1,0 +1,16 @@
+{
+ "id": "TN-04",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note": "Optional enrichment: the phrase appears in the Zhongyong (Doctrine of the Mean), written 聰明叡知 (叡 = 睿, 知 = 智): '唯天下至聖，爲能聰明叡知，足以有臨也' (reference/web/wikisource-zhongyong-congming-ruizhi.md). Write 'appears in', not 'comes from'. With that source the 'family sense' flag can be reworded to 'compound attested only as 聰明叡知 in the Zhongyong'.",
+  "flags": "The 'family sense' flag says the compound is not attested in hvdic, but `refcache.py word` returns 'unexpected hvdic page' (a fetch/parse error) for this phrase, not a not-found. Reword to: 'family sense: compound not found in Wiktionary (Chinese and Vietnamese entries) or the web search made; hvdic lookup failed (unexpected page)'."
+ },
+ "checked_by": "opus"
+}

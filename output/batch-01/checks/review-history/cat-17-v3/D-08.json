@@ -1,0 +1,30 @@
+{
+ "id": "D-08",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Content is accurate (hvdic 頑: 'dốt nát, ngu xuẩn', 'Cố chấp, ương bướng'; NQH even warns 'không nên hiểu lầm với tiếng ngoan như ngoan ngoãn'). Failures: Rule 1/11, the VNPF 227D9 cultural_note quote is just '\"char\": \"𢟙\"', which states nothing; 'stupid' and 'borrowed only for its sound' have no quote; Rule 7, fallback note with no custom sourced but no 'needs family knowledge' flag.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence[vnpf 227D9 cultural_note].quote": "\"context\": \"chăm chút, chăm nom, chăm sóc, chăm chỉ\", \"source\": \"vhn\", \"english\": \"to nurse, to care for, to be studious\"",
+  "evidence+": [
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9811.json",
+    "quote": "1. dốt nát, ngu xuẩn\n2. ngoan cố, bảo thủ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9811.json",
+    "quote": "❷ Ương ngạnh, không nên hiểu lầm với tiếng ngoan như ngoan ngoãn, khôn ngoan."
+   }
+  ],
+  "flags+": "needs family knowledge: Is Chăm ngoan given to or hung for children in his practice, and on what occasion?"
+ },
+ "checked_by": "opus"
+}

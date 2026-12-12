@@ -1,0 +1,15 @@
+{
+ "id": "DT-61",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 failure resolved. 'koouhng' follows .wayfinder/research/tourist-pronunciation.md Amendment 2 (closed ươ → 'oouh', one unbroken token per syllable, so the round-1 hyphenated 'koo-uhng' would break the house style). There is no spurious w-glide, and the note 'smile while saying the \"oo\", then glide to \"uh\"' now refers to letters that are in the respelling. Hà Nội [kɨəŋ˨˩] with the huyền hint is matched as closely as the style allows."
+ },
+ "checked_by": "opus"
+}

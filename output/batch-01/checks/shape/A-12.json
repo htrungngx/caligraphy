@@ -1,0 +1,26 @@
+{
+  "id": "A-12",
+  "chars": [
+    {
+      "order": 1,
+      "char": "運",
+      "codepoint": "U+904B",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "到",
+      "codepoint": "U+5230",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "source/batch-01/1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg"
+  ]
+}

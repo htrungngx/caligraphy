@@ -1,0 +1,649 @@
+[
+ {
+  "id": "DT-64",
+  "meaning_vi": "Lòng nhân ái, ơn huệ.",
+  "meaning_en": "Compassion; kindness and favour.",
+  "literal_en": "huệ (compassion, kindness)",
+  "tourist_explanation": "Huệ means compassion: a loving, kind heart and the kindness or favour shown to others.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) lists 'lòng thương, lòng nhân ái' (a loving heart, benevolence) as its first sense and illustrates it with a quotation from the Analects (Luận Ngữ, a classical Confucian text). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi nghĩa đầu tiên là “lòng thương, lòng nhân ái” và minh họa bằng một câu trong Luận Ngữ. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-60E0.json",
+    "quote": "1. (Danh) Lòng thương, lòng nhân ái. ◇Luận Ngữ 論語: “Hữu quân tử chi đạo tứ yên: kì hành kỉ dã cung, kì sự thượng dã kính, kì dưỡng dân dã huệ, kì sử dân dã nghĩa” 有君子之道四焉"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "lòng nhân ái, ơn huệ (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-60E0.json",
+    "quote": "1. (Danh) Lòng thương, lòng nhân ái. ◇Luận Ngữ 論語: “Hữu quân tử chi đạo tứ yên: kì hành kỉ dã cung, kì sự thượng dã kính, kì dưỡng dân dã huệ, kì sử dân dã nghĩa” 有君子之道四焉"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "COMPASSION (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-60E0.json",
+    "quote": "1. (Danh) Lòng thương, lòng nhân ái. ◇Luận Ngữ 論語: “Hữu quân tử chi đạo tứ yên: kì hành kỉ dã cung, kì sự thượng dã kính, kì dưỡng dân dã huệ, kì sử dân dã nghĩa” 有君子之道四焉"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-60E0.json",
+    "quote": "1. (Danh) Lòng thương, lòng nhân ái. ◇Luận Ngữ 論語: “Hữu quân tử chi đạo tứ yên: kì hành kỉ dã cung, kì sự thượng dã kính, kì dưỡng dân dã huệ, kì sử dân dã nghĩa” 有君子之道四焉"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'COMPASSION' extended to 'Compassion; kindness and favour' from his printed Vietnamese 'lòng nhân ái, ơn huệ'.",
+   "needs family knowledge: When is Huệ requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Kindness",
+  "usage": {
+   "vi": "Chữ nhắc về lòng nhân ái, thương người.",
+   "en": "A reminder of compassion and kindness toward others."
+  }
+ },
+ {
+  "id": "DT-65",
+  "meaning_vi": "Lớn, quý báu hiếm có.",
+  "meaning_en": "Great; highly valuable.",
+  "literal_en": "vĩ (great, grand)",
+  "tourist_explanation": "Vĩ means great and grand: something rare, precious and out of the ordinary.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary says the character is used to describe things that are precious and rare, or of unusually large stature, and calls a person with great achievements a vĩ nhân 偉人 (a great person). A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) gives the example phong công vĩ nghiệp 豐功偉業 ('công to nghiệp lớn': great achievements, a great enterprise). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu ghi chữ này dùng để hình dung sự vật quý báu, hiếm có, và hình vóc cao lớn khác thường; người có công to nghiệp lớn gọi là vĩ nhân 偉人. Từ điển trích dẫn nêu ví dụ phong công vĩ nghiệp 豐功偉業 (công to nghiệp lớn). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5049.json",
+    "quote": "2. (Tính) Lớn lao, trác việt. ◎Như: “phong công vĩ nghiệp” 豐功偉業 công to nghiệp lớn."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "lớn, quý báu hiếm có (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5049.json",
+    "quote": "vĩ ( (only in compounds) great, grand)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "GREAT; HIGHLY VALUABLE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5049.json",
+    "quote": "vĩ ( (only in compounds) great, grand)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5049.json",
+    "quote": "2. (Tính) Lớn lao, trác việt. ◎Như: “phong công vĩ nghiệp” 豐功偉業 công to nghiệp lớn."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5049.json",
+    "quote": "① Lạ, lớn, như tú vĩ 秀偉 tuấn tú lạ, vĩ dị 偉異 lớn lao lạ, v.v. đều là dùng để hình dung sự vật gì quý báu, hiếm có, và hình vóc cao lớn khác thường cả."
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5049.json",
+    "quote": "① Lạ, lớn, như tú vĩ 秀偉 tuấn tú lạ, vĩ dị 偉異 lớn lao lạ, v.v. đều là dùng để hình dung sự vật gì quý báu, hiếm có, và hình vóc cao lớn khác thường cả."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5049.json",
+    "quote": "① Lạ, lớn, như tú vĩ 秀偉 tuấn tú lạ, vĩ dị 偉異 lớn lao lạ, v.v. đều là dùng để hình dung sự vật gì quý báu, hiếm có, và hình vóc cao lớn khác thường cả."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5049.json",
+    "quote": "Người nào có công to nghiệp lớn đều gọi là vĩ nhân 偉人."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "needs family knowledge: When is Vĩ requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Great",
+  "usage": {
+   "vi": "Chữ để khen điều lớn lao, quý báu hiếm có.",
+   "en": "A word for something great and rare in value."
+  }
+ },
+ {
+  "id": "DT-66",
+  "meaning_vi": "Nhanh nhẹn, thông minh.",
+  "meaning_en": "Agile and smart; quick-witted.",
+  "literal_en": "mẫn (quick, clever)",
+  "tourist_explanation": "Mẫn means agile and quick-witted: quick in action and in mind.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) also lists the sense 'cần cù, gắng gỏi' (diligent, hard-working) and cites the Analects (Luận Ngữ, a classical Confucian text) for it. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn còn ghi nghĩa “cần cù, gắng gỏi” và dẫn Luận Ngữ để minh họa. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-654F.json",
+    "quote": "1. (Tính) Nhanh nhẹn, mau mắn. ◎Như: “mẫn tiệp” 敏捷 nhanh nhẹn. ◇Luận Ngữ 論語: “Quân tử dục nột ư ngôn, nhi mẫn ư hành” 君子欲訥於言, 而敏於行 (Lí nhân 里仁) Người quân tử chậm chạp (t"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "nhanh nhẹn, thông minh (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-654F.json",
+    "quote": "2. (Tính) Thông minh, thông tuệ. ◎Như: “mẫn đạt” 敏達 thông minh sáng suốt, “bất mẫn” 不敏 chẳng sáng suốt, ngu dốt (lời nói tự nhún mình). ◇Hàn Dũ 韓愈: “Tử Hậu thiếu tinh mẫn"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "AGILE AND SMART (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-654F.json",
+    "quote": "1. (Tính) Nhanh nhẹn, mau mắn. ◎Như: “mẫn tiệp” 敏捷 nhanh nhẹn. ◇Luận Ngữ 論語: “Quân tử dục nột ư ngôn, nhi mẫn ư hành” 君子欲訥於言, 而敏於行 (Lí nhân 里仁) Người quân tử chậm chạp (t"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-654F.json",
+    "quote": "3. (Phó) Cần cù, gắng gỏi. ◇Luận Ngữ 論語: “Ngã phi sanh nhi tri chi giả, hiếu cổ mẫn dĩ cầu chi giả dã” 我非生而知之者, 好古敏以求之者也 (Thuật nhi 述而) Ta chẳng phải sinh ra đã biết đạo "
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'AGILE AND SMART' extended to 'Agile and smart; quick-witted' from the dictionary's 'Thông minh, thông tuệ' and his printed Vietnamese 'nhanh nhẹn, thông minh'.",
+   "needs family knowledge: When is Mẫn requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Smart",
+  "usage": {
+   "vi": "Lời chúc nhanh nhẹn, thông minh.",
+   "en": "A wish for a quick, smart mind."
+  }
+ },
+ {
+  "id": "DT-67",
+  "meaning_vi": "Tốt đẹp, rực rỡ; phồn thịnh.",
+  "meaning_en": "Splendid and brilliant; flourishing.",
+  "literal_en": "hoa (splendid, brilliant)",
+  "tourist_explanation": "Hoa (華) means splendid and radiant, and flourishing. The same character can also mean a flower, like 花. The calligrapher glosses it as '(tốt đẹp, rực rỡ) phồn thịnh' (fine and brilliant; flourishing).",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) lists the sense 'phồn thịnh' (flourishing) with the examples phồn hoa 繁華 ('náo nhiệt, đông đúc': lively, bustling) and vinh hoa 榮華 ('giàu sang, vẻ vang': wealth and glory), and the sense 'tốt đẹp, rực rỡ' (fine, radiant) with hoa lệ 華麗 ('rực rỡ, lộng lẫy': radiant, magnificent) and hoa mĩ 華美 ('xinh đẹp': beautiful). It also notes that the character can mean a flower, the same as 花, and stands for China (Hoa Hạ 華夏, an old name of China). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi nghĩa “phồn thịnh” với phồn hoa 繁華 (náo nhiệt, đông đúc) và vinh hoa 榮華 (giàu sang, vẻ vang), nghĩa “tốt đẹp, rực rỡ” với hoa lệ 華麗 (rực rỡ, lộng lẫy) và hoa mĩ 華美 (xinh đẹp). Chữ này còn nghĩa là hoa, như 花, và chỉ Trung Hoa (Hoa Hạ 華夏). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-83EF.json",
+    "quote": "Một tên chỉ nước Trung Hoa — Đẹp đẽ, đẹp lộng lẫy, rực rỡ — Vẻ vang, vinh hiển — Tóc bạc trắng."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "(tốt đẹp, rực rỡ) phồn thịnh (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-83EF.json",
+    "quote": "Một tên chỉ nước Trung Hoa — Đẹp đẽ, đẹp lộng lẫy, rực rỡ — Vẻ vang, vinh hiển — Tóc bạc trắng."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "BRILLIANTLY NICE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-83EF.json",
+    "quote": "Một tên chỉ nước Trung Hoa — Đẹp đẽ, đẹp lộng lẫy, rực rỡ — Vẻ vang, vinh hiển — Tóc bạc trắng."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-83EF.json",
+    "quote": "1. (Danh) Trung Quốc, viết tắt của “Hoa Hạ” 華夏 tên nước Tàu thời cổ."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-83EF.json",
+    "quote": "9. (Tính) Tốt đẹp, rực rỡ. ◎Như: “hoa lệ” 華麗 rực rỡ, lộng lẫy, “hoa mĩ” 華美 xinh đẹp."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-83EF.json",
+    "quote": "11. (Tính) Phồn thịnh. ◎Như: “phồn hoa” 繁華 náo nhiệt, đông đúc, “vinh hoa” 榮華 giàu sang, vẻ vang."
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-83EF.json",
+    "quote": "9. (Tính) Tốt đẹp, rực rỡ. ◎Như: “hoa lệ” 華麗 rực rỡ, lộng lẫy, “hoa mĩ” 華美 xinh đẹp."
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-83EF.json",
+    "quote": "11. (Tính) Phồn thịnh. ◎Như: “phồn hoa” 繁華 náo nhiệt, đông đúc, “vinh hoa” 榮華 giàu sang, vẻ vang."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-83EF.json",
+    "quote": "9. (Tính) Tốt đẹp, rực rỡ. ◎Như: “hoa lệ” 華麗 rực rỡ, lộng lẫy, “hoa mĩ” 華美 xinh đẹp."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-83EF.json",
+    "quote": "11. (Tính) Phồn thịnh. ◎Như: “phồn hoa” 繁華 náo nhiệt, đông đúc, “vinh hoa” 榮華 giàu sang, vẻ vang."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-83EF.json",
+    "quote": "7. (Danh) Hoa của cây cỏ. § Cũng như “hoa” 花. ◎Như: “xuân hoa thu thật” 春華秋實 hoa mùa xuân trái mùa thu."
+   },
+   {
+    "field": "tourist_explanation",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-83EF.json",
+    "quote": "7. (Danh) Hoa của cây cỏ. § Cũng như “hoa” 花. ◎Như: “xuân hoa thu thật” 春華秋實 hoa mùa xuân trái mùa thu."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'BRILLIANTLY NICE' rendered as 'Splendid and brilliant; flourishing'; printed Vietnamese '(tốt đẹp, rực rỡ) phồn thịnh' written as 'Tốt đẹp, rực rỡ; phồn thịnh' (parentheses removed).",
+   "needs family knowledge: When is Hoa (華) requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Blooming",
+  "usage": {
+   "vi": "Lời chúc tốt đẹp, rực rỡ, phồn thịnh.",
+   "en": "A wish for splendour and a flourishing life."
+  }
+ },
+ {
+  "id": "DT-68",
+  "meaning_vi": "Việc tốt lành, vui mừng.",
+  "meaning_en": "Rejoicing; a happy, auspicious event.",
+  "literal_en": "hỉ (joy, happy event)",
+  "tourist_explanation": "Hỉ means joy and a happy event.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) gives the example báo hỉ 報喜 ('báo tin mừng (cưới hỏi, sanh con)': to announce happy news, of a wedding or a birth). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn nêu ví dụ báo hỉ 報喜: báo tin mừng (cưới hỏi, sanh con). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-559C.json",
+    "quote": "1. (Danh) Việc tốt lành, việc vui mừng. ◎Như: “báo hỉ” 報喜 báo tin mừng (cưới hỏi, sanh con)."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "việc tốt lành, vui mừng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-559C.json",
+    "quote": "1. (Danh) Việc tốt lành, việc vui mừng. ◎Như: “báo hỉ” 報喜 báo tin mừng (cưới hỏi, sanh con)."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-559C.json",
+    "quote": "1. (Danh) Việc tốt lành, việc vui mừng. ◎Như: “báo hỉ” 報喜 báo tin mừng (cưới hỏi, sanh con)."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-559C.json",
+    "quote": "1. (Danh) Việc tốt lành, việc vui mừng. ◎Như: “báo hỉ” 報喜 báo tin mừng (cưới hỏi, sanh con)."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "REJOISING (printed English)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'REJOISING' is a typo for 'REJOICING'; rendered as 'Rejoicing; a happy, auspicious event' ('a happy, auspicious event' added from his printed Vietnamese 'việc tốt lành, vui mừng').",
+   "needs family knowledge: When is Hỉ requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Happy event",
+  "usage": {
+   "vi": "Chữ nói về việc vui mừng, tốt lành.",
+   "en": "A word for a happy and auspicious event."
+  }
+ },
+ {
+  "id": "DT-69",
+  "meaning_vi": "Mùi hương bay xa, tiếng thơm truyền mãi mãi.",
+  "meaning_en": "The fragrance spreads forever; a good name that lasts.",
+  "literal_en": "hinh (fragrance, lasting good name)",
+  "tourist_explanation": "Hinh means a sweet scent carried far, and by extension a good name that is passed on.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) gives the example đức hinh viễn bá 德馨遠播 ('tiếng thơm đức độ lan truyền': the good name of virtue spreads; the image is that the fragrance of virtue spreads far). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn nêu ví dụ đức hinh viễn bá 德馨遠播: tiếng thơm đức độ lan truyền. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-99A8.json",
+    "quote": "1. (Danh) Mùi hương lừng bay xa. ◇Lưu Kiêm 劉兼: “Tân thu hạm đạm phát hồng anh, Hướng vãn phong phiêu mãn quận hinh” 新秋菡萏發紅英, 向晚風飄滿郡馨 (Liên đường tễ vọng 蓮塘霽望) Thu mới cây"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "mùi hương bay xa, tiếng thơm truyền mãi mãi (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-99A8.json",
+    "quote": "2. (Danh) Tiếng tốt lưu truyền hậu thế. ◎Như: “đức hinh viễn bá” 德馨遠播 tiếng thơm đức độ lan truyền."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "THE FRAGRANCE SPREADS FOREVER (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-99A8.json",
+    "quote": "1. (Danh) Mùi hương lừng bay xa. ◇Lưu Kiêm 劉兼: “Tân thu hạm đạm phát hồng anh, Hướng vãn phong phiêu mãn quận hinh” 新秋菡萏發紅英, 向晚風飄滿郡馨 (Liên đường tễ vọng 蓮塘霽望) Thu mới cây"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-99A8.json",
+    "quote": "2. (Danh) Tiếng tốt lưu truyền hậu thế. ◎Như: “đức hinh viễn bá” 德馨遠播 tiếng thơm đức độ lan truyền."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-99A8.json",
+    "quote": "2. (Danh) Tiếng tốt lưu truyền hậu thế. ◎Như: “đức hinh viễn bá” 德馨遠播 tiếng thơm đức độ lan truyền."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'THE FRAGRANCE SPREADS FOREVER' kept and extended with 'a good name that lasts' from his printed Vietnamese 'tiếng thơm truyền mãi mãi'.",
+   "needs family knowledge: When is Hinh requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Good name",
+  "usage": {
+   "vi": "Lời chúc giữ được tiếng thơm lâu dài.",
+   "en": "A wish for a good name that lasts."
+  }
+ },
+ {
+  "id": "DT-70",
+  "meaning_vi": "Đầu sỏ, người đỗ đầu.",
+  "meaning_en": "First place; the one who comes top in the examinations.",
+  "literal_en": "khôi (head, first)",
+  "tourist_explanation": "Khôi means the head or first of a group, including the person who came first in the old civil-service examinations (khoa cử). The calligrapher glosses it as 'đầu sỏ, người đỗ đầu' (the head of a group; the one who came top in the exams).",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) lists 'người đỗ đầu đời khoa cử' (the one who came first in the old civil-service examinations, khoa cử) as a sense. Under its first sense, 'đầu sỏ, người đứng đầu' (head, chief), its example is tội khôi 罪魁 ('thủ phạm': the chief culprit). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi nghĩa “người đỗ đầu đời khoa cử”. Ở nghĩa đầu, “đầu sỏ, người đứng đầu”, ví dụ là tội khôi 罪魁 (thủ phạm). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9B41.json",
+    "quote": "2. (Danh) Người đỗ đầu đời khoa cử. ◎Như: Lấy năm kinh thi các học trò, mỗi kinh lọc lấy một người đầu gọi “kinh khôi” 經魁. Năm người đỗ đầu gọi là “ngũ khôi” 五魁. Đỗ trạng"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "đầu sỏ, người đỗ đầu (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9B41.json",
+    "quote": "2. (Danh) Người đỗ đầu đời khoa cử. ◎Như: Lấy năm kinh thi các học trò, mỗi kinh lọc lấy một người đầu gọi “kinh khôi” 經魁. Năm người đỗ đầu gọi là “ngũ khôi” 五魁. Đỗ trạng"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "TOP THE EXAM (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9B41.json",
+    "quote": "1. (Danh) Đầu sỏ, người đứng đầu. ◎Như: “tội khôi” 罪魁 thủ phạm (người phạm tội đứng đầu), “hoa khôi” 花魁: xem từ này."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9B41.json",
+    "quote": "2. (Danh) Người đỗ đầu đời khoa cử. ◎Như: Lấy năm kinh thi các học trò, mỗi kinh lọc lấy một người đầu gọi “kinh khôi” 經魁. Năm người đỗ đầu gọi là “ngũ khôi” 五魁. Đỗ trạng"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9B41.json",
+    "quote": "1. (Danh) Đầu sỏ, người đứng đầu. ◎Như: “tội khôi” 罪魁 thủ phạm (người phạm tội đứng đầu), “hoa khôi” 花魁: xem từ này."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'TOP THE EXAM' rendered as 'First place; the one who comes top in the examinations'.",
+   "needs family knowledge: When is Khôi requested or displayed, and what did the family say about it?",
+   "needs family knowledge: Does his 'đầu sỏ' mean 'head, leader' here? The dictionary's own example for that sense is tội khôi 罪魁, the chief culprit, so the family may prefer 'người đứng đầu'."
+  ],
+  "say_en": "First place",
+  "usage": {
+   "vi": "Lời chúc đỗ đầu, đứng đầu trong thi cử.",
+   "en": "A wish to come first in the examinations."
+  }
+ },
+ {
+  "id": "DT-71",
+  "meaning_vi": "Tốt đẹp, phúc lành.",
+  "meaning_en": "Good; blessing.",
+  "literal_en": "gia (good, fine)",
+  "tourist_explanation": "Gia means good and fine, and a blessing.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) gives the example gia lễ 嘉禮 ('lễ cưới': a wedding ceremony). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn nêu ví dụ gia lễ 嘉禮: lễ cưới. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5609.json",
+    "quote": "1. (Tính) Tốt, đẹp. ◎Như: “gia lễ” 嘉禮 lễ cưới."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "tốt đẹp, phúc lành (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5609.json",
+    "quote": "Tốt đẹp — Điều may mắn, phúc đức — Vui vẻ."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "GOOD;  BLESSING (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5609.json",
+    "quote": "1. (Tính) Tốt, đẹp. ◎Như: “gia lễ” 嘉禮 lễ cưới."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5609.json",
+    "quote": "1. (Tính) Tốt, đẹp. ◎Như: “gia lễ” 嘉禮 lễ cưới."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "needs family knowledge: When is Gia requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Blessing",
+  "usage": {
+   "vi": "Lời chúc điều tốt đẹp, phúc lành.",
+   "en": "A wish for good things and blessings."
+  }
+ },
+ {
+  "id": "DT-72",
+  "meaning_vi": "Thanh cao, lịch sự, nhã nhặn.",
+  "meaning_en": "Courteous; modest; refined and elegant.",
+  "literal_en": "nhã (refined, elegant)",
+  "tourist_explanation": "Nhã means refined and elegant, the opposite of coarse. The calligrapher's English is 'COURTEOUS; MODEST'.",
+  "cultural_note": {
+   "en": "The Trần Văn Chánh dictionary glosses the character as 'nhã (nhặn), thanh nhã, đẹp đẽ, cao thượng' (gentle, refined, elegant, noble), with the example 文雅 'nho nhã, lịch sự' (cultured, polite). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Trần Văn Chánh ghi nghĩa “nhã (nhặn), thanh nhã, đẹp đẽ, cao thượng”, với ví dụ 文雅 “nho nhã, lịch sự”. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-96C5.json",
+    "quote": "Âm thanh tốt lành — Đẹp đẽ thanh cao — Chỉ thiên Đại nhã trong kinh Thi, nói về công nghiệp nhà Chu. Còn gọi là Chu nhã. Bài Tụng Tây hồ phú của Nguyễn Huy Lượng có câu: "
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "thanh cao, lịch sự,nhã nhặn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-96C5.json",
+    "quote": "2. thanh nhã, tao nhã (trái với tục)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "quote": "COURTEOUS; MODEST (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-96C5.json",
+    "quote": "2. thanh nhã, tao nhã (trái với tục)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-96C5.json",
+    "quote": "① Nhã (nhặn), thanh nhã, đẹp đẽ, cao thượng: 文雅 Nho nhã, lịch sự; "
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-96C5.json",
+    "quote": "① Nhã (nhặn), thanh nhã, đẹp đẽ, cao thượng: 文雅 Nho nhã, lịch sự; "
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-96C5.json",
+    "quote": "① Nhã (nhặn), thanh nhã, đẹp đẽ, cao thượng: 文雅 Nho nhã, lịch sự; "
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-96C5.json",
+    "quote": "8. (Tính) Tốt, đẹp. ◎Như: “văn nhã” 文雅 nho nhã, lịch sự, “nhã quan” 雅觀 đẹp mắt."
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-96C5.json",
+    "quote": "8. (Tính) Tốt, đẹp. ◎Như: “văn nhã” 文雅 nho nhã, lịch sự, “nhã quan” 雅觀 đẹp mắt."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "'MODEST' is his own sense; the dictionaries give refined, elegant, courteous (nhã nhặn, thanh nhã, lịch sự) but not modest. Printed English 'COURTEOUS; MODEST' rendered as 'Courteous; modest; refined and elegant'.",
+   "needs family knowledge: When is Nhã requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Elegant",
+  "usage": {
+   "vi": "Chữ khen người thanh cao, lịch sự, nhã nhặn.",
+   "en": "A word in praise of someone refined, courteous and modest."
+  }
+ }
+]

@@ -1,0 +1,41 @@
+{
+  "id": "BR-03-03",
+  "chars": [
+    {
+      "order": 1,
+      "char": "義",
+      "codepoint": "U+7FA9",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "情",
+      "codepoint": "U+60C5",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "終",
+      "codepoint": "U+7D42",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "Handwritten; 糸 radical with small dots at bottom → 終"
+    },
+    {
+      "order": 4,
+      "char": "始",
+      "codepoint": "U+59CB",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg"
+  ]
+}

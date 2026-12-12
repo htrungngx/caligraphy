@@ -1,0 +1,17 @@
+{
+ "id": "DT-02",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Prosperity, good fortune; (historically) an official's emolument.",
+  "literal_en": "lộc (good fortune, emolument)",
+  "note": "Calligraphy sense is the blessing (phúc lộc 福祿, hvdic 'Phúc, tốt lành' sense 1); leading literal_en and tourist text with 'an official's salary' gives visitors the historical sense first. Keep FORTUNATE as printed if preferred, but put the salary sense last as 'historically'. 'bổng (lương của quan lại)' reads awkwardly; 'phúc, tốt lành, lương bổng của quan lại' is more natural."
+ },
+ "checked_by": "opus"
+}

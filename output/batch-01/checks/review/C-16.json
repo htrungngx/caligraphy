@@ -1,0 +1,15 @@
+{
+ "id": "C-16",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "Style: the flag \"Printed English 'PROBITY' written as 'Probity; honesty and incorruptibility.' (typo fixed, or a clarifying phrase added to his word)\" is generic boilerplate. There was no typo; say 'clarifying phrase added' only (rule 18)."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "B-22",
+  "chars": [
+    {
+      "order": 1,
+      "char": "静",
+      "codepoint": "U+9759",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "right component top printed as a single ⺈ stroke (争 form, 静 U+9759) rather than 爫 (爭, 靜 U+975C); could be a brush reduction of 爭; same in alternate image"
+    },
+    {
+      "order": 2,
+      "char": "心",
+      "codepoint": "U+5FC3",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "source/batch-01/1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+ "file": "1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": "7",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 55,
+   "reading": "Học",
+   "gloss_vi": null,
+   "english": "STUDY (KNOW LEDGE)",
+   "char_count": 1,
+   "position": "r1c1"
+  },
+  {
+   "number": 56,
+   "reading": "Thanh",
+   "gloss_vi": "tuổi trẻ, màu xanh",
+   "english": "YOUTH",
+   "char_count": 1,
+   "position": "r1c2"
+  },
+  {
+   "number": 57,
+   "reading": "Thanh",
+   "gloss_vi": "trong sạch, nước trong",
+   "english": "PURE; STAINLESS",
+   "char_count": 1,
+   "position": "r1c3"
+  },
+  {
+   "number": 58,
+   "reading": "Thành",
+   "gloss_vi": "thành thực, chân thật",
+   "english": "FRANK; HONEST; SINCERE",
+   "char_count": 1,
+   "position": "r2c1"
+  },
+  {
+   "number": 59,
+   "reading": "Hậu",
+   "gloss_vi": "dày, chân thực",
+   "english": "THICK; TRUTHFULNESS",
+   "char_count": 1,
+   "position": "r2c2"
+  },
+  {
+   "number": 60,
+   "reading": "Mỹ",
+   "gloss_vi": "đẹp, tốt",
+   "english": "BEAUTIFUL",
+   "char_count": 1,
+   "position": "r2c3"
+  },
+  {
+   "number": 61,
+   "reading": "Cường",
+   "gloss_vi": "mạnh, khỏe, cứng rắn",
+   "english": "STRONG, POWERFUL",
+   "char_count": 1,
+   "position": "r3c1"
+  },
+  {
+   "number": 62,
+   "reading": "Thái",
+   "gloss_vi": "hanh thông, yên vui, thời vận tốt",
+   "english": "GREAT FORTUNE; PEACEFUL AND HAPPY",
+   "char_count": 1,
+   "position": "r3c2"
+  },
+  {
+   "number": 63,
+   "reading": "Khánh",
+   "gloss_vi": "khánh mừng, việc mừng",
+   "english": "CELEBRATION, TOCONGRATULATE",
+   "char_count": 1,
+   "position": "r3c3"
+  }
+ ],
+ "partial_entries_visible": null,
+ "legibility": "good",
+ "legibility_notes": "Entry 55 has no gloss. Slight perspective."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "DT-43",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "Rule 8: nhân duyên and duyên phận are left unglossed in the English note.",
+ "cultural_ok": false,
+ "cultural_issue": "Misstates the Buddhist sense. Thiều Chửu: 'Nhà Phật cho vì nhân mà được quả là duyên' = Buddhists call the coming of a result (quả) from a cause (nhân) duyên. The draft says 'a result that comes from a cause is called duyên', making duyên the result itself, which is doctrinally wrong (in Buddhism the result is quả; duyên is the link or condition).",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "The Thiều Chửu dictionary (on hvdic.thivien.net) says that in Buddhist usage, the way a cause (nhân) brings about its result (quả) is called duyên, as in nhân duyên (karmic affinity) and duyên phận (one's destined lot). The character is printed in the form 缘; the dictionary entry is under the traditional form 緣. This is a single Hán (Sino-Vietnamese) character.",
+  "tourist_explanation": "Duyên means fate: the predestined bond that brings people together."
+ },
+ "checked_by": "opus"
+}

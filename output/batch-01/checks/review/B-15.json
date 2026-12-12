@@ -1,0 +1,16 @@
+{
+ "id": "B-15",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "Precision: the verifier would technically accept the 大吉大利 quote, because it contains 大利. Not citing it for meaning is still right, because it defines the four-character phrase, not 大利. Reword the end to '…inside the set phrase 大吉大利, whose definition is of the whole phrase and so is not cited for the meaning of 大利.'",
+  "note": "Round-1 optional point adopted: the note now uses 'đại cát đại lợi'. Family-sense flag re-verified."
+ },
+ "checked_by": "opus"
+}

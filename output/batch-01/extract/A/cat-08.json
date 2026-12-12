@@ -1,0 +1,237 @@
+{
+ "page_id": "cat-08",
+ "pass": "A",
+ "images_used": [
+  "1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 64,
+   "reading": "Huệ",
+   "gloss_vi": "lòng nhân ái, ơn huệ",
+   "english_printed": "COMPASSION",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "惠",
+     "codepoint": "U+60E0",
+     "components": "⿱叀心",
+     "confidence": "medium",
+     "candidates": [
+      "U+60E0"
+     ],
+     "note": "惠 vs variant 惪/恵 form; top component 叀"
+    }
+   ],
+   "box": [
+    215,
+    200,
+    130,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 65,
+   "reading": "Vĩ",
+   "gloss_vi": "lớn, quý báu hiếm có",
+   "english_printed": "GREAT; HIGHLY VALUABLE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "偉",
+     "codepoint": "U+5049",
+     "components": "⿰亻韋",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    455,
+    200,
+    130,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 66,
+   "reading": "Mẫn",
+   "gloss_vi": "nhanh nhẹn, thông minh",
+   "english_printed": "AGILE AND SMART",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "敏",
+     "codepoint": "U+654F",
+     "components": "⿰每攵",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    690,
+    200,
+    130,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 67,
+   "reading": "Hoa",
+   "gloss_vi": "tốt đẹp, rực rỡ phồn thịnh",
+   "english_printed": "BRILLIANTLY NICE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "華",
+     "codepoint": "U+83EF",
+     "components": "⿱艹⿻𠦝十",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    215,
+    560,
+    130,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 68,
+   "reading": "Hỉ",
+   "gloss_vi": "việc tốt lành, vui mừng",
+   "english_printed": "REJOISING",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "喜",
+     "codepoint": "U+559C",
+     "components": "⿱壴口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    455,
+    560,
+    130,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 69,
+   "reading": "Hinh",
+   "gloss_vi": "mùi hương bay xa, tiếng thơm truyền mãi mãi",
+   "english_printed": "THE FRAGRANCE SPREADS FOREVER",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "馨",
+     "codepoint": "U+99A8",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    690,
+    560,
+    130,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 70,
+   "reading": "Khôi",
+   "gloss_vi": "đầu sỏ, người đỗ đầu",
+   "english_printed": "TOP THE EXAM",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "魁",
+     "codepoint": "U+9B41",
+     "components": "⿰鬼斗",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    215,
+    870,
+    130,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 71,
+   "reading": "Gia",
+   "gloss_vi": "tốt đẹp, phúc lành",
+   "english_printed": "GOOD; BLESSING",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "嘉",
+     "codepoint": "U+5609",
+     "components": "⿱壴加",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    455,
+    870,
+    130,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 72,
+   "reading": "Nhã",
+   "gloss_vi": "thanh cao, lịch sự,nhã nhặn",
+   "english_printed": "COURTEOUS; MODEST",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "雅",
+     "codepoint": "U+96C5",
+     "components": "⿰牙隹",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    690,
+    870,
+    130,
+    140
+   ],
+   "notes": null
+  }
+ ]
+}

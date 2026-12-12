@@ -1,0 +1,235 @@
+{
+ "page_id": "cat-03",
+ "pass": "A",
+ "images_used": [
+  "1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 19,
+   "reading": "Hiền",
+   "gloss_vi": "(người có đức hạnh, tài năng)",
+   "english_printed": "TALENTED AND RIGHTOUS",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "賢",
+     "codepoint": "U+8CE2",
+     "components": "⿱⿰臣又貝",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    115,
+    250,
+    220,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 20,
+   "reading": "Thiện",
+   "gloss_vi": "(việc tốt lành, người có đức hạnh)",
+   "english_printed": "GOOD KIND",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "善",
+     "codepoint": "U+5584",
+     "components": "⿱䒑⿻王口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    365,
+    250,
+    220,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 21,
+   "reading": "Hiếu",
+   "gloss_vi": "(hiếu thảo với bề trên)",
+   "english_printed": "PIOUS (PARENT)",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "孝",
+     "codepoint": "U+5B5D",
+     "components": "⿱耂子",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    615,
+    250,
+    240,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 22,
+   "reading": "Nhẫn",
+   "gloss_vi": "(nhịn, chịu đựng)",
+   "english_printed": "PATIENCE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "忍",
+     "codepoint": "U+5FCD",
+     "components": "⿱刃心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    115,
+    555,
+    220,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 23,
+   "reading": "Cần",
+   "gloss_vi": "(siêng năng, chăm chỉ làm)",
+   "english_printed": "LABORIOUS, INDUSTRIOUS",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "勤",
+     "codepoint": "U+52E4",
+     "components": "⿰堇力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    365,
+    555,
+    220,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 24,
+   "reading": "Tĩnh",
+   "gloss_vi": "(yên lặng, yên ổn)",
+   "english_printed": "KEEP ONES HEAD COOL",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "靜",
+     "codepoint": "U+975C",
+     "components": "⿰青爭",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    615,
+    555,
+    240,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 25,
+   "reading": "Tiền Tài",
+   "gloss_vi": null,
+   "english_printed": "HAVE MONEY ON ONE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "財",
+     "codepoint": "U+8CA1",
+     "components": "⿰貝才",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    115,
+    905,
+    220,
+    150
+   ],
+   "notes": null
+  },
+  {
+   "number": 26,
+   "reading": "Tài năng",
+   "gloss_vi": null,
+   "english_printed": "A PESSON OF TALANT",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "才",
+     "codepoint": "U+624D",
+     "components": "才",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    365,
+    905,
+    220,
+    150
+   ],
+   "notes": null
+  },
+  {
+   "number": 27,
+   "reading": "Thuận",
+   "gloss_vi": "(thuận theo, thuận lợi)",
+   "english_printed": "ADVANTAGE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "順",
+     "codepoint": "U+9806",
+     "components": "⿰川頁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    615,
+    905,
+    240,
+    150
+   ],
+   "notes": null
+  }
+ ]
+}

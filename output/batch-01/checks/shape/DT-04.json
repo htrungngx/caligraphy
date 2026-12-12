@@ -1,0 +1,17 @@
+{
+ "id": "DT-04",
+ "chars": [
+  {
+   "order": 1,
+   "char": "康",
+   "codepoint": "U+5EB7",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg"
+ ]
+}

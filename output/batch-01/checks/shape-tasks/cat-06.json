@@ -1,0 +1,173 @@
+[
+ {
+  "id": "DT-46",
+  "cell_number": 46,
+  "reading": "Tuệ",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+  "approx_box": [
+   185,
+   240,
+   100,
+   125
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+   "source/batch-01/1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg"
+  ]
+ },
+ {
+  "id": "DT-47",
+  "cell_number": 47,
+  "reading": "Hòa",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+  "approx_box": [
+   415,
+   250,
+   125,
+   120
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+   "source/batch-01/1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg"
+  ]
+ },
+ {
+  "id": "DT-48",
+  "cell_number": 48,
+  "reading": "Minh",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+  "approx_box": [
+   675,
+   245,
+   100,
+   120
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+   "source/batch-01/1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg"
+  ]
+ },
+ {
+  "id": "DT-49",
+  "cell_number": 49,
+  "reading": "Phật",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+  "approx_box": [
+   170,
+   540,
+   120,
+   125
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+   "source/batch-01/1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg"
+  ]
+ },
+ {
+  "id": "DT-50",
+  "cell_number": 50,
+  "reading": "Thần",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+  "approx_box": [
+   415,
+   550,
+   115,
+   130
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+   "source/batch-01/1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg"
+  ]
+ },
+ {
+  "id": "DT-51",
+  "cell_number": 51,
+  "reading": "Long",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+  "approx_box": [
+   665,
+   545,
+   125,
+   135
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+   "source/batch-01/1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg"
+  ]
+ },
+ {
+  "id": "DT-52",
+  "cell_number": 52,
+  "reading": "Bảo",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+  "approx_box": [
+   160,
+   880,
+   110,
+   145
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+   "source/batch-01/1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg"
+  ]
+ },
+ {
+  "id": "DT-53",
+  "cell_number": 53,
+  "reading": "Yến",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+  "approx_box": [
+   420,
+   890,
+   105,
+   130
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+   "source/batch-01/1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg"
+  ]
+ },
+ {
+  "id": "DT-54",
+  "cell_number": 54,
+  "reading": "Thông",
+  "title_printed": null,
+  "n_chars": 1,
+  "layout": "single",
+  "primary_image": "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+  "approx_box": [
+   680,
+   890,
+   110,
+   130
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+   "source/batch-01/1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg"
+  ]
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "file": "1784889344685_4177010543789007041_4177010543789007041_37c566a159fccbe188ec35ba54907713.jpg",
+ "kind": "brush",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": null,
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": null,
+   "reading": "Gia",
+   "gloss_vi": "(Tôi yêu gia đình của tôi)",
+   "english": "GIA (MY FAMILY LOVE)",
+   "char_count": 1,
+   "position": "top large character, with small column of 4-5 small chars at left (faint)"
+  },
+  {
+   "number": null,
+   "reading": "(small phrase) ",
+   "gloss_vi": "Tôi yêu gia đình của tôi",
+   "english": "MY FAMILY LOVE",
+   "char_count": 3,
+   "position": "small 3-char line below GIA (愛人家-like), faint"
+  },
+  {
+   "number": null,
+   "reading": "Ái",
+   "gloss_vi": "(Yêu quý, bình thường)(?)",
+   "english": "LOVE",
+   "char_count": 1,
+   "position": "bottom large character"
+  }
+ ],
+ "partial_entries_visible": "Left edge: fragment of adjacent printed page. Extra small faint brushed column of ~5 chars at upper left.",
+ "legibility": "fair",
+ "legibility_notes": "Plastic sleeve glare, faint ink; watermark 'Vietnamese Calligraphy' behind."
+}

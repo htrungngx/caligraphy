@@ -1,0 +1,494 @@
+[
+ {
+  "id": "DT-37",
+  "page": "cat-05",
+  "number": 37,
+  "reading": "Tâm",
+  "characters": [
+   {
+    "char": "心",
+    "codepoint": "U+5FC3",
+    "reading": "tâm",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Tâm",
+   "gloss_vi": "trái tim, tư tưởng, lòng dạ",
+   "english": "MIND, HEART",
+   "english_pass_a": "MIND, HEART",
+   "gloss_vi_pass_a": "trái tim, tư tưởng, lòng dạ"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "box": [
+     195,
+     300,
+     105,
+     70
+    ],
+    "kind": "catalog",
+    "page": "cat-05"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-05",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. Gloss wraps over two lines."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-38",
+  "page": "cat-05",
+  "number": 38,
+  "reading": "Lạc",
+  "characters": [
+   {
+    "char": "樂",
+    "codepoint": "U+6A02",
+    "reading": "lạc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Lạc",
+   "gloss_vi": "vui, thích",
+   "english": "JOYFUL; OPTIMISTIC",
+   "english_pass_a": "JOYFUL; OPTIMISTIC",
+   "gloss_vi_pass_a": "vui, thích"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "box": [
+     430,
+     265,
+     100,
+     110
+    ],
+    "kind": "catalog",
+    "page": "cat-05"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-05",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-39",
+  "page": "cat-05",
+  "number": 39,
+  "reading": "Ái",
+  "characters": [
+   {
+    "char": "愛",
+    "codepoint": "U+611B",
+    "reading": "ái",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Ái",
+   "gloss_vi": "yêu quý, thích",
+   "english": "LOVE",
+   "english_pass_a": "LOVE",
+   "gloss_vi_pass_a": "yêu quý, thích"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "box": [
+     665,
+     285,
+     100,
+     110
+    ],
+    "kind": "catalog",
+    "page": "cat-05"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-05",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-40",
+  "page": "cat-05",
+  "number": 40,
+  "reading": "Tình",
+  "characters": [
+   {
+    "char": "情",
+    "codepoint": "U+60C5",
+    "reading": "tình",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Tình",
+   "gloss_vi": "lòng yêu mến, sự thân ái",
+   "english": "LOVE; SENTIMENT; CORDIALITY",
+   "english_pass_a": "LOVE; SENTIMENT; CORDIALITY",
+   "gloss_vi_pass_a": "lòng yêu mến, sự thân ái"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "box": [
+     180,
+     570,
+     115,
+     110
+    ],
+    "kind": "catalog",
+    "page": "cat-05"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-05",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. English on two lines. Alternate (older printing) gloss: 'Lòng yêu mến,sự thân ái'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-41",
+  "page": "cat-05",
+  "number": 41,
+  "reading": "Chân",
+  "characters": [
+   {
+    "char": "真",
+    "codepoint": "U+771F",
+    "reading": "chân",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Chân",
+   "gloss_vi": "thật, thành thật",
+   "english": "PRANK, CANDID",
+   "english_pass_a": "PRANK, CANDID",
+   "gloss_vi_pass_a": "thật, thành thật"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "box": [
+     425,
+     570,
+     115,
+     120
+    ],
+    "kind": "catalog",
+    "page": "cat-05"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-05",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. 'PRANK' (likely for FRANK) kept as printed; same in alternate image."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-42",
+  "page": "cat-05",
+  "number": 42,
+  "reading": "Đạo",
+  "characters": [
+   {
+    "char": "道",
+    "codepoint": "U+9053",
+    "reading": "đạo",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đạo",
+   "gloss_vi": "đường đi, đạo lí",
+   "english": "VIRTUE, MORAL",
+   "english_pass_a": "VIRTUE, MORAL",
+   "gloss_vi_pass_a": "đường đi, đạo lí"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "box": [
+     665,
+     570,
+     105,
+     110
+    ],
+    "kind": "catalog",
+    "page": "cat-05"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-05",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-43",
+  "page": "cat-05",
+  "number": 43,
+  "reading": "Duyên",
+  "characters": [
+   {
+    "char": "缘",
+    "codepoint": "U+7F18",
+    "reading": "duyên",
+    "script": "han",
+    "lookup_char": "緣",
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Duyên",
+   "gloss_vi": "nhân duyên, cơ duyên",
+   "english": "FATE; PREDESTINED AFFINITY",
+   "english_pass_a": "FATE; PREDESTINED AFFINITY",
+   "gloss_vi_pass_a": "nhân duyên, cơ duyên"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "box": [
+     160,
+     875,
+     120,
+     135
+    ],
+    "kind": "catalog",
+    "page": "cat-05"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-05",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. In the primary photo a small stray mark sits above the 'u' of the heading ('Dủyên'-like); alternate image shows a clean 'Duyên', so recorded as Duyên. English on three lines."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Silk radical: blind re-read suggested 緣; orchestrator checked at high zoom: the radical is drawn as a 3-stroke 纟 with no 小 dots (same on DT-43, D-28, D-31), so stored as printed 缘 with lookup 緣. This is a typographic form; meaning and reading are unaffected."
+ },
+ {
+  "id": "DT-44",
+  "page": "cat-05",
+  "number": 44,
+  "reading": "Cát",
+  "characters": [
+   {
+    "char": "吉",
+    "codepoint": "U+5409",
+    "reading": "cát",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Cát",
+   "gloss_vi": "tốt lành, việc vui mừng",
+   "english": "GOOD AND LUCKY THINGS",
+   "english_pass_a": "GOOD AND LUCKY THINGS",
+   "gloss_vi_pass_a": "tốt lành, việc vui mừng"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "box": [
+     420,
+     910,
+     100,
+     105
+    ],
+    "kind": "catalog",
+    "page": "cat-05"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-05",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. Gloss wraps over two lines; English on two lines (printed with a double space 'GOOD  AND')."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-45",
+  "page": "cat-05",
+  "number": 45,
+  "reading": "Tường",
+  "characters": [
+   {
+    "char": "祥",
+    "codepoint": "U+7965",
+    "reading": "tường",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Tường",
+   "gloss_vi": "phúc lành, điềm lành",
+   "english": "GOOD OMEN",
+   "english_pass_a": "GOOD OMEN",
+   "gloss_vi_pass_a": "phúc lành, điềm lành"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "box": [
+     670,
+     900,
+     110,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-05"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-05",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. English printed with a double space 'GOOD  OMEN'."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

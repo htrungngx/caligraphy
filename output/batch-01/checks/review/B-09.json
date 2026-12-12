@@ -1,0 +1,15 @@
+{
+ "id": "B-09",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Optional fix confirmed. The variant claim is now cited to hvdic 5BDC 'Như chữ Ninh 寧.' (Nguyễn Quốc Hùng), which is verbatim."
+ },
+ "checked_by": "opus"
+}

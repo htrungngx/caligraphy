@@ -1,0 +1,17 @@
+{
+ "id": "DT-25",
+ "chars": [
+  {
+   "order": 1,
+   "char": "財",
+   "codepoint": "U+8CA1",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "Traditional 貝 + 才, not 财."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "DT-44",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Optional, more relevant: hvdic has the compound cát tường 吉祥 (w-5409-7965.json, NQH: 'Điềm lành, cũng như Cát triệu 吉兆'), i.e. a good omen, which pairs this character with Tường (no. 45 on the same page). Thiều Chửu also says cát is the opposite of hung 凶 (ill-omened). Do not claim the two are sold as a pair without a source.",
+  "tourist_explanation": "Cát means good and lucky things; auspicious."
+ },
+ "checked_by": "opus"
+}

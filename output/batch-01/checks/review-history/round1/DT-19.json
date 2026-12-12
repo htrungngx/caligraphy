@@ -1,0 +1,16 @@
+{
+ "id": "DT-19",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags (add)": "Printed English 'TALENTED AND RIGHTOUS' corrected to 'Talented and righteous' (typo).",
+  "note": "Sense correct: 賢 'worthy, virtuous and talented', not the modern everyday hiền 'gentle'. The Analects line is said by Tử Hạ (Zixia); optional to add if sourced."
+ },
+ "checked_by": "opus"
+}

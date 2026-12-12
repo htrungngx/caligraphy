@@ -1,0 +1,85 @@
+{
+ "file": "1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": "4",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 28,
+   "reading": "Vinh",
+   "gloss_vi": "giàu sang, hiển đạt, vẻ vang",
+   "english": "EMINENCE",
+   "char_count": 1,
+   "position": "r1c1"
+  },
+  {
+   "number": 29,
+   "reading": "Quang",
+   "gloss_vi": "ánh sáng, sáng sủa, rực rỡ",
+   "english": "GLORY",
+   "char_count": 1,
+   "position": "r1c2"
+  },
+  {
+   "number": 30,
+   "reading": "Thịnh",
+   "gloss_vi": "hưng vượng, phồn vinh, phong phú",
+   "english": "PROSPEROUS",
+   "char_count": 1,
+   "position": "r1c3"
+  },
+  {
+   "number": 31,
+   "reading": "Thành",
+   "gloss_vi": "hoàn thành, đã xong",
+   "english": "SUCCEED",
+   "char_count": 1,
+   "position": "r2c1"
+  },
+  {
+   "number": 32,
+   "reading": "Đạt",
+   "gloss_vi": "hoàn thành mục đích",
+   "english": "SUCCEED",
+   "char_count": 1,
+   "position": "r2c2"
+  },
+  {
+   "number": 33,
+   "reading": "Phát",
+   "gloss_vi": "khai mở, hưng thịnh",
+   "english": "GROWTH",
+   "char_count": 1,
+   "position": "r2c3"
+  },
+  {
+   "number": 34,
+   "reading": "Hưng",
+   "gloss_vi": "nổi lên, làm cho thịnh vượng",
+   "english": "PROSPEROUS",
+   "char_count": 1,
+   "position": "r3c1"
+  },
+  {
+   "number": 35,
+   "reading": "Huy",
+   "gloss_vi": "ánh sáng rực rỡ",
+   "english": "BRIGHT LIGHT",
+   "char_count": 1,
+   "position": "r3c2"
+  },
+  {
+   "number": 36,
+   "reading": "Hoàng(?)",
+   "gloss_vi": "sáng sủa, tương lai tươi sáng",
+   "english": "BRIGHT FUYURE",
+   "char_count": 1,
+   "position": "r3c3"
+  }
+ ],
+ "partial_entries_visible": null,
+ "legibility": "good",
+ "legibility_notes": "Entry 36 reading smudged/partly blotted (Hoàng?)."
+}

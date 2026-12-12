@@ -1,0 +1,16 @@
+{
+ "id": "C-08",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "literal_en": "Optional: 'lĩnh (to receive; to lead)'. 'To receive' alone gives a visitor a puzzling picture of 'skill'; both are attested senses of 領.",
+  "note": "'vững vãng' → 'vững vàng' is a correct, flagged typo fix."
+ },
+ "checked_by": "opus"
+}

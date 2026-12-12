@@ -1,0 +1,17 @@
+{
+ "id": "DT-49",
+ "chars": [
+  {
+   "order": 1,
+   "char": "佛",
+   "codepoint": "U+4F5B",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg"
+ ]
+}

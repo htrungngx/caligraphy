@@ -1,0 +1,316 @@
+{
+ "page_id": "cat-09",
+ "pass": "A",
+ "images_used": [
+  "1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg"
+ ],
+ "section_heading": "A- KINH DOANH – THƯƠNG MẠI",
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Hồng Phúc",
+   "gloss_vi": "phúc lớn",
+   "english_printed": "GREAT BLESSING",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "洪",
+     "codepoint": "U+6D2A",
+     "components": "⿰氵共",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": "⿰礻畐",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    235,
+    200,
+    95,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 2,
+   "reading": "Hồng Phúc",
+   "gloss_vi": "phúc lớn, may mắn lớn",
+   "english_printed": "GREAT BLESSING",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "鴻",
+     "codepoint": "U+9D3B",
+     "components": "⿰江鳥",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": "⿰礻畐",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    470,
+    210,
+    95,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 3,
+   "reading": "Hồng Vận",
+   "gloss_vi": "vận may, số đỏ",
+   "english_printed": "GOOD FORTUNE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "鴻",
+     "codepoint": "U+9D3B",
+     "components": "⿰江鳥",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "運",
+     "codepoint": "U+904B",
+     "components": "⿺辶軍",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    705,
+    220,
+    100,
+    180
+   ],
+   "notes": null
+  },
+  {
+   "number": 4,
+   "reading": "Hưng Thịnh",
+   "gloss_vi": "phát triển, giàu có",
+   "english_printed": "WEALTH AND STRENGTH",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "興",
+     "codepoint": "U+8208",
+     "components": "⿱⿲𦥑同八",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "盛",
+     "codepoint": "U+76DB",
+     "components": "⿱成皿",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    230,
+    515,
+    100,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 5,
+   "reading": "Thịnh vận",
+   "gloss_vi": "thời vận thịnh",
+   "english_printed": "GOOD LUCK",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "盛",
+     "codepoint": "U+76DB",
+     "components": "⿱成皿",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "運",
+     "codepoint": "U+904B",
+     "components": "⿺辶軍",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    475,
+    520,
+    90,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 6,
+   "reading": "Thịnh Phát",
+   "gloss_vi": "làm ăn giàu có",
+   "english_printed": "WEALTHY BUSINESS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "盛",
+     "codepoint": "U+76DB",
+     "components": "⿱成皿",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "發",
+     "codepoint": "U+767C",
+     "components": "⿱癹弓",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    715,
+    520,
+    95,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 7,
+   "reading": "Thịnh Vượng",
+   "gloss_vi": "phát đạt, giàu có",
+   "english_printed": "PROS PERITY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "盛",
+     "codepoint": "U+76DB",
+     "components": "⿱成皿",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "旺",
+     "codepoint": "U+65FA",
+     "components": "⿰日王",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    225,
+    845,
+    100,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 8,
+   "reading": "Hiển Vinh",
+   "gloss_vi": "sự vẻ vang sáng chói",
+   "english_printed": "SUCCESSFUL, HONOURED",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "顯",
+     "codepoint": "U+986F",
+     "components": "⿰㬎頁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "榮",
+     "codepoint": "U+69AE",
+     "components": "⿱⿲火火冖木",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    480,
+    845,
+    100,
+    190
+   ],
+   "notes": null
+  },
+  {
+   "number": 9,
+   "reading": "Phát Tài",
+   "gloss_vi": "của cải nhiều, giàu có",
+   "english_printed": "WEALTH",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "發",
+     "codepoint": "U+767C",
+     "components": "⿱癹弓",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "財",
+     "codepoint": "U+8CA1",
+     "components": "⿰貝才",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    725,
+    860,
+    100,
+    185
+   ],
+   "notes": null
+  }
+ ]
+}

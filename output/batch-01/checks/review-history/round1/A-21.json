@@ -1,0 +1,16 @@
+{
+ "id": "A-21",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "literal_en": "Optional: 'glorious' is the VNPF gloss for the compounds hiển đạt / hiển hách, not for 顯 alone. 'hiển (illustrious, conspicuous)' would fit the character better. If you change it, cite a character-level gloss that states it.",
+  "meaning_vi": "Optional: until the family confirms the glare-covered gloss (pass A read it as 'Hiển đạt, và vững chắc lợi'), 'Hiển đạt' rests on that uncertain reading alone. hvdic w-986F-8D6B supports 'Vẻ vang, rực rỡ'."
+ },
+ "checked_by": "opus"
+}

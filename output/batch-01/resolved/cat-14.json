@@ -1,0 +1,628 @@
+[
+  {
+    "id": "B-19",
+    "page": "cat-14",
+    "number": 19,
+    "reading": "Phúc đáo",
+    "characters": [
+      {
+        "char": "福",
+        "codepoint": "U+798F",
+        "reading": "phúc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "到",
+        "codepoint": "U+5230",
+        "reading": "đáo",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Phúc đáo",
+      "gloss_vi": "Phúc đến nhà",
+      "english": "HAPPINESS COMES",
+      "english_pass_a": "HAPPINESS COMES",
+      "gloss_vi_pass_a": "Phúc đến nhà"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+        "box": [
+          210,
+          285,
+          90,
+          160
+        ],
+        "kind": "catalog",
+        "page": "cat-14"
+      },
+      {
+        "image": "1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg",
+        "kind": "catalog",
+        "page": "cat-14",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Vertical: 福 = Phúc, 到 = đáo."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-20",
+    "page": "cat-14",
+    "number": 20,
+    "reading": "Đa Phúc",
+    "characters": [
+      {
+        "char": "多",
+        "codepoint": "U+591A",
+        "reading": "đa",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "福",
+        "codepoint": "U+798F",
+        "reading": "phúc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Đa Phúc",
+      "gloss_vi": "nhiều Phúc đến",
+      "english": "VERY FOR TUNATE",
+      "english_pass_a": "VERY FOR TUNATE",
+      "gloss_vi_pass_a": "nhiều Phúc đến"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+        "box": [
+          440,
+          285,
+          80,
+          170
+        ],
+        "kind": "catalog",
+        "page": "cat-14"
+      },
+      {
+        "image": "1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg",
+        "kind": "catalog",
+        "page": "cat-14",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Vertical: 多 = Đa, 福 = Phúc. English printed 'VERY FOR TUNATE' (split kept)."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-21",
+    "page": "cat-14",
+    "number": 21,
+    "reading": "Đại Phúc",
+    "characters": [
+      {
+        "char": "大",
+        "codepoint": "U+5927",
+        "reading": "đại",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "福",
+        "codepoint": "U+798F",
+        "reading": "phúc",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Đại Phúc",
+      "gloss_vi": "có được Phúc lớn",
+      "english": "GREAT HAPPINESS",
+      "english_pass_a": "GREAT HAPPINESS",
+      "gloss_vi_pass_a": "có được Phúc lớn"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+        "box": [
+          655,
+          290,
+          85,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-14"
+      },
+      {
+        "image": "1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg",
+        "kind": "catalog",
+        "page": "cat-14",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Vertical: 大 = Đại, 福 = Phúc."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-22",
+    "page": "cat-14",
+    "number": 22,
+    "reading": "Tĩnh tâm",
+    "characters": [
+      {
+        "char": "静",
+        "codepoint": "U+9759",
+        "reading": "tĩnh",
+        "script": "han",
+        "lookup_char": "靜",
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf"
+        ]
+      },
+      {
+        "char": "心",
+        "codepoint": "U+5FC3",
+        "reading": "tâm",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Tĩnh tâm",
+      "gloss_vi": "lòng phải bình tĩnh",
+      "english": "CALM MIND",
+      "english_pass_a": "CALM MIND",
+      "gloss_vi_pass_a": "lòng phải bình tĩnh"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+        "box": [
+          205,
+          565,
+          90,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-14"
+      },
+      {
+        "image": "1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg",
+        "kind": "catalog",
+        "page": "cat-14",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Vertical: 静 = Tĩnh, 心 = tâm."
+    ],
+    "flags": [],
+    "resolved": true,
+    "resolution": "Pass A read 靜 and pass B read 静. In the zoomed print, the top of the right component is ⺈ (two strokes, ノ+フ), not 爫 (丿 over three dots). So it is 争 and the printed form is the simplified/Japanese 静 U+9759. lookup_char is set to 靜. The older printing (alternate photo) shows the same shape. check_char: 静 tĩnh has 2 sources (hvdic, vnpf) and 靜 tĩnh has 3 (hvdic, vnpf, wiktionary)."
+  },
+  {
+    "id": "B-23",
+    "page": "cat-14",
+    "number": 23,
+    "reading": "Tuệ Tâm",
+    "characters": [
+      {
+        "char": "慧",
+        "codepoint": "U+6167",
+        "reading": "tuệ",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "vnpf"
+        ]
+      },
+      {
+        "char": "心",
+        "codepoint": "U+5FC3",
+        "reading": "tâm",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Tuệ Tâm",
+      "gloss_vi": "tầm lòng thông sáng",
+      "english": "ENLIGHTENED HEART",
+      "english_pass_a": "ENLIGHTENED HEART",
+      "gloss_vi_pass_a": "tầm lòng thông sáng"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+        "box": [
+          440,
+          565,
+          85,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-14"
+      },
+      {
+        "image": "1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg",
+        "kind": "catalog",
+        "page": "cat-14",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Vertical: 慧 = Tuệ, 心 = Tâm. Gloss printed 'tầm lòng' (grave accent, likely typo for 'tấm', kept)."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-24",
+    "page": "cat-14",
+    "number": 24,
+    "reading": "Chân Tâm",
+    "characters": [
+      {
+        "char": "真",
+        "codepoint": "U+771F",
+        "reading": "chân",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "心",
+        "codepoint": "U+5FC3",
+        "reading": "tâm",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Chân Tâm",
+      "gloss_vi": "tấm lòng thành thật",
+      "english": "SINCERITY",
+      "english_pass_a": "SINCERITY",
+      "gloss_vi_pass_a": "tấm lòng thành thật"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+        "box": [
+          665,
+          565,
+          85,
+          165
+        ],
+        "kind": "catalog",
+        "page": "cat-14"
+      },
+      {
+        "image": "1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg",
+        "kind": "catalog",
+        "page": "cat-14",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Vertical: 真 = Chân, 心 = Tâm."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-25",
+    "page": "cat-14",
+    "number": 25,
+    "reading": "Hiếu Thuận",
+    "characters": [
+      {
+        "char": "孝",
+        "codepoint": "U+5B5D",
+        "reading": "hiếu",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "順",
+        "codepoint": "U+9806",
+        "reading": "thuận",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Hiếu Thuận",
+      "gloss_vi": "hiếu thuận với cha mẹ",
+      "english": "DUTIFUN TO MIENTS",
+      "english_pass_a": "DUTIFUN TO MIENTS",
+      "gloss_vi_pass_a": "hiếu thuận với cha mẹ"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+        "box": [
+          195,
+          890,
+          90,
+          210
+        ],
+        "kind": "catalog",
+        "page": "cat-14"
+      },
+      {
+        "image": "1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg",
+        "kind": "catalog",
+        "page": "cat-14",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Vertical: 孝 = Hiếu, 順 = Thuận. English typos kept."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-26",
+    "page": "cat-14",
+    "number": 26,
+    "reading": "Hòa Thuận",
+    "characters": [
+      {
+        "char": "和",
+        "codepoint": "U+548C",
+        "reading": "hòa",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "順",
+        "codepoint": "U+9806",
+        "reading": "thuận",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Hòa Thuận",
+      "gloss_vi": "trên thuận dưới hòa",
+      "english": "HARMONY",
+      "english_pass_a": "HARMONY",
+      "gloss_vi_pass_a": "trên thuận dưới hòa"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+        "box": [
+          435,
+          890,
+          95,
+          205
+        ],
+        "kind": "catalog",
+        "page": "cat-14"
+      },
+      {
+        "image": "1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg",
+        "kind": "catalog",
+        "page": "cat-14",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Vertical: 和 = Hòa, 順 = Thuận."
+    ],
+    "flags": [],
+    "resolved": true
+  },
+  {
+    "id": "B-27",
+    "page": "cat-14",
+    "number": 27,
+    "reading": "Hòa khí",
+    "characters": [
+      {
+        "char": "和",
+        "codepoint": "U+548C",
+        "reading": "hòa",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      },
+      {
+        "char": "氣",
+        "codepoint": "U+6C23",
+        "reading": "khí",
+        "script": "han",
+        "lookup_char": null,
+        "ids": null,
+        "status": "settled",
+        "support": [
+          "hvdic",
+          "unihan",
+          "vnpf",
+          "wiktionary"
+        ]
+      }
+    ],
+    "as_printed": {
+      "reading": "Hòa khí",
+      "gloss_vi": "yên ấm, hòa nhã",
+      "english": "HARMONY ATMOSPHERE",
+      "english_pass_a": "HARMONY ATMOSPHERE",
+      "gloss_vi_pass_a": "yên ấm, hòa nhã"
+    },
+    "layout": "vertical",
+    "appearances": [
+      {
+        "image": "1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+        "box": [
+          680,
+          890,
+          95,
+          200
+        ],
+        "kind": "catalog",
+        "page": "cat-14"
+      },
+      {
+        "image": "1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg",
+        "kind": "catalog",
+        "page": "cat-14",
+        "box": null
+      }
+    ],
+    "notes": [
+      "Vertical: 和 = Hòa, 氣 = khí."
+    ],
+    "flags": [],
+    "resolved": true
+  }
+]

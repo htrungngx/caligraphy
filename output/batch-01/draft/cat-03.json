@@ -1,0 +1,611 @@
+[
+ {
+  "id": "DT-19",
+  "meaning_vi": "người có đức hạnh, tài năng",
+  "meaning_en": "Talented and righteous (a person of virtue and talent).",
+  "literal_en": "hiền (virtuous and talented)",
+  "tourist_explanation": "Hiền means a worthy person: someone with both virtue and talent.",
+  "cultural_note": {
+   "en": "The Thiều Chửu dictionary quotes the Luận ngữ (the Analects of Confucius), where 賢賢易色 means to turn one's love of beauty into affection for the worthy. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu dẫn Luận ngữ: hiền hiền dịch sắc, đổi lòng yêu sắc đẹp mà thân yêu người hiền. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8CE2.json",
+    "quote": "đức hạnh tài năng hơn người gọi là hiền"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "người có đức hạnh, tài năng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8CE2.json",
+    "quote": "đức hạnh tài năng hơn người gọi là hiền"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "TALENTED AND RIGHTOUS (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8CE2.json",
+    "quote": "đức hạnh tài năng hơn người gọi là hiền"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8CE2.json",
+    "quote": "hiền hiền dịch sắc 賢賢易色 (Luận ngữ 論語) đổi lòng yêu sắc đẹp mà thân yêu người hiền"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'TALENTED AND RIGHTOUS' read as 'Talented and righteous' (typo 'RIGHTOUS').",
+   "needs family knowledge: On what occasions, and by whom, is Hiền 賢 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Good and talented",
+  "usage": {
+   "vi": "Chữ để ca ngợi người vừa có đức vừa có tài.",
+   "en": "A word in praise of a person of both virtue and talent."
+  }
+ },
+ {
+  "id": "DT-20",
+  "meaning_vi": "việc tốt lành, người có đức hạnh",
+  "meaning_en": "Good, kind.",
+  "literal_en": "thiện (good)",
+  "tourist_explanation": "Thiện means good and kind, the opposite of evil (ác).",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary defines thiện as good, the opposite of ác 惡 (evil). A quotation dictionary entry on the same page gives the example nhật hành nhất thiện 日行一善 (to do one good deed a day). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu định nghĩa thiện là lành, đối lại với chữ ác 惡. Mục từ điển trích dẫn cùng trang nêu ví dụ nhật hành nhất thiện 日行一善 (mỗi ngày làm một việc tốt). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5584.json",
+    "quote": "Thiện, lành, đối lại với chữ ác"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "việc tốt lành, người có đức hạnh (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5584.json",
+    "quote": "Thiện, lành, đối lại với chữ ác"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "GOOD KIND (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5584.json",
+    "quote": "thiện (kind, virtue, good)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5584.json",
+    "quote": "Thiện, lành, đối lại với chữ ác"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5584.json",
+    "quote": "thiện (kind, virtue, good)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5584.json",
+    "quote": "Thiện, lành, đối lại với chữ ác 惡"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5584.json",
+    "quote": "“nhật hành nhất thiện” 日行一善 mỗi ngày làm một việc tốt"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'GOOD KIND' presented as 'Good, kind.' (comma added).",
+   "needs family knowledge: On what occasions, and by whom, is Thiện 善 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Goodness",
+  "usage": {
+   "vi": "Chữ nhắc làm việc tốt, sống tử tế, có đạo đức.",
+   "en": "A reminder to do good and to live kindly."
+  }
+ },
+ {
+  "id": "DT-21",
+  "meaning_vi": "con thờ cha mẹ hết lòng, kính trọng bề trên",
+  "meaning_en": "Pious toward one's parents; filial piety.",
+  "literal_en": "hiếu (filial piety)",
+  "tourist_explanation": "Hiếu means filial piety: devotion to one's parents.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary defines hiếu as a child serving the parents wholeheartedly. A quotation dictionary entry on the same page cites the Luận ngữ (the Analects of Confucius): 'Đệ tử nhập tắc hiếu, xuất tắc đễ' (young people at home are dutiful to their parents, and outside show respect to their elders). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu định nghĩa hiếu là con thờ cha mẹ hết lòng. Mục từ điển trích dẫn cùng trang dẫn Luận ngữ: 'Đệ tử nhập tắc hiếu, xuất tắc đễ' (con em ở trong nhà thì hiếu thảo, ra ngoài thì kính nhường bậc huynh trưởng). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B5D.json",
+    "quote": "Thảo, con thờ cha mẹ hết lòng gọi là hiếu"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "hiếu thảo với bề trên (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B5D.json",
+    "quote": "Thảo, con thờ cha mẹ hết lòng gọi là hiếu"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "PIOUS (PARENT) (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5B5D.json",
+    "quote": "hiếu (filial piety)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B5D.json",
+    "quote": "Thảo, con thờ cha mẹ hết lòng gọi là hiếu"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5B5D.json",
+    "quote": "hiếu (filial piety)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B5D.json",
+    "quote": "Thảo, con thờ cha mẹ hết lòng gọi là hiếu"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B5D.json",
+    "quote": "Đệ tử nhập tắc hiếu, xuất tắc đễ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B5D.json",
+    "quote": "Con em ở trong nhà thì hiếu thảo (hết lòng phụng dưỡng cha mẹ), ra ngoài thì kính nhường (bậc huynh trưởng)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed Vietnamese gloss 'hiếu thảo với bề trên' contains the headword (circular); changed to 'con thờ cha mẹ hết lòng, kính trọng bề trên' (hvdic Thiều Chửu: 'Thảo, con thờ cha mẹ hết lòng gọi là hiếu'; 'bề trên' kept from the printed gloss).",
+   "Printed English 'PIOUS (PARENT)' presented as 'Pious toward one's parents; filial piety.' (his parenthesis '(PARENT)' expanded to 'toward one's parents'; 'filial piety' added from Wiktionary 'hiếu (filial piety)').",
+   "needs family knowledge: On what occasions, and by whom, is Hiếu 孝 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Respect parents",
+  "usage": {
+   "vi": "Chữ nhắc con cái hiếu kính, hết lòng với cha mẹ.",
+   "en": "A reminder for children to honour and care for their parents."
+  }
+ },
+ {
+  "id": "DT-22",
+  "meaning_vi": "nhịn, chịu đựng",
+  "meaning_en": "Patience; endurance.",
+  "literal_en": "nhẫn (to endure)",
+  "tourist_explanation": "Nhẫn means patience and endurance.",
+  "cultural_note": {
+   "en": "The Thiều Chửu dictionary gives kiên nhẫn (to persist in a hard task until it is done) as an example. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu dẫn kiên nhẫn (làm việc khó khăn cũng cố làm cho được) làm ví dụ. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FCD.json",
+    "quote": "1. chịu đựng, nhẫn nhịn"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "nhịn, chịu đựng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FCD.json",
+    "quote": "1. chịu đựng, nhẫn nhịn"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "PATIENCE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FCD.json",
+    "quote": "1. chịu đựng, nhẫn nhịn"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FCD.json",
+    "quote": "như làm việc khó khăn cũng cố làm cho được gọi là kiên nhẫn 堅忍"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'PATIENCE' presented as 'Patience; endurance.' ('endurance' added from hvdic '1. chịu đựng, nhẫn nhịn' and the printed Vietnamese 'chịu đựng').",
+   "needs family knowledge: On what occasions, and by whom, is Nhẫn 忍 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Patience",
+  "usage": {
+   "vi": "Chữ nhắc về sự nhẫn nại, biết nhịn và chịu đựng.",
+   "en": "A reminder to be patient and to endure."
+  }
+ },
+ {
+  "id": "DT-23",
+  "meaning_vi": "siêng năng, chăm chỉ làm",
+  "meaning_en": "Industrious, hard-working; diligent.",
+  "literal_en": "cần (diligent)",
+  "tourist_explanation": "Cần means diligence: working hard and steadily.",
+  "cultural_note": {
+   "en": "The Trần Văn Chánh dictionary (a Chinese–Vietnamese dictionary) gives cần học 勤學 (to study diligently) as an example of this sense. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Trần Văn Chánh (từ điển Hán–Việt) nêu ví dụ cần học 勤學 (chăm chỉ học tập) cho nghĩa này. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-52E4.json",
+    "quote": "① Siêng."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "siêng năng, chăm chỉ làm (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-52E4.json",
+    "quote": "① Siêng."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "LABORIOUS, INDUSTRIOUS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-52E4.json",
+    "quote": "cần (diligent; to assist; work, duty; servant)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-52E4.json",
+    "quote": "① Siêng."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-52E4.json",
+    "quote": "cần (diligent; to assist; work, duty; servant)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-52E4.json",
+    "quote": "① Chăm, chăm chỉ, siêng năng: 勤學 Chăm chỉ học tập"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'LABORIOUS, INDUSTRIOUS' presented as 'Industrious, hard-working; diligent.' ('laborious' dropped because today it mostly describes a tiring task rather than a person; 'diligent' from Wiktionary 'cần (diligent; ...)').",
+   "needs family knowledge: On what occasions, and by whom, is Cần 勤 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Hard work",
+  "usage": {
+   "vi": "Chữ nhắc siêng năng, chăm chỉ; hợp với học trò và người làm việc.",
+   "en": "A reminder to work hard and steadily; it suits students and working people."
+  }
+ },
+ {
+  "id": "DT-24",
+  "meaning_vi": "yên lặng, yên ổn",
+  "meaning_en": "Keep a cool head; calm, quiet.",
+  "literal_en": "tĩnh (still, quiet)",
+  "tourist_explanation": "Tĩnh means calm and quiet; keeping a cool head.",
+  "cultural_note": {
+   "en": "The Thiều Chửu dictionary says that in Buddhism, sitting in silence and gathering the mind without thought, in order to see the truth clearly, is called tĩnh. The character is printed in the form 静; the dictionary entry is under the traditional form 靜. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu ghi nhà Phật có môn tham thiền, ngồi yên lặng, thu nhiếp tinh thần, không tư lự để xét tỏ chân lí, gọi là tĩnh. Chữ được in dạng 静; mục từ điển ghi ở dạng phồn thể 靜. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-975C.json",
+    "quote": "② Yên tĩnh, không có tiếng động."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "yên lặng, yên ổn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-975C.json",
+    "quote": "② Yên tĩnh, không có tiếng động."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "KEEP ONES HEAD COOL (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-975C.json",
+    "quote": "② Yên tĩnh, không có tiếng động."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-975C.json",
+    "quote": "Nhà Phật có môn tham thiền, cứ ngồi yên lặng, thu nhiếp cả tinh thần lại không tư lự gì để xét tỏ chân lí gọi là tĩnh"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'KEEP ONES HEAD COOL' changed to the idiom 'Keep a cool head' ('calm, quiet' added from hvdic '② Yên tĩnh, không có tiếng động').",
+   "needs family knowledge: On what occasions, and by whom, is Tĩnh 静 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Calm",
+  "usage": {
+   "vi": "Chữ nhắc giữ đầu óc bình tĩnh, lòng yên ổn.",
+   "en": "A reminder to keep a calm mind and a quiet heart."
+  }
+ },
+ {
+  "id": "DT-25",
+  "meaning_vi": "của cải, tiền bạc",
+  "meaning_en": "Wealth; money and property.",
+  "literal_en": "tài (wealth)",
+  "tourist_explanation": "Tài (財) means wealth: money and property.",
+  "cultural_note": {
+   "en": "The Nguyễn Quốc Hùng dictionary cites a line of Đoạn trường tân thanh (a classic Vietnamese poem): 'lòng trọng nghĩa khinh tài xiết bao' (how deeply one honours righteousness and scorns wealth). The page prints the title 'Tiền Tài' (money and wealth) with this single character. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Nguyễn Quốc Hùng dẫn câu trong Đoạn trường tân thanh: 'lòng trọng nghĩa khinh tài xiết bao'. Trang in nhan đề 'Tiền Tài' với một chữ này. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8CA1.json",
+    "quote": "Của, là một tiếng gọi tất cả các thứ của cải như tiền nong đồ đạc nhà cửa ruộng đất"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "Tiền Tài (printed title; no gloss printed)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8CA1.json",
+    "quote": "Của, là một tiếng gọi tất cả các thứ của cải như tiền nong đồ đạc nhà cửa ruộng đất"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "HAVE MONEY ON ONE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8CA1.json",
+    "quote": "Của, là một tiếng gọi tất cả các thứ của cải như tiền nong đồ đạc nhà cửa ruộng đất"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8CA1.json",
+    "quote": "mà lòng trọng nghĩa khinh tài xiết bao"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "No Vietnamese gloss is printed; 'của cải, tiền bạc' is taken from hvdic ('Chỉ chung của cải tiền bạc'; Thiều Chửu 'Của ... tiền nong'). Printed English 'HAVE MONEY ON ONE' replaced by 'Wealth; money and property'.",
+   "needs family knowledge: On what occasions, and by whom, is Tài 財 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Wealth",
+  "usage": {
+   "vi": "Lời chúc có của cải, tiền bạc; người đi làm thường xin tài lộc.",
+   "en": "A wish for wealth and money; people who work often ask for good fortune in wealth."
+  }
+ },
+ {
+  "id": "DT-26",
+  "meaning_vi": "năng lực, sự giỏi giang",
+  "meaning_en": "A person of talent; talent, ability.",
+  "literal_en": "tài (talent)",
+  "tourist_explanation": "Tài (才) means talent: skill and ability.",
+  "cultural_note": {
+   "en": "The Nguyễn Quốc Hùng dictionary cites a line of Đoạn trường tân thanh (a classic Vietnamese poem): 'Có tài mà cậy chi tài, chữ Tài liền với chữ Tai một vần' (do not rely on talent, since the word for talent rhymes with the word for misfortune). The page prints the title 'Tài năng' (talent) with this single character. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Nguyễn Quốc Hùng dẫn câu trong Đoạn trường tân thanh: 'Có tài mà cậy chi tài, chữ Tài liền với chữ Tai một vần'. Trang in nhan đề 'Tài năng' với một chữ này. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-624D.json",
+    "quote": "làm việc giỏi gọi là tài"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "Tài năng (printed title; no gloss printed)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-624D.json",
+    "quote": "làm việc giỏi gọi là tài"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "A PESSON OF TALANT (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-624D.json",
+    "quote": "tài (ability; talent)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-624D.json",
+    "quote": "làm việc giỏi gọi là tài"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-624D.json",
+    "quote": "tài (ability; talent)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-624D.json",
+    "quote": "Có tài mà cậy chi tài, chữ Tài liền với chữ Tai một vần"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "No Vietnamese gloss is printed; 'năng lực, sự giỏi giang' is taken from hvdic ('Sự giỏi giang'; Thiều Chửu 'làm việc giỏi gọi là tài'). Printed English 'A PESSON OF TALANT' corrected to 'A person of talent'.",
+   "needs family knowledge: On what occasions, and by whom, is Tài 才 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Talent",
+  "usage": {
+   "vi": "Lời chúc có tài năng, giỏi giang.",
+   "en": "A wish for talent and ability."
+  }
+ },
+ {
+  "id": "DT-27",
+  "meaning_vi": "xuôi theo, suôn sẻ",
+  "meaning_en": "Smooth and favourable; advantage.",
+  "literal_en": "thuận (to follow, smooth)",
+  "tourist_explanation": "Thuận means smooth and favourable: going along with something rather than against it.",
+  "cultural_note": {
+   "en": "The Nguyễn Quốc Hùng dictionary gives the saying 'Thuận buồm xuôi gió' (favourable sail, following wind: smooth sailing). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Nguyễn Quốc Hùng dẫn thành ngữ 'Thuận buồm xuôi gió'. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9806.json",
+    "quote": "1. suôn sẻ"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "thuận theo, thuận lợi (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9806.json",
+    "quote": "1. suôn sẻ"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "quote": "ADVANTAGE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9806.json",
+    "quote": "1. suôn sẻ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9806.json",
+    "quote": "Thuận bườm xuôi gió"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed Vietnamese gloss 'thuận theo, thuận lợi' contains the headword (circular); changed to 'xuôi theo, suôn sẻ' (hvdic: 'suôn sẻ'; 'Xuôi theo, không trái nghịch').",
+   "The source (hvdic, Nguyễn Quốc Hùng) prints the saying as 'Thuận bườm xuôi gió' (typo for buồm, sail); published text gives 'Thuận buồm xuôi gió', the quote stays verbatim.",
+   "Printed English 'ADVANTAGE' presented as 'Smooth and favourable; advantage.' ('smooth and favourable' made first (hvdic '1. suôn sẻ'; 'Xuôi theo, không trái nghịch'), 'advantage' kept second).",
+   "needs family knowledge: On what occasions, and by whom, is Thuận 順 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Smooth",
+  "usage": {
+   "vi": "Lời chúc mọi việc suôn sẻ, thuận lợi.",
+   "en": "A wish for things to go smoothly and in your favour."
+  }
+ }
+]

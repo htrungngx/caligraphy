@@ -1,0 +1,18 @@
+{
+ "id": "B-25",
+ "meaning_ok": false,
+ "meaning_issue": "Wrong sense chosen for 順. literal_en and tourist_explanation gloss thuận as 'smooth, favorable / smooth, agreeable' (hvdic 9806 sense 1 'suôn sẻ'), but in 孝順 the sense is 'to follow, obey'. hvdic's own word page says 'thuận tòng ý chí cha mẹ' and NQH 'biết vâng lời', and 9806 lists '2. thuận theo, hàng phục'. A visitor is told filial piety + 'smooth', which misrepresents the word. Meanings and flags are otherwise correct ('DUTIFUN TO MIENTS' read as 'dutiful to parents' is fair).",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "literal_en": "hiếu (filial piety) + thuận (to follow, to obey)",
+  "tourist_explanation": "The word means filial and dutiful toward one's parents. The first syllable hiếu means filial piety; the second, thuận, means to follow or obey.",
+  "evidence": "Replace the literal_en and cultural_note items quoting hvdic 9806 '1. suôn sẻ' with the same file's '2. thuận theo, hàng phục'.",
+  "cultural_note.en": "Optional: hvdic (Nguyễn Quốc Hùng) also gives 'Hết lòng với cha mẹ và biết vâng lời' (devoted to one's parents and obedient), which supports the 'vâng lời' in meaning_vi."
+ },
+ "checked_by": "opus"
+}

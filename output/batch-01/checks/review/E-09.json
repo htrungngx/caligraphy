@@ -1,0 +1,15 @@
+{
+ "id": "E-09",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 failure fixed: meaning_en is now 'Glory and good fortune; an honour, a privilege.' The second Wiktionary quote 'honored thanks to betowed privilege' carries Wiktionary's own typo; it is verbatim, but it adds nothing and could be dropped."
+ },
+ "checked_by": "opus"
+}

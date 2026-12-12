@@ -1,0 +1,15 @@
+{
+ "id": "DT-45",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 fix confirmed: the flag quotes his 'GOOD OMEN' and the new 'Good omen; blessing.'; Thiều Chửu sense ③ 'Phúc lành' is in w-7965.json. Optional: also say that 'blessing' matches his printed Vietnamese 'phúc lành'."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "TN-08",
+  "chars": [
+    {
+      "order": 1,
+      "char": "一",
+      "codepoint": "U+4E00",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "帆",
+      "codepoint": "U+5E06",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "風",
+      "codepoint": "U+98A8",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 4,
+      "char": "順",
+      "codepoint": "U+9806",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "DT-10",
+ "meaning_ok": false,
+ "meaning_issue": "meaning_vi 'ý chí' contains the headword chí (circular, rule 3), while the same draft de-circularised DT-02/06/12/13/21/27. Printed gloss must be replaced and flagged.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_vi": "lòng quyết tâm hướng về một mục đích",
+  "flags (add)": "Printed Vietnamese gloss 'ý chí' contains the headword (circular); changed to 'lòng quyết tâm hướng về một mục đích' (hvdic Thiều Chửu: 'Chí, nơi để tâm vào đấy gọi là chí'; Wiktionary 'will; resolve; volition; determination').",
+  "note": "'Fortitude' (printed) is closer to 'endurance' than to 志 'will, aspiration'; keeping it first is acceptable as his wording, but 'Will, resolve, aspiration (printed: fortitude)' would be more accurate."
+ },
+ "checked_by": "opus"
+}

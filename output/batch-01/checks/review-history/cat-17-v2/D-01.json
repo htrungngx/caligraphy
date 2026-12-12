@@ -1,0 +1,39 @@
+{
+ "id": "D-01",
+ "meaning_ok": false,
+ "meaning_issue": "Senses are right, but two VNPF quotes don't state any meaning (rule 1). vnpf/675C is quoted only by its context 'đỗ quyên; đỗ trọng; đỗ xe; thi đỗ', which lists a bird, a tree, parking and passing an exam. vnpf/9054 is quoted only by 'diễn đạt; đỗ đạt; phát đạt'. Each row's English field ('to pass the examination'; 'to express; to pass; to develop') is what supports the claim and has to be in the quote. As cited, meaning_vi has only one source that states the sense (the catalog). The rows for 杜 and 達 are VNPF rows for different characters, so they count as one source.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Tiền Phong 2011 is generalised. The article says the customers were mainly young people about to sit the university entrance exam (kì thi tuyển sinh đại học), on a street near (gần) Văn Miếu nicknamed phố ông đồ. The note says 'students and exam candidates ... before their exams', and the vi text adds 'các bạn học trò', which the source doesn't say. No evidence quote supports the who/when part. The Tuổi Trẻ sentence says the fair was 'held ... on the second day of Tết'. In fact the article reports from Mùng 2 Tết, and the fair runs to the 12th day of the first month. Hồ Văn is left unglossed in English (rule 8). The Nôm/Hán description of 杜 and 達 is correct and sourced.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence[meaning_vi vnpf 675C].quote": "\"reading\": \"đỗ\", \"context\": \"đỗ quyên; đỗ trọng; đỗ xe; thi đỗ\", \"english\": \"... to park; to pass the examination\"",
+  "evidence[meaning_en vnpf 9054].quote": "\"reading\": \"đạt\", \"context\": \"diễn đạt; đỗ đạt; phát đạt\", \"english\": \"to express; to pass; to develop\"",
+  "cultural_note.en": "A 2011 report in the newspaper Tiền Phong describes a street near the Temple of Literature (Văn Miếu) in Hanoi, nicknamed 'the street of the ông đồ' (traditional calligraphy scholars). There, young people about to sit the university entrance exam asked for words such as Đỗ đạt, Đăng khoa or Đậu. On the second day of Tết (Lunar New Year) 2025, at the Spring Calligraphy Fair (Hội chữ Xuân) by Hồ Văn, the lake in front of the Temple of Literature, a calligrapher said that children ask for words of success and exam-passing (thành công, đỗ đạt). The phrase mixes scripts: đạt 達 is a Sino-Vietnamese (Hán) character, while đỗ 杜 is a Nôm use of a Chinese character. It is borrowed for the sound of the Vietnamese word đỗ, 'to pass an exam', not for its Chinese meaning (a kind of pear tree; to block).",
+  "cultural_note.vi": "Một bài báo Tiền Phong năm 2011 kể rằng ở con phố gần Văn Miếu – Quốc Tử Giám (Hà Nội) mà nhiều người gọi là phố ông đồ, khách chủ yếu là các bạn trẻ sắp thi tuyển sinh đại học, và nhiều bạn xin chữ Đỗ đạt, Đăng khoa, Đậu. Mùng 2 Tết năm 2025, tại Hội chữ Xuân ở Hồ Văn (Văn Miếu – Quốc Tử Giám), một ông đồ cho biết các bạn nhỏ xin chữ thành công, đỗ đạt. Cụm từ này kết hợp hai loại chữ: đạt 達 là chữ Hán (âm Hán Việt), còn đỗ 杜 là chữ Hán được dùng theo lối chữ Nôm, mượn âm để ghi từ đỗ (thi đỗ) của tiếng Việt, không mang nghĩa Hán (cây đỗ, một loài lê; lấp, ngăn chặn).",
+  "evidence[+cultural_note]": [
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/tienphong-si-tu-xin-chu-2011-review.md",
+    "quote": "Khách hàng chủ yếu là các bạn trẻ, sẽ tham gia kì thi tuyển sinh đại học."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/tienphong-si-tu-xin-chu-2011-review.md",
+    "quote": "con phố gần Văn Miếu – Quốc Tử Giám mà nhiều người quen gọi là phố ông đồ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/tuoitre-hoi-chu-xuan-2025-review.md",
+    "quote": "Mùng 2 Tết, tại Hội chữ Xuân 2025, rất đông người dân, du khách đã đến để xin chữ ông đồ."
+   }
+  ],
+  "note": "'the lake in front of the Temple of Literature' is general knowledge, not in the cited article, which says only 'Hồ Văn (Văn Miếu Quốc Tử Giám)'. If no source is added for it, gloss Hồ Văn as 'Hồ Văn (Văn Lake), part of the Temple of Literature site'."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "D-34",
+  "chars": [
+    {
+      "order": 1,
+      "char": "忠",
+      "codepoint": "U+5FE0",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "義",
+      "codepoint": "U+7FA9",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg"
+  ]
+}

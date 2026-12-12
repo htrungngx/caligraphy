@@ -1,0 +1,17 @@
+{
+ "id": "D-26",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "Rule 8: the English cultural_note quotes the Vietnamese line 'Đã dày phúc hậu lai bền hiển vinh' with no English rendering. Also, 'lai' is hvdic's spelling; the line normally reads 'lại'. The quote is verbatim, but a published line should not carry a likely typo without comment.",
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "...a line from the Vietnamese verse tale Hoa Tiên: \"Đã dày phúc hậu lai bền hiển vinh\" (rich in blessings, and lasting in honour).",
+  "flags": "Add: hvdic prints 'lai' where the Hoa Tiên line is normally 'lại'; quoted as printed by hvdic.",
+  "note": "Widening his 'LONGTERM FOR TUNE' (có phúc dày) to include 'kindly and good-natured' is justified by hvdic and Wiktionary, and it is flagged."
+ },
+ "checked_by": "opus"
+}

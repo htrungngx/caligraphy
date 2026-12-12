@@ -1,0 +1,15 @@
+{
+ "id": "DT-71",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "tourist_explanation": "Optional: 'This Gia is 嘉 (good, fine), not 家 (family).' Visitors often know gia as 'family'. Add it only with a cited source for 家 gia."
+ },
+ "checked_by": "opus"
+}

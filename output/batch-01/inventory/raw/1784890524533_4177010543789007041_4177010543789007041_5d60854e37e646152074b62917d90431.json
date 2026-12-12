@@ -1,0 +1,85 @@
+{
+ "file": "1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": "3",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 19,
+   "reading": "Hiền",
+   "gloss_vi": "người có đức hạnh, tài năng",
+   "english": "TALENTED AND RIGHTOUS",
+   "char_count": 1,
+   "position": "r1c1"
+  },
+  {
+   "number": 20,
+   "reading": "Thiện",
+   "gloss_vi": "việc tốt lành, người có đức hạnh",
+   "english": "GOOD KIND",
+   "char_count": 1,
+   "position": "r1c2"
+  },
+  {
+   "number": 21,
+   "reading": "Hiếu",
+   "gloss_vi": "hiếu thảo với bề trên",
+   "english": "PIOUS (PARENT)",
+   "char_count": 1,
+   "position": "r1c3"
+  },
+  {
+   "number": 22,
+   "reading": "Nhẫn",
+   "gloss_vi": "nhịn, chịu đựng",
+   "english": "PATIENCE",
+   "char_count": 1,
+   "position": "r2c1"
+  },
+  {
+   "number": 23,
+   "reading": "Cần",
+   "gloss_vi": "siêng năng, chăm chỉ làm",
+   "english": "LABORIOUS, INDUSTRIOUS",
+   "char_count": 1,
+   "position": "r2c2"
+  },
+  {
+   "number": 24,
+   "reading": "Tĩnh",
+   "gloss_vi": "yên lặng, yên ổn",
+   "english": "KEEP ONES HEAD COOL",
+   "char_count": 1,
+   "position": "r2c3"
+  },
+  {
+   "number": 25,
+   "reading": "Tiền Tài",
+   "gloss_vi": null,
+   "english": "HAVE MONEY ON ONE",
+   "char_count": 1,
+   "position": "r3c1"
+  },
+  {
+   "number": 26,
+   "reading": "Tài năng",
+   "gloss_vi": null,
+   "english": "A PESSON OF TALANT",
+   "char_count": 1,
+   "position": "r3c2"
+  },
+  {
+   "number": 27,
+   "reading": "Thuận",
+   "gloss_vi": "thuận theo, thuận lợi",
+   "english": "ADVANTAGE",
+   "char_count": 1,
+   "position": "r3c3"
+  }
+ ],
+ "partial_entries_visible": null,
+ "legibility": "good",
+ "legibility_notes": "Entries 25, 26 have no gloss. Note 25 Tiền Tài is 1 char (財) and 26 Tài năng is 1 char (才) as printed."
+}

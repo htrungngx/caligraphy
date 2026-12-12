@@ -1,0 +1,17 @@
+{
+ "id": "DT-26",
+ "chars": [
+  {
+   "order": 1,
+   "char": "才",
+   "codepoint": "U+624D",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg"
+ ]
+}

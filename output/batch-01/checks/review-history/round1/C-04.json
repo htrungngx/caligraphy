@@ -1,0 +1,15 @@
+{
+ "id": "C-04",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "None required. The Zuo Commentary quotation (Tào Quế luận chiến) and its rendering are faithful to hvdic w-52C7-6C23; meaning_en keeps his 'STRONG WILL' and adds the dictionary 'courage'."
+ },
+ "checked_by": "opus"
+}

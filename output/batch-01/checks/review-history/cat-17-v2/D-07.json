@@ -1,0 +1,28 @@
+{
+ "id": "D-07",
+ "meaning_ok": true,
+ "meaning_issue": "Acceptable under the Nôm allowance: VNPF 𡤟 'good, well, fine, skilled' plus the catalog 'học tốt'. A stronger quote exists in the same Wiktionary file: qn-giỏi sense 2, '(education, of a student or their achievements ...) \"very good\"'. Cite it for meaning_en.",
+ "english_ok": true,
+ "english_issue": "Minor: his 'GOOD LEARNER' could stay closer: 'Good at learning; a good learner/student.'",
+ "cultural_ok": false,
+ "cultural_issue": "The note says the fair was 'held at Hồ Văn ... on the second day of Tết'. In fact the article reports from Mùng 2 Tết, and the fair runs to the 12th day of the first month. Hồ Văn is unglossed (rule 8). The script description (học 學 Hán, giỏi 𡤟 Nôm) is correct. Cite resolved/cat-17.json for the Nôm status, not the bare VNPF 'char' field.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "On the second day of Tết (Lunar New Year) 2025, at the Spring Calligraphy Fair (Hội chữ Xuân) by Hồ Văn (Văn Lake), part of the Temple of Literature (Văn Miếu – Quốc Tử Giám) site in Hanoi, a calligrapher said that children ask for words of success and exam-passing, and that some also ask for Học giỏi. The phrase mixes scripts: học 學 is a Sino-Vietnamese (Hán) character, while giỏi 𡤟 is a Nôm character.",
+  "cultural_note.vi": "Mùng 2 Tết năm 2025, tại Hội chữ Xuân ở Hồ Văn (Văn Miếu – Quốc Tử Giám, Hà Nội), một ông đồ cho biết các bạn nhỏ xin chữ thành công, đỗ đạt, và cũng có bạn xin chữ học giỏi. Cụm từ kết hợp hai loại chữ: học 學 là chữ Hán (âm Hán Việt), còn giỏi 𡤟 là chữ Nôm.",
+  "evidence[+meaning_en]": {
+   "field": "meaning_en",
+   "source": "wiktionary",
+   "ref": "reference/wiktionary/parsed/qn-gi%E1%BB%8Fi.json",
+   "quote": "(education, of a student or their achievements, of a diploma) \"very good\""
+  },
+  "evidence[cultural_note vnpf char]": {
+   "field": "cultural_note",
+   "source": "resolved",
+   "ref": "output/batch-01/resolved/cat-17.json",
+   "quote": "\"char\": \"𡤟\", ... \"script\": \"nom\""
+  }
+ },
+ "checked_by": "opus"
+}

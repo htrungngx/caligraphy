@@ -1,0 +1,18 @@
+{
+ "id": "D-03",
+ "meaning_ok": false,
+ "meaning_issue": "Sense is correct: hvdic word entry and catalog. But meaning_en cites wiktionary/597D.json and 5B78.json, which are single-character glosses, so that breaks rule 1. Remove them. The hvdic word entry plus the catalog already give 2 sources. Also, literal_en cites only hiếu, so add the học gloss (wiktionary 5B78 'học (to learn, to study)').",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Overclaim: 'The phrase comes from the Analects' (vi: 'có từ sách Luận Ngữ') states an origin. hvdic cites the Analects only as an example of the word in use. 'Confucius praises Kong Wenzi' is also not what the cited text says. hvdic gives the line as the reason Khổng Văn Tử, an official of the state of Wei, received the posthumous name Văn. The speaker isn't named in the cited source. 'Công Dã Tràng' needs to be marked as a chapter (thiên). 'Kong Wenzi' should also give the Vietnamese form, Khổng Văn Tử. A stale flag about 'hee-yoh' doesn't match the current output 'hyew'.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence[-]": "meaning_en wiktionary 597D.json and 5B78.json (character level); move 5B78 to literal_en",
+  "cultural_note.en": "The word appears in the Analects (Luận Ngữ), chapter Công Dã Tràng: Khổng Văn Tử (Kong Wenzi), an official of the state of Wei, was given the posthumous name Văn ('cultured') because he was 'quick-witted and fond of learning, and not ashamed to ask those below him' (敏而好學，不恥下問).",
+  "cultural_note.vi": "Từ này có trong sách Luận Ngữ, thiên Công Dã Tràng: Khổng Văn Tử, một đại phu nước Vệ, được đặt tên thụy là Văn vì 'mẫn nhi hiếu học, bất sỉ hạ vấn' (敏而好學，不恥下問), tức thông minh, ham học, không thẹn hỏi người kém mình.",
+  "flags[-]": "remove the 'hee-yoh' pronunciation flag (fixed by the amendment: hyew)"
+ },
+ "checked_by": "opus"
+}

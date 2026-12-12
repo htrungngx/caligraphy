@@ -1,0 +1,17 @@
+{
+ "id": "DT-37",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "cultural_note.en adds 'written 忄 when it stands on the left side of a character'. The cited NQH line only says 'Cũng viết là 忄' (also written 忄); the position claim is not in any cited source, and the Vietnamese note does not make it, so en and vi diverge.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "The Nguyễn Quốc Hùng dictionary (on hvdic.thivien.net) notes that 心 is also the name of a Chinese radical (bộ Tâm, the 'heart' component), also written 忄. This is a single Hán (Sino-Vietnamese) character.",
+  "note": "Better cultural content, same file (NQH): the line from Truyện Kiều (The Tale of Kiều) 'Chữ Tâm kia mới bằng ba chữ tài' (the word Tâm, heart, is worth three times the word tài, talent). Cite it verbatim if used.",
+  "tourist_explanation": "Tâm means heart and mind."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "D-31",
+  "chars": [
+    {
+      "order": 1,
+      "char": "緣",
+      "codepoint": "U+7DE3",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "Silk radical drawn as cursive 纟-like with no visible 小 dots; printed shape could equally be 缘 U+7F18"
+    },
+    {
+      "order": 2,
+      "char": "来",
+      "codepoint": "U+6765",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "Printed form is 来 (丷 under top stroke), not 來 U+4F86"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg"
+  ]
+}

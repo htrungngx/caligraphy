@@ -1,0 +1,15 @@
+{
+ "id": "DT-52",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "pronunciation_note": "Style (vnphon): 'bow' can be read as in 'bow tie'."
+ },
+ "checked_by": "opus"
+}

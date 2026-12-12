@@ -1,0 +1,25 @@
+{
+  "id": "D-01",
+  "chars": [
+    {
+      "order": 1,
+      "char": "杜",
+      "codepoint": "U+675C",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "達",
+      "codepoint": "U+9054",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg"
+  ]
+}

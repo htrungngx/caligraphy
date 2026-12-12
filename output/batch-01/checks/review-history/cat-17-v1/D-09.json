@@ -1,0 +1,20 @@
+{
+ "id": "D-09",
+ "meaning_ok": false,
+ "meaning_issue": "志高 chí cao has no word-level attestation: hvdic and Wiktionary 志高 both return nothing, and there is no qn 'chí cao' page. The meaning rests on the characters' senses plus the grandfather's gloss 'Ý chí cao cả', but the draft doesn't mark it as the family's sense. The cited refs are per-character only.",
+ "english_ok": false,
+ "english_issue": "The grandfather wrote 'NOBLE WILL'. The draft replaces it with 'Noble aspiration; lofty ambition' while its own flag admits that 'noble aspiration' is the looser rendering. Keep his sense first.",
+ "cultural_ok": false,
+ "cultural_issue": "The cultural note is a placeholder. The tourist explanation's 'It encourages young people to aim high' implies an audience that no source gives.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Noble will; lofty aspiration.",
+  "tourist_explanation": "A wish for a high and noble will: to aim high in life.",
+  "cultural_note.en": "In this catalog, Chí cao belongs to the section on study and diligence, next to Ý chí (will) and Kiên chí (firm will).",
+  "cultural_note.vi": "Trong bộ chữ này, Chí cao thuộc mục Học hành thi cử – Cần mẫn thành công, cùng với Ý chí và Kiên chí.",
+  "flags": "Replace the first flag with: 'Compound 志高 not found as a dictionary word (hvdic, Wiktionary); meaning follows the grandfather's gloss Ý chí cao cả and the characters' senses (志 will, 高 high).'",
+  "evidence": "meaning_vi: hvdic/5FD7.json, hvdic/9AD8.json, grandfather's printed gloss; meaning_en: wiktionary/9AD8.json (cao high), vnpf/5FD7.json (chí will). Drop unihan."
+ },
+ "checked_by": "opus"
+}

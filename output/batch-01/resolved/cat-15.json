@@ -1,0 +1,625 @@
+[
+ {
+  "id": "C-01",
+  "page": "cat-15",
+  "number": 1,
+  "reading": "Diên thọ",
+  "characters": [
+   {
+    "char": "延",
+    "codepoint": "U+5EF6",
+    "reading": "diên",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "壽",
+    "codepoint": "U+58FD",
+    "reading": "thọ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Diên thọ",
+   "gloss_vi": "chúc sống lâu",
+   "english": "HICH LONG LIFE",
+   "english_pass_a": "HICH LONG LIFE",
+   "gloss_vi_pass_a": "(chúc sống lâu)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+    "box": [
+     250,
+     235,
+     85,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-15"
+   },
+   {
+    "image": "1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg",
+    "kind": "catalog",
+    "page": "cat-15",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 延 (diên) 壽 (thọ)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-02",
+  "page": "cat-15",
+  "number": 2,
+  "reading": "Trường thọ",
+  "characters": [
+   {
+    "char": "長",
+    "codepoint": "U+9577",
+    "reading": "trường",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "壽",
+    "codepoint": "U+58FD",
+    "reading": "thọ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Trường thọ",
+   "gloss_vi": "chúc sống lâu",
+   "english": "TO BE LONG LIVED",
+   "english_pass_a": "TO BE LONG LIVED",
+   "gloss_vi_pass_a": "(chúc sống lâu)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+    "box": [
+     495,
+     240,
+     85,
+     175
+    ],
+    "kind": "catalog",
+    "page": "cat-15"
+   },
+   {
+    "image": "1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg",
+    "kind": "catalog",
+    "page": "cat-15",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 長 (trường) 壽 (thọ)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-03",
+  "page": "cat-15",
+  "number": 3,
+  "reading": "Khánh Thọ",
+  "characters": [
+   {
+    "char": "慶",
+    "codepoint": "U+6176",
+    "reading": "khánh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "壽",
+    "codepoint": "U+58FD",
+    "reading": "thọ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Khánh Thọ",
+   "gloss_vi": "mừng thọ sống lâu",
+   "english": "CELEBRATING LONGEVITY",
+   "english_pass_a": "CELEBRATING LONGEVITY",
+   "gloss_vi_pass_a": "(mừng thọ sống lâu)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+    "box": [
+     730,
+     245,
+     85,
+     170
+    ],
+    "kind": "catalog",
+    "page": "cat-15"
+   },
+   {
+    "image": "1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg",
+    "kind": "catalog",
+    "page": "cat-15",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 慶 (khánh) 壽 (thọ)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-04",
+  "page": "cat-15",
+  "number": 4,
+  "reading": "Dũng khí",
+  "characters": [
+   {
+    "char": "勇",
+    "codepoint": "U+52C7",
+    "reading": "dũng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "氣",
+    "codepoint": "U+6C23",
+    "reading": "khí",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Dũng khí",
+   "gloss_vi": "chí khí mạnh mẽ",
+   "english": "STRONG WILL",
+   "english_pass_a": "STRONG WILL",
+   "gloss_vi_pass_a": "(chí khí mạnh mẽ)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+    "box": [
+     245,
+     555,
+     90,
+     185
+    ],
+    "kind": "catalog",
+    "page": "cat-15"
+   },
+   {
+    "image": "1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg",
+    "kind": "catalog",
+    "page": "cat-15",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 勇 (dũng) 氣 (khí)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-05",
+  "page": "cat-15",
+  "number": 5,
+  "reading": "Dũng cảm",
+  "characters": [
+   {
+    "char": "勇",
+    "codepoint": "U+52C7",
+    "reading": "dũng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "敢",
+    "codepoint": "U+6562",
+    "reading": "cảm",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Dũng cảm",
+   "gloss_vi": "mạnh dạn, dám làm",
+   "english": "PROPENIY AND PAOFIT",
+   "english_pass_a": "PROPENIY AND PAOFIT",
+   "gloss_vi_pass_a": "(mạnh dạn, dám làm)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+    "box": [
+     495,
+     555,
+     85,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-15"
+   },
+   {
+    "image": "1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg",
+    "kind": "catalog",
+    "page": "cat-15",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 勇 (dũng) 敢 (cảm). Printed English does not match the meaning (apparently misprinted)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-06",
+  "page": "cat-15",
+  "number": 6,
+  "reading": "Dũng mãnh",
+  "characters": [
+   {
+    "char": "勇",
+    "codepoint": "U+52C7",
+    "reading": "dũng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "猛",
+    "codepoint": "U+731B",
+    "reading": "mãnh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Dũng mãnh",
+   "gloss_vi": "mạnh mẽ",
+   "english": "BRVE AND STRONG",
+   "english_pass_a": "BRVE AND STRONG",
+   "gloss_vi_pass_a": "(mạnh mẽ)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+    "box": [
+     740,
+     555,
+     80,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-15"
+   },
+   {
+    "image": "1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg",
+    "kind": "catalog",
+    "page": "cat-15",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 勇 (dũng) 猛 (mãnh)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-07",
+  "page": "cat-15",
+  "number": 7,
+  "reading": "Chí Khí",
+  "characters": [
+   {
+    "char": "志",
+    "codepoint": "U+5FD7",
+    "reading": "chí",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "氣",
+    "codepoint": "U+6C23",
+    "reading": "khí",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Chí Khí",
+   "gloss_vi": "có ý chí mạnh mẽ",
+   "english": "STRONG WILL",
+   "english_pass_a": "STRONG WILL",
+   "gloss_vi_pass_a": "(có ý chí mạnh mẽ)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+    "box": [
+     230,
+     865,
+     95,
+     205
+    ],
+    "kind": "catalog",
+    "page": "cat-15"
+   },
+   {
+    "image": "1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg",
+    "kind": "catalog",
+    "page": "cat-15",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 志 (chí) 氣 (khí)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-08",
+  "page": "cat-15",
+  "number": 8,
+  "reading": "Bản lĩnh",
+  "characters": [
+   {
+    "char": "本",
+    "codepoint": "U+672C",
+    "reading": "bản",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "領",
+    "codepoint": "U+9818",
+    "reading": "lĩnh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Bản lĩnh",
+   "gloss_vi": "bản thân vững vãng",
+   "english": "SKILL AND SPIRIT",
+   "english_pass_a": "SKILL AND SPIRIT",
+   "gloss_vi_pass_a": "(bản thân vững vãng)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+    "box": [
+     490,
+     865,
+     95,
+     205
+    ],
+    "kind": "catalog",
+    "page": "cat-15"
+   },
+   {
+    "image": "1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg",
+    "kind": "catalog",
+    "page": "cat-15",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 本 (bản) 領 (lĩnh)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "C-09",
+  "page": "cat-15",
+  "number": 9,
+  "reading": "Hào kiệt",
+  "characters": [
+   {
+    "char": "豪",
+    "codepoint": "U+8C6A",
+    "reading": "hào",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "傑",
+    "codepoint": "U+5091",
+    "reading": "kiệt",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hào kiệt",
+   "gloss_vi": "người có chí lớn tài cao",
+   "english": "A PERSON WITH GREAT WILL AND TALENT",
+   "english_pass_a": "A PERSON WITH GREAT WILL AND TALENT",
+   "gloss_vi_pass_a": "(người có chí lớn tài cao)"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+    "box": [
+     745,
+     865,
+     90,
+     195
+    ],
+    "kind": "catalog",
+    "page": "cat-15"
+   },
+   {
+    "image": "1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg",
+    "kind": "catalog",
+    "page": "cat-15",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical, read top to bottom: 豪 (hào) 傑 (kiệt)."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

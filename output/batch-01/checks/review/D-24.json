@@ -1,0 +1,15 @@
+{
+ "id": "D-24",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Checked: the VOH full text of Truyện Kiều also reads 'Thông minh vốn sẵn tư trời' (the portrait of Thúy Kiều), so hvdic's 'tư' is a real reading, not a typo (reference/web/voh-truyen-kieu-full-text.md). Optional: '(her intelligence was a gift from heaven)', since the line describes Kiều. The photo confirms that no Vietnamese gloss is printed."
+ },
+ "checked_by": "opus"
+}

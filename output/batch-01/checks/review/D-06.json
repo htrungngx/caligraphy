@@ -1,0 +1,15 @@
+{
+ "id": "D-06",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Optional: 'This phrase is part of the title of its section of the catalog: ...' reads more smoothly than 'appears in the title of its own section'."
+ },
+ "checked_by": "opus"
+}

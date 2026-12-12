@@ -1,0 +1,547 @@
+[
+ {
+  "id": "A-10",
+  "meaning_vi": "Tiền của và phúc lộc.",
+  "meaning_en": "Wealth and blessings; property and profit.",
+  "literal_en": "tài (wealth, money) + lộc (blessing, good fortune)",
+  "tourist_explanation": "Tài Lộc brings wealth and good fortune together: 財 (tài) is wealth or money, and 祿 (lộc) is blessing or good fortune. At a spring calligraphy fair in Hanoi in 2025, another calligrapher (not the author of this catalog) said that people who go out to work ask for this word. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "On the second day of Tết (Lunar New Year) 2025, at the Spring Calligraphy Fair (Hội chữ Xuân) at Hồ Văn (Văn Lake), beside the Temple of Literature (Văn Miếu – Quốc Tử Giám) in Hanoi, another calligrapher (not the author of this catalog), the ông đồ Nguyễn Đức Vọng, told the newspaper Tuổi Trẻ: “Người đi làm thì xin chữ bình an, tài lộc” (people who go out to work ask for the words bình an, peace and safety, and tài lộc, wealth and good fortune). This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Mùng 2 Tết năm 2025, tại Hội chữ Xuân ở Hồ Văn, cạnh Văn Miếu – Quốc Tử Giám (Hà Nội), ông đồ Nguyễn Đức Vọng (một ông đồ khác, không phải tác giả quyển mẫu chữ này) nói với báo Tuổi Trẻ: “Người đi làm thì xin chữ bình an, tài lộc”. Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "có Tài có Lộc (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "PROPENIY AND PAOFIT (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/8CA1.json",
+    "quote": "1. (Danh) Tiền, của (chỉ chung các thứ như tiền nong, đồ đạc, nhà cửa, ruộng đất, v.v.). ◎Như: “tài sản” 財產 của cải, “sinh tài” 生財 hàng hóa, đồ đạc nhà buôn, “nhân vị tài"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/797F.json",
+    "quote": "1. (Danh) Phúc, tốt lành. ◎Như: “phúc lộc” 福祿, “gia lộc” 嘉祿."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Mùng 2 Tết, tại Hội chữ Xuân 2025, rất đông người dân, du khách đã đến để xin chữ ông đồ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Người đi làm thì xin chữ bình an, tài lộc"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (printed section heading on page 9; page 10 continues the section's numbering 10–18)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_vi rewritten: printed 'có Tài có Lộc' only repeats the two syllables; replaced by 'Tiền của và phúc lộc' (hvdic: 財 'Tiền, của'; 祿 sense 1 'Phúc, tốt lành').",
+   "meaning_en: printed 'PROPENIY AND PAOFIT' is garbled and is read as 'PROPERTY AND PROFIT'; 'Wealth and blessings' is added to match meaning_vi 'Tiền của và phúc lộc'.",
+   "family sense: 財祿 not in hvdic and has no Wiktionary page; Wiktionary's tài lộc is 材祿 \"endowed resource\", a different character and sense; meaning follows his gloss 'có Tài có Lộc' and the senses of the characters (財 wealth, 祿 blessing)."
+  ],
+  "say_en": "Wealth",
+  "usage": {
+   "vi": "Lời chúc tiền của và phúc lộc; người đi làm thường xin tài lộc đầu năm.",
+   "en": "A wish for wealth and good fortune; working people often ask for tài lộc at the new year."
+  }
+ },
+ {
+  "id": "A-11",
+  "meaning_vi": "Làm ăn được tốt lành.",
+  "meaning_en": "To obtain good fortune.",
+  "literal_en": "đắc (to get, to obtain) + lộc (blessing, good fortune)",
+  "tourist_explanation": "Đắc Lộc means to receive good fortune: 得 (đắc) is to get or obtain, and 祿 (lộc) is blessing or good fortune. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "làm ăn được tốt lành (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "GET FORTUNE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5F97.json",
+    "quote": "được (to get, to obtain)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/797F.json",
+    "quote": "1. (Danh) Phúc, tốt lành. ◎Như: “phúc lộc” 福祿, “gia lộc” 嘉祿."
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (printed section heading on page 9; page 10 continues the section's numbering 10–18)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound not attested in hvdic (no result for 得祿) and no Wiktionary page for 得祿 or đắc lộc; meaning follows his gloss 'làm ăn được tốt lành' and the senses of the characters (得 obtain, 祿 blessing).",
+   "meaning_en: his printed 'GET FORTUNE' is rendered 'To obtain good fortune' (get = obtain; fortune made explicit as good fortune, matching his Vietnamese 'tốt lành').",
+   "needs family knowledge: When is Đắc lộc requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Good fortune",
+  "usage": {
+   "vi": "Lời chúc làm ăn gặp điều tốt lành.",
+   "en": "A wish for good fortune in one's business."
+  }
+ },
+ {
+  "id": "A-12",
+  "meaning_vi": "Thời vận đến.",
+  "meaning_en": "Opportunity comes; one's fortune arrives.",
+  "literal_en": "vận (fortune, luck) + đáo (to arrive)",
+  "tourist_explanation": "Vận đáo means that one's fortune arrives: 運 (vận) is fortune or luck, and 到 (đáo) is to arrive. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "thời vận đến (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "OPPDC TUNITYCOMES (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/904B.json",
+    "quote": "1. sự may mắn, vận may"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5230.json",
+    "quote": "1. (Động) Đến nơi. ◎Như: “đáo gia” 到家 về đến nhà."
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (printed section heading on page 9; page 10 continues the section's numbering 10–18)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "Printed English 'OPPDC TUNITYCOMES' is garbled; read as 'OPPORTUNITY COMES' and rendered 'Opportunity comes; one's fortune arrives' ('one's fortune arrives' added from his Vietnamese gloss 'thời vận đến').",
+   "Printed reading 'Vận dáo' (plain d) is read as 'Vận đáo'.",
+   "family sense: compound not attested in hvdic (no result for 運到) and no Wiktionary page for 運到 or vận đáo; meaning follows his gloss 'thời vận đến' and the senses of the characters (運 fortune, 到 arrive).",
+   "needs family knowledge: When is Vận đáo requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Luck comes",
+  "usage": {
+   "vi": "Lời chúc thời vận đến với người làm ăn.",
+   "en": "A wish that good fortune arrives for those in business."
+  }
+ },
+ {
+  "id": "A-13",
+  "meaning_vi": "Mời của cải đến.",
+  "meaning_en": "Inviting wealth; to attract wealth.",
+  "literal_en": "chiêu (to invite, to call in) + tài (wealth, money)",
+  "tourist_explanation": "Chiêu Tài means to invite wealth in: 招 (chiêu) is to invite or call in, and 財 (tài) is wealth or money. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "mời của cải đến (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "INVITING PROPERTY (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/62DB.json",
+    "quote": "3. (Động) Rước lấy, chuốc lấy, vời lấy, dẫn tới. ◎Như: “chiêu tai” 招災 chuốc lấy vạ, “chiêu oán” 招怨 tự rước lấy oán. ◇Cao Bá Quát 高伯适: “Cầu nhân vị đắc thành chiêu họa” 求仁"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/8CA1.json",
+    "quote": "1. (Danh) Tiền, của (chỉ chung các thứ như tiền nong, đồ đạc, nhà cửa, ruộng đất, v.v.). ◎Như: “tài sản” 財產 của cải, “sinh tài” 生財 hàng hóa, đồ đạc nhà buôn, “nhân vị tài"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (printed section heading on page 9; page 10 continues the section's numbering 10–18)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_en: his printed 'INVITING PROPERTY' is rendered 'Inviting wealth': 'property' here is của cải (his Vietnamese gloss 'mời của cải đến'), which reads as wealth in English; 'to attract wealth' is added.",
+   "family sense: compound not in hvdic (no result for 招財); Wiktionary has 招財 only as Chinese (no Vietnamese entry) and has no page for the quốc ngữ form 'chiêu tài'; meaning follows his gloss 'mời của cải đến' and the senses of the characters (招 invite, 財 wealth).",
+   "needs family knowledge: When is Chiêu tài requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Welcome wealth",
+  "usage": {
+   "vi": "Lời chúc mời của cải đến; hợp với cửa hàng, nơi buôn bán.",
+   "en": "A wish to invite wealth in; suits a shop or place of trade."
+  }
+ },
+ {
+  "id": "A-14",
+  "meaning_vi": "Được của cải, tài lộc.",
+  "meaning_en": "Obtaining wealth.",
+  "literal_en": "đắc (to get, to obtain) + tài (wealth, money)",
+  "tourist_explanation": "Đắc Tài means to obtain wealth: 得 (đắc) is to get or obtain, and 財 (tài) is wealth or money. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "được của cải, tài lộc (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "OBTAINING PROPERTY (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5F97.json",
+    "quote": "được (to get, to obtain)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/8CA1.json",
+    "quote": "1. (Danh) Tiền, của (chỉ chung các thứ như tiền nong, đồ đạc, nhà cửa, ruộng đất, v.v.). ◎Như: “tài sản” 財產 của cải, “sinh tài” 生財 hàng hóa, đồ đạc nhà buôn, “nhân vị tài"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (printed section heading on page 9; page 10 continues the section's numbering 10–18)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_en: his printed 'OBTAINING PROPERTY' is rendered 'Obtaining wealth': 'property' here is của cải (his Vietnamese gloss 'được của cải, tài lộc'), which reads as wealth in English.",
+   "family sense: compound not attested in hvdic (no result for 得財) and no Wiktionary page for 得財 or đắc tài; meaning follows his gloss 'được của cải, tài lộc' and the senses of the characters (得 obtain, 財 wealth).",
+   "needs family knowledge: When is Đắc tài requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Wealth",
+  "usage": {
+   "vi": "Lời chúc được của cải, tài lộc trong làm ăn.",
+   "en": "A wish to gain wealth and profit in business."
+  }
+ },
+ {
+  "id": "A-15",
+  "meaning_vi": "Tài lộc đến.",
+  "meaning_en": "Fortune comes to the house.",
+  "literal_en": "lai (to come) + tài (wealth, money)",
+  "tourist_explanation": "Lai Tài means that wealth comes: 来 (lai) is to come, and 財 (tài) is wealth or money. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "The first character is printed in its simplified form 来; the Từ điển trích dẫn (a Sino-Vietnamese dictionary of classical citations) lists it as the simplified form of 來. This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Chữ đầu được in ở dạng giản thể 来; Từ điển trích dẫn ghi đây là giản thể của chữ 來. Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "tài lộc đến (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "FORTUNE COMES TO THE HOUSE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/4F86.json",
+    "quote": "lai (to come)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/8CA1.json",
+    "quote": "1. (Danh) Tiền, của (chỉ chung các thứ như tiền nong, đồ đạc, nhà cửa, ruộng đất, v.v.). ◎Như: “tài sản” 財產 của cải, “sinh tài” 生財 hàng hóa, đồ đạc nhà buôn, “nhân vị tài"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6765.json",
+    "quote": "1. Giản thể của chữ 來."
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (printed section heading on page 9; page 10 continues the section's numbering 10–18)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound not attested in hvdic (no result for 來財, the traditional form looked up for the printed 来財) and no Wiktionary page for 來財 or lai tài; meaning follows his gloss 'tài lộc đến' and the senses of the characters (來 come, 財 wealth).",
+   "needs family knowledge: When is Lai Tài requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Good fortune",
+  "usage": {
+   "vi": "Lời chúc tài lộc đến nhà, đến nơi làm ăn.",
+   "en": "A wish for wealth and fortune to come to the home or business."
+  }
+ },
+ {
+  "id": "A-16",
+  "meaning_vi": "Tiến lên và phát triển.",
+  "meaning_en": "Towards development; advancing and growing.",
+  "literal_en": "tiến (to advance) + phát (to develop, to prosper)",
+  "tourist_explanation": "Tiến Phát means advancing and developing: 進 (tiến) is to advance, and 發 (phát) is to develop or prosper. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "tiến lên và phát triển (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "TOWROS DEVLOPMENT (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/9032.json",
+    "quote": "to advance; to go forward"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/767C.json",
+    "quote": "8. (Động) Hưng thịnh. ◎Như: “phát tài” 發財 trở nên giàu có"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (printed section heading on page 9; page 10 continues the section's numbering 10–18)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "Printed English 'TOWROS DEVLOPMENT' is garbled; read as 'TOWARDS DEVELOPMENT' and rendered 'Towards development; advancing and growing' ('advancing and growing' added from his Vietnamese gloss 'tiến lên và phát triển').",
+   "family sense: compound not in hvdic (no result for 進發); Wiktionary has 進發 only as Chinese (no Vietnamese entry) and has no page for the quốc ngữ form 'tiến phát'; meaning follows his gloss 'tiến lên và phát triển' and the senses of the characters (進 advance, 發 develop).",
+   "needs family knowledge: When is Tiến phát requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Moving forward",
+  "usage": {
+   "vi": "Lời chúc việc làm ăn tiến lên và phát triển.",
+   "en": "A wish for a business to move forward and grow."
+  }
+ },
+ {
+  "id": "A-17",
+  "meaning_vi": "Thành công, đạt kết quả tốt.",
+  "meaning_en": "Successful career; to succeed in life.",
+  "literal_en": "thành (to complete, to succeed) + đạt (to reach, to attain)",
+  "tourist_explanation": "Thành Đạt means to be successful in life: 成 (thành) is to complete or succeed, and 達 (đạt) is to reach or attain. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%C3%A0nh_%C4%91%E1%BA%A1t.json",
+    "quote": "to be successful (in life, career, etc.); to succeed"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "thành công đạt kết quả tốt (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%C3%A0nh_%C4%91%E1%BA%A1t.json",
+    "quote": "to be successful (in life, career, etc.); to succeed"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "SUCCESSFUL CAREER (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6210.json",
+    "quote": "1. (Động) Xong. ◎Như: “hoàn thành” 完成 xong hết, “công thành danh tựu” 功成名就 công danh đều xong."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/9054.json",
+    "quote": "đạt (to reach; to attain)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (printed section heading on page 9; page 10 continues the section's numbering 10–18)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Compound attested in Wiktionary only (Vietnamese entry 'thành đạt'); hvdic has no result for 成達. The second source is his printed gloss.",
+   "meaning_en: his printed 'SUCCESSFUL CAREER' is kept first; 'to succeed in life' is added from the Wiktionary gloss '(in life, career, etc.)'.",
+   "needs family knowledge: When is Thành đạt requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Success",
+  "usage": {
+   "vi": "Lời chúc thành công, đạt kết quả tốt trong công việc.",
+   "en": "A wish for success and good results in one's work or career."
+  }
+ },
+ {
+  "id": "A-18",
+  "meaning_vi": "Hoàn thành tốt công việc.",
+  "meaning_en": "Success.",
+  "literal_en": "thành (to complete, to succeed) + công (achievement, merit)",
+  "tourist_explanation": "Thành Công means success, a task completed well: 成 (thành) is to complete or succeed, and 功 (công) is achievement or merit. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "At the Spring Calligraphy Fair (Hội chữ Xuân) 2025 at Hồ Văn (Văn Lake), beside the Temple of Literature (Văn Miếu – Quốc Tử Giám) in Hanoi, a Tuổi Trẻ newspaper report from the second day of Tết (Lunar New Year) quotes another calligrapher (not the author of this catalog), the ông đồ Nguyễn Đức Vọng: “các bạn nhỏ thì xin chữ thành công, đỗ đạt…” (the young ones ask for the words thành công, success, and đỗ đạt, passing exams…).",
+   "vi": "Tại Hội chữ Xuân 2025 ở Hồ Văn, cạnh Văn Miếu – Quốc Tử Giám (Hà Nội), bài báo Tuổi Trẻ từ mùng 2 Tết ghi lời ông đồ Nguyễn Đức Vọng (một ông đồ khác, không phải tác giả quyển mẫu chữ này): “các bạn nhỏ thì xin chữ thành công, đỗ đạt…”."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6210-529F.json",
+    "quote": "Nên việc. Xong việc một cách tốt đẹp."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%C3%A0nh_c%C3%B4ng.json",
+    "quote": "success"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "hoàn thành tốt công việc (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-6210-529F.json",
+    "quote": "thành công (to succeed)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%C3%A0nh_c%C3%B4ng.json",
+    "quote": "success"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "quote": "SUCCESS (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6210.json",
+    "quote": "1. (Động) Xong. ◎Như: “hoàn thành” 完成 xong hết, “công thành danh tựu” 功成名就 công danh đều xong."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/529F.json",
+    "quote": "công (achievement; merit; good result; (physics) work)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/tuoitre-hoi-chu-xuan-2025-review.md",
+    "quote": "Quote: \"các bạn nhỏ thì xin chữ thành công, đỗ đạt… cũng có bạn xin chữ học giỏi\""
+   }
+  ],
+  "confidence": "high",
+  "flags": [],
+  "say_en": "Success",
+  "usage": {
+   "vi": "Lời chúc thành công; trẻ em thường xin chữ này đầu năm.",
+   "en": "A wish for success; children are often given this word at the new year."
+  }
+ }
+]

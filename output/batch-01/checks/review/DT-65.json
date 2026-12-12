@@ -1,0 +1,16 @@
+{
+ "id": "DT-65",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Typo: '… a vĩ nhân 偉人 (a great person). A Sino-Vietnamese dictionary…' (capital A).",
+  "note": "Round-1 fix confirmed: the Thiều Chửu line '… dùng để hình dung sự vật gì quý báu, hiếm có …' (w-5049.json, Thiều Chửu section) and 'Người nào có công to nghiệp lớn đều gọi là vĩ nhân 偉人' are both in the file, in that section; the false flag is gone."
+ },
+ "checked_by": "opus"
+}

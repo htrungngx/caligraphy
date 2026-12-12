@@ -1,0 +1,15 @@
+{
+ "id": "DT-68",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "The catalog evidence quote for meaning_en reads 'REJOICING (printed English)', but the card prints 'REJOISING' (as_printed agrees). The quote silently corrects his typo, so it is not verbatim (rule 19), and it contradicts the entry's own flag.",
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence": "Catalog quote for meaning_en: 'REJOISING (printed English)'."
+ },
+ "checked_by": "opus"
+}

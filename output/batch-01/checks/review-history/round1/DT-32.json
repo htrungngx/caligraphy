@@ -1,0 +1,17 @@
+{
+ "id": "DT-32",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Hồ Văn is glossed as '(Văn Miếu – Quốc Tử Giám, the Temple of Literature complex in Hanoi)', which tells an English reader that Hồ Văn is the Temple itself. Hồ Văn is the lake (Văn Lake) beside the Temple of Literature, part of the same site; rule 16 requires a correct gloss of the place name (the passed D-01 has 'by Hồ Văn (Văn Lake), part of the Temple of Literature site'). 'reporting from Mùng 2 Tết' is also awkward.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "A 2025 report in the newspaper Tuổi Trẻ describes the Spring Calligraphy Fair (Hội chữ Xuân) at Hồ Văn (Văn Lake), part of the Temple of Literature (Văn Miếu – Quốc Tử Giám) site in Hanoi. On the second day of Tết (Lunar New Year), an ông đồ (traditional calligraphy scholar) said that children ask for the words thành công (success) and đỗ đạt (passing exams). This character is the second syllable of đỗ đạt (passing exams). It is a single Hán (Sino-Vietnamese) character.",
+  "cultural_note.vi": "Bài báo Tuổi Trẻ năm 2025 về Hội chữ Xuân tại Hồ Văn (Văn Miếu – Quốc Tử Giám, Hà Nội) cho biết, vào Mùng 2 Tết, một ông đồ kể các bạn nhỏ xin chữ thành công, đỗ đạt. Chữ này là âm tiết thứ hai của từ đỗ đạt. Đây là một chữ Hán (âm Hán Việt).",
+  "tourist_explanation": "Đạt means to succeed, to reach or attain one's aim."
+ },
+ "checked_by": "opus"
+}

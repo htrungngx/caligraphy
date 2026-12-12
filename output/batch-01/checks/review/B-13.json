@@ -1,0 +1,15 @@
+{
+ "id": "B-13",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 fix confirmed. The process text is gone, and 'the simplified form of 緣' is cited to hvdic 7F18 'Giản thể của chữ 緣.' (verbatim, Từ điển trích dẫn). 'chữ Nôm' is now glossed in English. The Hoa Tiên reference matches the live page."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "D-09",
+ "meaning_ok": false,
+ "meaning_issue": "The compound is unattested, and the 'family sense' flag says so correctly. But meaning_vi and meaning_en still cite character-level glosses as if they supported the word: hvdic 5FD7, hvdic 9AD8, wiktionary 9AD8 and vnpf 5FD7. That breaks rule 1 ('a citation added only to satisfy a rule is worse than none'). Cite only the catalog for meaning_vi and meaning_en, and move the character refs to literal_en. Rewording 'Ý chí cao cả' because it contains the string 'chí cao' is defensible and flagged.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": "Minor: cite the printed section heading on the page image rather than inventory-summary.md.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence[-]": "meaning_vi hvdic 5FD7/9AD8; meaning_en wiktionary 9AD8, vnpf 5FD7 (keep these under literal_en: hvdic 9AD8 '3. cao thượng, thanh cao' fits 'lofty')",
+  "evidence[cultural_note].ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg"
+ },
+ "checked_by": "opus"
+}

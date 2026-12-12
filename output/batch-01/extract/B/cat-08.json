@@ -1,0 +1,241 @@
+{
+  "page_id": "cat-08",
+  "pass": "B",
+  "images_used": [
+    "1784890524148_4177010543789007041_4177010543789007041_41b57ce7290190291ff449404741f510.jpg",
+    "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 64,
+      "reading": "Huệ",
+      "gloss_vi": "lòng nhân ái, ơn huệ",
+      "english_printed": "COMPASSION",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "惠",
+          "codepoint": "U+60E0",
+          "components": "⿱叀心",
+          "confidence": "medium",
+          "candidates": [
+            {
+              "char": "恵",
+              "codepoint": "U+6075"
+            }
+          ],
+          "note": "Top component is heavily inked; the stroke below the 田-box looks like the tail of 叀 (惠), but the simplified 恵 top cannot be fully excluded."
+        }
+      ],
+      "box": [
+        215,
+        195,
+        115,
+        125
+      ],
+      "notes": null
+    },
+    {
+      "number": 65,
+      "reading": "Vĩ",
+      "gloss_vi": "lớn, quý báu hiếm có",
+      "english_printed": "GREAT; HIGHLY VALUABLE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "偉",
+          "codepoint": "U+5049",
+          "components": "⿰亻韋",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        455,
+        215,
+        100,
+        120
+      ],
+      "notes": null
+    },
+    {
+      "number": 66,
+      "reading": "Mẫn",
+      "gloss_vi": "nhanh nhẹn, thông minh",
+      "english_printed": "AGILE AND SMART",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "敏",
+          "codepoint": "U+654F",
+          "components": "⿰每攵",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        690,
+        220,
+        120,
+        115
+      ],
+      "notes": null
+    },
+    {
+      "number": 67,
+      "reading": "Hoa",
+      "gloss_vi": "(tốt đẹp, rực rỡ) phồn thịnh",
+      "english_printed": "BRILLIANTLY NICE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "華",
+          "codepoint": "U+83EF",
+          "components": "⿱艹𠦒",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        210,
+        560,
+        115,
+        125
+      ],
+      "notes": "Gloss printed as '(tốt đẹp, rực rỡ)' with 'phồn thịnh' on the next line outside the parentheses; kept as printed."
+    },
+    {
+      "number": 68,
+      "reading": "Hỉ",
+      "gloss_vi": "việc tốt lành, vui mừng",
+      "english_printed": "REJOISING",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "喜",
+          "codepoint": "U+559C",
+          "components": "⿱壴口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        450,
+        555,
+        115,
+        120
+      ],
+      "notes": "English typo 'REJOISING' kept as printed."
+    },
+    {
+      "number": 69,
+      "reading": "Hinh",
+      "gloss_vi": "mùi hương bay xa, tiếng thơm truyền mãi mãi",
+      "english_printed": "THE FRAGRANCE SPREADS FOREVER",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "馨",
+          "codepoint": "U+99A8",
+          "components": "⿱殸香",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Speckled, blotchy print; 声 and 殳 on top and 香 below are recognisable but inner strokes of 声 are filled in."
+        }
+      ],
+      "box": [
+        695,
+        550,
+        120,
+        120
+      ],
+      "notes": null
+    },
+    {
+      "number": 70,
+      "reading": "Khôi",
+      "gloss_vi": "đầu sỏ, người đỗ đầu",
+      "english_printed": "TOP THE EXAM",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "魁",
+          "codepoint": "U+9B41",
+          "components": "⿺鬼斗",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        200,
+        860,
+        125,
+        125
+      ],
+      "notes": null
+    },
+    {
+      "number": 71,
+      "reading": "Gia",
+      "gloss_vi": "tốt đẹp, phúc lành",
+      "english_printed": "GOOD;  BLESSING",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "嘉",
+          "codepoint": "U+5609",
+          "components": "⿱壴加",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        450,
+        870,
+        115,
+        130
+      ],
+      "notes": null
+    },
+    {
+      "number": 72,
+      "reading": "Nhã",
+      "gloss_vi": "thanh cao, lịch sự,nhã nhặn",
+      "english_printed": "COURTEOUS; MODEST",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "雅",
+          "codepoint": "U+96C5",
+          "components": "⿰牙隹",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        705,
+        870,
+        125,
+        125
+      ],
+      "notes": "Gloss lacks the closing parenthesis and the space after the second comma in print; kept."
+    }
+  ]
+}

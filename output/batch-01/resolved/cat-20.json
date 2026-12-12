@@ -1,0 +1,635 @@
+[
+ {
+  "id": "D-28",
+  "page": "cat-20",
+  "number": 28,
+  "reading": "Phúc duyên",
+  "characters": [
+   {
+    "char": "福",
+    "codepoint": "U+798F",
+    "reading": "phúc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "缘",
+    "codepoint": "U+7F18",
+    "reading": "duyên",
+    "script": "han",
+    "lookup_char": "緣",
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Phúc duyên",
+   "gloss_vi": "hạnh phúc duyên may",
+   "english": "FORTUNE",
+   "english_pass_a": "FORTUNE",
+   "gloss_vi_pass_a": "hạnh phúc duyên may"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+    "box": [
+     285,
+     280,
+     80,
+     165
+    ],
+    "kind": "catalog",
+    "page": "cat-20"
+   },
+   {
+    "image": "1784889343089_4177010543789007041_4177010543789007041_87395c7e6298ecc8baf6f7caa0b247b2.jpg",
+    "kind": "catalog",
+    "page": "cat-20",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Silk radical: blind re-read suggested 緣; orchestrator checked at high zoom: the radical is drawn as a 3-stroke 纟 with no 小 dots (same on DT-43, D-28, D-31), so stored as printed 缘 with lookup 緣. This is a typographic form; meaning and reading are unaffected."
+ },
+ {
+  "id": "D-29",
+  "page": "cat-20",
+  "number": 29,
+  "reading": "Cát tường",
+  "characters": [
+   {
+    "char": "吉",
+    "codepoint": "U+5409",
+    "reading": "cát",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "祥",
+    "codepoint": "U+7965",
+    "reading": "tường",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Cát tường",
+   "gloss_vi": "sự tốt lành",
+   "english": "GOOD FOR TUNE",
+   "english_pass_a": "GOOD FOR TUNE",
+   "gloss_vi_pass_a": "sự tốt lành"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+    "box": [
+     495,
+     280,
+     75,
+     165
+    ],
+    "kind": "catalog",
+    "page": "cat-20"
+   },
+   {
+    "image": "1784889343089_4177010543789007041_4177010543789007041_87395c7e6298ecc8baf6f7caa0b247b2.jpg",
+    "kind": "catalog",
+    "page": "cat-20",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading. English printed 'GOOD FOR TUNE' (split word); kept."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-30",
+  "page": "cat-20",
+  "number": 30,
+  "reading": "Đại Nghĩa",
+  "characters": [
+   {
+    "char": "大",
+    "codepoint": "U+5927",
+    "reading": "đại",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "義",
+    "codepoint": "U+7FA9",
+    "reading": "nghĩa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đại Nghĩa",
+   "gloss_vi": "việc làm có nghĩa lớn",
+   "english": "GREAT  CAUSE",
+   "english_pass_a": "GREAT CAUSE",
+   "gloss_vi_pass_a": "việc làm có nghĩa lớn"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+    "box": [
+     700,
+     285,
+     80,
+     160
+    ],
+    "kind": "catalog",
+    "page": "cat-20"
+   },
+   {
+    "image": "1784889343089_4177010543789007041_4177010543789007041_87395c7e6298ecc8baf6f7caa0b247b2.jpg",
+    "kind": "catalog",
+    "page": "cat-20",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-31",
+  "page": "cat-20",
+  "number": 31,
+  "reading": "Duyên lai",
+  "characters": [
+   {
+    "char": "缘",
+    "codepoint": "U+7F18",
+    "reading": "duyên",
+    "script": "han",
+    "lookup_char": "緣",
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "来",
+    "codepoint": "U+6765",
+    "reading": "lai",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Duyên lai",
+   "gloss_vi": "cơ duyên về với mình",
+   "english": "OPPORTUNITY COMING TO OURSELVES",
+   "english_pass_a": "OPPORTUNITY COMING TO OURSELVES",
+   "gloss_vi_pass_a": "cơ duyên về với mình"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+    "box": [
+     280,
+     545,
+     80,
+     155
+    ],
+    "kind": "catalog",
+    "page": "cat-20"
+   },
+   {
+    "image": "1784889343089_4177010543789007041_4177010543789007041_87395c7e6298ecc8baf6f7caa0b247b2.jpg",
+    "kind": "catalog",
+    "page": "cat-20",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Silk radical: blind re-read suggested 緣; orchestrator checked at high zoom: the radical is drawn as a 3-stroke 纟 with no 小 dots (same on DT-43, D-28, D-31), so stored as printed 缘 with lookup 緣. This is a typographic form; meaning and reading are unaffected."
+ },
+ {
+  "id": "D-32",
+  "page": "cat-20",
+  "number": 32,
+  "reading": "Hưng vận",
+  "characters": [
+   {
+    "char": "興",
+    "codepoint": "U+8208",
+    "reading": "hưng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "運",
+    "codepoint": "U+904B",
+    "reading": "vận",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hưng vận",
+   "gloss_vi": "vận phát triển tốt",
+   "english": "CORTUNE FOR DEVELOPMENT",
+   "english_pass_a": "CORTUNE FOR DEVELOPMENT",
+   "gloss_vi_pass_a": "vận phát triển tốt"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+    "box": [
+     495,
+     550,
+     75,
+     155
+    ],
+    "kind": "catalog",
+    "page": "cat-20"
+   },
+   {
+    "image": "1784889343089_4177010543789007041_4177010543789007041_87395c7e6298ecc8baf6f7caa0b247b2.jpg",
+    "kind": "catalog",
+    "page": "cat-20",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading. English typo 'CORTUNE' kept."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-33",
+  "page": "cat-20",
+  "number": 33,
+  "reading": "Khí thế",
+  "characters": [
+   {
+    "char": "氣",
+    "codepoint": "U+6C23",
+    "reading": "khí",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "勢",
+    "codepoint": "U+52E2",
+    "reading": "thế",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Khí thế",
+   "gloss_vi": "phong thái mạnh",
+   "english": "STRONG  LEIRING",
+   "english_pass_a": "STRONG LEIRING",
+   "gloss_vi_pass_a": "phong thái mạnh"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+    "box": [
+     705,
+     550,
+     80,
+     160
+    ],
+    "kind": "catalog",
+    "page": "cat-20"
+   },
+   {
+    "image": "1784889343089_4177010543789007041_4177010543789007041_87395c7e6298ecc8baf6f7caa0b247b2.jpg",
+    "kind": "catalog",
+    "page": "cat-20",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading. English typo 'LEIRING' kept."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-34",
+  "page": "cat-20",
+  "number": 34,
+  "reading": "Trung nghĩa",
+  "characters": [
+   {
+    "char": "忠",
+    "codepoint": "U+5FE0",
+    "reading": "trung",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "義",
+    "codepoint": "U+7FA9",
+    "reading": "nghĩa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Trung nghĩa",
+   "gloss_vi": "trung thành vì nghĩa",
+   "english": "FAITHFULNESS",
+   "english_pass_a": "FAITHFULNESS",
+   "gloss_vi_pass_a": "trung thành vì nghĩa"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+    "box": [
+     265,
+     860,
+     75,
+     180
+    ],
+    "kind": "catalog",
+    "page": "cat-20"
+   },
+   {
+    "image": "1784889343089_4177010543789007041_4177010543789007041_87395c7e6298ecc8baf6f7caa0b247b2.jpg",
+    "kind": "catalog",
+    "page": "cat-20",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-35",
+  "page": "cat-20",
+  "number": 35,
+  "reading": "Hào hoa",
+  "characters": [
+   {
+    "char": "豪",
+    "codepoint": "U+8C6A",
+    "reading": "hào",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "華",
+    "codepoint": "U+83EF",
+    "reading": "hoa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hào hoa",
+   "gloss_vi": "sang trọng, rộng rãi",
+   "english": "GENTEMANLINESS",
+   "english_pass_a": "GENTEMANLINESS",
+   "gloss_vi_pass_a": "sang trọng, rộng rãi"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+    "box": [
+     500,
+     860,
+     65,
+     175
+    ],
+    "kind": "catalog",
+    "page": "cat-20"
+   },
+   {
+    "image": "1784889343089_4177010543789007041_4177010543789007041_87395c7e6298ecc8baf6f7caa0b247b2.jpg",
+    "kind": "catalog",
+    "page": "cat-20",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading. English typo 'GENTEMANLINESS' kept."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "D-36",
+  "page": "cat-20",
+  "number": 36,
+  "reading": "Hoài bão",
+  "characters": [
+   {
+    "char": "懷",
+    "codepoint": "U+61F7",
+    "reading": "hoài",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "抱",
+    "codepoint": "U+62B1",
+    "reading": "bão",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hoài bão",
+   "gloss_vi": "điều mong muốn trong lòng",
+   "english": "ASPIRATION",
+   "english_pass_a": "ASPIRATION",
+   "gloss_vi_pass_a": "điều mong muốn trong lòng"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+    "box": [
+     715,
+     855,
+     90,
+     185
+    ],
+    "kind": "catalog",
+    "page": "cat-20"
+   },
+   {
+    "image": "1784889343089_4177010543789007041_4177010543789007041_87395c7e6298ecc8baf6f7caa0b247b2.jpg",
+    "kind": "catalog",
+    "page": "cat-20",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Top to bottom.",
+   "Vertical: top character = first syllable, bottom = second; order matches the reading. Gloss opening parenthesis not visible (text runs to the cell edge); closing parenthesis printed."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

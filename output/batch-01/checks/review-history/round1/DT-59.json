@@ -1,0 +1,16 @@
+{
+ "id": "DT-59",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Thick; kind-hearted and sincere (truthful). Style suggestion so that meaning_en and tourist_explanation agree: the current meaning_en says 'genuine and truthful' while tourist_explanation says 'generous and kind-hearted'.",
+  "tourist_explanation": "Hậu means thick, and by extension warm-hearted and sincere (as in nhân hậu, kind, and trung hậu, loyal and honest). It is a Chinese (Hán) character read in Sino-Vietnamese."
+ },
+ "checked_by": "opus"
+}

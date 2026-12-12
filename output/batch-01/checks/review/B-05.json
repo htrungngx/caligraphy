@@ -1,0 +1,15 @@
+{
+ "id": "B-05",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 fix confirmed. Ngụy Nguyên is now glossed (Wei Yuan, 1794–1857, a Qing-dynasty Chinese scholar). reference/web/enwiki-wei-yuan.md matches the live English Wikipedia intro word for word (revision 1384144460, last edited 2026-11-06 20:49 UTC); I appended that date to the file, since it had none (rule 4)."
+ },
+ "checked_by": "opus"
+}

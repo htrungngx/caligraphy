@@ -1,0 +1,15 @@
+{
+ "id": "D-26",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 failure fixed. The line now reads '(roughly: rich in blessings, and lasting in honour as well)': marked as approximate, with no added cause or tense. Hoa Tiên is glossed as The Story of the Flower Letter by Nguyễn Huy Tự, cited to enwiki-hoa-tien.md, and the quotes are verbatim. The 'lai'/'lại' flag is kept, and the Vietnamese note now gives the line's sense. Style: the tourist_explanation still restates meaning and syllable glosses (rule 28)."
+ },
+ "checked_by": "opus"
+}

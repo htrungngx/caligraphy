@@ -1,0 +1,238 @@
+{
+  "page_id": "cat-03",
+  "pass": "B",
+  "images_used": [
+    "1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg",
+    "1784889344343_4177010543789007041_4177010543789007041_5afa4c8986da2bc6d9c5b0656fd21115.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 19,
+      "reading": "Hiền",
+      "gloss_vi": "người có đức hạnh, tài năng",
+      "english_printed": "TALENTED AND RIGHTOUS",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "賢",
+          "codepoint": "U+8CE2",
+          "components": "⿱臤貝",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        170,
+        245,
+        110,
+        135
+      ],
+      "notes": null
+    },
+    {
+      "number": 20,
+      "reading": "Thiện",
+      "gloss_vi": "việc tốt lành, người có đức hạnh",
+      "english_printed": "GOOD KIND",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "善",
+          "codepoint": "U+5584",
+          "components": "⿱𦍌口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        415,
+        250,
+        125,
+        140
+      ],
+      "notes": null
+    },
+    {
+      "number": 21,
+      "reading": "Hiếu",
+      "gloss_vi": "hiếu thảo với bề trên",
+      "english_printed": "PIOUS (PARENT)",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "孝",
+          "codepoint": "U+5B5D",
+          "components": "⿱耂子",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        670,
+        255,
+        120,
+        130
+      ],
+      "notes": null
+    },
+    {
+      "number": 22,
+      "reading": "Nhẫn",
+      "gloss_vi": "nhịn, chịu đựng",
+      "english_printed": "PATIENCE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "忍",
+          "codepoint": "U+5FCD",
+          "components": "⿱刃心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        170,
+        560,
+        125,
+        135
+      ],
+      "notes": null
+    },
+    {
+      "number": 23,
+      "reading": "Cần",
+      "gloss_vi": "siêng năng, chăm chỉ làm",
+      "english_printed": "LABORIOUS, INDUSTRIOUS",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "勤",
+          "codepoint": "U+52E4",
+          "components": "⿰堇力",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        420,
+        550,
+        130,
+        125
+      ],
+      "notes": null
+    },
+    {
+      "number": 24,
+      "reading": "Tĩnh",
+      "gloss_vi": "yên lặng, yên ổn",
+      "english_printed": "KEEP ONES HEAD COOL",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "静",
+          "codepoint": "U+9759",
+          "components": "⿰青争",
+          "confidence": "medium",
+          "candidates": [
+            "靜 U+975C"
+          ],
+          "note": "Right component drawn with ⺈ top (争 shape), matching 静; in brush writing 靜 (⿰青爭) is often written this way, so 靜 is equally plausible."
+        }
+      ],
+      "box": [
+        680,
+        555,
+        120,
+        130
+      ],
+      "notes": null
+    },
+    {
+      "number": 25,
+      "reading": "Tiền Tài",
+      "gloss_vi": null,
+      "english_printed": "HAVE MONEY ON ONE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "財",
+          "codepoint": "U+8CA1",
+          "components": "⿰貝才",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        150,
+        905,
+        135,
+        140
+      ],
+      "notes": "Printed reading has two syllables (Tiền Tài) but only one character 財 (tài) is shown; no gloss printed."
+    },
+    {
+      "number": 26,
+      "reading": "Tài năng",
+      "gloss_vi": null,
+      "english_printed": "A PESSON OF TALANT",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "才",
+          "codepoint": "U+624D",
+          "components": "才",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        440,
+        905,
+        90,
+        145
+      ],
+      "notes": "Printed reading has two syllables (Tài năng) but only one character 才 (tài) is shown; no gloss printed."
+    },
+    {
+      "number": 27,
+      "reading": "Thuận",
+      "gloss_vi": "thuận theo, thuận lợi",
+      "english_printed": "ADVANTAGE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "順",
+          "codepoint": "U+9806",
+          "components": "⿰川頁",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        700,
+        900,
+        120,
+        140
+      ],
+      "notes": null
+    }
+  ]
+}

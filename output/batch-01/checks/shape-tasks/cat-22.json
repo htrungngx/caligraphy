@@ -1,0 +1,164 @@
+[
+ {
+  "id": "TN-01",
+  "cell_number": 1,
+  "reading": "Nhất sinh bình yên",
+  "title_printed": "cả đời Bình yên",
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+  "approx_box": [
+   160,
+   225,
+   195,
+   150
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg"
+  ]
+ },
+ {
+  "id": "TN-02",
+  "cell_number": 2,
+  "reading": "Ngũ phúc lâm môn",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+  "approx_box": [
+   405,
+   230,
+   200,
+   165
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg"
+  ]
+ },
+ {
+  "id": "TN-03",
+  "cell_number": 3,
+  "reading": "Thiên quan tứ phúc",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+  "approx_box": [
+   665,
+   240,
+   195,
+   165
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg"
+  ]
+ },
+ {
+  "id": "TN-04",
+  "cell_number": 4,
+  "reading": "Thông minh duệ trí",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+  "approx_box": [
+   155,
+   555,
+   195,
+   170
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg"
+  ]
+ },
+ {
+  "id": "TN-05",
+  "cell_number": 5,
+  "reading": "Hiếu học thành tài",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+  "approx_box": [
+   405,
+   555,
+   205,
+   175
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg"
+  ]
+ },
+ {
+  "id": "TN-06",
+  "cell_number": 6,
+  "reading": "Phi hoàng đằng đạt",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+  "approx_box": [
+   665,
+   575,
+   200,
+   170
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg"
+  ]
+ },
+ {
+  "id": "TN-07",
+  "cell_number": 7,
+  "reading": "Vạn sự như ý",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+  "approx_box": [
+   150,
+   890,
+   200,
+   190
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg"
+  ]
+ },
+ {
+  "id": "TN-08",
+  "cell_number": 8,
+  "reading": "Nhất phàm phong thuận",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+  "approx_box": [
+   400,
+   895,
+   215,
+   190
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg"
+  ]
+ },
+ {
+  "id": "TN-09",
+  "cell_number": 9,
+  "reading": "Phong điều vũ thuận",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+  "approx_box": [
+   665,
+   890,
+   230,
+   200
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg"
+  ]
+ }
+]

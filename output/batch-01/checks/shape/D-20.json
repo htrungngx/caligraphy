@@ -1,0 +1,25 @@
+{
+  "id": "D-20",
+  "chars": [
+    {
+      "order": 1,
+      "char": "頑",
+      "codepoint": "U+9811",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "阮",
+      "codepoint": "U+962E",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "Glyph is clearly 阝+元 = 阮 (Unihan kVietnamese 'nguyễn'); printed for 'ngoãn'"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg"
+  ]
+}

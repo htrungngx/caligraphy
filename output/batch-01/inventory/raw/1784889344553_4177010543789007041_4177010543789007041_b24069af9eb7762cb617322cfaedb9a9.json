@@ -1,0 +1,85 @@
+{
+ "file": "1784889344553_4177010543789007041_4177010543789007041_b24069af9eb7762cb617322cfaedb9a9.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": null,
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Cả đời bình yên(?)",
+   "gloss_vi": null,
+   "english": "A PEACEFUL LIFE",
+   "char_count": 4,
+   "position": "r1c1"
+  },
+  {
+   "number": 2,
+   "reading": "Ngũ phúc lâm môn(?)",
+   "gloss_vi": null,
+   "english": "HAPPY INSEDE OF THE HOUSE",
+   "char_count": 4,
+   "position": "r1c2"
+  },
+  {
+   "number": 3,
+   "reading": "Thiên quan tứ phúc(?)",
+   "gloss_vi": null,
+   "english": "GODS BLESSING YOU",
+   "char_count": 4,
+   "position": "r1c3"
+  },
+  {
+   "number": 4,
+   "reading": "Thông minh duệ trí",
+   "gloss_vi": "(Thông minh sáng suốt)",
+   "english": "WISDOM",
+   "char_count": 4,
+   "position": "r2c1"
+  },
+  {
+   "number": 5,
+   "reading": "Hiếu học thành tài",
+   "gloss_vi": null,
+   "english": "STUDY HARD",
+   "char_count": 4,
+   "position": "r2c2"
+  },
+  {
+   "number": 6,
+   "reading": "Phi hoàng đằng đạt",
+   "gloss_vi": "(công danh sự nghiệp thành công)",
+   "english": "BRILLIANT CAREER",
+   "char_count": 4,
+   "position": "r2c3"
+  },
+  {
+   "number": 7,
+   "reading": "Vạn sự như ý",
+   "gloss_vi": null,
+   "english": "EVERTHING IS AS DESIRED",
+   "char_count": 4,
+   "position": "r3c1"
+  },
+  {
+   "number": 8,
+   "reading": "Nhất phàm phong thuận",
+   "gloss_vi": "(Thuận buồm xuôi gió)",
+   "english": "GO SMOOTHLY",
+   "char_count": 4,
+   "position": "r3c2"
+  },
+  {
+   "number": 9,
+   "reading": "Phong điều vũ thuận",
+   "gloss_vi": "(Mọi điều đều thuận lợi)",
+   "english": "EVERYTHING IS FAVORABLE",
+   "char_count": 4,
+   "position": "r3c3"
+  }
+ ],
+ "partial_entries_visible": "Left edge: adjacent page fragment.",
+ "legibility": "fair",
+ "legibility_notes": "Top row (1-3) readings washed out by glare, guessed; four-character phrases in 2x2 layout. No heading/page number."
+}

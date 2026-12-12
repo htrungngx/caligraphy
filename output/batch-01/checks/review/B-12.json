@@ -1,0 +1,15 @@
+{
+ "id": "B-12",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 fix confirmed. The process text is gone. The hvdic 6765 quotes are verbatim: 'Giản thể của chữ 來.' (Từ điển trích dẫn) and 'Một cách viết của chữ Lai 來.' (Nguyễn Quốc Hùng). They support both 'a way of writing 來' and 'the form used in simplified Chinese'. The family-sense flag is re-verified for both 福來 and 福来."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "A-22",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "tourist_explanation": "Style: 'The phrase means prosperity. Both syllables say the same thing: hưng and long each mean prosperous.'"
+ },
+ "checked_by": "opus"
+}

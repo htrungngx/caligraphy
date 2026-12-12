@@ -1,0 +1,28 @@
+{
+ "id": "D-02",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": "Supported; verified live. Minor evidence gaps only: 'the final level' has no quote (live viwiki: 'Đây cũng là kỳ thi cuối cùng để xếp loại tiến sĩ'), and the tourist_explanation's general claim about posted lists rests on one 1897 Thi Hương caption; hvdic w-767B-79D1 'Lên bảng thi đậu (thời đại khoa cử)' states it more directly.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence+": [
+   {
+    "field": "cultural_note",
+    "source": "web:viwiki",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Đây cũng là kỳ thi cuối cùng để xếp loại tiến sĩ đã đỗ ở kỳ thi Hội trước đó."
+   },
+   {
+    "field": "tourist_explanation",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-767B-79D1.json",
+    "quote": "1. Lên bảng thi đậu (thời đại khoa cử)."
+   }
+  ]
+ },
+ "checked_by": "opus"
+}

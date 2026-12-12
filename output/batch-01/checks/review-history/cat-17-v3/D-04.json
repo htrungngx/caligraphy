@@ -1,0 +1,35 @@
+{
+ "id": "D-04",
+ "meaning_ok": false,
+ "meaning_issue": "The 'family sense' flag is wrong: ý chí is a common word attested in the cache by hvdic (w-610F-5FD7, two dictionaries) AND Wiktionary (w-610F-5FD7 'ý chí (willpower)'; qn-ý_chí 'will; volition; determination; willpower'). meaning_vi cites only hvdic; Wiktionary must be cited as its second source and the family-sense flag removed (a source's English gloss counts, as with VNPF rows). Also Rule 11: VNPF 5FD7 quote 'have the will-power' omits the row's context and full english field, and 'will, aspiration' for chí is not stated by that quote.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence+": [
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-%C3%BD_ch%C3%AD.json",
+    "quote": "will; volition; determination; willpower"
+   }
+  ],
+  "flags": "remove the 'family sense: ...' flag; keep the printed-gloss flag and the needs-family-knowledge flag",
+  "evidence[literal_en vnpf 5FD7]": {
+   "field": "literal_en",
+   "source": "vnpf",
+   "ref": "reference/vnpf/parsed/5FD7.json",
+   "quote": "\"context\": \"có chí, chí khí; tiêu chí; chí hiếu\", \"source\": \"vhn\", \"english\": \"have the will-power; criterion; very pious\""
+  },
+  "evidence+literal": {
+   "field": "literal_en",
+   "source": "hvdic",
+   "ref": "reference/hvdic/parsed/5FD7.json",
+   "quote": "① Chí, nơi để tâm vào đấy gọi là chí. Như hữu chí cánh thành 有志竟成 có chí tất nên."
+  }
+ },
+ "checked_by": "opus"
+}

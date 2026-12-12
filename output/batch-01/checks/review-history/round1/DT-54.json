@@ -1,0 +1,18 @@
+{
+ "id": "DT-54",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "tourist_explanation": "Thông means to pass through without obstruction: things going smoothly. The card also says PINE (TREE): in everyday Vietnamese, thông is also the word for the pine tree, a different word from the one this character (通) writes. It is a Chinese (Hán) character read in Sino-Vietnamese.",
+  "evidence_note": "Add a tourist_explanation evidence item for the pine claim: reference/wiktionary/parsed/qn-th%C3%B4ng.json, quote 'pine (tree of the genus )'. The hvdic 通 page has no pine sense, so the sense chosen (通, flowing / going smoothly) is right; pine belongs to the native homophone (Hán 松 tùng).",
+  "flags": "Add: 'needs family knowledge: Did he print PINE (TREE) as a deliberate play on the homophone thông (pine), and should it be explained to visitors?'",
+  "meaning_vi": "Systemic: meaning_vi repeats the single-syllable headword inside a compound (verify.py exempts one-syllable headwords). Not failed here, but consider: 'Trôi chảy, thuận lợi, không bị cản trở.' (hvdic: 'Lưu loát, xuông xẻ, trơn tru'; 'Thuận lợi')."
+ },
+ "checked_by": "opus"
+}

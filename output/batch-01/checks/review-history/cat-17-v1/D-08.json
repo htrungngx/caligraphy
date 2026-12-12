@@ -1,0 +1,21 @@
+{
+ "id": "D-08",
+ "meaning_ok": false,
+ "meaning_issue": "The meaning is correct, but the evidence breaks the 'never cite a source that does not support the claim' rule: Unihan is cited for meaning_en, and Unihan 頑 is 'obstinate, stubborn', the opposite of the claimed meaning. Every other ref is VNPF (one source). Wiktionary qn 'ngoan' ('(especially kids) good; well-behaved') lists 'chăm ngoan' as a derived term and gives 頑 as a Nôm spelling. Wiktionary qn 'chăm' ('diligent; hard-working') supplies the other half. Both are now cached.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "The tourist explanation asserts an unsourced custom ('Parents like to give or hang it for their children'). The cultural note has no evidence item, although its claim that 頑 means 'stubborn' in Chinese is supported by hvdic 9811 (ngu, ương, ngoan cố) and Unihan. 'No sourced custom found' is placeholder text. The sound-loan claim is correct and stronger than stated: Wiktionary derives Vietnamese ngoan from Sino-Vietnamese 愿 nguyện ('honest, cautious'), so 頑 is purely a phonetic spelling.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "tourist_explanation": "A wish for a child to be hard-working and well-behaved.",
+  "cultural_note.en": "A native Vietnamese phrase written in Nôm. 頑 is borrowed only for its sound: in Chinese it means 'stubborn', almost the opposite of Vietnamese ngoan, 'well-behaved'.",
+  "cultural_note.vi": "Cụm từ thuần Việt viết bằng chữ Nôm. Chữ 頑 chỉ được mượn âm: nghĩa Hán là ngu, ương bướng, gần như trái với 'ngoan' trong tiếng Việt.",
+  "evidence": "meaning_vi/meaning_en: vnpf/227D9.json, vnpf/9811.json, wiktionary/qn-ngoan.json, wiktionary/qn-ch%C4%83m.json; cultural_note: hvdic/9811.json, wiktionary/qn-ngoan.json. Remove unihan from meaning_en.",
+  "pronunciation.syllables[1].notes (optional)": [
+   "ng as in 'sing', but at the start"
+  ]
+ },
+ "checked_by": "opus"
+}

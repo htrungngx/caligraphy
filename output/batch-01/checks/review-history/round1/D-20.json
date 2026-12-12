@@ -1,0 +1,17 @@
+{
+ "id": "D-20",
+ "meaning_ok": false,
+ "meaning_issue": "literal_en breaks rule 4: 'ngoan (ngoan (docile, obedient)) + ngoãn (ngoãn (docile, obedient))' repeats each syllable inside its own gloss. The script handling is otherwise correct. 頑 and 阮 are both marked nom in resolved/cat-19. The VNPF rows (9811 vhn/gdhn, 962E btcn, context 'ngoan ngoãn', 'docile, obedient') confirm the sound-loan readings. The Hán senses (頑 dull/stubborn; 阮 the surname Nguyễn) are in hvdic.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "literal_en": "ngoan (docile, obedient) + ngoãn (docile, obedient)",
+  "evidence_cultural_note": "The 'stubborn' part of the 頑 claim is not in the cited quote 'Ngu dốt, đần độn'. Add hvdic 9811 '2. ngoan cố, bảo thủ' as a cultural_note evidence item.",
+  "cultural_note.en": "Style: 'the VNPF Nôm lookup' is jargon. Write 'the Nôm dictionary of the Vietnamese Nôm Preservation Foundation'."
+ },
+ "checked_by": "opus"
+}

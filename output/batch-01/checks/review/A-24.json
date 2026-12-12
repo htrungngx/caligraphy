@@ -1,0 +1,16 @@
+{
+ "id": "A-24",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.vi": "Style: 'ghi âm nhạc (âm nhạc) trước' is confusing. Write 'ghi âm \"nhạc\" (âm nhạc) trước, rồi \"Một âm là lạc. Vui, thích.\"', and keep the Thiều Chửu quote verbatim in both languages.",
+  "evidence": "Hygiene: the Wiktionary 696D item under cultural_note (whose gloss includes 'karma') supports nothing in the note. Drop it there."
+ },
+ "checked_by": "opus"
+}

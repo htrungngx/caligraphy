@@ -1,0 +1,17 @@
+{
+ "id": "DT-33",
+ "chars": [
+  {
+   "order": 1,
+   "char": "發",
+   "codepoint": "U+767C",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "Traditional 癶 + 弓 + 殳, not 发."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg"
+ ]
+}

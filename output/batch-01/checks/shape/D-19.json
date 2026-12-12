@@ -1,0 +1,25 @@
+{
+  "id": "D-19",
+  "chars": [
+    {
+      "order": 1,
+      "char": "德",
+      "codepoint": "U+5FB7",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "Calligraphic 德; the 一 between 罒 and 心 is not clearly separable in the print — could be rendered 徳 U+5FB3, but read as 德"
+    },
+    {
+      "order": 2,
+      "char": "行",
+      "codepoint": "U+884C",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg"
+  ]
+}

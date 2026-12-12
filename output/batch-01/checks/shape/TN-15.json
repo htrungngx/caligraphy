@@ -1,0 +1,41 @@
+{
+  "id": "TN-15",
+  "chars": [
+    {
+      "order": 1,
+      "char": "百",
+      "codepoint": "U+767E",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "忍",
+      "codepoint": "U+5FCD",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "泰",
+      "codepoint": "U+6CF0",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 4,
+      "char": "和",
+      "codepoint": "U+548C",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg"
+  ]
+}

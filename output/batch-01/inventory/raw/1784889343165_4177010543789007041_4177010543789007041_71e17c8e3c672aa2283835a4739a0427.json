@@ -1,0 +1,85 @@
+{
+ "file": "1784889343165_4177010543789007041_4177010543789007041_71e17c8e3c672aa2283835a4739a0427.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": "17",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 19,
+   "reading": "Đức Hạnh",
+   "gloss_vi": "Đức hạnh nết na(?)",
+   "english": "RIGHTEOUSNESS AND CHARACTER",
+   "char_count": 2,
+   "position": "row1/col1"
+  },
+  {
+   "number": 20,
+   "reading": "Ngoan ngoãn",
+   "gloss_vi": "",
+   "english": "OBEDIENT DOCILE, WELL - BEHAVED",
+   "char_count": 2,
+   "position": "row1/col2"
+  },
+  {
+   "number": 21,
+   "reading": "Trí tuệ",
+   "gloss_vi": "Thông minh hiểu rộng(?)",
+   "english": "WISDOM",
+   "char_count": 2,
+   "position": "row1/col3"
+  },
+  {
+   "number": 22,
+   "reading": "Đức độ",
+   "gloss_vi": "Có đức và độ lượng",
+   "english": "RIGTH EOLISNESS AND GENEROSITY",
+   "char_count": 2,
+   "position": "row2/col1"
+  },
+  {
+   "number": 23,
+   "reading": "Cần cù",
+   "gloss_vi": "Chăm chỉ, siêng năng",
+   "english": "LABORIOUS; INDUSTRIOUS",
+   "char_count": 2,
+   "position": "row2/col2"
+  },
+  {
+   "number": 24,
+   "reading": "Thông minh",
+   "gloss_vi": null,
+   "english": "INTELLIGENT",
+   "char_count": 2,
+   "position": "row2/col3"
+  },
+  {
+   "number": 25,
+   "reading": "Gia giáo",
+   "gloss_vi": "Nhà có giáo dục tốt",
+   "english": "GOOD PAMILY EDUCATION",
+   "char_count": 2,
+   "position": "row3/col1"
+  },
+  {
+   "number": 26,
+   "reading": "Phúc hậu",
+   "gloss_vi": "Có phúc dày",
+   "english": "LONGTERM FOR TUNE",
+   "char_count": 2,
+   "position": "row3/col2"
+  },
+  {
+   "number": 27,
+   "reading": "Khả ái",
+   "gloss_vi": "Con người đáng yêu",
+   "english": "LOVEABLE",
+   "char_count": 2,
+   "position": "row3/col3"
+  }
+ ],
+ "partial_entries_visible": "Part of adjacent page visible at left edge.",
+ "legibility": "fair",
+ "legibility_notes": "Top row heavily degraded by glare/wrinkled sleeve; entry 24 gloss not visible (cut by glare). Entry 20 gloss unreadable."
+}

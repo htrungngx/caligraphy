@@ -1,0 +1,16 @@
+{
+ "id": "B-11",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "cultural_note.vi translates the Hồng Lâu Mộng line as '(anh cũng được toại lòng)', which is masculine. The cited hvdic translation is 'chị thì được thỏa lòng': the line is said to a woman. The Vietnamese text contradicts its own source.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.vi": "…và dẫn câu 'nhĩ dã toại liễu tâm' (chị thì được thỏa lòng) trong tiểu thuyết Hồng Lâu Mộng.",
+  "note": "Family-sense flag verified: hvdic has no 遂心 page, and Wiktionary has no Vietnamese section."
+ },
+ "checked_by": "opus"
+}

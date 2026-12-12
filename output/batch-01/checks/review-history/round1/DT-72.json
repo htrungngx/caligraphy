@@ -1,0 +1,17 @@
+{
+ "id": "DT-72",
+ "meaning_ok": false,
+ "meaning_issue": "The flag says 'lịch sự, nhã nhặn' / 'courteous' are not stated by hvdic, but hvdic's 96C5 page has '① Nhã (nhặn), thanh nhã, đẹp đẽ, cao thượng: 文雅 Nho nhã, lịch sự' and sense 8 '“văn nhã” 文雅 nho nhã, lịch sự'. His gloss is supported; the flag is false and the supporting lines are not cited. ('Modest' remains his own reading.)",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence": "Add under meaning_vi and meaning_en: '① Nhã (nhặn), thanh nhã, đẹp đẽ, cao thượng: 文雅 Nho nhã, lịch sự;'.",
+  "flags": "Replace with: \"'MODEST' is his own sense; hvdic gives refined, elegant, courteous (nhã nhặn, thanh nhã, lịch sự) but not modest.\"",
+  "meaning_vi": "Systemic: meaning_vi repeats the one-syllable headword in 'nhã nhặn'. This is his wording, and verify.py exempts one-syllable headwords, so keeping it is acceptable."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "E-03",
+  "chars": [
+    {
+      "order": 1,
+      "char": "振",
+      "codepoint": "U+632F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "興",
+      "codepoint": "U+8208",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg"
+  ]
+}

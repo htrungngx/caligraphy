@@ -1,0 +1,496 @@
+[
+ {
+  "id": "DT-01",
+  "page": "cat-01",
+  "number": 1,
+  "reading": "Phúc",
+  "characters": [
+   {
+    "char": "福",
+    "codepoint": "U+798F",
+    "reading": "phúc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Phúc",
+   "gloss_vi": "những sự tốt lành,số may",
+   "english": "HAPPINESS",
+   "english_pass_a": "HAPPINESS",
+   "gloss_vi_pass_a": "những sự tốt lành,số may"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "box": [
+     215,
+     240,
+     125,
+     115
+    ],
+    "kind": "catalog",
+    "page": "cat-01"
+   },
+   {
+    "image": "1784889344413_4177010543789007041_4177010543789007041_d3a5bdd9f17df43eea5fa14023fa6675.jpg",
+    "kind": "catalog",
+    "page": "cat-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. Gloss printed with no space after comma."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-02",
+  "page": "cat-01",
+  "number": 2,
+  "reading": "Lộc",
+  "characters": [
+   {
+    "char": "祿",
+    "codepoint": "U+797F",
+    "reading": "lộc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Lộc",
+   "gloss_vi": "phúc, tốt lành, bổng lộc",
+   "english": "FORTUNATE",
+   "english_pass_a": "FORTUNATE",
+   "gloss_vi_pass_a": "phúc, tốt lành, bổng lộc"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "box": [
+     455,
+     235,
+     120,
+     125
+    ],
+    "kind": "catalog",
+    "page": "cat-01"
+   },
+   {
+    "image": "1784889344413_4177010543789007041_4177010543789007041_d3a5bdd9f17df43eea5fa14023fa6675.jpg",
+    "kind": "catalog",
+    "page": "cat-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Printed as 祿 U+797F, not 禄 U+7984: the right component's top has the slanted ク-like head of 彔 (a down-left stroke closing the left side above a long horizontal), not the open ヨ of 录. The left radical is drawn as 礻, a font-level variant that does not change the code point. Compared with BiauKai and Kyokasho renderings of 祿/禄. check_char: 祿 lộc 4 sources, Hán-Việt."
+ },
+ {
+  "id": "DT-03",
+  "page": "cat-01",
+  "number": 3,
+  "reading": "Thọ",
+  "characters": [
+   {
+    "char": "壽",
+    "codepoint": "U+58FD",
+    "reading": "thọ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thọ",
+   "gloss_vi": "lâu dài, sống lâu",
+   "english": "LONGEVITY",
+   "english_pass_a": "LONGEVITY",
+   "gloss_vi_pass_a": "lâu dài, sống lâu"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "box": [
+     700,
+     250,
+     105,
+     115
+    ],
+    "kind": "catalog",
+    "page": "cat-01"
+   },
+   {
+    "image": "1784889344413_4177010543789007041_4177010543789007041_d3a5bdd9f17df43eea5fa14023fa6675.jpg",
+    "kind": "catalog",
+    "page": "cat-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-04",
+  "page": "cat-01",
+  "number": 4,
+  "reading": "Khang",
+  "characters": [
+   {
+    "char": "康",
+    "codepoint": "U+5EB7",
+    "reading": "khang",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Khang",
+   "gloss_vi": "mạnh khỏe",
+   "english": "GOOD HEALTH",
+   "english_pass_a": "GOOD HEALTH",
+   "gloss_vi_pass_a": "mạnh khỏe"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "box": [
+     215,
+     545,
+     115,
+     120
+    ],
+    "kind": "catalog",
+    "page": "cat-01"
+   },
+   {
+    "image": "1784889344413_4177010543789007041_4177010543789007041_d3a5bdd9f17df43eea5fa14023fa6675.jpg",
+    "kind": "catalog",
+    "page": "cat-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. Alternate (older printing) capitalises the gloss: 'Mạnh khỏe'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-05",
+  "page": "cat-01",
+  "number": 5,
+  "reading": "Ninh",
+  "characters": [
+   {
+    "char": "寧",
+    "codepoint": "U+5BE7",
+    "reading": "ninh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Ninh",
+   "gloss_vi": "yên ổn",
+   "english": "SAFE AND SOUND",
+   "english_pass_a": "SAFE AND SOUND",
+   "gloss_vi_pass_a": "yên ổn"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "box": [
+     465,
+     545,
+     110,
+     120
+    ],
+    "kind": "catalog",
+    "page": "cat-01"
+   },
+   {
+    "image": "1784889344413_4177010543789007041_4177010543789007041_d3a5bdd9f17df43eea5fa14023fa6675.jpg",
+    "kind": "catalog",
+    "page": "cat-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. Same glyph in the alternate image."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-06",
+  "page": "cat-01",
+  "number": 6,
+  "reading": "Đức",
+  "characters": [
+   {
+    "char": "德",
+    "codepoint": "U+5FB7",
+    "reading": "đức",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đức",
+   "gloss_vi": "phẩm hạnh, đạo đức",
+   "english": "MORALITY (VIRTUOUS)",
+   "english_pass_a": "MORALITY (VIRTUOUS)",
+   "gloss_vi_pass_a": "phẩm hạnh, đạo đức"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "box": [
+     705,
+     550,
+     110,
+     110
+    ],
+    "kind": "catalog",
+    "page": "cat-01"
+   },
+   {
+    "image": "1784889344413_4177010543789007041_4177010543789007041_d3a5bdd9f17df43eea5fa14023fa6675.jpg",
+    "kind": "catalog",
+    "page": "cat-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. English printed on two lines: 'MORALITY' / '(VIRTUOUS)'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-07",
+  "page": "cat-01",
+  "number": 7,
+  "reading": "Phú",
+  "characters": [
+   {
+    "char": "富",
+    "codepoint": "U+5BCC",
+    "reading": "phú",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Phú",
+   "gloss_vi": "giàu có của cải,tiền bạc",
+   "english": "RICH (WEALTH)",
+   "english_pass_a": "RICH (WEALTH)",
+   "gloss_vi_pass_a": "giàu có của cải,tiền bạc"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "box": [
+     205,
+     865,
+     95,
+     135
+    ],
+    "kind": "catalog",
+    "page": "cat-01"
+   },
+   {
+    "image": "1784889344413_4177010543789007041_4177010543789007041_d3a5bdd9f17df43eea5fa14023fa6675.jpg",
+    "kind": "catalog",
+    "page": "cat-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. Gloss has an opening parenthesis but no closing one in this printing; alternate printing shows '(Giàu có của cải,tiền bạc)'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-08",
+  "page": "cat-01",
+  "number": 8,
+  "reading": "Quý",
+  "characters": [
+   {
+    "char": "貴",
+    "codepoint": "U+8CB4",
+    "reading": "quý",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Quý",
+   "gloss_vi": "người được tôn kính, coi trọng, địa vị sang trọng",
+   "english": "LUXURIOUS (NOBLE)",
+   "english_pass_a": "LUXURIOUS (NOBLE)",
+   "gloss_vi_pass_a": "người được tôn kính, coi trọng, địa vị sang trọng"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "box": [
+     455,
+     865,
+     110,
+     140
+    ],
+    "kind": "catalog",
+    "page": "cat-01"
+   },
+   {
+    "image": "1784889344413_4177010543789007041_4177010543789007041_d3a5bdd9f17df43eea5fa14023fa6675.jpg",
+    "kind": "catalog",
+    "page": "cat-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. Gloss wraps over two lines; English on two lines 'LUXURIOUS' / '(NOBLE)'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-09",
+  "page": "cat-01",
+  "number": 9,
+  "reading": "An",
+  "characters": [
+   {
+    "char": "安",
+    "codepoint": "U+5B89",
+    "reading": "an",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "An",
+   "gloss_vi": "ổn định, yên ổn",
+   "english": "TRANQUILLITY; PEACEFUL(SAFE)",
+   "english_pass_a": "TRANQUILLITY; PEACEFUL(SAFE)",
+   "gloss_vi_pass_a": "ổn định, yên ổn"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "box": [
+     705,
+     880,
+     120,
+     110
+    ],
+    "kind": "catalog",
+    "page": "cat-01"
+   },
+   {
+    "image": "1784889344413_4177010543789007041_4177010543789007041_d3a5bdd9f17df43eea5fa14023fa6675.jpg",
+    "kind": "catalog",
+    "page": "cat-01",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Single character. English printed on two lines: 'TRANQUILLITY;' / 'PEACEFUL(SAFE)'."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

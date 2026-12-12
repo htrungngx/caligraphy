@@ -1,0 +1,61 @@
+{
+ "file": "1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+ "kind": "brush",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": null,
+ "heading_handwritten": "Chữ cầu may mắn cho thi cử",
+ "entries": [
+  {
+   "number": null,
+   "reading": "Đỗ đạt",
+   "gloss_vi": null,
+   "english": "PASS",
+   "char_count": 2,
+   "position": "top left"
+  },
+  {
+   "number": null,
+   "reading": "Đăng khoa",
+   "gloss_vi": null,
+   "english": "ADMISSION",
+   "char_count": 2,
+   "position": "top right"
+  },
+  {
+   "number": null,
+   "reading": "Thủ khoa",
+   "gloss_vi": null,
+   "english": "VALEDICTORIAN",
+   "char_count": 2,
+   "position": "middle left"
+  },
+  {
+   "number": null,
+   "reading": "Thuận khoa",
+   "gloss_vi": null,
+   "english": "FAVORABLE",
+   "char_count": 2,
+   "position": "middle right"
+  },
+  {
+   "number": null,
+   "reading": "Đại khoa",
+   "gloss_vi": null,
+   "english": "UNIVERSITY",
+   "char_count": 2,
+   "position": "bottom left"
+  },
+  {
+   "number": null,
+   "reading": "Hanh thông",
+   "gloss_vi": null,
+   "english": "SMOOTM",
+   "char_count": 2,
+   "position": "bottom right"
+  }
+ ],
+ "partial_entries_visible": "Left edge: adjacent printed page fragment ('...Nghĩa', 'AUSE', 'ING').",
+ "legibility": "good",
+ "legibility_notes": "Clear; handwritten readings in cursive."
+}

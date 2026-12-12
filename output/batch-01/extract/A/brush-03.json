@@ -1,0 +1,240 @@
+{
+ "page_id": "brush-03",
+ "pass": "A",
+ "images_used": [
+  "1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": null,
+   "reading": "Bách nhẫn Vạn sự thành",
+   "gloss_vi": "Nhẫn nhịn trăm điều thì muôn việc thành công",
+   "english_printed": "",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "百",
+     "codepoint": "U+767E",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "忍",
+     "codepoint": "U+5FCD",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "萬",
+     "codepoint": "U+842C",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "事",
+     "codepoint": "U+4E8B",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 5,
+     "char": "成",
+     "codepoint": "U+6210",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    240,
+    80,
+    520,
+    120
+   ],
+   "notes": "Five characters read left to right: 百忍萬事成. Handwritten Vietnamese under it: \"Bách nhẫn Vạn sự thành (Nhẫn nhịn trăm điều thì muôn việc thành công)\"; script is cursive so syllables approximate (?)."
+  },
+  {
+   "number": null,
+   "reading": "Gia hòa vạn sự hưng",
+   "gloss_vi": "Gia đình hòa thuận thì mọi việc đều tốt đẹp",
+   "english_printed": "FAMILY HARMONY PROSPEITY",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "家",
+     "codepoint": "U+5BB6",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "和",
+     "codepoint": "U+548C",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "萬",
+     "codepoint": "U+842C",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "事",
+     "codepoint": "U+4E8B",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 5,
+     "char": "興",
+     "codepoint": "U+8208",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    190,
+    360,
+    670,
+    130
+   ],
+   "notes": "Five characters, cursive style, left to right: 家和萬事興."
+  },
+  {
+   "number": null,
+   "reading": "Nghĩa tình chung thủy",
+   "gloss_vi": "Ngãi mãi bên nhau(?)",
+   "english_printed": "LOYA LTY",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "義",
+     "codepoint": "U+7FA9",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "情",
+     "codepoint": "U+60C5",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "終",
+     "codepoint": "U+7D42",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "始",
+     "codepoint": "U+59CB",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    210,
+    690,
+    650,
+    150
+   ],
+   "notes": "Four characters left to right: 義情終始. Handwritten gloss second line hard to read: \"(Ngãi mãi bên nhau)\" (?). Printed English as handwritten, typo kept."
+  },
+  {
+   "number": null,
+   "reading": "(con dấu đỏ)",
+   "gloss_vi": null,
+   "english_printed": "",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "阮",
+     "codepoint": "U+962E",
+     "components": null,
+     "confidence": "low",
+     "candidates": [
+      "U+962E"
+     ],
+     "note": "seal script, hard to read"
+    },
+    {
+     "order": 2,
+     "char": "伯",
+     "codepoint": "U+4F2F",
+     "components": null,
+     "confidence": "low",
+     "candidates": [],
+     "note": "seal script"
+    },
+    {
+     "order": 3,
+     "char": "覽",
+     "codepoint": "U+89BD",
+     "components": null,
+     "confidence": "low",
+     "candidates": [
+      "U+89BD 覽 variant"
+     ],
+     "note": "seal script"
+    },
+    {
+     "order": 4,
+     "char": "印",
+     "codepoint": "U+5370",
+     "components": null,
+     "confidence": "low",
+     "candidates": [],
+     "note": "bottom-left glyph very uncertain"
+    }
+   ],
+   "box": [
+    205,
+    945,
+    100,
+    100
+   ],
+   "notes": "Red seal at lower left, small secondary inscription; layout is a 2-column seal, reading unverified (?)."
+  }
+ ]
+}

@@ -1,0 +1,540 @@
+[
+ {
+  "id": "A-01",
+  "meaning_vi": "Phúc lớn.",
+  "meaning_en": "Great blessing.",
+  "literal_en": "hồng (great, vast) + phúc (blessing, good fortune)",
+  "tourist_explanation": "Hồng Phúc is a great blessing: 洪 (hồng) means great or vast, and 福 (phúc) means blessing or good fortune. Another entry in this section, Hồng Phúc 鴻福, sounds the same but begins with a different character. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "phúc lớn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "GREAT  BLESSING (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6D2A.json",
+    "quote": "3. (Tính) Cả, lớn. ◎Như: “hồng lượng” 洪量 lượng cả, “hồng phúc” 洪福 phúc lớn, “hồng thủy” 洪水 nước lụt. ◇Hồng Lâu Mộng 紅樓夢: “Tự đương vĩnh bội hồng ân, vạn kiếp bất vong dã”"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (page heading)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound not in hvdic (no result for 洪福); Wiktionary has 洪福 only as Chinese (no Vietnamese entry) and has no page for the quốc ngữ form 'hồng phúc'; meaning follows his gloss 'phúc lớn' and the senses of the characters (洪 great, 福 blessing). The hvdic entry for the single character 洪 lists 'hồng phúc 洪福 phúc lớn' as an example, but no whole-word page exists.",
+   "needs family knowledge: When is Hồng phúc requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Great blessing",
+  "usage": {
+   "vi": "Lời chúc phúc lớn; hợp tặng cửa hàng, công ty làm ăn.",
+   "en": "A wish for great blessing; suits a shop, business or office."
+  }
+ },
+ {
+  "id": "A-02",
+  "meaning_vi": "Phúc lớn, may mắn lớn.",
+  "meaning_en": "Great blessing; great good fortune.",
+  "literal_en": "hồng (great, large) + phúc (blessing, good fortune)",
+  "tourist_explanation": "Hồng Phúc is here written 鴻福, with a different first character from the entry 洪福 but the same sound: 鴻 (hồng) means great or large, and 福 (phúc) means blessing or good fortune. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "phúc lớn, may mắn lớn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "GREAT  BLESSING (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9D3B.json",
+    "quote": "3. (Tính) Lớn. § Thông “hồng” 洪. ◎Như: “hồng hi” 鴻禧 phúc lớn."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (page heading)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound not in hvdic (no result for 鴻福); Wiktionary has 鴻福 only as Chinese (no Vietnamese entry) and has no page for the quốc ngữ form 'hồng phúc'; meaning follows his gloss 'phúc lớn, may mắn lớn' and the senses of the characters (鴻 great, 福 blessing).",
+   "meaning_en: his printed 'GREAT BLESSING' is kept as the main gloss; 'great good fortune' is added to match his Vietnamese gloss 'phúc lớn, may mắn lớn'.",
+   "needs family knowledge: When is Hồng phúc requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Great blessing",
+  "usage": {
+   "vi": "Lời chúc phúc lớn và may mắn lớn cho người làm ăn.",
+   "en": "A wish for great blessing and good fortune for people in business."
+  }
+ },
+ {
+  "id": "A-03",
+  "meaning_vi": "Vận may, số đỏ.",
+  "meaning_en": "Good fortune.",
+  "literal_en": "hồng (great, large) + vận (fortune, luck)",
+  "tourist_explanation": "Hồng Vận is good fortune: 鴻 (hồng) means great or large, and 運 (vận) means fortune or luck. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "vận may, số đỏ (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "GOOD FORTUNE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9D3B.json",
+    "quote": "3. (Tính) Lớn. § Thông “hồng” 洪. ◎Như: “hồng hi” 鴻禧 phúc lớn."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/904B.json",
+    "quote": "1. sự may mắn, vận may"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (page heading)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound not in hvdic (no result for 鴻運); Wiktionary has 鴻運 only as Chinese (no Vietnamese entry) and has no page for the quốc ngữ form 'hồng vận'; meaning follows his gloss 'vận may, số đỏ' and the senses of the characters (鴻 great, 運 fortune).",
+   "needs family knowledge: When is Hồng vận requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Good luck",
+  "usage": {
+   "vi": "Lời chúc vận may đến với việc làm ăn buôn bán.",
+   "en": "A wish for good luck to come to a business or trade."
+  }
+ },
+ {
+  "id": "A-04",
+  "meaning_vi": "Phát triển, giàu có.",
+  "meaning_en": "Wealth and strength; thriving and prosperous.",
+  "literal_en": "hưng (to rise, to flourish) + thịnh (prosperous, thriving)",
+  "tourist_explanation": "Hưng Thịnh means rising and prospering: 興 (hưng) is to rise or flourish, and 盛 (thịnh) is prosperous or thriving. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "phát triển, giàu có (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "WEALTH  AND STRENGTH (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/8208.json",
+    "quote": "2. (Động) Nổi lên, khởi sự, phát động. ◎Như: “trung hưng” 中興 nửa chừng (lại) dấy lên, “đại hưng thổ mộc” 大興土木 nổi làm nhiều việc xây đắp, làm nhiều nhà cửa, “dao trác phồ"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/76DB.json",
+    "quote": "prosperous; thriving; flourishing"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (page heading)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound not in hvdic (no result for 興盛); Wiktionary has 興盛 only as Chinese (no Vietnamese entry) and has no page for the quốc ngữ form 'hưng thịnh'; meaning follows his gloss 'phát triển, giàu có' and the senses of the characters (興 rise, 盛 prosperous). The hvdic entry for the single character 盛 lists 'hưng thịnh 興盛' as an example, but no whole-word page exists.",
+   "meaning_en: his printed 'WEALTH  AND STRENGTH' is kept first; 'thriving and prosperous' is added from his Vietnamese gloss 'phát triển, giàu có'.",
+   "needs family knowledge: When is Hưng thịnh requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Good business",
+  "usage": {
+   "vi": "Lời chúc làm ăn phát triển, giàu có; hợp với cửa hàng, công ty.",
+   "en": "A wish for a business to grow and thrive; suits a shop or company."
+  }
+ },
+ {
+  "id": "A-05",
+  "meaning_vi": "Thời vận thịnh.",
+  "meaning_en": "Good luck; a prosperous fortune.",
+  "literal_en": "thịnh (prosperous, thriving) + vận (fortune, luck)",
+  "tourist_explanation": "Thịnh Vận means a prosperous fortune, or good luck: 盛 (thịnh) is prosperous or thriving, and 運 (vận) is fortune or luck. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "thời vận thịnh (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "GOOD LUCK (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/76DB.json",
+    "quote": "prosperous; thriving; flourishing"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/904B.json",
+    "quote": "1. sự may mắn, vận may"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (page heading)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound not in hvdic (no result for 盛運); Wiktionary has 盛運 only as Chinese (no Vietnamese entry) and has no page for the quốc ngữ form 'thịnh vận'; meaning follows his gloss 'thời vận thịnh' and the senses of the characters (盛 prosperous, 運 fortune).",
+   "meaning_en: his printed 'GOOD LUCK' is kept first; 'a prosperous fortune' is added from his Vietnamese gloss 'thời vận thịnh'.",
+   "needs family knowledge: When is Thịnh vận requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Good luck",
+  "usage": {
+   "vi": "Lời chúc thời vận thịnh cho người làm ăn.",
+   "en": "A wish for a prosperous run of fortune for those in business."
+  }
+ },
+ {
+  "id": "A-06",
+  "meaning_vi": "Làm ăn giàu có.",
+  "meaning_en": "Wealthy business; a thriving, prosperous business.",
+  "literal_en": "thịnh (prosperous, thriving) + phát (to prosper, to flourish)",
+  "tourist_explanation": "Thịnh Phát means a business that grows rich: 盛 (thịnh) is prosperous or thriving, and 發 (phát) is to prosper or flourish. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "làm ăn giàu có (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "WEALTHY BUSINESS (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/76DB.json",
+    "quote": "prosperous; thriving; flourishing"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/767C.json",
+    "quote": "8. (Động) Hưng thịnh. ◎Như: “phát tài” 發財 trở nên giàu có"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (page heading)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound not attested in hvdic (no result for 盛發) and no Wiktionary page for 盛發 or thịnh phát; meaning follows his gloss 'làm ăn giàu có' and the senses of the characters (盛 prosperous, 發 prosper).",
+   "meaning_en: his printed 'WEALTHY BUSINESS' is kept first; 'a thriving, prosperous business' is added from his Vietnamese gloss 'làm ăn giàu có'.",
+   "needs family knowledge: When is Thịnh phát requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Good business",
+  "usage": {
+   "vi": "Lời chúc việc làm ăn giàu có, phát đạt.",
+   "en": "A wish for a business to be wealthy and thriving."
+  }
+ },
+ {
+  "id": "A-07",
+  "meaning_vi": "Phát đạt, giàu có.",
+  "meaning_en": "Prosperity.",
+  "literal_en": "thịnh (prosperous, thriving) + vượng (to flourish)",
+  "tourist_explanation": "Thịnh Vượng is prosperity: 盛 (thịnh) is prosperous or thriving, and 旺 (vượng) is to flourish. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-76DB-65FA.json",
+    "quote": "Ngày thêm tốt đẹp hơn lên."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%E1%BB%8Bnh_v%C6%B0%E1%BB%A3ng.json",
+    "quote": "prosperous; thriving; flourishing"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "phát đạt, giàu có (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-76DB-65FA.json",
+    "quote": "thịnh vượng (prosperous; thriving; flourishing)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%E1%BB%8Bnh_v%C6%B0%E1%BB%A3ng.json",
+    "quote": "prosperous; thriving; flourishing"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "PROS PERITY (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/76DB.json",
+    "quote": "prosperous; thriving; flourishing"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/65FA.json",
+    "quote": "vượng (to flourish; blazing; Wang (surname))"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (page heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'PROS PERITY' has a stray space; rendered as 'Prosperity'.",
+   "needs family knowledge: When is Thịnh vượng requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Good business",
+  "usage": {
+   "vi": "Lời chúc làm ăn phát đạt, giàu có; hợp với nơi buôn bán.",
+   "en": "A wish for prosperity and wealth; suits a place of trade."
+  }
+ },
+ {
+  "id": "A-08",
+  "meaning_vi": "Sự vẻ vang sáng chói.",
+  "meaning_en": "Successful and honoured; glorious and radiant.",
+  "literal_en": "hiển (glorious, illustrious) + vinh (glory, honour)",
+  "tourist_explanation": "Hiển Vinh is radiant glory and honour: 顯 (hiển) is glorious or illustrious, and 榮 (vinh) is glory or honour. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-986F-69AE.json",
+    "quote": "Vẻ vang rực rỡ."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "sự vẻ vang sáng chói (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-hi%E1%BB%83n_vinh.json",
+    "quote": "(literary) radiant; splendid"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "SUCCESSFUL, HONOURED (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/986F.json",
+    "quote": "2. (Động) Làm cho vẻ vang, vinh diệu. ◎Như: “hiển dương” 顯揚 làm cho rực rỡ, vẻ vang. ◇Hiếu Kinh 孝經: “Lập thân hành đạo, dương danh ư hậu thế, dĩ hiển phụ mẫu” 立身行道, 揚名於後世"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/69AE.json",
+    "quote": "glory, honour"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (page heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "meaning_en: his printed 'SUCCESSFUL, HONOURED' is kept first and smoothed to 'Successful and honoured'; 'glorious and radiant' is added from his Vietnamese gloss 'sự vẻ vang sáng chói'.",
+   "needs family knowledge: When is Hiển vinh requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Glory",
+  "usage": {
+   "vi": "Lời chúc thành đạt, vẻ vang cho người làm ăn.",
+   "en": "A wish for honour and success in one's work or business."
+  }
+ },
+ {
+  "id": "A-09",
+  "meaning_vi": "Của cải nhiều, giàu có.",
+  "meaning_en": "To gain wealth; wealth.",
+  "literal_en": "phát (to prosper, to flourish) + tài (wealth, money)",
+  "tourist_explanation": "Phát Tài means to grow rich: 發 (phát) is to prosper or flourish, and 財 (tài) is wealth or money. Both characters are Chinese (Hán) characters read in Sino-Vietnamese.",
+  "cultural_note": {
+   "en": "This word is listed in the section 'A – Kinh doanh – Thương mại' (Business – commerce) of the catalog.",
+   "vi": "Từ này nằm ở mục A – Kinh doanh – Thương mại của bộ chữ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-767C-8CA1.json",
+    "quote": "Thêm được nhiều tiền của."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "của cải nhiều, giàu có (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-767C-8CA1.json",
+    "quote": "Thêm được nhiều tiền của."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "WEALTH (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/767C.json",
+    "quote": "8. (Động) Hưng thịnh. ◎Như: “phát tài” 發財 trở nên giàu có"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/8CA1.json",
+    "quote": "1. (Danh) Tiền, của (chỉ chung các thứ như tiền nong, đồ đạc, nhà cửa, ruộng đất, v.v.). ◎Như: “tài sản” 財產 của cải, “sinh tài” 生財 hàng hóa, đồ đạc nhà buôn, “nhân vị tài"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "quote": "A- KINH DOANH – THƯƠNG MẠI (page heading)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "meaning_en: his printed 'WEALTH' is kept; 'To gain wealth' is added from the dictionary line 'Thêm được nhiều tiền của' (to gain much money and property).",
+   "needs family knowledge: When is Phát tài requested or displayed (for example in business), and what did the family say about it?"
+  ],
+  "say_en": "Wealth",
+  "usage": {
+   "vi": "Lời chúc của cải đầy nhà, buôn bán phát tài.",
+   "en": "A wish for wealth to grow; suits trade and business."
+  }
+ }
+]

@@ -1,0 +1,38 @@
+{
+ "id": "TN-03",
+ "meaning_ok": false,
+ "meaning_issue": "天官賜福 is a well-known auspicious phrase, not a family-only compound: 天官 is the Official of Heaven, one of the three Daoist divinities, revered as the bestower of good fortune (reference/web/morrison-tianguan-cifu.md, which catalogues a printed text titled 天官賜福). The 'family sense: … and the web search made' flag is therefore inaccurate, and meaning_en 'Gods bless you' (plural gods) misrepresents a single named deity. The grandfather's Vietnamese gloss 'Trời ban cho phúc lành' is fine and should stay.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "May heaven bless you: the Official of Heaven bestows good fortune.",
+  "evidence_add": [
+   {
+    "field": "meaning_en",
+    "source": "web:babelstone",
+    "ref": "reference/web/morrison-tianguan-cifu.md",
+    "quote": "the Official of Heaven was revered as a bestower of good fortune"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "web:babelstone",
+    "ref": "reference/web/morrison-tianguan-cifu.md",
+    "quote": "the Official of Heaven was revered as a bestower of good fortune"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:babelstone",
+    "ref": "reference/web/morrison-tianguan-cifu.md",
+    "quote": "The \"Official of Heaven\" 天官, is one of three Daoist divinities"
+   }
+  ],
+  "cultural_note.en": "Thiên quan 天官 (the Official of Heaven) is one of three Daoist divinities and was revered as a bestower of good fortune; a printed Chinese text titled 天官賜福 is held in the Morrison Collection (SOAS). All characters are Sino-Vietnamese (Hán) characters: thiên 天, quan 官, tứ 賜, phúc 福. Page of four-character idioms in the catalog.",
+  "cultural_note.vi": "Thiên quan 天官 (vị quan trời) là một trong ba vị thần của Đạo giáo, được tôn thờ là đấng ban phúc; một văn bản in bằng chữ Hán mang tên 天官賜福 hiện lưu trong bộ sưu tập Morrison (SOAS). Tất cả đều là chữ Hán (âm Hán Việt): thiên 天, quan 官, tứ 賜, phúc 福. Nằm trong trang các thành ngữ bốn chữ của bộ chữ.",
+  "flags": "Drop the 'family sense' flag; keep the needs-family-knowledge question about occasions."
+ },
+ "checked_by": "opus"
+}

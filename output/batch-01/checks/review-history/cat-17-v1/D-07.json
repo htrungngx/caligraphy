@@ -1,0 +1,19 @@
+{
+ "id": "D-07",
+ "meaning_ok": false,
+ "meaning_issue": "meaning_vi 'Học tốt, học giỏi.' is circular (it defines the word with itself). The evidence is all VNPF (2191F giỏi, 5B78 học) plus Unihan, so effectively one source. Wiktionary qn 'giỏi' ('(of people) good; competent'; school grade 'very good') is now cached at reference/wiktionary/parsed/qn-gi%E1%BB%8Fi.json and gives the second source.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "(1) Misquote: Tuổi Trẻ says 'các bạn nhỏ' (children) themselves ask for chữ học giỏi, while the note says 'children's families'. (2) The tourist explanation 'Parents often ask for it for their children at Tết' overstates the source, which says only 'cũng có bạn xin chữ học giỏi' (some children also ask). (3) 'This is a native Vietnamese (Nôm) word' and the VI 'từ thuần Việt' are inaccurate: học 學 is Sino-Vietnamese, and only giỏi is native, written with the Nôm character 𡤟. (4) A dated news anecdote ('in 2025, a calligrapher reported') makes a poor tourist-facing note.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_vi": "Học tốt, đạt kết quả cao trong học tập.",
+  "tourist_explanation": "A wish to do well at school. Children ask calligraphers for it at Tết.",
+  "cultural_note.en": "At the Tết calligraphy fair at the Temple of Literature in Hanoi, children ask for words of success and exam-passing, and some for Học giỏi. The phrase mixes scripts: 學 học is a Sino-Vietnamese character, while giỏi is a native Vietnamese word written with the Nôm character 𡤟.",
+  "cultural_note.vi": "Ở hội chữ Xuân tại Văn Miếu – Quốc Tử Giám, các bạn nhỏ xin chữ thành công, đỗ đạt, và cũng có bạn xin chữ Học giỏi. Cụm từ kết hợp chữ Hán 學 (học) với chữ Nôm 𡤟 ghi từ thuần Việt giỏi.",
+  "evidence": "meaning_en: add wiktionary/qn-gi%E1%BB%8Fi.json; drop unihan unless it states giỏi's meaning (it gives only a reading)."
+ },
+ "checked_by": "opus"
+}

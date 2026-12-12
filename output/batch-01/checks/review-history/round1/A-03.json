@@ -1,0 +1,15 @@
+{
+ "id": "A-03",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "Family-sense flag verified: hvdic returns 'Không có kết quả phù hợp' for 鴻運 and the quốc ngữ page is absent from Wiktionary. Wiktionary does have a 鴻運 page, but it has only a Chinese section. Reword the flag as 'not in hvdic; Wiktionary has 鴻運 only as Chinese (no Vietnamese section); quốc ngữ page absent'."
+ },
+ "checked_by": "opus"
+}

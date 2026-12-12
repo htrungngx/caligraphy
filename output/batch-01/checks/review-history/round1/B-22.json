@@ -1,0 +1,16 @@
+{
+ "id": "B-22",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "Optional precision: Wiktionary has a 靜心 page but no Vietnamese section; say 'no Vietnamese entry in Wiktionary'. hvdic has no result. The flag is otherwise true.",
+  "literal_en": "Optional: 'tâm (heart, mind)' matches the meaning 'Calm mind' better; the tourist line already says 'heart or mind'."
+ },
+ "checked_by": "opus"
+}

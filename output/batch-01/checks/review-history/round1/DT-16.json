@@ -1,0 +1,26 @@
+{
+ "id": "DT-16",
+ "meaning_ok": false,
+ "meaning_issue": "meaning_vi 'trí tuệ' contains the headword trí (circular, rule 3); inconsistent with the other de-circularised glosses on these pages.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_vi": "sự hiểu biết sâu sắc, thấu suốt lẽ phải",
+  "flags (add)": "Printed Vietnamese gloss 'trí tuệ' contains the headword (circular); changed to 'sự hiểu biết sâu sắc, thấu suốt lẽ phải' (hvdic Thiều Chửu: 'hiểu thấu sự lí gọi là trí').",
+  "also": {
+   "cultural_note.en (append)": "In July 2011 Tiền Phong newspaper reported that on a street near the Temple of Literature (Văn Miếu – Quốc Tử Giám) in Hanoi, young people about to sit the university entrance exam asked calligraphers for characters such as Đăng khoa, Đỗ đạt, Đậu, Trí and An.",
+   "cultural_note.vi (append)": "Báo Tiền Phong (7/2011) đưa tin: ở con phố gần Văn Miếu – Quốc Tử Giám, các bạn trẻ sắp thi đại học xin các chữ như “Đăng khoa”, “Đỗ đạt”, “Đậu”, “Trí”, “An”.",
+   "evidence (add)": {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "nhiều bạn xin chữ “Đăng khoa”, “Đỗ đạt”, “Đậu”, hay “Trí”, “An”"
+   }
+  }
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "A-23",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Family-sense flag verified: hvdic has no page for 強盛 or 强盛, and Wiktionary has no Vietnamese section or quốc ngữ page.",
+  "pronunciation": "Generator (vnphon) issue, not the draft: 'Cường' is respelt 'kwuhng', but its note says 'smile while saying the \"oo\"', and the respelling has no 'oo'. Fix the note for ươ → wuh syllables."
+ },
+ "checked_by": "opus"
+}

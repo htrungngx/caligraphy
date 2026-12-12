@@ -1,0 +1,17 @@
+{
+ "id": "DT-08",
+ "chars": [
+  {
+   "order": 1,
+   "char": "貴",
+   "codepoint": "U+8CB4",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "Traditional 貴 (貝), not 贵."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg"
+ ]
+}

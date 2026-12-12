@@ -1,0 +1,26 @@
+{
+  "id": "A-10",
+  "chars": [
+    {
+      "order": 1,
+      "char": "財",
+      "codepoint": "U+8CA1",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "祿",
+      "codepoint": "U+797F",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "礻 radical clear; right component top looks like 彑 (彔) but brush detail cannot fully exclude 录 (禄 U+7984)"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "source/batch-01/1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg"
+  ]
+}

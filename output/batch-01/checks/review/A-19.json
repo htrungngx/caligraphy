@@ -1,0 +1,15 @@
+{
+ "id": "A-19",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 fixes confirmed. The glare-covered Vietnamese line is withheld behind the legibility note. Only one uncertain word stays visible ('FAVORABLE(?)'), which is legible in the photo. The cultural_note now uses only the senses that fit (thuận lợi, thuận tiện, phát tài). The verifier passes."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "TN-04",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 failure fixed. The family-sense flag now reports the 賈誼論 hit and the Zhongyong 聰明叡知, and both cited files contain the quotes. hvdic not_found and the missing Wiktionary and zh.wiktionary pages are confirmed by refcache."
+ },
+ "checked_by": "opus"
+}

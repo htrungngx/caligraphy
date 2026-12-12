@@ -1,0 +1,18 @@
+{
+  "id": "BR-02-03",
+  "chars": [
+    {
+      "order": 1,
+      "char": "愛",
+      "codepoint": "U+611B",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "brush; 爫 冖 心 夂 — 心 clearly present (愛 not 爱)"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+    "source/batch-01/1784889344685_4177010543789007041_4177010543789007041_37c566a159fccbe188ec35ba54907713.jpg"
+  ]
+}

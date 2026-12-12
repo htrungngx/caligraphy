@@ -1,0 +1,235 @@
+{
+ "page_id": "cat-06",
+ "pass": "A",
+ "images_used": [
+  "1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 46,
+   "reading": "Tuệ",
+   "gloss_vi": "thông minh, sáng trí",
+   "english_printed": "WISDOM",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "慧",
+     "codepoint": "U+6167",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    185,
+    240,
+    100,
+    135
+   ],
+   "notes": null
+  },
+  {
+   "number": 47,
+   "reading": "Hòa",
+   "gloss_vi": "êm thuận, yên ổn",
+   "english_printed": "HARMONY",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "和",
+     "codepoint": "U+548C",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    415,
+    255,
+    125,
+    115
+   ],
+   "notes": null
+  },
+  {
+   "number": 48,
+   "reading": "Minh",
+   "gloss_vi": "sáng suốt, có trí tuệ",
+   "english_printed": "JUDIC IOUS (ENLGHTEN MENT)",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "明",
+     "codepoint": "U+660E",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    675,
+    245,
+    100,
+    120
+   ],
+   "notes": null
+  },
+  {
+   "number": 49,
+   "reading": "Phật",
+   "gloss_vi": null,
+   "english_printed": "BUDDHA",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "佛",
+     "codepoint": "U+4F5B",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    175,
+    545,
+    115,
+    130
+   ],
+   "notes": null
+  },
+  {
+   "number": 50,
+   "reading": "Thần",
+   "gloss_vi": null,
+   "english_printed": "CONSECRTE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "神",
+     "codepoint": "U+795E",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    420,
+    555,
+    115,
+    125
+   ],
+   "notes": null
+  },
+  {
+   "number": 51,
+   "reading": "Long",
+   "gloss_vi": "con rồng,chỉ người tàigiỏi",
+   "english_printed": "DRAGON",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "龍",
+     "codepoint": "U+9F8D",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    665,
+    545,
+    120,
+    130
+   ],
+   "notes": null
+  },
+  {
+   "number": 52,
+   "reading": "Bảo",
+   "gloss_vi": "vật trân quý",
+   "english_printed": "PRECIOUS OBJCT",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "寶",
+     "codepoint": "U+5BF6",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    165,
+    890,
+    110,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 53,
+   "reading": "Yến",
+   "gloss_vi": "chim yến",
+   "english_printed": "THE SWALLOW",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "燕",
+     "codepoint": "U+71D5",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    420,
+    895,
+    105,
+    125
+   ],
+   "notes": null
+  },
+  {
+   "number": 54,
+   "reading": "Thông",
+   "gloss_vi": "hanh thông, thuận lợi",
+   "english_printed": "FLOWING; PINE (TREC)",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "通",
+     "codepoint": "U+901A",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    685,
+    895,
+    100,
+    120
+   ],
+   "notes": null
+  }
+ ]
+}

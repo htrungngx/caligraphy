@@ -1,0 +1,16 @@
+{
+ "id": "TN-01",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "Merge the duplicated flags: 'printed title is a Vietnamese translation…' and 'title_vi … is the printed Vietnamese rendering…' say the same thing, as do the needs-human and needs-family-knowledge questions about the title. The 'family sense' flag says the compound is not attested in hvdic, but `refcache.py word` returns 'unexpected hvdic page' (a fetch/parse error) for this phrase, not a not-found. Reword to: 'family sense: compound not found in Wiktionary (Chinese and Vietnamese entries) or the web search made; hvdic lookup failed (unexpected page)'.",
+  "meaning_vi": "Optional: 'Suốt đời được yên ổn, an lành.' avoids repeating 'bình yên' from the reading; the current text is the printed title and is acceptable."
+ },
+ "checked_by": "opus"
+}

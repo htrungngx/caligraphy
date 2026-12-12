@@ -1,0 +1,110 @@
+[
+ {
+  "id": "BR-01-01",
+  "cell_number": null,
+  "reading": "Đỗ đạt",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "horizontal",
+  "primary_image": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+  "approx_box": [
+   220,
+   40,
+   315,
+   150
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343021_4177010543789007041_4177010543789007041_74335534f36481e50fa1ccb658e92413.jpg"
+  ]
+ },
+ {
+  "id": "BR-01-02",
+  "cell_number": null,
+  "reading": "Đăng khoa",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "horizontal",
+  "primary_image": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+  "approx_box": [
+   560,
+   45,
+   255,
+   165
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343021_4177010543789007041_4177010543789007041_74335534f36481e50fa1ccb658e92413.jpg"
+  ]
+ },
+ {
+  "id": "BR-01-03",
+  "cell_number": null,
+  "reading": "Thủ khoa",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "horizontal",
+  "primary_image": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+  "approx_box": [
+   205,
+   375,
+   265,
+   195
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343021_4177010543789007041_4177010543789007041_74335534f36481e50fa1ccb658e92413.jpg"
+  ]
+ },
+ {
+  "id": "BR-01-04",
+  "cell_number": null,
+  "reading": "Thuận khoa",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "horizontal",
+  "primary_image": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+  "approx_box": [
+   550,
+   385,
+   275,
+   190
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343021_4177010543789007041_4177010543789007041_74335534f36481e50fa1ccb658e92413.jpg"
+  ]
+ },
+ {
+  "id": "BR-01-05",
+  "cell_number": null,
+  "reading": "Đại khoa",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "horizontal",
+  "primary_image": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+  "approx_box": [
+   180,
+   680,
+   300,
+   190
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343021_4177010543789007041_4177010543789007041_74335534f36481e50fa1ccb658e92413.jpg"
+  ]
+ },
+ {
+  "id": "BR-01-06",
+  "cell_number": null,
+  "reading": "Hanh thông",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "horizontal",
+  "primary_image": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+  "approx_box": [
+   575,
+   685,
+   280,
+   195
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343021_4177010543789007041_4177010543789007041_74335534f36481e50fa1ccb658e92413.jpg"
+  ]
+ }
+]

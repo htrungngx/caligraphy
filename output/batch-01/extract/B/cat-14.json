@@ -1,0 +1,318 @@
+{
+  "page_id": "cat-14",
+  "pass": "B",
+  "images_used": [
+    "1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 19,
+      "reading": "Phúc đáo",
+      "gloss_vi": "Phúc đến nhà",
+      "english_printed": "HAPPINESS COMES",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "福",
+          "codepoint": "U+798F",
+          "components": "⿰礻畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "到",
+          "codepoint": "U+5230",
+          "components": "⿰至刂",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        210,
+        285,
+        90,
+        160
+      ],
+      "notes": "Vertical: 福 = Phúc, 到 = đáo."
+    },
+    {
+      "number": 20,
+      "reading": "Đa Phúc",
+      "gloss_vi": "nhiều Phúc đến",
+      "english_printed": "VERY FOR TUNATE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "多",
+          "codepoint": "U+591A",
+          "components": "⿱夕夕",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "福",
+          "codepoint": "U+798F",
+          "components": "⿰礻畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        440,
+        285,
+        80,
+        170
+      ],
+      "notes": "Vertical: 多 = Đa, 福 = Phúc. English printed 'VERY FOR TUNATE' (split kept)."
+    },
+    {
+      "number": 21,
+      "reading": "Đại Phúc",
+      "gloss_vi": "có được Phúc lớn",
+      "english_printed": "GREAT HAPPINESS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "大",
+          "codepoint": "U+5927",
+          "components": "大",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "福",
+          "codepoint": "U+798F",
+          "components": "⿰礻畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        655,
+        290,
+        85,
+        165
+      ],
+      "notes": "Vertical: 大 = Đại, 福 = Phúc."
+    },
+    {
+      "number": 22,
+      "reading": "Tĩnh tâm",
+      "gloss_vi": "lòng phải bình tĩnh",
+      "english_printed": "CALM MIND",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "静",
+          "codepoint": "U+9759",
+          "components": "⿰青争",
+          "confidence": "medium",
+          "candidates": [
+            "U+975C 靜"
+          ],
+          "note": "Top of right component looks like a single hook (⺈, 争) rather than 爫 (爭); brushed stroke makes this uncertain."
+        },
+        {
+          "order": 2,
+          "char": "心",
+          "codepoint": "U+5FC3",
+          "components": "心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        205,
+        565,
+        90,
+        165
+      ],
+      "notes": "Vertical: 静 = Tĩnh, 心 = tâm."
+    },
+    {
+      "number": 23,
+      "reading": "Tuệ Tâm",
+      "gloss_vi": "tầm lòng thông sáng",
+      "english_printed": "ENLIGHTENED HEART",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "慧",
+          "codepoint": "U+6167",
+          "components": "⿱彗心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "心",
+          "codepoint": "U+5FC3",
+          "components": "心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        440,
+        565,
+        85,
+        165
+      ],
+      "notes": "Vertical: 慧 = Tuệ, 心 = Tâm. Gloss printed 'tầm lòng' (grave accent, likely typo for 'tấm', kept)."
+    },
+    {
+      "number": 24,
+      "reading": "Chân Tâm",
+      "gloss_vi": "tấm lòng thành thật",
+      "english_printed": "SINCERITY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "真",
+          "codepoint": "U+771F",
+          "components": "⿱十具",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "心",
+          "codepoint": "U+5FC3",
+          "components": "心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        665,
+        565,
+        85,
+        165
+      ],
+      "notes": "Vertical: 真 = Chân, 心 = Tâm."
+    },
+    {
+      "number": 25,
+      "reading": "Hiếu Thuận",
+      "gloss_vi": "hiếu thuận với cha mẹ",
+      "english_printed": "DUTIFUN TO MIENTS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "孝",
+          "codepoint": "U+5B5D",
+          "components": "⿱耂子",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "順",
+          "codepoint": "U+9806",
+          "components": "⿰川頁",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        195,
+        890,
+        90,
+        210
+      ],
+      "notes": "Vertical: 孝 = Hiếu, 順 = Thuận. English typos kept."
+    },
+    {
+      "number": 26,
+      "reading": "Hòa Thuận",
+      "gloss_vi": "trên thuận dưới hòa",
+      "english_printed": "HARMONY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "和",
+          "codepoint": "U+548C",
+          "components": "⿰禾口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "順",
+          "codepoint": "U+9806",
+          "components": "⿰川頁",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        435,
+        890,
+        95,
+        205
+      ],
+      "notes": "Vertical: 和 = Hòa, 順 = Thuận."
+    },
+    {
+      "number": 27,
+      "reading": "Hòa khí",
+      "gloss_vi": "yên ấm, hòa nhã",
+      "english_printed": "HARMONY ATMOSPHERE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "和",
+          "codepoint": "U+548C",
+          "components": "⿰禾口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "氣",
+          "codepoint": "U+6C23",
+          "components": "⿹气米",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        680,
+        890,
+        95,
+        200
+      ],
+      "notes": "Vertical: 和 = Hòa, 氣 = khí."
+    }
+  ]
+}

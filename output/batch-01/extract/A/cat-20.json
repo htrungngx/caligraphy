@@ -1,0 +1,322 @@
+{
+ "page_id": "cat-20",
+ "pass": "A",
+ "images_used": [
+  "1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 28,
+   "reading": "Phúc duyên",
+   "gloss_vi": "hạnh phúc duyên may",
+   "english_printed": "FORTUNE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": "⿰礻畐",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "缘",
+     "codepoint": "U+7F18",
+     "components": "⿰纟彖",
+     "confidence": "high",
+     "candidates": [
+      "U+7DE3"
+     ],
+     "note": "simplified 缘 as printed (traditional 緣 U+7DE3)"
+    }
+   ],
+   "box": [
+    290,
+    285,
+    80,
+    150
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 29,
+   "reading": "Cát tường",
+   "gloss_vi": "sự tốt lành",
+   "english_printed": "GOOD FOR TUNE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "吉",
+     "codepoint": "U+5409",
+     "components": "⿱士口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "祥",
+     "codepoint": "U+7965",
+     "components": "⿰礻羊",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    500,
+    285,
+    80,
+    150
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 30,
+   "reading": "Đại Nghĩa",
+   "gloss_vi": "việc làm có nghĩa lớn",
+   "english_printed": "GREAT CAUSE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "大",
+     "codepoint": "U+5927",
+     "components": "大",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "義",
+     "codepoint": "U+7FA9",
+     "components": "⿱⿰龹我",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    700,
+    285,
+    80,
+    150
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 31,
+   "reading": "Duyên lai",
+   "gloss_vi": "cơ duyên về với mình",
+   "english_printed": "OPPORTUNITY COMING TO OURSELVES",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "缘",
+     "codepoint": "U+7F18",
+     "components": "⿰纟彖",
+     "confidence": "high",
+     "candidates": [
+      "U+7DE3"
+     ],
+     "note": "simplified as printed"
+    },
+    {
+     "order": 2,
+     "char": "来",
+     "codepoint": "U+6765",
+     "components": "来",
+     "confidence": "high",
+     "candidates": [
+      "U+4F86"
+     ],
+     "note": "simplified 来 as printed"
+    }
+   ],
+   "box": [
+    285,
+    550,
+    80,
+    150
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 32,
+   "reading": "Hưng vận",
+   "gloss_vi": "vận phát triển tốt",
+   "english_printed": "CORTUNE FOR DEVELOPMENT",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "興",
+     "codepoint": "U+8208",
+     "components": "⿳臼同八",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "運",
+     "codepoint": "U+904B",
+     "components": "⿺辶軍",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    495,
+    550,
+    80,
+    150
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 33,
+   "reading": "Khí thế",
+   "gloss_vi": "phong thái mạnh",
+   "english_printed": "STRONG LEIRING",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "氣",
+     "codepoint": "U+6C23",
+     "components": "⿹气米",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "勢",
+     "codepoint": "U+52E2",
+     "components": "⿱埶力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    710,
+    550,
+    80,
+    150
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 34,
+   "reading": "Trung nghĩa",
+   "gloss_vi": "trung thành vì nghĩa",
+   "english_printed": "FAITHFULNESS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "忠",
+     "codepoint": "U+5FE0",
+     "components": "⿱中心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "義",
+     "codepoint": "U+7FA9",
+     "components": "⿱⿰龹我",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    265,
+    860,
+    80,
+    180
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 35,
+   "reading": "Hào hoa",
+   "gloss_vi": "sang trọng, rộng rãi",
+   "english_printed": "GENTEMANLINESS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "豪",
+     "codepoint": "U+8C6A",
+     "components": "⿱高豕",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "華",
+     "codepoint": "U+83EF",
+     "components": "⿱艹⿻𠦝十",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    500,
+    860,
+    80,
+    180
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 36,
+   "reading": "Hoài bão",
+   "gloss_vi": "điều mong muốn trong lòng",
+   "english_printed": "ASPIRATION",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "懷",
+     "codepoint": "U+61F7",
+     "components": "⿰忄褱",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "抱",
+     "codepoint": "U+62B1",
+     "components": "⿰扌包",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    720,
+    860,
+    100,
+    180
+   ],
+   "notes": "Top to bottom."
+  }
+ ]
+}

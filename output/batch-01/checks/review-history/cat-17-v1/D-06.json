@@ -1,0 +1,19 @@
+{
+ "id": "D-06",
+ "meaning_ok": false,
+ "meaning_issue": "The meanings are correct, but the evidence is per-character only. Uncited word-level refs state the meaning: hvdic w-52E4-654F ('chăm chỉ nhanh nhẹn'), wiktionary w-52E4-654F ('industrious and quick-witted') and qn-c%E1%BA%A7n_m%E1%BA%ABn ('industrious and clever; diligent, assiduous'). Literal 'mẫn (quick, nimble)' is acceptable (Unihan 'fast, quick, clever').",
+ "english_ok": false,
+ "english_issue": "'Diligence; hard-working and industrious.' mixes a noun with two near-synonymous adjectives and is redundant.",
+ "cultural_ok": false,
+ "cultural_issue": "The cultural note opens with a placeholder ('No sourced custom found') and then makes an unsourced interpretive claim ('reflects the common wish for success through effort'). The tourist explanation's 'quick to act' over-reads mẫn: modern usage means diligent and assiduous. 'a wish for success earned through effort' is interpretation, not a sourced custom. The catalog section itself is titled 'Cần mẫn thành công', which is a fact the note can state.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Diligence; hard-working and assiduous.",
+  "tourist_explanation": "Praise for being diligent and hard-working.",
+  "cultural_note.en": "The grandfather names this whole section of his catalog after it: 'Study and exams – diligence brings success' (Học hành thi cử – Cần mẫn thành công).",
+  "cultural_note.vi": "Cụm từ này có trong chính tên mục của bộ chữ: Học hành thi cử – Cần mẫn thành công.",
+  "evidence": "meaning_vi: hvdic/w-52E4-654F.json, hvdic/52E4.json; meaning_en: wiktionary/w-52E4-654F.json, wiktionary/qn-c%E1%BA%A7n_m%E1%BA%ABn.json."
+ },
+ "checked_by": "opus"
+}

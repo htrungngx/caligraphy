@@ -1,0 +1,25 @@
+{
+  "id": "D-18",
+  "chars": [
+    {
+      "order": 1,
+      "char": "折",
+      "codepoint": "U+6298",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "桂",
+      "codepoint": "U+6842",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523382_4177010543789007041_4177010543789007041_d6938d9f16da6640b836e0310ed38ccf.jpg"
+  ]
+}

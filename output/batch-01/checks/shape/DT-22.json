@@ -1,0 +1,17 @@
+{
+ "id": "DT-22",
+ "chars": [
+  {
+   "order": 1,
+   "char": "忍",
+   "codepoint": "U+5FCD",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "刃 (with dot) over 心."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524533_4177010543789007041_4177010543789007041_5d60854e37e646152074b62917d90431.jpg"
+ ]
+}

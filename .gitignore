@@ -1,0 +1,32 @@
+# OS / editor
+.DS_Store
+.claude/
+
+# Third-party clones and source caches (fetched locally, not ours to redistribute)
+markitdown/
+reference/web/
+reference/hvdic/
+reference/vnpf/
+reference/wiktionary/
+reference/unihan/
+reference/fonts/*.otf
+reference/fonts/*.pdf
+
+# Raw photos of the family catalog stay local; the site uses the processed crops
+source/
+
+# Generated outputs (rebuild with tools/export.py)
+output/*/booklet/
+
+# Site build
+node_modules/
+site/dist/
+site/.astro/
+site/public/generated/
+
+# Impeccable runtime (config.json and surfaces/ are committed)
+.impeccable/config.local.json
+.impeccable/review/
+.impeccable/questions/
+.impeccable/mocks/
+__pycache__/

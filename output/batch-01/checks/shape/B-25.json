@@ -1,0 +1,26 @@
+{
+  "id": "B-25",
+  "chars": [
+    {
+      "order": 1,
+      "char": "孝",
+      "codepoint": "U+5B5D",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "順",
+      "codepoint": "U+9806",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "source/batch-01/1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg"
+  ]
+}

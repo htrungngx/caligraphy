@@ -1,0 +1,16 @@
+{
+ "id": "DT-14",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "Printed English is 'MEANING; AFFECTION'; the draft puts a new head gloss 'What is right and just (duty)' in front and rephrases his two senses ('also meaning, and the bond of affection') with no flag quoting both versions (rules 3, 15). The addition is right (義 in calligraphy is righteousness), but must be flagged; 'meaning' also needs a word-level quote (hvdic: 'tự nghĩa 字義 ý nghĩa của chữ').",
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Righteousness, what is right and just; also meaning, and the bond of loyalty and affection (tình nghĩa).",
+  "flags (add)": "Printed English 'MEANING; AFFECTION' kept as secondary senses; 'righteousness, what is right and just' added first because that is the sense of 義 in calligraphy (hvdic 'Sự phải chăng, lẽ phải chăng, nên'; Wiktionary 'morality; duty')."
+ },
+ "checked_by": "opus"
+}

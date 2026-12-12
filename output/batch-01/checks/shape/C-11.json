@@ -1,0 +1,26 @@
+{
+  "id": "C-11",
+  "chars": [
+    {
+      "order": 1,
+      "char": "義",
+      "codepoint": "U+7FA9",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "侠",
+      "codepoint": "U+4FA0",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "right of 亻 shows 一, dots, 一, 大 (夹 shape, 侠 U+4FA0); no 人人 visible; may be brush-reduced 夾 (俠 U+4FE0)"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "source/batch-01/1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg"
+  ]
+}

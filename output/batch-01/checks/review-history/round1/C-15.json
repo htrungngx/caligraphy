@@ -1,0 +1,32 @@
+{
+ "id": "C-15",
+ "meaning_ok": false,
+ "meaning_issue": "The 'family sense: compound not attested' flag is wrong, and meaning_vi/meaning_en have only one source (catalog). Wiktionary 'hiền hòa' is a stub, 'alternative spelling of hiền hoà', and the drafter did not follow it. 'hiền hoà' defines it as 'mild; gentle; meek and affable', which matches his printed English word for word. I cached it via refcache: reference/wiktionary/parsed/qn-hi%E1%BB%81n_ho%C3%A0.json.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence_add": [
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-hi%E1%BB%81n_ho%C3%A0.json",
+    "quote": "mild; gentle; meek and affable"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-hi%E1%BB%81n_ho%C3%A0.json",
+    "quote": "mild; gentle; meek and affable"
+   }
+  ],
+  "flags": "Remove the 'family sense' flag. Optionally note that Wiktionary files the word under the spelling 'hiền hoà'.",
+  "confidence": "high",
+  "meaning_en": "Optional (style): 'Gentle and mild; meek and affable', keeping his 'MEEK AND AFFABLE'.",
+  "literal_en": "Optional (style): in Vietnamese hiền mainly means gentle or good-natured. 'hiền (good, gentle)' fits the compound better than 'virtuous, worthy'; it is supported by hvdic 8CE2 '(Tính) Tốt lành, có tài đức'."
+ },
+ "checked_by": "opus"
+}

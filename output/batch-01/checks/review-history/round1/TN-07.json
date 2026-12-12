@@ -1,0 +1,15 @@
+{
+ "id": "TN-07",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Optional: 'May everything go as you wish; may you have all that you desire.'"
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "C-05",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Both characters are Hán (Sino-Vietnamese) characters. The dictionary hvdic gives the word as 'Có dũng khí, có đảm lượng' (having courage and daring) and quotes the Sử Kí (Records of the Grand Historian), where people of the state of Qi (Tề) describe Nhiếp Chính (Nie Zheng) as a 'dũng cảm' (brave) man. It appears in the section 'Chúc thọ – Sức mạnh – Ý thức' (Wishes for long life – strength – will) of the catalog.",
+  "note": "Dropping the printed 'PROPENIY AND PAOFIT' (evidently 'PROPERTY AND PROFIT', a misplaced caption) is correct and flagged. The fix above keeps the source's scope (the Sử Kí reports what some people of Qi said) and glosses the name."
+ },
+ "checked_by": "opus"
+}

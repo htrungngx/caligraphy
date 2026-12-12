@@ -1,0 +1,17 @@
+{
+ "id": "A-20",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 fixes confirmed. Both glare-covered lines are withheld with the legibility note. The brush photo (1784890522739_…cd36ea0e844e908e1ee0f31373b048e5.jpg) shows 亨通 'Hanh thông / SMOOTM' on a page with the boxed note 'Chữ cầu may mắn cho thi cử', so 'groups it with characters for luck in exams' is accurate and does not lean on the uncertain word 'cầu'. The hvdic 時運亨通 quote is now under meaning_vi. The needs-family question is narrowed correctly.",
+  "evidence": "Precision: the brush-page note is handwritten in a drawn box, not printed. Change '(printed Vietnamese note)' to '(handwritten Vietnamese note)'.",
+  "flags": "Rule 18: the 'meaning_en: … SMOOTM … used only as context in tourist_explanation' flag doesn't match the output. tourist_explanation doesn't mention 'smooth' from the brush caption, and meaning_en is unchanged. Reword it as a caption-reading flag: 'brush caption: handwritten \"SMOOTM\" read as \"SMOOTH\".'"
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,324 @@
+{
+  "page_id": "cat-13",
+  "pass": "B",
+  "images_used": [
+    "1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 10,
+      "reading": "Diễm Phúc",
+      "gloss_vi": "có phúc tuyệt đẹp",
+      "english_printed": "FELICITY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "艷",
+          "codepoint": "U+8277",
+          "components": "⿰豐色",
+          "confidence": "medium",
+          "candidates": [
+            "U+8276 艶",
+            "U+8C54 豔"
+          ],
+          "note": "Right part clearly 色 (rules out 豔 ⿰豐盍 visually as a weaker candidate). Left upper part is an ink-filled grid; cannot fully separate 豐 (two 丰 in 山) from 豊 (曲), so 艶 U+8276 remains possible."
+        },
+        {
+          "order": 2,
+          "char": "福",
+          "codepoint": "U+798F",
+          "components": "⿰礻畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        210,
+        170,
+        85,
+        160
+      ],
+      "notes": "Top to bottom: 艷 = Diễm, 福 = Phúc."
+    },
+    {
+      "number": 11,
+      "reading": "Toại tâm",
+      "gloss_vi": "bằng lòng của mình",
+      "english_printed": "SATISFACTION",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "遂",
+          "codepoint": "U+9042",
+          "components": "⿺辶㒸",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "心",
+          "codepoint": "U+5FC3",
+          "components": "心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        435,
+        180,
+        75,
+        145
+      ],
+      "notes": "Top to bottom: 遂 = Toại, 心 = tâm."
+    },
+    {
+      "number": 12,
+      "reading": "Phúc lai",
+      "gloss_vi": "sự tốt lành lại đến",
+      "english_printed": "HAPPINESS COMES",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "福",
+          "codepoint": "U+798F",
+          "components": "⿰礻畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "来",
+          "codepoint": "U+6765",
+          "components": "⿻丷未",
+          "confidence": "medium",
+          "candidates": [
+            "U+4F86 來"
+          ],
+          "note": "Brush form shows one horizontal, a dot pair merged on the left, a second horizontal and 木 — the 来 shape. 來 (with 从 inside) is the traditional form and a common calligraphic equivalent; the inner strokes here do not look like two 人."
+        }
+      ],
+      "box": [
+        640,
+        170,
+        80,
+        160
+      ],
+      "notes": "Top to bottom: 福 = Phúc, 来 = lai."
+    },
+    {
+      "number": 13,
+      "reading": "Lương duyên",
+      "gloss_vi": "hôn nhân tốt đẹp",
+      "english_printed": "HAPPY MARRIAGE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "良",
+          "codepoint": "U+826F",
+          "components": "良",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "缘",
+          "codepoint": "U+7F18",
+          "components": "⿰纟彖",
+          "confidence": "medium",
+          "candidates": [
+            "U+7DE3 緣"
+          ],
+          "note": "Brush form with the silk radical written cursively (纟 shape); 緣 U+7DE3 equally plausible."
+        }
+      ],
+      "box": [
+        210,
+        445,
+        80,
+        165
+      ],
+      "notes": "Top to bottom: 良 = Lương, 缘 = duyên."
+    },
+    {
+      "number": 14,
+      "reading": "Hồng dực",
+      "gloss_vi": "chim Hồng bay cao",
+      "english_printed": "PLAMINGO FLYING HIGH",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "鴻",
+          "codepoint": "U+9D3B",
+          "components": "⿰江鳥",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Brush form; 氵 and 工 compressed into the left column, 鳥 clear."
+        },
+        {
+          "order": 2,
+          "char": "翼",
+          "codepoint": "U+7FFC",
+          "components": "⿱羽異",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        440,
+        445,
+        80,
+        165
+      ],
+      "notes": "Top to bottom: 鴻 = Hồng, 翼 = dực. 'PLAMINGO' (typo for FLAMINGO) kept as printed; English on two lines."
+    },
+    {
+      "number": 15,
+      "reading": "Đại Lợi",
+      "gloss_vi": "có được lợi lớn",
+      "english_printed": "GREAT ADVANTAGE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "大",
+          "codepoint": "U+5927",
+          "components": "大",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "利",
+          "codepoint": "U+5229",
+          "components": "⿰禾刂",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        655,
+        440,
+        75,
+        165
+      ],
+      "notes": "Top to bottom: 大 = Đại, 利 = Lợi."
+    },
+    {
+      "number": 16,
+      "reading": "Tích thiện",
+      "gloss_vi": "luôn làm điều tốt",
+      "english_printed": "DOING GOOD THINGS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "積",
+          "codepoint": "U+7A4D",
+          "components": "⿰禾責",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "善",
+          "codepoint": "U+5584",
+          "components": "⿱羊⿱䒑口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        205,
+        750,
+        75,
+        195
+      ],
+      "notes": "Top to bottom: 積 = Tích, 善 = thiện. English on two lines."
+    },
+    {
+      "number": 17,
+      "reading": "Thiện chí",
+      "gloss_vi": "có chí hướng tốt lành",
+      "english_printed": "GOODWILL",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "善",
+          "codepoint": "U+5584",
+          "components": "⿱羊⿱䒑口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "志",
+          "codepoint": "U+5FD7",
+          "components": "⿱士心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        440,
+        750,
+        80,
+        180
+      ],
+      "notes": "Top to bottom: 善 = Thiện, 志 = chí."
+    },
+    {
+      "number": 18,
+      "reading": "Thiện Tâm",
+      "gloss_vi": "có tấm lòng từ thiện",
+      "english_printed": "KIND HEART",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "善",
+          "codepoint": "U+5584",
+          "components": "⿱羊⿱䒑口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "心",
+          "codepoint": "U+5FC3",
+          "components": "心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        670,
+        750,
+        80,
+        175
+      ],
+      "notes": "Top to bottom: 善 = Thiện, 心 = Tâm."
+    }
+  ]
+}

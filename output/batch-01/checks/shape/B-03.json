@@ -1,0 +1,27 @@
+{
+  "id": "B-03",
+  "chars": [
+    {
+      "order": 1,
+      "char": "安",
+      "codepoint": "U+5B89",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "康",
+      "codepoint": "U+5EB7",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg",
+    "source/batch-01/1784890523775_4177010543789007041_4177010543789007041_e0b210abee129fbc39d1094c9cd8c8e1.jpg",
+    "source/batch-01/1784889344767_4177010543789007041_4177010543789007041_d09c75ac64759a764cffb6fd857df16e.jpg"
+  ]
+}

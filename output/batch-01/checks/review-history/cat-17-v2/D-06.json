@@ -1,0 +1,18 @@
+{
+ "id": "D-06",
+ "meaning_ok": false,
+ "meaning_issue": "meaning_vi cites hvdic/52E4.json (the character 勤: 'Chăm, chăm chỉ, siêng năng') for the meaning of the whole word (rule 1). Drop it. The hvdic word entry 'Chăm chỉ nhanh nhẹn' plus the catalog 'cần cù siêng năng' are enough. Sense and the flag on mẫn = quick-witted are fine. Note that hvdic 654F sense 3 also gives 敏 'Cần cù, gắng gỏi', which further supports his diligent sense.",
+ "english_ok": true,
+ "english_issue": "Minor: 'Diligence; hard-working and assiduous' mixes a noun and adjectives. 'Diligence; being hard-working and assiduous' or 'Diligent and hard-working' reads better.",
+ "cultural_ok": true,
+ "cultural_issue": "Minor: 'Praise for being diligent' in the tourist_explanation implies a use with no source. 'Diligence: being hard-working and assiduous.' is safer.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence[-]": "meaning_vi hvdic reference/hvdic/parsed/52E4.json",
+  "meaning_en": "Diligence; being hard-working and assiduous.",
+  "tourist_explanation": "Diligence: being hard-working and assiduous.",
+  "evidence[cultural_note].ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg"
+ },
+ "checked_by": "opus"
+}

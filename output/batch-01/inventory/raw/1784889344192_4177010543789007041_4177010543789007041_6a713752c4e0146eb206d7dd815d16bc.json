@@ -1,0 +1,109 @@
+{
+ "file": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": null,
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 37,
+   "reading": "Tâm(?)",
+   "gloss_vi": "(Trái tim, tấm lòng, lòng dạ)(?)",
+   "english": "MIND, HEART",
+   "char_count": 1,
+   "position": "r1c1"
+  },
+  {
+   "number": 38,
+   "reading": "Lạc",
+   "gloss_vi": "(Vui thích)(?)",
+   "english": "JOYFUL; OPTIMISTIC",
+   "char_count": 1,
+   "position": "r1c2"
+  },
+  {
+   "number": 39,
+   "reading": "Ái",
+   "gloss_vi": "(Yêu quý, thích)(?)",
+   "english": "LOVE",
+   "char_count": 1,
+   "position": "r1c3"
+  },
+  {
+   "number": 40,
+   "reading": "Tình",
+   "gloss_vi": "(Lòng yêu mến,sự thân ái)",
+   "english": "LOVE; SENTIMENT; CORDIALITY",
+   "char_count": 1,
+   "position": "r2c1"
+  },
+  {
+   "number": 41,
+   "reading": "Chân",
+   "gloss_vi": "(Thật, thành thật)",
+   "english": "PRANK, CANDID",
+   "char_count": 1,
+   "position": "r2c2"
+  },
+  {
+   "number": 42,
+   "reading": "Đạo",
+   "gloss_vi": "(Đường đi, đạo lí)",
+   "english": "VIRTUE, MORAL",
+   "char_count": 1,
+   "position": "r2c3"
+  },
+  {
+   "number": 43,
+   "reading": "Duyên",
+   "gloss_vi": "(nhân duyên, cơ duyên)",
+   "english": "FATE; PREDESTINED AFFINITY",
+   "char_count": 1,
+   "position": "r3c1"
+  },
+  {
+   "number": 44,
+   "reading": "Cát",
+   "gloss_vi": "(Tốt lành, việc vui mừng)",
+   "english": "GOOD AND LUCKY THINGS",
+   "char_count": 1,
+   "position": "r3c2"
+  },
+  {
+   "number": 45,
+   "reading": "Tường",
+   "gloss_vi": "(Phúc lành, điềm lành)",
+   "english": "GOOD OMEN",
+   "char_count": 1,
+   "position": "r3c3"
+  },
+  {
+   "number": 46,
+   "reading": "Tuệ",
+   "gloss_vi": "(Thông minh, sáng trí)",
+   "english": "WISDOM",
+   "char_count": 1,
+   "position": "r4c1"
+  },
+  {
+   "number": 47,
+   "reading": "Hòa",
+   "gloss_vi": "(Êm thuận, yên ổn)",
+   "english": "HARMONY",
+   "char_count": 1,
+   "position": "r4c2"
+  },
+  {
+   "number": 48,
+   "reading": "Minh",
+   "gloss_vi": "(Sáng suốt, có trí tuệ)",
+   "english": "JUDIC IOUS (ENLGHTEN MENT)",
+   "char_count": 1,
+   "position": "r4c3"
+  }
+ ],
+ "partial_entries_visible": null,
+ "legibility": "fair",
+ "legibility_notes": "Glare on top row; no page number seen."
+}

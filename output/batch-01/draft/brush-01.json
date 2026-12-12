@@ -1,0 +1,191 @@
+[
+  {
+    "id": "BR-01-03",
+    "meaning_vi": "Người đỗ đầu trong kỳ thi.",
+    "meaning_en": "Valedictorian: the top candidate in an examination.",
+    "literal_en": "thủ (first, head) + khoa (examination)",
+    "tourist_explanation": "The word for the top scorer in an examination, brushed as a wish for exam success.",
+    "cultural_note": {
+      "en": "A 2011 Tiền Phong (a Vietnamese newspaper) report on the street of calligraphers beside the Temple of Literature (Văn Miếu) in Hanoi says that many exam candidates (sĩ tử) looked for red-framed characters such as Thủ khoa (top of the exam), May mắn (good luck) and Trạng nguyên (first laureate of the old palace examination). All characters are Sino-Vietnamese (Hán) characters: thủ 首, khoa 科. Brushed by hand on a calligraphy page of the collection.",
+      "vi": "Một bài báo Tiền Phong năm 2011 về phố ông đồ cạnh Văn Miếu (Hà Nội) viết rằng nhiều sĩ tử tìm những khuôn chữ đỏ như Thủ khoa, May mắn, Trạng nguyên. Tất cả đều là chữ Hán (âm Hán Việt): thủ 首, khoa 科. Là chữ viết tay trên một trang thư pháp của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-th%E1%BB%A7_khoa.json",
+        "quote": "student with the overall highest grade in an academic examination, such as a valedictorian"
+      },
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-9996-79D1.json",
+        "quote": "Người đậu đầu trong kì thi."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+        "quote": "VALEDICTORIAN (printed English); Chữ cầu may mắn cho thi cử (printed Vietnamese note)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-th%E1%BB%A7_khoa.json",
+        "quote": "student with the overall highest grade in an academic examination, such as a valedictorian"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-9996-79D1.json",
+        "quote": "Người đậu đầu trong kì thi."
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+        "quote": "VALEDICTORIAN (printed English); Chữ cầu may mắn cho thi cử (printed Vietnamese note)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9996.json",
+        "quote": "đầu"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/79D1.json",
+        "quote": "khoa cử, khoa thi"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:tienphong",
+        "ref": "reference/web/tienphong-si-tu-xin-chu-2011.md",
+        "quote": "nhiều sĩ tử tìm những khuôn chữ đỏ “Thủ khoa”, “May mắn”, “Trạng nguyên”…"
+      }
+    ],
+    "confidence": "high",
+    "flags": [],
+    "say_en": "Top student",
+    "usage": {
+      "vi": "Chữ cầu may mắn cho thi cử; chúc học trò đỗ đầu.",
+      "en": "A word for luck in exams; wishes a student to finish at the top."
+    }
+  },
+  {
+    "id": "BR-01-04",
+    "meaning_vi": "Thi cử thuận lợi.",
+    "meaning_en": "Favourable exams: may the examinations go smoothly.",
+    "literal_en": "thuận (smooth) + khoa (examination)",
+    "tourist_explanation": "A wish for the examinations to go smoothly.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: thuận 順, khoa 科. Brushed by hand on a calligraphy page of the collection.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): thuận 順, khoa 科. Là chữ viết tay trên một trang thư pháp của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+        "quote": "FAVORABLE (printed English); Chữ cầu may mắn cho thi cử (printed Vietnamese note)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+        "quote": "FAVORABLE (printed English); Chữ cầu may mắn cho thi cử (printed Vietnamese note)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9806.json",
+        "quote": "suôn sẻ"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/79D1.json",
+        "quote": "khoa cử, khoa thi"
+      }
+    ],
+    "confidence": "low",
+    "flags": [
+      "family sense: 順科 has no matching entry in hvdic (not_found), no English Wiktionary Han or Vietnamese page, no zh.wiktionary page and no zh.wikisource hit as a phrase (reference/web/zh-wikisource-search-2026-12-12.md); zh.wikisource hits for 順科 are personal names, not the compound",
+      "needs family knowledge: what does 'thuận khoa' mean to the family (smooth exams?), and who asks for this word and when?"
+    ],
+    "say_en": "Easy exams",
+    "usage": {
+      "vi": "Chữ cầu may mắn cho thi cử; chúc kỳ thi thuận lợi.",
+      "en": "A word for luck in exams; wishes that the examinations go smoothly."
+    }
+  },
+  {
+    "id": "BR-01-05",
+    "meaning_vi": "Kỳ thi lớn thời xưa, như thi Hội, thi Đình; cũng chỉ người đỗ các kỳ thi ấy.",
+    "meaning_en": "The great examinations of the old system, such as the thi Hội (metropolitan examination) and the thi Đình (palace examination); also a candidate who passed them. The calligrapher's own caption reads “UNIVERSITY”.",
+    "literal_en": "đại (big) + khoa (examination)",
+    "tourist_explanation": "An old term for the great examinations of imperial times. The calligrapher captioned it “UNIVERSITY”, and the handwritten note at the top of the page, which appears to read “Chữ cầu may mắn cho thi cử” (characters to pray for luck in exams; one accent is unclear), groups these words as wishes for exam luck.",
+    "cultural_note": {
+      "en": "According to the Vietnamese Wikipedia, the thi Đình (palace examination) was the final examination, which ranked the doctoral graduates (tiến sĩ) who had passed the earlier thi Hội (metropolitan examination). All characters are Sino-Vietnamese (Hán) characters: đại 大, khoa 科. Brushed by hand on a calligraphy page of the collection.",
+      "vi": "Theo Wikipedia tiếng Việt, thi Đình (palace examination) là kỳ thi cuối cùng để xếp loại các tiến sĩ đã đỗ kỳ thi Hội (metropolitan examination) trước đó; vua chấm bài thi. Tất cả đều là chữ Hán (âm Hán Việt): đại 大, khoa 科. Là chữ viết tay trên một trang thư pháp của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5927-79D1.json",
+        "quote": "Kì thi lớn, như thi Hội, thi Đình thời xưa — Chỉ người đậu các kì thi Hội thi Đình thời xưa."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+        "quote": "UNIVERSITY (printed English); Chữ cầu may mắn cho thi cử (printed Vietnamese note)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5927-79D1.json",
+        "quote": "Kì thi lớn, như thi Hội, thi Đình thời xưa — Chỉ người đậu các kì thi Hội thi Đình thời xưa."
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+        "quote": "UNIVERSITY (printed English); Chữ cầu may mắn cho thi cử (printed Vietnamese note)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5927.json",
+        "quote": "to, lớn"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/79D1.json",
+        "quote": "khoa cử, khoa thi"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:viwiki",
+        "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+        "quote": "Đây cũng là kỳ thi cuối cùng để xếp loại tiến sĩ đã đỗ ở kỳ thi Hội trước đó."
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "family sense not needed for the old-exam meaning (hvdic word page attests it); his caption 'UNIVERSITY' is attested only on this page",
+      "needs family knowledge: does 'UNIVERSITY' reflect how the family understands this word, and who asks for it and when?"
+    ],
+    "say_en": "Great exams",
+    "usage": {
+      "vi": "Chữ cầu may mắn cho thi cử; chúc đỗ các kỳ thi lớn.",
+      "en": "A word for luck in exams; wishes success in the great examinations."
+    }
+  }
+]

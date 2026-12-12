@@ -1,0 +1,15 @@
+{
+ "id": "DT-61",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": false,
+ "pronunciation_issue": "Respelling 'kwuhng' inserts a w-glide that Hà Nội cường [kɨəŋ] does not have (it reads like 'qu'), and the note 'smile while saying the \"oo\"' refers to an 'oo' that is not in the respelling. This comes from tools/vnphon.py mapping ươ → 'wuh' (systemic).",
+ "suggested_fix": {
+  "pronunciation": "Something like 'koo-uhng' with the note 'smile on the oo (lips spread, not rounded)'; fix ươ in tools/vnphon.py rather than by hand."
+ },
+ "checked_by": "opus"
+}

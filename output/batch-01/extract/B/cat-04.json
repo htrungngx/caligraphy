@@ -1,0 +1,241 @@
+{
+  "page_id": "cat-04",
+  "pass": "B",
+  "images_used": [
+    "1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 28,
+      "reading": "Vinh",
+      "gloss_vi": "giàu sang, hiển đạt, vẻ vang",
+      "english_printed": "EMINENCE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "榮",
+          "codepoint": "U+69AE",
+          "components": "⿱𤇾木",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        185,
+        250,
+        120,
+        115
+      ],
+      "notes": null
+    },
+    {
+      "number": 29,
+      "reading": "Quang",
+      "gloss_vi": "ánh sáng, sáng sủa, rực rỡ",
+      "english_printed": "GLORY",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "光",
+          "codepoint": "U+5149",
+          "components": "⿱⺌兀",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        420,
+        250,
+        115,
+        110
+      ],
+      "notes": null
+    },
+    {
+      "number": 30,
+      "reading": "Thịnh",
+      "gloss_vi": "hưng vượng, phồn vinh, phong phú",
+      "english_printed": "PROSPEROUS",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "盛",
+          "codepoint": "U+76DB",
+          "components": "⿱成皿",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Calligraphic form: 皿 is tucked inside the sweep of 成 rather than written fully below it; the standard code point 盛 is used. No other candidate shape seen."
+        }
+      ],
+      "box": [
+        650,
+        255,
+        120,
+        115
+      ],
+      "notes": null
+    },
+    {
+      "number": 31,
+      "reading": "Thành",
+      "gloss_vi": "hoàn thành, đã xong",
+      "english_printed": "SUCCEED",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "成",
+          "codepoint": "U+6210",
+          "components": "⿵戊丁",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        195,
+        560,
+        115,
+        115
+      ],
+      "notes": null
+    },
+    {
+      "number": 32,
+      "reading": "Đạt",
+      "gloss_vi": "hoàn thành mục đích",
+      "english_printed": "SUCCEED",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "達",
+          "codepoint": "U+9054",
+          "components": "⿺辶幸",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        430,
+        560,
+        115,
+        115
+      ],
+      "notes": null
+    },
+    {
+      "number": 33,
+      "reading": "Phát",
+      "gloss_vi": "khai mở, hưng thịnh",
+      "english_printed": "GROWTH",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "發",
+          "codepoint": "U+767C",
+          "components": "⿱癶⿰弓殳",
+          "confidence": "high",
+          "candidates": [],
+          "note": "Print is speckled/worn but all components legible."
+        }
+      ],
+      "box": [
+        660,
+        550,
+        120,
+        120
+      ],
+      "notes": null
+    },
+    {
+      "number": 34,
+      "reading": "Hưng",
+      "gloss_vi": "nổi lên, làm cho thịnh vượng",
+      "english_printed": "PROSPEROUS",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "興",
+          "codepoint": "U+8208",
+          "components": "⿱⿲⺧同⺕八",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        180,
+        895,
+        125,
+        120
+      ],
+      "notes": null
+    },
+    {
+      "number": 35,
+      "reading": "Huy",
+      "gloss_vi": "ánh sáng rực rỡ",
+      "english_printed": "BRIGHT LIGHT",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "輝",
+          "codepoint": "U+8F1D",
+          "components": "⿰光軍",
+          "confidence": "medium",
+          "candidates": [
+            {
+              "char": "煇",
+              "codepoint": "U+7147"
+            }
+          ],
+          "note": "Dense ink; left component read as compressed 光 (dots, horizontal, 儿) rather than 火, which would give 煇."
+        }
+      ],
+      "box": [
+        435,
+        895,
+        115,
+        125
+      ],
+      "notes": null
+    },
+    {
+      "number": 36,
+      "reading": "Hoàng",
+      "gloss_vi": "sáng sủa, tương lai tươi sáng",
+      "english_printed": "BRIGHT FUYURE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "煌",
+          "codepoint": "U+714C",
+          "components": "⿰火皇",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        685,
+        880,
+        125,
+        125
+      ],
+      "notes": "Heading text is badly printed in the primary image ('Hoàng' barely legible); confirmed as 'Hoàng' from the alternate image. English typo 'FUYURE' kept as printed."
+    }
+  ]
+}

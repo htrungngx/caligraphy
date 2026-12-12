@@ -1,0 +1,15 @@
+{
+ "id": "D-08",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Optional: '𢟙 (chăm) is a Nôm character for chăm, \"to be studious, to care for\"'. This follows the VNPF English ('to nurse, to care for, to be studious') more closely than 'diligent'."
+ },
+ "checked_by": "opus"
+}

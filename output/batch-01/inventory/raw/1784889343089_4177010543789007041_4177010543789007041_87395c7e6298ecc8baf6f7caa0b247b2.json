@@ -1,0 +1,85 @@
+{
+ "file": "1784889343089_4177010543789007041_4177010543789007041_87395c7e6298ecc8baf6f7caa0b247b2.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": "18",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 28,
+   "reading": "Phúc duyên",
+   "gloss_vi": "Hạnh phúc duyên may",
+   "english": "FORTUNE",
+   "char_count": 2,
+   "position": "row1/col1"
+  },
+  {
+   "number": 29,
+   "reading": "Cát tường(?)",
+   "gloss_vi": "Sự tốt lành(?)",
+   "english": "GOOD FORTUNE",
+   "char_count": 2,
+   "position": "row1/col2"
+  },
+  {
+   "number": 30,
+   "reading": "Đại Nghĩa",
+   "gloss_vi": "Việc làm có nghĩa lớn",
+   "english": "GREAT CAUSE",
+   "char_count": 2,
+   "position": "row1/col3"
+  },
+  {
+   "number": 31,
+   "reading": "Duyên lai",
+   "gloss_vi": "Cơ duyên về với mình",
+   "english": "OPPORTUNITY COMING TO OURSELVES",
+   "char_count": 2,
+   "position": "row2/col1"
+  },
+  {
+   "number": 32,
+   "reading": "Hưng vận",
+   "gloss_vi": "Vận phát triển tốt",
+   "english": "CORTUNE FOR DEVELOPMENT",
+   "char_count": 2,
+   "position": "row2/col2"
+  },
+  {
+   "number": 33,
+   "reading": "Khí thế",
+   "gloss_vi": "Phong thái mạnh",
+   "english": "STRONG LEIRING",
+   "char_count": 2,
+   "position": "row2/col3"
+  },
+  {
+   "number": 34,
+   "reading": "Trung nghĩa",
+   "gloss_vi": "Trung thành vì nghĩa",
+   "english": "FAITHFULNESS",
+   "char_count": 2,
+   "position": "row3/col1"
+  },
+  {
+   "number": 35,
+   "reading": "Hào hoa",
+   "gloss_vi": "Sang trọng, rộng rãi",
+   "english": "GENTEMANLINESS",
+   "char_count": 2,
+   "position": "row3/col2"
+  },
+  {
+   "number": 36,
+   "reading": "Hoài bão",
+   "gloss_vi": "điều mong muốn trong lòng",
+   "english": "ASPIRATION",
+   "char_count": 2,
+   "position": "row3/col3"
+  }
+ ],
+ "partial_entries_visible": null,
+ "legibility": "fair",
+ "legibility_notes": "Glare from plastic sleeve on top row; entry 29 text partly unreadable. Page number '18' faint at top (?)."
+}

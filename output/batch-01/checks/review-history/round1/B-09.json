@@ -1,0 +1,17 @@
+{
+ "id": "B-09",
+ "meaning_ok": false,
+ "meaning_issue": "The family-sense flag is false. The lookup used 寧 (U+5BE7), but hvdic files the word under the variant 寜 (U+5BDC). Its 康 page lists 'khang ninh 康寜' under Từ ghép, and `refcache.py word 康寜 \"khang ninh\"` returns a word page (reference/hvdic/parsed/w-5EB7-5BDC.json), Nguyễn Quốc Hùng: 'Yên ổn bình thường.' The compound is attested and meaning_vi has a second source that isn't used.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence": "Add under meaning_vi: hvdic, reference/hvdic/parsed/w-5EB7-5BDC.json, quote 'Yên ổn bình thường.'",
+  "flags": "Remove 'family sense: compound not attested…'. Optionally add a note that hvdic files the word under the variant 寜.",
+  "confidence": "medium"
+ },
+ "checked_by": "opus"
+}

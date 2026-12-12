@@ -1,0 +1,17 @@
+{
+ "id": "BR-01-05",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "The calligrapher's own handwritten English 'UNIVERSITY' is removed from every published field (only a flag mentions it). On his own brush page it must stay visible and attributed, even though the dictionary sense differs: it is likely his modern reading (the great exam of today) and the page note 'Chữ cầu may mắn cho thi cử' frames these words as luck for exams. Also 'Hội' is unglossed for foreigners (rule 8).",
+ "cultural_ok": false,
+ "cultural_issue": "tourist_explanation 'the great court examinations' mis-scopes the source: hvdic names thi Hội and thi Đình; only thi Đình is the court/palace exam (rule 13). Say 'the great examinations of the old system'.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "The great examinations of the old system, such as the Hội (metropolitan) and Đình (palace) exams; also a candidate who passed them. The calligrapher's own caption reads 'University'.",
+  "tourist_explanation": "An old term for the highest examinations of imperial times. The calligrapher captioned it 'UNIVERSITY', and the page note calls these characters a wish for luck in exams.",
+  "flags": "Keep the needs-family-knowledge question about 'UNIVERSITY'; update the rewrite flag to say the caption is kept and attributed."
+ },
+ "checked_by": "opus"
+}

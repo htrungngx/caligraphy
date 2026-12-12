@@ -1,0 +1,278 @@
+[
+ {
+  "id": "BR-02-01",
+  "page": "brush-02",
+  "number": null,
+  "reading": "Gia",
+  "characters": [
+   {
+    "char": "家",
+    "codepoint": "U+5BB6",
+    "reading": "gia",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "GiA",
+   "gloss_vi": null,
+   "english": "MY FAMILY LOVE",
+   "english_pass_a": "GIA (MY FAMILY LOVE)",
+   "gloss_vi_pass_a": null
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+    "box": [
+     340,
+     20,
+     280,
+     280
+    ],
+    "kind": "brush",
+    "page": "brush-02"
+   },
+   {
+    "image": "1784889344685_4177010543789007041_4177010543789007041_37c566a159fccbe188ec35ba54907713.jpg",
+    "kind": "brush",
+    "page": "brush-02",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Large brush character; handwritten Latin caption beneath.",
+   "Main character. Handwritten line under it: 'GiA (MY FAMILY LOVE)' with a lowercase-style dotted i; recorded as written."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "The caption is written 'GiA' in capitals with a small dotted i; that is handwriting style, not a different word. Reading is Gia for 家 (宀 over 豕, clear in both photos). as_printed keeps 'GiA'. check_char: 家 gia 4 sources, Hán-Việt."
+ },
+ {
+  "id": "BR-02-02",
+  "page": "brush-02",
+  "number": null,
+  "reading": "Ái nhân gia",
+  "characters": [
+   {
+    "char": "愛",
+    "codepoint": "U+611B",
+    "reading": "ái",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "人",
+    "codepoint": "U+4EBA",
+    "reading": "nhân",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "家",
+    "codepoint": "U+5BB6",
+    "reading": "gia",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": null,
+   "gloss_vi": "Tôi yêu gia đình của tôi",
+   "english": null,
+   "english_pass_a": "MY FAMILY LOVE",
+   "gloss_vi_pass_a": null
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+    "box": [
+     345,
+     385,
+     290,
+     95
+    ],
+    "kind": "brush",
+    "page": "brush-02"
+   },
+   {
+    "image": "1784889344685_4177010543789007041_4177010543789007041_37c566a159fccbe188ec35ba54907713.jpg",
+    "kind": "brush",
+    "page": "brush-02",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Small secondary line, read left to right as seen: 愛 人 家; handwritten Vietnamese below. Order vs. quốc ngữ not verified.",
+   "Secondary inscription, written left to right under the GiA line: 愛人家. No quốc ngữ reading written for it; the handwritten parenthetical below, '(Tôi yêu gia đình của tôi)', glosses it. Initial T is written in a looped cursive form."
+  ],
+  "flags": [
+   "handwritten line under it is a Vietnamese translation ('Tôi yêu gia đình của tôi'), not a reading; reading uses the characters' own Hán-Việt syllables",
+   "needs-human: the grandfather wrote only a translation for 愛人家. Is it read 'Ái nhân gia' in the family, and is it meant as 'love (one's) family'? (In modern Chinese 愛人 also means 'spouse'.)"
+  ],
+  "resolved": true,
+  "resolution": "Small brush line reads 愛 人 家 left to right (愛 has 心 under 冖, so the traditional form, same as the large 愛 below). The parenthesis 'Tôi yêu gia đình của tôi' is a translation, like the TN-01 precedent, so it stays in gloss_vi and the reading uses the characters' Hán-Việt syllables. check_char: 愛 ái 3 sources, 人 nhân 4, 家 gia 4, all Hán-Việt."
+ },
+ {
+  "id": "BR-02-03",
+  "page": "brush-02",
+  "number": null,
+  "reading": "Ái",
+  "characters": [
+   {
+    "char": "愛",
+    "codepoint": "U+611B",
+    "reading": "ái",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Aí",
+   "gloss_vi": "Yêu quý , tình(?) thương",
+   "english": "LOVE",
+   "english_pass_a": "LOVE",
+   "gloss_vi_pass_a": "Yêu quý , bình thường"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+    "box": [
+     340,
+     560,
+     310,
+     380
+    ],
+    "kind": "brush",
+    "page": "brush-02"
+   },
+   {
+    "image": "1784889344685_4177010543789007041_4177010543789007041_37c566a159fccbe188ec35ba54907713.jpg",
+    "kind": "brush",
+    "page": "brush-02",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Large brush character; caption 'Ái ( LOVE )' and '(Yêu quý , bình thường)'.",
+   "Main character. Handwritten line 'Aí ( LOVE)': the acute accent is written over the i (standard spelling would be Ái). Gloss '(Yêu quý , tình thương' has no closing parenthesis; the first letter of 'tình' is a looped cursive t that resembles a b ('bình' is a possible misreading)."
+  ],
+  "flags": [
+   "printed typo corrected: 'Aí' → 'Ái'"
+  ],
+  "resolved": true,
+  "resolution": "Traditional 愛, not simplified 爱: under 爫 and 冖 the brush has the 心 component (curved hook plus dots) before the 夂/友-like bottom; 爱 has no 心. Same in the older photo. Caption writes the acute over the i ('Aí'); standard spelling Ái. check_char: 愛 ái 3 sources (hvdic, vnpf, wiktionary), Hán-Việt."
+ },
+ {
+  "id": "brush-02-meta",
+  "kind": "page-meta",
+  "page": "brush-02",
+  "type": "side-inscription",
+  "chars": [
+   {
+    "char": "家",
+    "codepoint": "U+5BB6",
+    "reading": "gia",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "貴",
+    "codepoint": "U+8CB4",
+    "reading": "quý",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "祥",
+    "codepoint": "U+7965",
+    "reading": "tường",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "和",
+    "codepoint": "U+548C",
+    "reading": "hòa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   }
+  ],
+  "reading": "Gia quý tường hòa",
+  "interpretation": "Decorative cursive column in the upper-left margin, top to bottom 家貴祥和 'gia quý tường hòa': a family that is honoured, auspicious and harmonious. Not a dictionary entry: no reading or translation is written for it.",
+  "reason": "Decorative side inscription with no written reading; kept as page information, not an entry.",
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+    "box": [
+     140,
+     25,
+     125,
+     390
+    ],
+    "kind": "brush",
+    "page": "brush-02"
+   },
+   {
+    "image": "1784889344685_4177010543789007041_4177010543789007041_37c566a159fccbe188ec35ba54907713.jpg",
+    "kind": "brush",
+    "page": "brush-02",
+    "box": null
+   }
+  ],
+  "flags": [
+   "needs-human: is the margin column on the 家/愛 page read 家貴祥和 (Gia quý tường hòa)? The third character is very cursive (祥 with 礻, possibly 樣 with 木); what did the grandfather mean by it?"
+  ],
+  "resolved": true,
+  "resolution": "Moved out of the entries as a decorative side inscription (rule 7). Shapes: 家 (宀+豕), 貴 (中/一 over 貝), 祥 (left radical + 羊), 和 (禾+口). check_char: 家 gia 4, 貴 quý 3, 祥 tường 3, 和 hòa 4 sources."
+ }
+]

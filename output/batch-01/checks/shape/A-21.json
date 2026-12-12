@@ -1,0 +1,25 @@
+{
+  "id": "A-21",
+  "chars": [
+    {
+      "order": 1,
+      "char": "顯",
+      "codepoint": "U+986F",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "glare; left 㬎-like block + 頁 visible; cannot verify 顯 vs 顕 strokes"
+    },
+    {
+      "order": 2,
+      "char": "赫",
+      "codepoint": "U+8D6B",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "glare; two 赤 side by side visible in outline"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "A-12",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Verified on the photo: page-9 image (…c0296ead…jpg) prints 'A- KINH DOANH – THƯƠNG MẠI' above entry 1; page 10 has no heading and continues numbering 10–18. Round-1 citation failure fixed. Style (rule 28, not a failure): the tourist line is meaning + syllable glosses; consider one natural visitor sentence.",
+  "flags": "Two flags say the same thing ('printed typo corrected: Vận dáo → Vận đáo' and 'Printed reading Vận dáo (plain d) is read as Vận đáo'); keep one (rule 31). In both printings the d in 'đáo' is too blurry to tell whether it has a bar, so 'printed as dáo' is uncertain: phrase it as 'the printed d may lack its bar'."
+ },
+ "checked_by": "opus",
+ "round": 2
+}

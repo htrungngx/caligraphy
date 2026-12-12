@@ -1,0 +1,19 @@
+{
+ "id": "D-04",
+ "meaning_ok": false,
+ "meaning_issue": "meaning_vi ends with the headword itself ('…; ý chí'), which is circular. The meanings are otherwise correct, but the evidence is per-character: Unihan 'thought, idea' and hvdic 5FD7 don't state 'willpower'. vnpf 610F lists 'ý chí (lòng mong muốn)' in its context. Uncited word-level refs state it directly: hvdic w-610F-5FD7 ('ý chí, quyết chí'; 'Cái lòng muốn mạnh mẽ, nhất định phải thực hiện cho bằng được'), wiktionary w-610F-5FD7 ('willpower') and qn-%C3%BD_ch%C3%AD ('will; volition; determination; willpower').",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "The tourist explanation asserts an unsourced custom: 'Given to students and young people as encouragement.' The cultural note is a placeholder ('No sourced custom found for this word.') rather than the cautious general line draft.md asks for. Process text like this must not be published.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_vi": "Sức mạnh tinh thần, lòng quyết tâm theo đuổi mục đích đến cùng.",
+  "tourist_explanation": "Willpower: the inner strength to keep going until a goal is reached.",
+  "cultural_note.en": "In this catalog, Ý chí belongs to the section on study and diligence, alongside wishes for exam success.",
+  "cultural_note.vi": "Trong bộ chữ này, Ý chí thuộc mục Học hành thi cử – Cần mẫn thành công, bên cạnh các chữ cầu thi cử đỗ đạt.",
+  "evidence": "meaning_vi: hvdic/w-610F-5FD7.json, vnpf/610F.json; meaning_en: wiktionary/w-610F-5FD7.json, wiktionary/qn-%C3%BD_ch%C3%AD.json. Drop unihan from meaning_en."
+ },
+ "checked_by": "opus"
+}

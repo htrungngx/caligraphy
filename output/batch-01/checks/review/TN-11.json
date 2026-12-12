@@ -1,0 +1,16 @@
+{
+ "id": "TN-11",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Optional fix applied: the hvdic 6C23 'Hơi thở.' item now supports 'breath'. His gloss is still credited in every published field.",
+  "cultural_note.en": "Style: 'English Wiktionary gives the sense “…; calm” (English Wiktionary).' names the source twice. Drop the trailing '(English Wiktionary)'."
+ },
+ "checked_by": "opus"
+}

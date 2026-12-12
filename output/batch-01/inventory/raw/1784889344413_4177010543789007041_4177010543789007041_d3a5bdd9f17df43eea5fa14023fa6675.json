@@ -1,0 +1,109 @@
+{
+ "file": "1784889344413_4177010543789007041_4177010543789007041_d3a5bdd9f17df43eea5fa14023fa6675.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": null,
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Phúc(?)",
+   "gloss_vi": "(Những việc lành, phúc)(?)",
+   "english": "HAPPINESS",
+   "char_count": 1,
+   "position": "r1c1"
+  },
+  {
+   "number": 2,
+   "reading": "Lộc(?)",
+   "gloss_vi": "(Thuận lợi, sống lộc)(?)",
+   "english": "FORTUNATE",
+   "char_count": 1,
+   "position": "r1c2"
+  },
+  {
+   "number": 3,
+   "reading": "Thọ",
+   "gloss_vi": "(Lâu dài, sống lâu)(?)",
+   "english": "LONGEVITY",
+   "char_count": 1,
+   "position": "r1c3"
+  },
+  {
+   "number": 4,
+   "reading": "Khang",
+   "gloss_vi": "(Mạnh khỏe)",
+   "english": "GOOD HEALTH",
+   "char_count": 1,
+   "position": "r2c1"
+  },
+  {
+   "number": 5,
+   "reading": "Ninh",
+   "gloss_vi": "(Yên ổn)",
+   "english": "SAFE AND SOUND",
+   "char_count": 1,
+   "position": "r2c2"
+  },
+  {
+   "number": 6,
+   "reading": "Đức",
+   "gloss_vi": "(Phẩm hạnh, đạo đức)",
+   "english": "MORALITY (VIRTUOUS)",
+   "char_count": 1,
+   "position": "r2c3"
+  },
+  {
+   "number": 7,
+   "reading": "Phú",
+   "gloss_vi": "(Giàu có của cải,tiền bạc)",
+   "english": "RICH (WEALTH)",
+   "char_count": 1,
+   "position": "r3c1"
+  },
+  {
+   "number": 8,
+   "reading": "Quý",
+   "gloss_vi": "(người được tôn kính, coi trọng, địa vị sang trọng)",
+   "english": "LUXURIOUS (NOBLE)",
+   "char_count": 1,
+   "position": "r3c2"
+  },
+  {
+   "number": 9,
+   "reading": "An",
+   "gloss_vi": "(Ổn định, yên ổn)",
+   "english": "TRANQUILLITY; PEACEFUL(SAFE)",
+   "char_count": 1,
+   "position": "r3c3"
+  },
+  {
+   "number": 10,
+   "reading": "Chí",
+   "gloss_vi": "(Ý chí)",
+   "english": "FORTITUDE",
+   "char_count": 1,
+   "position": "r4c1"
+  },
+  {
+   "number": 11,
+   "reading": "Dũng",
+   "gloss_vi": "(Sức mạnh, bạo dạn)",
+   "english": "COURAGE STRONG WILL",
+   "char_count": 1,
+   "position": "r4c2"
+  },
+  {
+   "number": 12,
+   "reading": "Hạnh",
+   "gloss_vi": "(May mắn, hạnh phúc)",
+   "english": "LUC KY; HAPPINESS",
+   "char_count": 1,
+   "position": "r4c3"
+  }
+ ],
+ "partial_entries_visible": "Left edge: adjacent page fragment.",
+ "legibility": "fair",
+ "legibility_notes": "Top row glare; no page number or heading seen (likely first page of single-char section)."
+}

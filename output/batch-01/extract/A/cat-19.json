@@ -1,0 +1,320 @@
+{
+ "page_id": "cat-19",
+ "pass": "A",
+ "images_used": [
+  "1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 19,
+   "reading": "Đức hạnh",
+   "gloss_vi": "(đức hạnh nết na)",
+   "english_printed": "RIGHTEOUSNESS AND CHARACTER",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "德",
+     "codepoint": "U+5FB7",
+     "components": "⿰彳⿱十⿱罒心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "行",
+     "codepoint": "U+884C",
+     "components": "⿴彳亍",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    145,
+    160,
+    200,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 20,
+   "reading": "Ngoan ngoãn",
+   "gloss_vi": null,
+   "english_printed": "OBEDIENT, DOCILE, WELL - BEHAED",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "頑",
+     "codepoint": "U+9811",
+     "components": "⿰元頁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "阮",
+     "codepoint": "U+962E",
+     "components": "⿰阝元",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    375,
+    160,
+    210,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 21,
+   "reading": "Trí tuệ",
+   "gloss_vi": "(thông minh hiểu rộng)",
+   "english_printed": "WISDOM",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "智",
+     "codepoint": "U+667A",
+     "components": "⿱知日",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "慧",
+     "codepoint": "U+6167",
+     "components": "⿱彗心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    615,
+    160,
+    190,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 22,
+   "reading": "Đức độ",
+   "gloss_vi": "(có đức và độ lượng)",
+   "english_printed": "RIGTH EOLISNESS AND GENEROSITY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "德",
+     "codepoint": "U+5FB7",
+     "components": "⿰彳⿱十⿱罒心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "度",
+     "codepoint": "U+5EA6",
+     "components": "⿸广⿱廿又",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    145,
+    470,
+    200,
+    190
+   ],
+   "notes": null
+  },
+  {
+   "number": 23,
+   "reading": "Cần cù",
+   "gloss_vi": "(chăm chỉ, siêng năng)",
+   "english_printed": "LABORIOUS; INDUSTRIOUS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "勤",
+     "codepoint": "U+52E4",
+     "components": "⿰堇力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "劬",
+     "codepoint": "U+52AC",
+     "components": "⿰句力",
+     "confidence": "medium",
+     "candidates": [
+      "U+5E7C 幼"
+     ],
+     "note": "left component stylized, could be 句 or 幺"
+    }
+   ],
+   "box": [
+    375,
+    470,
+    210,
+    190
+   ],
+   "notes": null
+  },
+  {
+   "number": 24,
+   "reading": "Thông minh",
+   "gloss_vi": null,
+   "english_printed": "INTELLIGENT",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "聰",
+     "codepoint": "U+8070",
+     "components": "⿰耳悤",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "明",
+     "codepoint": "U+660E",
+     "components": "⿰日月",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    615,
+    470,
+    190,
+    190
+   ],
+   "notes": null
+  },
+  {
+   "number": 25,
+   "reading": "Gia giáo",
+   "gloss_vi": "(nhà có giáo dục tốt)",
+   "english_printed": "GOOD PAMILY EDUCATION",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "家",
+     "codepoint": "U+5BB6",
+     "components": "⿱宀豕",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "敎",
+     "codepoint": "U+654E",
+     "components": "⿰⿱爻子攵",
+     "confidence": "medium",
+     "candidates": [
+      "U+6559 教"
+     ],
+     "note": "left part shows 爻-like top, variant form of 教"
+    }
+   ],
+   "box": [
+    145,
+    810,
+    200,
+    210
+   ],
+   "notes": null
+  },
+  {
+   "number": 26,
+   "reading": "Phúc hậu",
+   "gloss_vi": "(có phúc dày)",
+   "english_printed": "LONGTERM FOR TUNE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": "⿰礻畐",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "厚",
+     "codepoint": "U+539A",
+     "components": "⿸厂⿱日子",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    375,
+    810,
+    210,
+    210
+   ],
+   "notes": null
+  },
+  {
+   "number": 27,
+   "reading": "Khả ái",
+   "gloss_vi": "(con người đáng yêu)",
+   "english_printed": "LOVEABLE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "可",
+     "codepoint": "U+53EF",
+     "components": "⿵丁口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "愛",
+     "codepoint": "U+611B",
+     "components": "⿱爪⿱冖⿻心夂",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    615,
+    810,
+    190,
+    210
+   ],
+   "notes": null
+  }
+ ]
+}

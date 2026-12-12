@@ -1,0 +1,15 @@
+{
+ "id": "D-12",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "The family-sense flag still holds: 明慧 is absent from the hvdic word pages and from the Từ ghép lists in 660E and 6167, has no common variant, and has no Vietnamese entry in Wiktionary. Style: 'Intelligent; clear-minded' reads more naturally than 'Intelligent; of a bright mind'."
+ },
+ "checked_by": "opus"
+}

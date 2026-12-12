@@ -1,0 +1,26 @@
+{
+  "id": "A-15",
+  "chars": [
+    {
+      "order": 1,
+      "char": "来",
+      "codepoint": "U+6765",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "printed form: 一, dots (丷), 一, 亅 vertical, 八 sweeps; no 人人 visible, so recorded as 来 U+6765 rather than 來 U+4F86; dots partly merged in brush; same in alternate image"
+    },
+    {
+      "order": 2,
+      "char": "財",
+      "codepoint": "U+8CA1",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "source/batch-01/1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "DT-41",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "'the printed form 真 is used like the variant 眞' → 'notes that 真 is used in the same way as 眞, an older form of the character'.",
+  "tourist_explanation": "Chân means genuine, frank and candid."
+ },
+ "checked_by": "opus"
+}

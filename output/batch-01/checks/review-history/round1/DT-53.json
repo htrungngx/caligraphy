@@ -1,0 +1,16 @@
+{
+ "id": "DT-53",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "cultural_note.en quotes the folk verse 'Yến bay tấp mưa ngập bờ ao, Yến bay cao mưa rào lại tạnh' with no English translation, breaking rule 8 (gloss every Vietnamese term); a foreign reader learns nothing from it.",
+ "cultural_ok": false,
+ "cultural_issue": "Same: the folk verse is given untranslated in the English note (rule 8).",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "The dictionary hvdic says the bird is the swallow (chim én) and quotes a folk verse (ca dao) about it: “Yến bay tấp mưa ngập bờ ao, Yến bay cao mưa rào lại tạnh” (when the yến flies low, rain floods the pond banks; when it flies high, the downpour stops).",
+  "meaning_vi": "Systemic: meaning_vi repeats the single-syllable headword inside a compound (verify.py exempts one-syllable headwords). Not failed here, but consider: 'Chim én (loài chim nhỏ bay nhanh).' The flag on chim yến/chim én is accurate; note for the family that in modern Vietnamese chim yến usually names the swiftlet, while 燕 and his English 'THE SWALLOW' mean the swallow."
+ },
+ "checked_by": "opus"
+}

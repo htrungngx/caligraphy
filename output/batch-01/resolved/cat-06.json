@@ -1,0 +1,546 @@
+[
+ {
+  "id": "DT-46",
+  "page": "cat-06",
+  "number": 46,
+  "reading": "Tuệ",
+  "characters": [
+   {
+    "char": "慧",
+    "codepoint": "U+6167",
+    "reading": "tuệ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Tuệ",
+   "gloss_vi": "thông minh, sáng trí",
+   "english": "WISDOM",
+   "english_pass_a": "WISDOM",
+   "gloss_vi_pass_a": "thông minh, sáng trí"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "box": [
+     185,
+     240,
+     100,
+     125
+    ],
+    "kind": "catalog",
+    "page": "cat-06"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Older printing (alternate) capitalises gloss: 'Thông minh, sáng trí'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-47",
+  "page": "cat-06",
+  "number": 47,
+  "reading": "Hòa",
+  "characters": [
+   {
+    "char": "和",
+    "codepoint": "U+548C",
+    "reading": "hòa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hòa",
+   "gloss_vi": "êm thuận, yên ổn",
+   "english": "HARMONY",
+   "english_pass_a": "HARMONY",
+   "gloss_vi_pass_a": "êm thuận, yên ổn"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "box": [
+     415,
+     250,
+     125,
+     120
+    ],
+    "kind": "catalog",
+    "page": "cat-06"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-48",
+  "page": "cat-06",
+  "number": 48,
+  "reading": "Minh",
+  "characters": [
+   {
+    "char": "明",
+    "codepoint": "U+660E",
+    "reading": "minh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Minh",
+   "gloss_vi": "sáng suốt, có trí tuệ",
+   "english": "JUDIC IOUS (ENLGHTEN MENT)",
+   "english_pass_a": "JUDIC IOUS (ENLGHTEN MENT)",
+   "gloss_vi_pass_a": "sáng suốt, có trí tuệ"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "box": [
+     675,
+     245,
+     100,
+     120
+    ],
+    "kind": "catalog",
+    "page": "cat-06"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   }
+  ],
+  "notes": [
+   "English printed with spaces and typo: 'JUDIC IOUS (ENLGHTEN MENT)'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-49",
+  "page": "cat-06",
+  "number": 49,
+  "reading": "Phật",
+  "characters": [
+   {
+    "char": "佛",
+    "codepoint": "U+4F5B",
+    "reading": "phật",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Phật",
+   "gloss_vi": null,
+   "english": "BUDDHA",
+   "english_pass_a": "BUDDHA",
+   "gloss_vi_pass_a": null
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "box": [
+     170,
+     540,
+     120,
+     125
+    ],
+    "kind": "catalog",
+    "page": "cat-06"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   }
+  ],
+  "notes": [
+   "No Vietnamese gloss printed."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-50",
+  "page": "cat-06",
+  "number": 50,
+  "reading": "Thần",
+  "characters": [
+   {
+    "char": "神",
+    "codepoint": "U+795E",
+    "reading": "thần",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thần",
+   "gloss_vi": null,
+   "english": "CONSECRTE",
+   "english_pass_a": "CONSECRTE",
+   "gloss_vi_pass_a": null
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "box": [
+     415,
+     550,
+     115,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-06"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   }
+  ],
+  "notes": [
+   "No Vietnamese gloss printed. English 'CONSECRTE' (typo kept)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-51",
+  "page": "cat-06",
+  "number": 51,
+  "reading": "Long",
+  "characters": [
+   {
+    "char": "龍",
+    "codepoint": "U+9F8D",
+    "reading": "long",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Long",
+   "gloss_vi": "con rồng,chỉ người tàigiỏi",
+   "english": "DRAGON",
+   "english_pass_a": "DRAGON",
+   "gloss_vi_pass_a": "con rồng,chỉ người tàigiỏi"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "box": [
+     665,
+     545,
+     125,
+     135
+    ],
+    "kind": "catalog",
+    "page": "cat-06"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Gloss printed without spaces after the comma and between 'tài' and 'giỏi'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-52",
+  "page": "cat-06",
+  "number": 52,
+  "reading": "Bảo",
+  "characters": [
+   {
+    "char": "寶",
+    "codepoint": "U+5BF6",
+    "reading": "bảo",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Bảo",
+   "gloss_vi": "vật trân quý",
+   "english": "PRECIOUS OBJCT",
+   "english_pass_a": "PRECIOUS OBJCT",
+   "gloss_vi_pass_a": "vật trân quý"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "box": [
+     160,
+     880,
+     110,
+     145
+    ],
+    "kind": "catalog",
+    "page": "cat-06"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   }
+  ],
+  "notes": [
+   "English 'PRECIOUS OBJCT' (typo kept; extra spacing between words)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-53",
+  "page": "cat-06",
+  "number": 53,
+  "reading": "Yến",
+  "characters": [
+   {
+    "char": "燕",
+    "codepoint": "U+71D5",
+    "reading": "yến",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Yến",
+   "gloss_vi": "chim yến",
+   "english": "THE SWALLOW",
+   "english_pass_a": "THE SWALLOW",
+   "gloss_vi_pass_a": "chim yến"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "box": [
+     420,
+     890,
+     105,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-06"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Older printing gloss reads 'Chim yến'."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-54",
+  "page": "cat-06",
+  "number": 54,
+  "reading": "Thông",
+  "characters": [
+   {
+    "char": "通",
+    "codepoint": "U+901A",
+    "reading": "thông",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thông",
+   "gloss_vi": "hanh thông, thuận lợi",
+   "english": "FLOWING; PINE (TREC)",
+   "english_pass_a": "FLOWING; PINE (TREC)",
+   "gloss_vi_pass_a": "hanh thông, thuận lợi"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+    "box": [
+     680,
+     890,
+     110,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-06"
+   },
+   {
+    "image": "1784889344192_4177010543789007041_4177010543789007041_6a713752c4e0146eb206d7dd815d16bc.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-06",
+    "box": null
+   }
+  ],
+  "notes": [
+   "English 'PINE (TREC)' (typo kept)."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

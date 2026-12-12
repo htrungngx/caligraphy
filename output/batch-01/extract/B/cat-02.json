@@ -1,0 +1,235 @@
+{
+  "page_id": "cat-02",
+  "pass": "B",
+  "images_used": [
+    "1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 10,
+      "reading": "Chí",
+      "gloss_vi": "ý chí",
+      "english_printed": "FORTITUDE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "志",
+          "codepoint": "U+5FD7",
+          "components": "⿱士心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        120,
+        280,
+        120,
+        120
+      ],
+      "notes": null
+    },
+    {
+      "number": 11,
+      "reading": "Dũng",
+      "gloss_vi": "sức mạnh, bạo dạn",
+      "english_printed": "COURAGE STRONG WILL",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "勇",
+          "codepoint": "U+52C7",
+          "components": "⿱龴男",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        370,
+        280,
+        110,
+        125
+      ],
+      "notes": null
+    },
+    {
+      "number": 12,
+      "reading": "Hạnh",
+      "gloss_vi": "may mắn, hạnh phúc",
+      "english_printed": "LUCKY; HAPPINESS",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "幸",
+          "codepoint": "U+5E78",
+          "components": "⿱土𢆉",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        600,
+        285,
+        110,
+        120
+      ],
+      "notes": null
+    },
+    {
+      "number": 13,
+      "reading": "Lễ",
+      "gloss_vi": "nghi lễ, lễ nghĩa",
+      "english_printed": "POLITENESS, CIVILITY",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "禮",
+          "codepoint": "U+79AE",
+          "components": "⿰礻豊",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        115,
+        585,
+        125,
+        125
+      ],
+      "notes": null
+    },
+    {
+      "number": 14,
+      "reading": "Nghĩa",
+      "gloss_vi": "sự tình hợp với lẽ phải, đúng với đạo lí",
+      "english_printed": "MEANING; AFFECTION",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "義",
+          "codepoint": "U+7FA9",
+          "components": "⿱𦍌我",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        370,
+        590,
+        100,
+        120
+      ],
+      "notes": "Number printed as '14.' with a stray mark near the period."
+    },
+    {
+      "number": 15,
+      "reading": "Nhân",
+      "gloss_vi": "đức khoan dung, từ ái, thiện lương",
+      "english_printed": "VIRTUE OF TOLERANCE AND KINDNESS",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "仁",
+          "codepoint": "U+4EC1",
+          "components": "⿰亻二",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        600,
+        585,
+        115,
+        110
+      ],
+      "notes": null
+    },
+    {
+      "number": 16,
+      "reading": "Trí",
+      "gloss_vi": "trí tuệ",
+      "english_printed": "INTELLIGENCE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "智",
+          "codepoint": "U+667A",
+          "components": "⿱知日",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        105,
+        975,
+        120,
+        140
+      ],
+      "notes": null
+    },
+    {
+      "number": 17,
+      "reading": "Tín",
+      "gloss_vi": "lòng thành thực, tin theo",
+      "english_printed": "TRUST",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "信",
+          "codepoint": "U+4FE1",
+          "components": "⿰亻言",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        355,
+        965,
+        120,
+        150
+      ],
+      "notes": null
+    },
+    {
+      "number": 18,
+      "reading": "Trung",
+      "gloss_vi": "hết lòng thành thật, trung thành",
+      "english_printed": "LOYAL; FAITHUL",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "忠",
+          "codepoint": "U+5FE0",
+          "components": "⿱中心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        620,
+        950,
+        115,
+        135
+      ],
+      "notes": "English printed 'FAITHUL' (typo kept)."
+    }
+  ]
+}

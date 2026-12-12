@@ -1,0 +1,16 @@
+{
+ "id": "D-32",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Rising fortune; fortune that develops well.",
+  "note": "Style only. His English is 'CORTUNE [fortune] FOR DEVELOPMENT' and his gloss is 'vận phát triển tốt'. The text 'Good fortune for development' reads awkwardly; the suggestion stays close to his gloss."
+ },
+ "checked_by": "opus"
+}

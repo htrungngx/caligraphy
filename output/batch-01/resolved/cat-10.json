@@ -1,0 +1,633 @@
+[
+ {
+  "id": "A-10",
+  "page": "cat-10",
+  "number": 10,
+  "reading": "Tài Lộc",
+  "characters": [
+   {
+    "char": "財",
+    "codepoint": "U+8CA1",
+    "reading": "tài",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "祿",
+    "codepoint": "U+797F",
+    "reading": "lộc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Tài Lộc",
+   "gloss_vi": "có Tài có Lộc",
+   "english": "PROPENIY AND PAOFIT",
+   "english_pass_a": "PROPENIY AND PAOFIT",
+   "gloss_vi_pass_a": "có Tài có Lộc"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "box": [
+     225,
+     200,
+     95,
+     200
+    ],
+    "kind": "catalog",
+    "page": "cat-10"
+   },
+   {
+    "image": "1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg",
+    "kind": "catalog",
+    "page": "cat-10",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: top 財 = Tài, bottom 禄 = Lộc. English typos kept."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Lower character is 祿 U+797F, the same printed glyph as DT-02: the right component's top has the slanted ク-like head of 彔, not the open ヨ of 录 (U+7984); the 礻 radical shape is a font variant. Same in the older printing. check_char: 祿 lộc 4 sources, Hán-Việt."
+ },
+ {
+  "id": "A-11",
+  "page": "cat-10",
+  "number": 11,
+  "reading": "Đắc Lộc",
+  "characters": [
+   {
+    "char": "得",
+    "codepoint": "U+5F97",
+    "reading": "đắc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "祿",
+    "codepoint": "U+797F",
+    "reading": "lộc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đắc Lộc",
+   "gloss_vi": "làm ăn được tốt lành",
+   "english": "GET FORTUNE",
+   "english_pass_a": "GET FORTUNE",
+   "gloss_vi_pass_a": "làm ăn được tốt lành"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "box": [
+     470,
+     200,
+     95,
+     210
+    ],
+    "kind": "catalog",
+    "page": "cat-10"
+   },
+   {
+    "image": "1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg",
+    "kind": "catalog",
+    "page": "cat-10",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: top 得 = Đắc, bottom 禄 = Lộc."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Lower character is 祿 U+797F, the same printed glyph as DT-02: the right component's top has the slanted ク-like head of 彔, not the open ヨ of 录 (U+7984); the 礻 radical shape is a font variant. Same in the older printing. check_char: 祿 lộc 4 sources, Hán-Việt."
+ },
+ {
+  "id": "A-12",
+  "page": "cat-10",
+  "number": 12,
+  "reading": "Vận đáo",
+  "characters": [
+   {
+    "char": "運",
+    "codepoint": "U+904B",
+    "reading": "vận",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "到",
+    "codepoint": "U+5230",
+    "reading": "đáo",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Vận dáo",
+   "gloss_vi": "thời vận đến",
+   "english": "OPPDC TUNITYCOMES",
+   "english_pass_a": "OPPDC TUNITYCOMES",
+   "gloss_vi_pass_a": "thời vận đến"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "box": [
+     715,
+     210,
+     95,
+     200
+    ],
+    "kind": "catalog",
+    "page": "cat-10"
+   },
+   {
+    "image": "1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg",
+    "kind": "catalog",
+    "page": "cat-10",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 運 = Vận, 到 = đáo. Heading printed 'Vận dáo' with plain 'd' (likely typo for 'đáo', kept). English printed on two lines 'OPPDC' / 'TUNITYCOMES' (typo kept)."
+  ],
+  "flags": [
+   "printed typo corrected: 'Vận dáo' → 'Vận đáo'"
+  ],
+  "resolved": true,
+  "resolution": "Glyphs 運 over 到 are clear. Both printings show 'Vận dáo' with a plain d; 到 is đáo ('arrive'), matching the gloss 'thời vận đến'. check_char: 到 đáo 3 sources (hvdic, unihan, vnpf), Hán-Việt; 'dáo' has 0."
+ },
+ {
+  "id": "A-13",
+  "page": "cat-10",
+  "number": 13,
+  "reading": "Chiêu Tài",
+  "characters": [
+   {
+    "char": "招",
+    "codepoint": "U+62DB",
+    "reading": "chiêu",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "財",
+    "codepoint": "U+8CA1",
+    "reading": "tài",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Chiêu Tài",
+   "gloss_vi": "mời của cải đến",
+   "english": "INVITING PROPERTY",
+   "english_pass_a": "INVITING PROPERTY",
+   "gloss_vi_pass_a": "mời của cải đến"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "box": [
+     230,
+     545,
+     95,
+     190
+    ],
+    "kind": "catalog",
+    "page": "cat-10"
+   },
+   {
+    "image": "1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg",
+    "kind": "catalog",
+    "page": "cat-10",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 招 = Chiêu, 財 = Tài."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "A-14",
+  "page": "cat-10",
+  "number": 14,
+  "reading": "Đắc Tài",
+  "characters": [
+   {
+    "char": "得",
+    "codepoint": "U+5F97",
+    "reading": "đắc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "財",
+    "codepoint": "U+8CA1",
+    "reading": "tài",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đắc Tài",
+   "gloss_vi": "được của cải, tài lộc",
+   "english": "OBTAINING PROPERTY",
+   "english_pass_a": "OBTAINING PROPERTY",
+   "gloss_vi_pass_a": "được của cải, tài lộc"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "box": [
+     475,
+     545,
+     90,
+     190
+    ],
+    "kind": "catalog",
+    "page": "cat-10"
+   },
+   {
+    "image": "1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg",
+    "kind": "catalog",
+    "page": "cat-10",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 得 = Đắc, 財 = Tài."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "A-15",
+  "page": "cat-10",
+  "number": 15,
+  "reading": "Lai Tài",
+  "characters": [
+   {
+    "char": "来",
+    "codepoint": "U+6765",
+    "reading": "lai",
+    "script": "han",
+    "lookup_char": "來",
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "財",
+    "codepoint": "U+8CA1",
+    "reading": "tài",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Lai Tài",
+   "gloss_vi": "tài lộc đến",
+   "english": "FORTUNE COMES TO THE HOUSE",
+   "english_pass_a": "FORTUNE COMES TO THE HOUSE",
+   "gloss_vi_pass_a": "tài lộc đến"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "box": [
+     720,
+     550,
+     90,
+     185
+    ],
+    "kind": "catalog",
+    "page": "cat-10"
+   },
+   {
+    "image": "1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg",
+    "kind": "catalog",
+    "page": "cat-10",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 来 = Lai, 財 = Tài. Older printing gloss: 'Tài Lôc đến'."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Script/form check: the top character is printed in the simplified form 来 (two dots, not 人人), so lookup_char is set to 來. check_char: 来 lai 3 sources, 來 lai 4 sources."
+ },
+ {
+  "id": "A-16",
+  "page": "cat-10",
+  "number": 16,
+  "reading": "Tiến phát",
+  "characters": [
+   {
+    "char": "進",
+    "codepoint": "U+9032",
+    "reading": "tiến",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "發",
+    "codepoint": "U+767C",
+    "reading": "phát",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Tiến phát",
+   "gloss_vi": "tiến lên và phát triển",
+   "english": "TOWROS DEVLOPMENT",
+   "english_pass_a": "TOWROS DEVLOPMENT",
+   "gloss_vi_pass_a": "tiến lên và phát triển"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "box": [
+     215,
+     890,
+     95,
+     225
+    ],
+    "kind": "catalog",
+    "page": "cat-10"
+   },
+   {
+    "image": "1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg",
+    "kind": "catalog",
+    "page": "cat-10",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 進 = Tiến, 發 = phát. English typos kept."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "A-17",
+  "page": "cat-10",
+  "number": 17,
+  "reading": "Thành Đạt",
+  "characters": [
+   {
+    "char": "成",
+    "codepoint": "U+6210",
+    "reading": "thành",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "達",
+    "codepoint": "U+9054",
+    "reading": "đạt",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thành Đạt",
+   "gloss_vi": "thành công đạt kết quả tốt",
+   "english": "SUCCESSFUL CAREER",
+   "english_pass_a": "SUCCESSFUL CAREER",
+   "gloss_vi_pass_a": "thành công đạt kết quả tốt"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "box": [
+     475,
+     885,
+     95,
+     215
+    ],
+    "kind": "catalog",
+    "page": "cat-10"
+   },
+   {
+    "image": "1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg",
+    "kind": "catalog",
+    "page": "cat-10",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 成 = Thành, 達 = Đạt."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "A-18",
+  "page": "cat-10",
+  "number": 18,
+  "reading": "Thành công",
+  "characters": [
+   {
+    "char": "成",
+    "codepoint": "U+6210",
+    "reading": "thành",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "功",
+    "codepoint": "U+529F",
+    "reading": "công",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thành công",
+   "gloss_vi": "hoàn thành tốt công việc",
+   "english": "SUCCESS",
+   "english_pass_a": "SUCCESS",
+   "gloss_vi_pass_a": "hoàn thành tốt công việc"
+  },
+  "layout": "vertical",
+  "appearances": [
+   {
+    "image": "1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg",
+    "box": [
+     735,
+     875,
+     95,
+     215
+    ],
+    "kind": "catalog",
+    "page": "cat-10"
+   },
+   {
+    "image": "1784889343879_4177010543789007041_4177010543789007041_31abdfcdd00056a9fbae3ad9bd926c9b.jpg",
+    "kind": "catalog",
+    "page": "cat-10",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Vertical: 成 = Thành, 功 = công."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

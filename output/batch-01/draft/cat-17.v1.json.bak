@@ -1,0 +1,450 @@
+[
+ {
+  "id": "D-01",
+  "meaning_vi": "Thi đỗ, đạt kết quả tốt trong học hành, thi cử.",
+  "meaning_en": "To pass an examination; to succeed in one's studies.",
+  "literal_en": "đỗ (to pass an exam; Nôm use of 杜, borrowed for the sound) + đạt (to reach, to attain)",
+  "tourist_explanation": "A wish to pass exams and succeed in one's studies. People, especially students and parents, ask for it around Tết or before big exams.",
+  "cultural_note": {
+   "en": "At the New Year calligraphy fairs by the Temple of Literature in Hanoi, students and children ask the ông đồ for characters such as Đỗ đạt, Đăng khoa and Đậu, wishing to pass exams. In the grandfather's list, 杜 is used for the sound of Vietnamese đỗ (to pass), not for its Hán meaning (a pear tree; to block).",
+   "vi": "Tại hội chữ ở Văn Miếu - Quốc Tử Giám (Hà Nội), học trò và sĩ tử thường xin ông đồ các chữ như Đỗ đạt, Đăng khoa, Đậu để cầu thi cử thuận lợi. Trong bộ chữ này, 杜 được dùng mượn âm cho từ đỗ (thi đỗ) của tiếng Việt, không mang nghĩa Hán (cây đỗ/cây lê; lấp, chặn)."
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9054.json"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/675C.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9054.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/9054.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "unihan",
+    "ref": "reference/unihan/Unihan_Readings.txt"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/675C.json"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web",
+    "ref": "reference/web/tienphong-si-tu-xin-chu-2011.md"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web",
+    "ref": "reference/web/tuoitre-hoi-chu-xuan-2025.md"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "杜 is a Nôm sound loan for đỗ (resolution in resolved/cat-17.json); Hán meaning differs. Printed 'PASS EXAMINATIONS' kept in sense."
+  ],
+  "extra_topics": []
+ },
+ {
+  "id": "D-02",
+  "meaning_vi": "Lên đường khoa cử; thi đỗ, có tên trong bảng khoa thi.",
+  "meaning_en": "To pass the imperial examinations; to win success in exams.",
+  "literal_en": "đăng (to rise, to ascend) + khoa (examination, exam session)",
+  "tourist_explanation": "A wish to succeed in exams: literally to climb up through the exam ranks. Students ask for it before exams.",
+  "cultural_note": {
+   "en": "Đăng khoa is among the characters most often requested by students at the Hanoi calligraphy stalls near the Temple of Literature before exams. Historically, passing the khoa cử exams and having one's name on the gold list was seen as the greatest honour.",
+   "vi": "Đăng khoa là một trong những chữ sĩ tử xin nhiều nhất ở phố ông đồ gần Văn Miếu trước các kỳ thi. Trong lịch sử, đỗ khoa cử và được ghi tên lên bảng vàng là niềm vinh hiển lớn nhất."
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/767B.json"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/79D1.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/767B.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/767B.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/79D1.json"
+   },
+   {
+    "field": "literal_en",
+    "source": "unihan",
+    "ref": "reference/unihan/Unihan_Readings.txt"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web",
+    "ref": "reference/web/tienphong-si-tu-xin-chu-2011.md"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web",
+    "ref": "reference/web/viwiki-khoa-cu-viet-nam.md"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English has typo 'PATSSING EXAMS'; corrected. Printed gloss 'được đỗ khoa cử' kept in sense."
+  ],
+  "extra_topics": []
+ },
+ {
+  "id": "D-03",
+  "meaning_vi": "Ham học, thích học hỏi.",
+  "meaning_en": "Fond of learning; eager to study.",
+  "literal_en": "hiếu (to be fond of, to love) + học (to learn, study)",
+  "tourist_explanation": "Praise for someone who loves to study. People give it to children or students to encourage them.",
+  "cultural_note": {
+   "en": "Children are commonly the ones who ask for study-related characters at Tết calligraphy fairs. We found no source for a specific custom around Hiếu học.",
+   "vi": "Trẻ em thường là người xin các chữ về học hành ở hội chữ đầu năm. Chúng tôi chưa tìm được nguồn nào về tục lệ riêng cho chữ Hiếu học."
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5B78.json"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/597D.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/597D.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "unihan",
+    "ref": "reference/unihan/Unihan_Readings.txt"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5B78.json"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5B78.json"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed Vietnamese gloss 'ham học,học tốt nhất' adds 'học tốt nhất' (studying best), which goes beyond 'ham học'; meaning_en keeps only 'fond of learning'.",
+   "needs family knowledge: When and to whom is Hiếu học given or hung (children, students, family hall)?"
+  ],
+  "extra_topics": []
+ },
+ {
+  "id": "D-04",
+  "meaning_vi": "Chí hướng và ý muốn bền bỉ để theo đuổi mục tiêu; ý chí.",
+  "meaning_en": "Will; willpower and determination.",
+  "literal_en": "ý (thought, intention) + chí (aim, will)",
+  "tourist_explanation": "Strong will and determination, the inner drive to pursue a goal. Given to students and young people as encouragement.",
+  "cultural_note": {
+   "en": "No sourced custom found for this word.",
+   "vi": "Chưa tìm được nguồn về tục lệ riêng cho chữ này."
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FD7.json"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/610F.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "unihan",
+    "ref": "reference/unihan/Unihan_Readings.txt"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5FD7.json"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/610F.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'WILLED' is an adjective-like form; corrected to noun 'Will / determination'. Printed gloss 'quyết định hướng đi' (deciding one's direction) is loose; ý chí normally means willpower/resolve.",
+   "needs family knowledge: How does the family use Ý chí (what occasion, whom is it given to)?"
+  ],
+  "extra_topics": []
+ },
+ {
+  "id": "D-05",
+  "meaning_vi": "Ý chí vững vàng, kiên định, không lay chuyển.",
+  "meaning_en": "Firm resolve; steadfast will.",
+  "literal_en": "kiên (firm, steadfast) + chí (will, aim)",
+  "tourist_explanation": "A steadfast will that does not give up. It encourages perseverance in study and work.",
+  "cultural_note": {
+   "en": "No sourced custom found for this word.",
+   "vi": "Chưa tìm được nguồn về tục lệ riêng cho chữ này."
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5805.json"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FD7.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "unihan",
+    "ref": "reference/unihan/Unihan_Readings.txt"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5805.json"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5805.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'STRONG WILL' kept in sense (firm/strong will).",
+   "needs family knowledge: When is Kiên chí given or displayed?"
+  ],
+  "extra_topics": []
+ },
+ {
+  "id": "D-06",
+  "meaning_vi": "Siêng năng, chăm chỉ, nhanh nhẹn trong công việc.",
+  "meaning_en": "Diligence; hard-working and industrious.",
+  "literal_en": "cần (diligent, industrious) + mẫn (quick, nimble)",
+  "tourist_explanation": "Praise for being hard-working and quick to act. It is a wish for success earned through effort.",
+  "cultural_note": {
+   "en": "No sourced custom found for this word. The section it sits in (study and exams) reflects the common wish for success through effort.",
+   "vi": "Chưa tìm được nguồn về tục lệ riêng cho chữ này. Mục chứa chữ này (học hành thi cử) phản ánh mong ước thành công nhờ nỗ lực."
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/52E4.json"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/654F.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/654F.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/52E4.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "unihan",
+    "ref": "reference/unihan/Unihan_Readings.txt"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/52E4.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'DILIGENCE' kept (noun). Printed gloss 'cần cù siêng năng' kept in sense.",
+   "needs family knowledge: Is Cần mẫn given to students, workers, or both?"
+  ],
+  "extra_topics": []
+ },
+ {
+  "id": "D-07",
+  "meaning_vi": "Học tốt, học giỏi.",
+  "meaning_en": "Good at studying; a good learner.",
+  "literal_en": "học (to study, Hán-Việt 學) + giỏi (good, skilled; Nôm 𡤟)",
+  "tourist_explanation": "A wish to do well at school. Parents often ask for it for their children at Tết.",
+  "cultural_note": {
+   "en": "At the Hội chữ Xuân (Spring Calligraphy Fair) at Văn Miếu - Quốc Tử Giám in 2025, a calligrapher reported that children's families ask for success and exam-passing characters, and some for 'học giỏi'. This is a native Vietnamese (Nôm) word, written with 𡤟 for giỏi.",
+   "vi": "Tại Hội chữ Xuân 2025 ở Văn Miếu - Quốc Tử Giám, ông đồ cho biết các bạn nhỏ xin chữ thành công, đỗ đạt và cũng có bạn xin chữ học giỏi. Đây là từ thuần Việt viết bằng chữ Nôm: 𡤟 đọc là giỏi."
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/2191F.json"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5B78.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/2191F.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "unihan",
+    "ref": "reference/unihan/Unihan_Readings.txt"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5B78.json"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/2191F.json"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web",
+    "ref": "reference/web/tuoitre-hoi-chu-xuan-2025.md"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Nôm word: 𡤟 (U+2191F) reads giỏi; read in Vietnamese sense, not Hán-Việt. Not in hvdic or Wiktionary; supported by Unihan and VNPF only."
+  ],
+  "extra_topics": []
+ },
+ {
+  "id": "D-08",
+  "meaning_vi": "Chăm chỉ và ngoan ngoãn, biết nghe lời.",
+  "meaning_en": "Diligent and obedient; hard-working and well-behaved.",
+  "literal_en": "chăm (diligent, attentive; Nôm 𢟙) + ngoan (well-behaved; Nôm use of 頑, sound loan)",
+  "tourist_explanation": "A wish for a child to be hardworking and well-behaved. Parents like to give or hang it for their children.",
+  "cultural_note": {
+   "en": "No sourced custom found. This is a native Vietnamese word, and 頑 is used for its sound: its Hán sense is 'stubborn', the opposite of Vietnamese ngoan 'well-behaved'.",
+   "vi": "Chưa tìm được nguồn về tục lệ riêng. Đây là từ thuần Việt; 頑 được mượn âm, trong khi nghĩa Hán là 'ương bướng', trái với 'ngoan' trong tiếng Việt."
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/227D9.json"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9811.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/227D9.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9811.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "unihan",
+    "ref": "reference/unihan/Unihan_Readings.txt"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/227D9.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Nôm word; 頑 is a sound loan (Hán sense 'stubborn'). Printed gloss 'chăn chỉ' is likely a typo for 'chăm chỉ' (kept in printed record; corrected here).",
+   "needs family knowledge: Is Chăm ngoan given to children, and on which occasions?"
+  ],
+  "extra_topics": []
+ },
+ {
+  "id": "D-09",
+  "meaning_vi": "Ý chí cao cả, chí hướng lớn lao.",
+  "meaning_en": "Noble aspiration; lofty ambition.",
+  "literal_en": "chí (will, aspiration) + cao (high, lofty)",
+  "tourist_explanation": "A wish for high and noble goals. It encourages young people to aim high.",
+  "cultural_note": {
+   "en": "No sourced custom found for this word.",
+   "vi": "Chưa tìm được nguồn về tục lệ riêng cho chữ này."
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FD7.json"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9AD8.json"
+   },
+   {
+    "field": "meaning_en",
+    "source": "unihan",
+    "ref": "reference/unihan/Unihan_Readings.txt"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9AD8.json"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/9AD8.json"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'NOBLE WILL' kept in sense; 'noble aspiration' is a looser rendering.",
+   "needs family knowledge: When is Chí cao given or displayed?"
+  ],
+  "extra_topics": []
+ }
+]

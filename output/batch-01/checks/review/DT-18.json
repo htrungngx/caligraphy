@@ -1,0 +1,16 @@
+{
+ "id": "DT-18",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Rule 32 is satisfied by calligrapher_gloss. The rewritten meaning_vi is true and supported (Thiều Chửu 'Thực, dốc lòng, hết bổn phận mình là trung'). 'Dốc lòng' and his 'hết lòng' are near-synonyms, so there is no contradiction, and the change is flagged. Style (rule 15): keeping his own words is preferable, e.g. meaning_vi 'hết lòng thành thật, làm hết bổn phận của mình', with the flag updated to match. Also, 'Another entry in the same dictionary page' should read 'The same dictionary also gives …'.",
+  "meaning_vi": "hết lòng thành thật, làm hết bổn phận của mình"
+ },
+ "checked_by": "opus"
+}

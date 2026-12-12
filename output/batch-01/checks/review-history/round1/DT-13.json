@@ -1,0 +1,22 @@
+{
+ "id": "DT-13",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence (add)": {
+   "field": "cultural_note",
+   "source": "hvdic",
+   "ref": "reference/hvdic/parsed/w-79AE.json",
+   "quote": "② Kinh Lễ."
+  },
+  "cultural_note.en": "The Thiều Chửu dictionary (on hvdic.thivien.net) describes lễ as the set rules that cover everything from coming-of-age, marriage, mourning and sacrifice to how one walks and speaks, and notes that Kinh Lễ (the Book of Rites, a Confucian classic) is the name of a classic. This is a single Hán (Sino-Vietnamese) character.",
+  "note": "Source lists 'quan' (capping, coming-of-age rite) first; the draft drops it. Kinh Lễ claim had no evidence item."
+ },
+ "checked_by": "opus"
+}

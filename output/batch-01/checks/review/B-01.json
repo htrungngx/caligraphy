@@ -1,0 +1,16 @@
+{
+ "id": "B-01",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 fix confirmed. The 閑/閒 sentence is now credited to Thiều Chửu's dictionary and keeps the scope 'in the sense of leisure' (vi: 'theo nghĩa nhàn hạ'). The quote 'cùng nghĩa với chữ nhàn 閒' is verbatim in the Thiều Chửu section of hvdic 9591. The verifier passes.",
+  "evidence": "Optional: extend the quote to 'Nhàn hạ, cùng nghĩa với chữ nhàn 閒' so the quote itself carries the scope."
+ },
+ "checked_by": "opus"
+}

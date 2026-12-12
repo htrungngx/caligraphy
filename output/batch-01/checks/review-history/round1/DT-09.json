@@ -1,0 +1,26 @@
+{
+ "id": "DT-09",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "'the province names Vĩnh Yên and Phú Yên' is false today: Vĩnh Yên was a province only historically (now an urban area of Phú Thọ after the 2025 merger), and Phú Yên ceased to be a province on 1 July 2025 (merged into Đắk Lắk). The dictionary's older wording should not be republished as current fact; say 'place names'.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "The Nguyễn Quốc Hùng dictionary (on hvdic.thivien.net) notes that this character is properly read An, though it is often read Yên, as in the place names Vĩnh Yên and Phú Yên. This is a single Hán (Sino-Vietnamese) character.",
+  "cultural_note.vi": "Từ điển Nguyễn Quốc Hùng (trên hvdic.thivien.net) ghi chữ này đáng lẽ đọc An nhưng ta quen đọc Yên, như trong các địa danh Vĩnh Yên, Phú Yên. Đây là một chữ Hán (âm Hán Việt).",
+  "also": {
+   "cultural_note.en (append)": "In July 2011 Tiền Phong newspaper reported that on a street near the Temple of Literature (Văn Miếu – Quốc Tử Giám) in Hanoi, young people about to sit the university entrance exam asked calligraphers for characters such as Đăng khoa, Đỗ đạt, Đậu, Trí and An.",
+   "cultural_note.vi (append)": "Báo Tiền Phong (7/2011) đưa tin: ở con phố gần Văn Miếu – Quốc Tử Giám, các bạn trẻ sắp thi đại học xin các chữ như “Đăng khoa”, “Đỗ đạt”, “Đậu”, “Trí”, “An”.",
+   "evidence (add)": {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "nhiều bạn xin chữ “Đăng khoa”, “Đỗ đạt”, “Đậu”, hay “Trí”, “An”"
+   }
+  }
+ },
+ "checked_by": "opus"
+}

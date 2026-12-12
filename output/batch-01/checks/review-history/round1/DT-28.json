@@ -1,0 +1,16 @@
+{
+ "id": "DT-28",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "tourist_explanation": "Vinh means glory, eminence and honour.",
+  "note": "'giàu sang, hiển đạt' rests on the catalog alone (hvdic has 'Vẻ vang'); acceptable as the grandfather's wording."
+ },
+ "checked_by": "opus"
+}

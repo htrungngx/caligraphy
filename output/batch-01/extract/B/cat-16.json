@@ -1,0 +1,327 @@
+{
+  "page_id": "cat-16",
+  "pass": "B",
+  "images_used": [
+    "1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 10,
+      "reading": "Trọng nghĩa",
+      "gloss_vi": "coi trọng việc nghĩa",
+      "english_printed": "HAVING A SENCEOF HONDUL",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "重",
+          "codepoint": "U+91CD",
+          "components": "重",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "義",
+          "codepoint": "U+7FA9",
+          "components": "⿱⺶我",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        215,
+        185,
+        90,
+        170
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading. English typos 'SENCEOF HONDUL' kept as printed."
+    },
+    {
+      "number": 11,
+      "reading": "Nghĩa hiệp",
+      "gloss_vi": "khẳng khái vì lẽ phải",
+      "english_printed": "CHIVALROUS, KNIGHTLY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "義",
+          "codepoint": "U+7FA9",
+          "components": "⿱⺶我",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "俠",
+          "codepoint": "U+4FE0",
+          "components": "⿰亻夾",
+          "confidence": "medium",
+          "candidates": [
+            {
+              "char": "侠",
+              "codepoint": "U+4FA0"
+            }
+          ],
+          "note": "Right component is written in abbreviated calligraphic form (a horizontal, two short ticks and a large 人); the two small 人 of 夾 are not distinguishable, so the simplified 侠 shape cannot be excluded."
+        }
+      ],
+      "box": [
+        455,
+        190,
+        90,
+        175
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    },
+    {
+      "number": 12,
+      "reading": "Nghĩa cử",
+      "gloss_vi": "hành động vì lợi ích quần chúng",
+      "english_printed": "AC TION FOR THE GOOD OF THE PUBLIC",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "義",
+          "codepoint": "U+7FA9",
+          "components": "⿱⺶我",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "舉",
+          "codepoint": "U+8209",
+          "components": "⿱與手",
+          "confidence": "medium",
+          "candidates": [
+            {
+              "char": "擧",
+              "codepoint": "U+64E7"
+            }
+          ],
+          "note": "Upper 與-type part is heavily inked; 舉 vs the variant 擧 differ only in small strokes that are not resolvable."
+        }
+      ],
+      "box": [
+        695,
+        190,
+        90,
+        175
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading. English printed 'AC TION' with a space; kept."
+    },
+    {
+      "number": 13,
+      "reading": "Thanh cao",
+      "gloss_vi": "trong sáng cao thượng",
+      "english_printed": "NOBLE AND PURE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "清",
+          "codepoint": "U+6E05",
+          "components": "⿰氵青",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "高",
+          "codepoint": "U+9AD8",
+          "components": "高",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        205,
+        510,
+        95,
+        185
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    },
+    {
+      "number": 14,
+      "reading": "Hy vọng",
+      "gloss_vi": "mong chờ, ước mong, trông mong",
+      "english_printed": "HOPE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "希",
+          "codepoint": "U+5E0C",
+          "components": "⿱㐅布",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "望",
+          "codepoint": "U+671B",
+          "components": "⿱⿰亡月王",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        455,
+        505,
+        90,
+        185
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading. The alternate (older) printing has a different entry 14 (Chúc tuệ 燭慧, AS A FLAMING TORCH) in this cell; the primary image is transcribed."
+    },
+    {
+      "number": 15,
+      "reading": "Hiền hòa",
+      "gloss_vi": "hiền từ hòa nhã",
+      "english_printed": "MEEK AND AFFABLE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "賢",
+          "codepoint": "U+8CE2",
+          "components": "⿱臤貝",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "和",
+          "codepoint": "U+548C",
+          "components": "⿰禾口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        695,
+        505,
+        90,
+        190
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    },
+    {
+      "number": 16,
+      "reading": "Thanh liêm",
+      "gloss_vi": "trong sạch liêm khiết",
+      "english_printed": "PROBITY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "清",
+          "codepoint": "U+6E05",
+          "components": "⿰氵青",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "廉",
+          "codepoint": "U+5EC9",
+          "components": "⿸广兼",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        180,
+        830,
+        95,
+        205
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    },
+    {
+      "number": 17,
+      "reading": "Chân thành",
+      "gloss_vi": "thật tâm mình",
+      "english_printed": "SINCERITY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "真",
+          "codepoint": "U+771F",
+          "components": "真",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "誠",
+          "codepoint": "U+8AA0",
+          "components": "⿰言成",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        445,
+        830,
+        100,
+        205
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    },
+    {
+      "number": 18,
+      "reading": "Giác ngộ",
+      "gloss_vi": "luôn tìm chân lý",
+      "english_printed": "TO ENLIGHTEN",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "覺",
+          "codepoint": "U+89BA",
+          "components": "⿱𦥯見",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "悟",
+          "codepoint": "U+609F",
+          "components": "⿰忄吾",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        705,
+        830,
+        95,
+        210
+      ],
+      "notes": "Vertical: top character = first syllable, bottom = second; order matches the reading."
+    }
+  ]
+}

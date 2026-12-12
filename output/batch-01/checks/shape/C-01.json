@@ -1,0 +1,26 @@
+{
+  "id": "C-01",
+  "chars": [
+    {
+      "order": 1,
+      "char": "延",
+      "codepoint": "U+5EF6",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "壽",
+      "codepoint": "U+58FD",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "brush-compressed middle, 士…口寸 structure of 壽"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+    "source/batch-01/1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg"
+  ]
+}

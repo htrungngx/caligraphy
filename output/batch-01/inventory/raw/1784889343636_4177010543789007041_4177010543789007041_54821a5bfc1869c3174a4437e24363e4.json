@@ -1,0 +1,85 @@
+{
+ "file": "1784889343636_4177010543789007041_4177010543789007041_54821a5bfc1869c3174a4437e24363e4.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": "12",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 19,
+   "reading": "Phúc đáo",
+   "gloss_vi": "Phúc đến nhà",
+   "english": "HAPPINESS COMES",
+   "char_count": 2,
+   "position": "row1/col1"
+  },
+  {
+   "number": 20,
+   "reading": "Đa Phúc",
+   "gloss_vi": "Nhiều phúc đến",
+   "english": "VERY FORTUNATE",
+   "char_count": 2,
+   "position": "row1/col2"
+  },
+  {
+   "number": 21,
+   "reading": "Đại Phúc",
+   "gloss_vi": "Có được phúc lớn",
+   "english": "GREAT  HAPPINESS",
+   "char_count": 2,
+   "position": "row1/col3"
+  },
+  {
+   "number": 22,
+   "reading": "Tĩnh tâm",
+   "gloss_vi": "Lòng phải bình tĩnh",
+   "english": "CALM  MIND",
+   "char_count": 2,
+   "position": "row2/col1"
+  },
+  {
+   "number": 23,
+   "reading": "Tuệ Tâm",
+   "gloss_vi": "Tấm lòng thông sáng",
+   "english": "ENLIGHTENED HEART",
+   "char_count": 2,
+   "position": "row2/col2"
+  },
+  {
+   "number": 24,
+   "reading": "Chân Tâm",
+   "gloss_vi": "Tấm lòng thành thật",
+   "english": "SINCERITY",
+   "char_count": 2,
+   "position": "row2/col3"
+  },
+  {
+   "number": 25,
+   "reading": "Hiếu Thuận",
+   "gloss_vi": "Hiếu thuận với cha mẹ",
+   "english": "DUTIFUN TO MIENTS",
+   "char_count": 2,
+   "position": "row3/col1"
+  },
+  {
+   "number": 26,
+   "reading": "Hòa Thuận",
+   "gloss_vi": "Trên thuận dưới hòa",
+   "english": "HARMONY",
+   "char_count": 2,
+   "position": "row3/col2"
+  },
+  {
+   "number": 27,
+   "reading": "Hòa khí",
+   "gloss_vi": "Yên ấm, hòa nhã",
+   "english": "HARMONY ATMOSPHERE",
+   "char_count": 2,
+   "position": "row3/col3"
+  }
+ ],
+ "partial_entries_visible": "Next page edge at right.",
+ "legibility": "good",
+ "legibility_notes": "Slight glare on entries 20, 21."
+}

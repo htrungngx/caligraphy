@@ -1,0 +1,26 @@
+{
+  "id": "B-12",
+  "chars": [
+    {
+      "order": 1,
+      "char": "福",
+      "codepoint": "U+798F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "来",
+      "codepoint": "U+6765",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "same 来-shaped brush form as A-15 (no 人人 visible); recorded 来 U+6765, 來 U+4F86 is the traditional counterpart"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523929_4177010543789007041_4177010543789007041_f488a1b40635fc00cd1b7a726aeed6eb.jpg",
+    "source/batch-01/1784889343705_4177010543789007041_4177010543789007041_638d9beaf53b27e12a8ecc35a9eac4bc.jpg"
+  ]
+}

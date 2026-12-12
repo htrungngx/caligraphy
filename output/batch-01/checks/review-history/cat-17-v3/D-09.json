@@ -1,0 +1,28 @@
+{
+ "id": "D-09",
+ "meaning_ok": false,
+ "meaning_issue": "Family-sense flag is legitimate (志高/chí cao: hvdic 'unexpected page', Wiktionary 志高 and chí cao not found). Evidence-only failure, Rule 11: VNPF 5FD7 quote 'have the will-power' lacks context/full english and does not state 'aspiration'. Note 'lớn lao' in meaning_vi is an addition to his 'cao cả'; acceptable as rephrasing to avoid the substring, flagged.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Rule 7: fallback note without 'needs family knowledge' flag. Also 'next to Ý chí and Kiên chí' is not true of the page layout (Chí cao is no. 9, bottom right; Ý chí no. 4, Kiên chí no. 5); the Vietnamese 'cùng với' is fine.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "In this catalog, Chí cao belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success), together with Ý chí (will) and Kiên chí (firm will).",
+  "evidence[literal_en vnpf 5FD7]": {
+   "field": "literal_en",
+   "source": "vnpf",
+   "ref": "reference/vnpf/parsed/5FD7.json",
+   "quote": "\"context\": \"có chí, chí khí; tiêu chí; chí hiếu\", \"source\": \"vhn\", \"english\": \"have the will-power; criterion; very pious\""
+  },
+  "evidence+literal": {
+   "field": "literal_en",
+   "source": "hvdic",
+   "ref": "reference/hvdic/parsed/5FD7.json",
+   "quote": "① Chí, nơi để tâm vào đấy gọi là chí. Như hữu chí cánh thành 有志竟成 có chí tất nên."
+  },
+  "flags+": "needs family knowledge: What did Chí cao ('Ý chí cao cả') mean to him, and for whom or on what occasion was it written?"
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "DT-12",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Rule 32 is satisfied by calligrapher_gloss. Style: 'when something one should have suffered for is escaped' reads as punishment; better: 'escaping a loss one should have suffered is called hạnh'."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,747 @@
+[
+ {
+  "id": "DT-01",
+  "meaning_vi": "những sự tốt lành, số may",
+  "meaning_en": "Happiness; good fortune; blessings.",
+  "literal_en": "phúc (good fortune)",
+  "tourist_explanation": "Phúc is the Sino-Vietnamese word for blessing: happiness and good fortune.",
+  "cultural_note": {
+   "en": "The 'five blessings' (ngũ phúc) are listed in the Hồng Phạm (Great Plan) chapter of the Kinh Thư (Book of Documents, a Chinese classic): longevity, wealth, health and peace (康寧, khang ninh), love of virtue, and a natural end to one's life. Phúc 福 is the word for blessing itself. At the 2025 Spring Calligraphy Fair (Hội chữ Xuân) at Hồ Văn (Văn Lake), part of the Temple of Literature (Văn Miếu – Quốc Tử Giám) site in Hanoi, another calligrapher (not the author of this catalog), the ông đồ Nguyễn Đức Vọng, told the newspaper Tuổi Trẻ Online, in a report from the second day of Tết (Lunar New Year), that older people ask for phúc, đức and thọ (blessing, virtue and longevity). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Ngũ phúc (năm phúc) được kể trong thiên Hồng Phạm của Kinh Thư (Thượng Thư): thọ, giàu, khang ninh (康寧, khỏe mạnh yên ổn), yêu chuộng đức, và trọn tuổi trời. Tại Hội chữ Xuân 2025 ở Hồ Văn (thuộc khu Văn Miếu – Quốc Tử Giám, Hà Nội), trong bài báo Tuổi Trẻ Online tường thuật ngày Mùng 2 Tết, ông đồ Nguyễn Đức Vọng (một ông đồ khác, không phải tác giả quyển mẫu chữ này) cho biết người già xin phúc, đức, thọ. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-798F.json",
+    "quote": "Phúc, những sự tốt lành đều gọi là phúc"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "những sự tốt lành,số may (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-798F.json",
+    "quote": "Phúc, những sự tốt lành đều gọi là phúc"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "HAPPINESS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ph%C3%BAc.json",
+    "quote": "good fortune; good luck; happiness; bliss; felicity"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-798F.json",
+    "quote": "Phúc, những sự tốt lành đều gọi là phúc"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ph%C3%BAc.json",
+    "quote": "good fortune; good luck; happiness; bliss; felicity"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wikisource",
+    "ref": "reference/web/wikisource-shangshu-hongfan-wufu.md",
+    "quote": "九、五福：一曰壽，二曰富[14]，三曰康寧，四曰攸好德，五曰考終命[15]。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "người già xin phúc, đức, thọ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Mùng 2 Tết, tại Hội chữ Xuân 2025, rất đông người dân, du khách đã đến để xin chữ ông đồ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "ông Vọng cho hay"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Hội chữ Xuân 2025, Hồ Văn (Văn Miếu Quốc Tử Giám), report from Mùng 2 Tết; speaker ông đồ Nguyễn Đức Vọng"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Thiều Chửu's dictionary (hvdic 福) attributes the five blessings to the 'Kinh Thi' and lists 安寧; the zh.wikisource text of the Hồng Phạm chapter of the Kinh Thư gives the list as 壽, 富, 康寧, 攸好德, 考終命, so published text follows the Kinh Thư and does not repeat the 'Kinh Thi' attribution.",
+   "Printed English 'HAPPINESS' presented as 'Happiness; good fortune; blessings.' ('happiness' kept first; 'good fortune; blessings' added from Wiktionary 'good fortune; good luck; happiness' and Thiều Chửu 'Phúc, những sự tốt lành')."
+  ],
+  "say_en": "Happiness",
+  "usage": {
+   "vi": "Lời chúc hạnh phúc và may mắn; người lớn tuổi thường xin chữ này, hợp với chữ đầu năm.",
+   "en": "A wish for happiness and good fortune; older people often ask for it, and it suits a new-year wish."
+  }
+ },
+ {
+  "id": "DT-02",
+  "meaning_vi": "phúc, tốt lành, lương bổng của quan lại",
+  "meaning_en": "Fortunate; good fortune, blessing; (historically) an official's salary.",
+  "literal_en": "lộc (good fortune, an official's pay)",
+  "tourist_explanation": "Lộc means good fortune and blessing; historically it was also the pay of a mandarin (an official of the old imperial administration).",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary gives two senses of lộc: good fortune (phúc, tốt lành) and an official's pay (bổng lộc). The compound phúc lộc 福祿 (blessing and good fortune) is among the words the dictionary lists with this character. The character is printed in the traditional form 祿. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu ghi hai nghĩa của lộc: phúc, tốt lành và bổng lộc (lương của quan lại). Từ ghép phúc lộc 福祿 nằm trong các từ được liệt kê cùng chữ này. Chữ được in theo dạng phồn thể 祿. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "phúc, tốt lành, bổng lộc (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-797F.json",
+    "quote": "1. phúc, tốt lành 2. bổng lộc"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "FORTUNATE (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-l%E1%BB%99c.json",
+    "quote": "(history, feudalism) some sort of pay/salary of a mandarin/courtier"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-797F.json",
+    "quote": "1. phúc, tốt lành 2. bổng lộc"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-l%E1%BB%99c.json",
+    "quote": "(history, feudalism) some sort of pay/salary of a mandarin/courtier"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-797F.json",
+    "quote": "① Phúc, tốt lành."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-797F.json",
+    "quote": "② Bổng lộc."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-797F.json",
+    "quote": "phúc lộc 福祿"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-797F.json",
+    "quote": "1. phúc, tốt lành 2. bổng lộc"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed Vietnamese gloss 'phúc, tốt lành, bổng lộc' contains the headword (circular); changed to 'phúc, tốt lành, lương bổng của quan lại' (hvdic: 'bổng lộc'; Wiktionary: 'pay/salary of a mandarin/courtier').",
+   "Printed English 'FORTUNATE' presented as 'Fortunate; good fortune, blessing; (historically) an official's salary.' ('fortunate' kept first; 'good fortune, blessing' from hvdic 'phúc, tốt lành', salary sense added as historical from Wiktionary '(history, feudalism) some sort of pay/salary of a mandarin/courtier').",
+   "needs family knowledge: On what occasions, and by whom, is Lộc 祿 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Good luck",
+  "usage": {
+   "vi": "Lời chúc may mắn, tài lộc; hợp để xin đầu năm cho người đi làm.",
+   "en": "A wish for good fortune and prosperity; people who work often ask for it at the start of the new year."
+  }
+ },
+ {
+  "id": "DT-03",
+  "meaning_vi": "lâu dài, sống lâu",
+  "meaning_en": "Longevity; a long life.",
+  "literal_en": "thọ (long life)",
+  "tourist_explanation": "Thọ means a long life: longevity.",
+  "cultural_note": {
+   "en": "Longevity (壽, thọ) is the first of the five blessings (ngũ phúc) listed in the Hồng Phạm (Great Plan) chapter of the Kinh Thư (Book of Documents, a Chinese classic). Thiều Chửu's dictionary notes that a hundred years of age is called thượng thọ (the highest longevity) and eighty is called trung thọ (middle longevity). At the 2025 Spring Calligraphy Fair (Hội chữ Xuân) at Hồ Văn (Văn Lake), part of the Temple of Literature (Văn Miếu – Quốc Tử Giám) site in Hanoi, another calligrapher (not the author of this catalog), the ông đồ Nguyễn Đức Vọng, told the newspaper Tuổi Trẻ Online, in a report from the second day of Tết (Lunar New Year), that older people ask for phúc, đức and thọ (blessing, virtue and longevity). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Thọ (壽) là phúc thứ nhất trong ngũ phúc ở thiên Hồng Phạm của Kinh Thư. Từ điển Thiều Chửu ghi: trăm tuổi là thượng thọ, tám mươi là trung thọ. Tại Hội chữ Xuân 2025 ở Hồ Văn (thuộc khu Văn Miếu – Quốc Tử Giám, Hà Nội), trong bài báo Tuổi Trẻ Online tường thuật ngày Mùng 2 Tết, ông đồ Nguyễn Đức Vọng (một ông đồ khác, không phải tác giả quyển mẫu chữ này) cho biết người già xin phúc, đức, thọ. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-58FD.json",
+    "quote": "Lâu dài. Có tuổi gọi là thọ"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "lâu dài, sống lâu (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-58FD.json",
+    "quote": "Lâu dài. Có tuổi gọi là thọ"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "LONGEVITY (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%E1%BB%8D.json",
+    "quote": "(of living) very long"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-58FD.json",
+    "quote": "Lâu dài. Có tuổi gọi là thọ"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%E1%BB%8D.json",
+    "quote": "(of living) very long"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wikisource",
+    "ref": "reference/web/wikisource-shangshu-hongfan-wufu.md",
+    "quote": "九、五福：一曰壽，二曰富[14]，三曰康寧，四曰攸好德，五曰考終命[15]。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-58FD.json",
+    "quote": "Trăm tuổi là thượng thọ 上壽. Tám mươi gọi là trung thọ 中壽"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "người già xin phúc, đức, thọ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Mùng 2 Tết, tại Hội chữ Xuân 2025, rất đông người dân, du khách đã đến để xin chữ ông đồ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "ông Vọng cho hay"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Hội chữ Xuân 2025, Hồ Văn (Văn Miếu Quốc Tử Giám), report from Mùng 2 Tết; speaker ông đồ Nguyễn Đức Vọng"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'LONGEVITY' presented as 'Longevity; a long life.' ('a long life' added from Thiều Chửu 'Lâu dài. Có tuổi gọi là thọ' and the printed Vietnamese 'sống lâu')."
+  ],
+  "say_en": "Long life",
+  "usage": {
+   "vi": "Lời chúc sống lâu; người lớn tuổi thường xin chữ thọ, hợp làm lời chúc cho ông bà, cha mẹ.",
+   "en": "A wish for a long life; older people often ask for it, and it suits a wish for grandparents or parents."
+  }
+ },
+ {
+  "id": "DT-04",
+  "meaning_vi": "mạnh khỏe",
+  "meaning_en": "Good health; healthy and strong.",
+  "literal_en": "khang (healthy, at peace)",
+  "tourist_explanation": "Khang means good health: being healthy, strong and at peace.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary explains khang as yên (at peace) and gives the example khang kiện 康健 (yên mạnh: peaceful and strong, that is, healthy). Khang is also the first syllable of khang ninh 康寧 (health and peace), the third of the five blessings (ngũ phúc) listed in the Hồng Phạm (Great Plan) chapter of the Kinh Thư (Book of Documents, a Chinese classic). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu giải nghĩa khang là yên và nêu ví dụ khang kiện 康健 (yên mạnh, tức khỏe mạnh). Khang cũng là âm tiết đầu của khang ninh 康寧 (khỏe mạnh yên ổn), phúc thứ ba trong ngũ phúc ở thiên Hồng Phạm của Kinh Thư. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5EB7.json",
+    "quote": "khoẻ mạnh"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "mạnh khỏe (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5EB7.json",
+    "quote": "khoẻ mạnh"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "GOOD HEALTH (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5EB7.json",
+    "quote": "khoẻ mạnh"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5EB7.json",
+    "quote": "① Yên, như khang kiện 康健 yên mạnh"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wikisource",
+    "ref": "reference/web/wikisource-shangshu-hongfan-wufu.md",
+    "quote": "九、五福：一曰壽，二曰富[14]，三曰康寧，四曰攸好德，五曰考終命[15]。"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'GOOD HEALTH' presented as 'Good health; healthy and strong.' ('healthy and strong' added from hvdic 'khoẻ mạnh' and Thiều Chửu 'khang kiện 康健 yên mạnh').",
+   "needs family knowledge: On what occasions, and by whom, is Khang 康 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Good health",
+  "usage": {
+   "vi": "Lời chúc sức khỏe, mạnh khỏe cho bản thân và người trong nhà.",
+   "en": "A wish for good health, for yourself and your family."
+  }
+ },
+ {
+  "id": "DT-05",
+  "meaning_vi": "yên ổn",
+  "meaning_en": "Safe and sound; peaceful.",
+  "literal_en": "ninh (peaceful)",
+  "tourist_explanation": "Ninh means peace and calm: being safe and sound.",
+  "cultural_note": {
+   "en": "Ninh appears in the 'five blessings' (ngũ phúc) of the Hồng Phạm (Great Plan) chapter of the Kinh Thư (Book of Documents, a Chinese classic), where the third blessing is khang ninh 康寧, health and peace. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Chữ ninh có trong ngũ phúc ở thiên Hồng Phạm của Kinh Thư: phúc thứ ba là khang ninh 康寧 (khỏe mạnh yên ổn). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BE7.json",
+    "quote": "① Yên ổn"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "yên ổn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BE7.json",
+    "quote": "① Yên ổn"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "SAFE AND SOUND (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BE7.json",
+    "quote": "① Yên ổn"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wikisource",
+    "ref": "reference/web/wikisource-shangshu-hongfan-wufu.md",
+    "quote": "九、五福：一曰壽，二曰富[14]，三曰康寧，四曰攸好德，五曰考終命[15]。"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Thiều Chửu's dictionary (hvdic 福) attributes the five blessings to the 'Kinh Thi' and lists 安寧; the zh.wikisource text of the Hồng Phạm chapter of the Kinh Thư gives the list as 壽, 富, 康寧, 攸好德, 考終命, so published text follows the Kinh Thư (khang ninh 康寧 is the third blessing).",
+   "Printed English 'SAFE AND SOUND' presented as 'Safe and sound; peaceful.' ('peaceful' added from hvdic '① Yên ổn' and the printed Vietnamese 'yên ổn').",
+   "needs family knowledge: On what occasions, and by whom, is Ninh 寧 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Safe and sound",
+  "usage": {
+   "vi": "Lời chúc cho cuộc sống yên ổn, bình an của gia đình.",
+   "en": "A wish for a safe and peaceful life, for you and your family."
+  }
+ },
+ {
+  "id": "DT-06",
+  "meaning_vi": "phẩm hạnh, cái đạo để lập thân",
+  "meaning_en": "Morality; virtue.",
+  "literal_en": "đức (virtue)",
+  "tourist_explanation": "Đức means virtue: good moral character.",
+  "cultural_note": {
+   "en": "The Nguyễn Quốc Hùng dictionary describes đức as the good quality one's heart attains through cultivating one's character. Love of virtue (攸好德) is the fourth of the five blessings (ngũ phúc) listed in the Hồng Phạm (Great Plan) chapter of the Kinh Thư (Book of Documents, a Chinese classic). At the 2025 Spring Calligraphy Fair (Hội chữ Xuân) at Hồ Văn (Văn Lake), part of the Temple of Literature (Văn Miếu – Quốc Tử Giám) site in Hanoi, another calligrapher (not the author of this catalog), the ông đồ Nguyễn Đức Vọng, told the newspaper Tuổi Trẻ Online, in a report from the second day of Tết (Lunar New Year), that older people ask for phúc, đức and thọ (blessing, virtue and longevity). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Nguyễn Quốc Hùng mô tả đức là điều tốt đẹp mà lòng mình đạt được nhờ sự tu dưỡng tính tình. Yêu chuộng đức (攸好德) là phúc thứ tư trong ngũ phúc ở thiên Hồng Phạm của Kinh Thư. Tại Hội chữ Xuân 2025 ở Hồ Văn (thuộc khu Văn Miếu – Quốc Tử Giám, Hà Nội), trong bài báo Tuổi Trẻ Online tường thuật ngày Mùng 2 Tết, ông đồ Nguyễn Đức Vọng (một ông đồ khác, không phải tác giả quyển mẫu chữ này) cho biết người già xin phúc, đức, thọ. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FB7.json",
+    "quote": "Cái đạo để lập thân gọi là đức"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "phẩm hạnh, đạo đức (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FB7.json",
+    "quote": "Cái đạo để lập thân gọi là đức"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "MORALITY (VIRTUOUS) (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5FB7.json",
+    "quote": "đức (virtue; righteousness)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FB7.json",
+    "quote": "Cái đạo để lập thân gọi là đức"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5FB7.json",
+    "quote": "đức (virtue; righteousness)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FB7.json",
+    "quote": "Điều tốt đẹp mà lòng mình đạt được nhờ sự tu dưỡng tính tình"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wikisource",
+    "ref": "reference/web/wikisource-shangshu-hongfan-wufu.md",
+    "quote": "九、五福：一曰壽，二曰富[14]，三曰康寧，四曰攸好德，五曰考終命[15]。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "người già xin phúc, đức, thọ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Mùng 2 Tết, tại Hội chữ Xuân 2025, rất đông người dân, du khách đã đến để xin chữ ông đồ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "ông Vọng cho hay"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Hội chữ Xuân 2025, Hồ Văn (Văn Miếu Quốc Tử Giám), report from Mùng 2 Tết; speaker ông đồ Nguyễn Đức Vọng"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed Vietnamese gloss 'phẩm hạnh, đạo đức' contains the headword (circular); changed to 'phẩm hạnh, cái đạo để lập thân' (hvdic Thiều Chửu: 'Cái đạo để lập thân gọi là đức').",
+   "Printed English 'MORALITY (VIRTUOUS)' presented as 'Morality; virtue.' (his parenthesis '(VIRTUOUS)' rendered as the noun 'virtue', as in Wiktionary 'đức (virtue; righteousness)')."
+  ],
+  "say_en": "Goodness",
+  "usage": {
+   "vi": "Chữ nhắc về phẩm hạnh; người lớn tuổi thường xin chữ Đức.",
+   "en": "A reminder to live with virtue; older people often ask for this word."
+  }
+ },
+ {
+  "id": "DT-07",
+  "meaning_vi": "giàu có của cải, tiền bạc",
+  "meaning_en": "Rich; wealth.",
+  "literal_en": "phú (wealth)",
+  "tourist_explanation": "Phú means rich: having wealth.",
+  "cultural_note": {
+   "en": "Wealth (富, phú) is the second of the five blessings (ngũ phúc) listed in the Hồng Phạm (Great Plan) chapter of the Kinh Thư (Book of Documents, a Chinese classic), together with longevity, health and peace, love of virtue, and a natural end to one's life. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Giàu (富, phú) là phúc thứ hai trong ngũ phúc ở thiên Hồng Phạm của Kinh Thư, cùng với thọ, khang ninh, yêu chuộng đức và trọn tuổi trời. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BCC.json",
+    "quote": "Giàu."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "giàu có của cải,tiền bạc (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BCC.json",
+    "quote": "Giàu."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "RICH (WEALTH) (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5BCC.json",
+    "quote": "phú (wealth)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BCC.json",
+    "quote": "Giàu."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5BCC.json",
+    "quote": "phú (wealth)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wikisource",
+    "ref": "reference/web/wikisource-shangshu-hongfan-wufu.md",
+    "quote": "九、五福：一曰壽，二曰富[14]，三曰康寧，四曰攸好德，五曰考終命[15]。"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Thiều Chửu's dictionary (hvdic 福) attributes the five blessings to the 'Kinh Thi' and lists 安寧; the zh.wikisource text of the Hồng Phạm chapter of the Kinh Thư gives the list as 壽, 富, 康寧, 攸好德, 考終命, so published text follows the Kinh Thư (wealth 富 is the second blessing; a variant quoted in the Shuoyuan puts wealth first).",
+   "Printed English 'RICH (WEALTH)' presented as 'Rich; wealth.' (parenthesis changed to a semicolon).",
+   "needs family knowledge: On what occasions, and by whom, is Phú 富 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Wealth",
+  "usage": {
+   "vi": "Lời chúc giàu có, của cải đầy đủ.",
+   "en": "A wish for wealth and plenty."
+  }
+ },
+ {
+  "id": "DT-08",
+  "meaning_vi": "người được tôn kính, coi trọng, địa vị sang trọng",
+  "meaning_en": "Noble; honoured and valued, of high standing.",
+  "literal_en": "quý (noble, valued)",
+  "tourist_explanation": "Quý means noble and honoured: of high standing and much valued.",
+  "cultural_note": {
+   "en": "The Nguyễn Quốc Hùng dictionary notes that quý is also an honorific for things belonging to another person, as in quý danh (your honoured name). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Nguyễn Quốc Hùng ghi quý còn là tiếng tôn xưng những gì thuộc về người khác, như quý danh (tên của ngài). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8CB4.json",
+    "quote": "Sang, quý hiển"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "người được tôn kính, coi trọng, địa vị sang trọng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8CB4.json",
+    "quote": "Sang, quý hiển"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "LUXURIOUS (NOBLE) (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-qu%C3%BD.json",
+    "quote": "(of people) that one holds honorable or respectable; important"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8CB4.json",
+    "quote": "Sang, quý hiển"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-qu%C3%BD.json",
+    "quote": "(of people) that one holds honorable or respectable; important"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8CB4.json",
+    "quote": "Quý danh ( tên của ngài )"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'LUXURIOUS (NOBLE)' presented as 'Noble; honoured and valued, of high standing.' ('noble' made the main gloss and 'luxurious' dropped, because 貴 means noble, honoured (hvdic 'Sang, quý hiển'; Wiktionary 'that one holds honorable or respectable')).",
+   "needs family knowledge: On what occasions, and by whom, is Quý 貴 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Noble",
+  "usage": {
+   "vi": "Lời chúc được tôn kính, coi trọng và có địa vị.",
+   "en": "A wish to be honoured and respected, and to have standing."
+  }
+ },
+ {
+  "id": "DT-09",
+  "meaning_vi": "ổn định, yên ổn",
+  "meaning_en": "Tranquillity; peaceful, safe.",
+  "literal_en": "an (peaceful, safe)",
+  "tourist_explanation": "An means peace and calm: being safe and at ease.",
+  "cultural_note": {
+   "en": "The Nguyễn Quốc Hùng dictionary notes that this character is properly read An, though it is often read Yên, as in the place names Vĩnh Yên and Phú Yên. A Tiền Phong newspaper report (July 2011) describes a street near the Temple of Literature (Văn Miếu – Quốc Tử Giám) in Hanoi, which many people call the 'street of the ông đồ' (traditional calligraphy scholars), during the university entrance exam season. Its customers were mainly young people about to sit the university entrance exam, and many asked for characters such as Đăng khoa ('to pass the examinations'), Đỗ đạt ('to pass'), Đậu ('to pass'), Trí (wisdom) and An (peace). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Nguyễn Quốc Hùng ghi chữ này đáng lẽ đọc An nhưng quen đọc Yên, như trong các địa danh Vĩnh Yên, Phú Yên. Báo Tiền Phong (7/2011) kể về con phố gần Văn Miếu – Quốc Tử Giám (Hà Nội) mà nhiều người quen gọi là phố ông đồ, trong dịp thi đại học: khách chủ yếu là các bạn trẻ sắp dự kì thi tuyển sinh đại học, nhiều bạn xin chữ “Đăng khoa”, “Đỗ đạt”, “Đậu”, “Trí”, “An”. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B89.json",
+    "quote": "Yên, như bình an 平安"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "ổn định, yên ổn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B89.json",
+    "quote": "Yên, như bình an 平安"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "quote": "TRANQUILLITY; PEACEFUL(SAFE) (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-an.json",
+    "quote": "(chiefly in compounds) calm; peaceful; comfortable; at ease; safe"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B89.json",
+    "quote": "Yên, như bình an 平安"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-an.json",
+    "quote": "(chiefly in compounds) calm; peaceful; comfortable; at ease; safe"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B89.json",
+    "quote": "Đáng lẽ đọc An. Ta quen đọc Yên trong nhiều trường hợp, như tên các tỉnh Vĩnh Yên, Phú Yên"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Khách hàng chủ yếu là các bạn trẻ, sẽ tham gia kì thi tuyển sinh đại học."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "nhiều bạn xin chữ “Đăng khoa”, “Đỗ đạt”, “Đậu”, hay “Trí”, “An”"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "con phố gần Văn Miếu – Quốc Tử Giám mà nhiều người quen gọi là phố ông đồ trong dịp thi đại học này"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'TRANQUILLITY; PEACEFUL(SAFE)' presented as 'Tranquillity; peaceful, safe.' (parenthesis changed to a comma)."
+  ],
+  "say_en": "Peace",
+  "usage": {
+   "vi": "Lời chúc bình an; người đi làm thường xin, thí sinh trước kỳ thi cũng xin.",
+   "en": "A wish for peace and safety; working people ask for it, and so do students before an exam."
+  }
+ }
+]

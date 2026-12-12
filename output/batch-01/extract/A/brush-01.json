@@ -1,0 +1,218 @@
+{
+ "page_id": "brush-01",
+ "pass": "A",
+ "images_used": [
+  "1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": null,
+   "reading": "Đỗ đạt",
+   "gloss_vi": null,
+   "english_printed": "PASS",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "杜",
+     "codepoint": "U+675C",
+     "components": "⿰木土",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "達",
+     "codepoint": "U+9054",
+     "components": "⿺辶幸",
+     "confidence": "medium",
+     "candidates": [
+      "U+9039"
+     ],
+     "note": "written close to 逹 variant"
+    }
+   ],
+   "box": [
+    220,
+    40,
+    310,
+    150
+   ],
+   "notes": "Left to right. Heading box below these two entries."
+  },
+  {
+   "number": null,
+   "reading": "Đăng khoa",
+   "gloss_vi": null,
+   "english_printed": "ADMISSION",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "登",
+     "codepoint": "U+767B",
+     "components": "⿱癶豆",
+     "confidence": "medium",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "科",
+     "codepoint": "U+79D1",
+     "components": "⿰禾斗",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    570,
+    60,
+    250,
+    150
+   ],
+   "notes": "Left to right."
+  },
+  {
+   "number": null,
+   "reading": "Thủ khoa",
+   "gloss_vi": "Chữ cầu may mắn cho thi cử",
+   "english_printed": "VALEDICTORIAN",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "首",
+     "codepoint": "U+9996",
+     "components": "⿱䒑自",
+     "confidence": "medium",
+     "candidates": [],
+     "note": "top radical stylised; handwriting 首 over 目"
+    },
+    {
+     "order": 2,
+     "char": "科",
+     "codepoint": "U+79D1",
+     "components": "⿰禾斗",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    210,
+    390,
+    260,
+    170
+   ],
+   "notes": "Left to right."
+  },
+  {
+   "number": null,
+   "reading": "Thuận khoa",
+   "gloss_vi": "Chữ cầu may mắn cho thi cử",
+   "english_printed": "FAVORABLE",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "順",
+     "codepoint": "U+9806",
+     "components": "⿰川頁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "科",
+     "codepoint": "U+79D1",
+     "components": "⿰禾斗",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    550,
+    400,
+    280,
+    180
+   ],
+   "notes": "Left to right."
+  },
+  {
+   "number": null,
+   "reading": "Đại khoa",
+   "gloss_vi": "Chữ cầu may mắn cho thi cử",
+   "english_printed": "UNIVERSITY",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "大",
+     "codepoint": "U+5927",
+     "components": "大",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "科",
+     "codepoint": "U+79D1",
+     "components": "⿰禾斗",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    185,
+    690,
+    300,
+    200
+   ],
+   "notes": "Left to right."
+  },
+  {
+   "number": null,
+   "reading": "Hanh thông(?)",
+   "gloss_vi": "Chữ cầu may mắn cho thi cử",
+   "english_printed": "SMOOTM",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "亨",
+     "codepoint": "U+4EA8",
+     "components": null,
+     "confidence": "medium",
+     "candidates": [
+      "U+4EAB"
+     ],
+     "note": "亨 vs 享"
+    },
+    {
+     "order": 2,
+     "char": "通",
+     "codepoint": "U+901A",
+     "components": "⿺辶甬",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    580,
+    690,
+    280,
+    170
+   ],
+   "notes": "Left to right."
+  }
+ ]
+}

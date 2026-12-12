@@ -1,0 +1,164 @@
+[
+ {
+  "id": "TN-10",
+  "cell_number": 10,
+  "reading": "Mã đáo thành công",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+  "approx_box": [
+   135,
+   190,
+   195,
+   165
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg"
+  ]
+ },
+ {
+  "id": "TN-11",
+  "cell_number": 11,
+  "reading": "Tâm bình khí hòa",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+  "approx_box": [
+   375,
+   190,
+   195,
+   160
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg"
+  ]
+ },
+ {
+  "id": "TN-12",
+  "cell_number": 12,
+  "reading": "Công thành danh toại",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+  "approx_box": [
+   610,
+   190,
+   195,
+   160
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg"
+  ]
+ },
+ {
+  "id": "TN-13",
+  "cell_number": 13,
+  "reading": "Thiên đạo thù cần",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+  "approx_box": [
+   135,
+   495,
+   195,
+   175
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg"
+  ]
+ },
+ {
+  "id": "TN-14",
+  "cell_number": 14,
+  "reading": "Thanh tâm thường lạc",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+  "approx_box": [
+   380,
+   500,
+   190,
+   165
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg"
+  ]
+ },
+ {
+  "id": "TN-15",
+  "cell_number": 15,
+  "reading": "Bách nhẫn thái hòa",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+  "approx_box": [
+   620,
+   485,
+   200,
+   170
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg"
+  ]
+ },
+ {
+  "id": "TN-16",
+  "cell_number": 16,
+  "reading": "Bách niên giai lão",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+  "approx_box": [
+   130,
+   845,
+   190,
+   180
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg"
+  ]
+ },
+ {
+  "id": "TN-17",
+  "cell_number": 17,
+  "reading": "Mãn đường cát khánh",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+  "approx_box": [
+   375,
+   840,
+   200,
+   185
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg"
+  ]
+ },
+ {
+  "id": "TN-18",
+  "cell_number": 18,
+  "reading": "Dĩ hòa vi quý",
+  "title_printed": null,
+  "n_chars": 4,
+  "layout": "2x2",
+  "primary_image": "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg",
+  "approx_box": [
+   625,
+   845,
+   210,
+   180
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889344619_4177010543789007041_4177010543789007041_1b7a2bbc095a12b684d28cf31f520198.jpg"
+  ]
+ }
+]

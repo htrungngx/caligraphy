@@ -1,0 +1,410 @@
+[
+ {
+  "id": "BR-03-01",
+  "page": "brush-03",
+  "number": null,
+  "reading": "Bách nhẫn Vạn sự thành",
+  "characters": [
+   {
+    "char": "百",
+    "codepoint": "U+767E",
+    "reading": "bách",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "忍",
+    "codepoint": "U+5FCD",
+    "reading": "nhẫn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   },
+   {
+    "char": "萬",
+    "codepoint": "U+842C",
+    "reading": "vạn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "事",
+    "codepoint": "U+4E8B",
+    "reading": "sự",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "成",
+    "codepoint": "U+6210",
+    "reading": "thành",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Bách nhẫn Vạn sư(?) thành",
+   "gloss_vi": "(Nhẫn nhịn trăm(?) điều(?) thì muôn việc thành công)",
+   "english": null,
+   "english_pass_a": "",
+   "gloss_vi_pass_a": "Nhẫn nhịn trăm điều thì muôn việc thành công"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+    "box": [
+     240,
+     85,
+     530,
+     110
+    ],
+    "kind": "brush",
+    "page": "brush-03"
+   },
+   {
+    "image": "1784889343801_4177010543789007041_4177010543789007041_07453c341a59f15c0e066654b1a6282a.jpg",
+    "kind": "brush",
+    "page": "brush-03",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Five characters read left to right: 百忍萬事成. Handwritten Vietnamese under it: \"Bách nhẫn Vạn sự thành (Nhẫn nhịn trăm điều thì muôn việc thành công)\"; script is cursive so syllables approximate (?).",
+   "Horizontal, read left to right: 百 Bách, 忍 nhẫn, 萬 Vạn, 事 sự, 成 thành. Handwritten blue-ink reading: the dot under 'sư' is not visible (likely 'sự'). gloss_vi holds the handwritten parenthetical explanation below (no separate heading on the page); 'trăm điều' is hard to read in the handwriting. No English line for this phrase."
+  ],
+  "flags": [
+   "printed typo corrected: 'sư' → 'sự'"
+  ],
+  "resolved": true,
+  "resolution": "Brush 百忍萬事成 left to right; the handwritten caption shows 'sư' with no dot under the u (the older photo is glare-covered here). 事 is sự, and the same hand writes 'vạn sự' with the dot in the next line (家和萬事興). Idiom 百忍萬事成 'endure a hundred times and everything succeeds', matching the gloss. check_char: 事 sự 4 sources, Hán-Việt."
+ },
+ {
+  "id": "BR-03-02",
+  "page": "brush-03",
+  "number": null,
+  "reading": "Gia hòa vạn sự hưng",
+  "characters": [
+   {
+    "char": "家",
+    "codepoint": "U+5BB6",
+    "reading": "gia",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "和",
+    "codepoint": "U+548C",
+    "reading": "hòa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "萬",
+    "codepoint": "U+842C",
+    "reading": "vạn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "事",
+    "codepoint": "U+4E8B",
+    "reading": "sự",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "興",
+    "codepoint": "U+8208",
+    "reading": "hưng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Gia hòa vạn sự hưng",
+   "gloss_vi": "(Gia đình hòa thuận thì mọi việc đều tốt đẹp)",
+   "english": "FAMILY HARMONY PROSPEITY",
+   "english_pass_a": "FAMILY HARMONY PROSPEITY",
+   "gloss_vi_pass_a": "Gia đình hòa thuận thì mọi việc đều tốt đẹp"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+    "box": [
+     195,
+     340,
+     665,
+     150
+    ],
+    "kind": "brush",
+    "page": "brush-03"
+   },
+   {
+    "image": "1784889343801_4177010543789007041_4177010543789007041_07453c341a59f15c0e066654b1a6282a.jpg",
+    "kind": "brush",
+    "page": "brush-03",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Five characters, cursive style, left to right: 家和萬事興.",
+   "Horizontal, read left to right: 家 Gia, 和 hòa, 萬 vạn, 事 sự, 興 hưng. gloss_vi is the handwritten parenthetical line. English handwritten 'PROSPEITY' (typo kept)."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "BR-03-03",
+  "page": "brush-03",
+  "number": null,
+  "reading": "Nghĩa tình chung thủy",
+  "characters": [
+   {
+    "char": "義",
+    "codepoint": "U+7FA9",
+    "reading": "nghĩa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "情",
+    "codepoint": "U+60C5",
+    "reading": "tình",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "終",
+    "codepoint": "U+7D42",
+    "reading": "chung",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "始",
+    "codepoint": "U+59CB",
+    "reading": "thủy",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Nghĩa tình chung thủy",
+   "gloss_vi": "(Mãi mải bên nhau)",
+   "english": "LOYA LTY",
+   "english_pass_a": "LOYA LTY",
+   "gloss_vi_pass_a": "Ngãi mãi bên nhau(?)"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+    "box": [
+     210,
+     670,
+     650,
+     170
+    ],
+    "kind": "brush",
+    "page": "brush-03"
+   },
+   {
+    "image": "1784889343801_4177010543789007041_4177010543789007041_07453c341a59f15c0e066654b1a6282a.jpg",
+    "kind": "brush",
+    "page": "brush-03",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Four characters left to right: 義情終始. Handwritten gloss second line hard to read: \"(Ngãi mãi bên nhau)\" (?). Printed English as handwritten, typo kept.",
+   "Horizontal, read left to right: 義 Nghĩa, 情 tình, 終 chung, 始 thủy (始 read 'thủy'). Tilde on 'Nghĩa' written after the 'a'. Parenthetical has a hỏi mark on the second word ('mải'), kept as written; closing parenthesis written as a comma-like stroke. English handwritten 'LOYA LTY' (split kept)."
+  ],
+  "flags": [
+   "needs-human: the 4th brushed character is read as 始 (thủy, written with a cursive 厶); its right side also resembles 古 (姑). Please confirm it is 始 as in 'chung thủy'."
+  ],
+  "resolved": true
+ },
+ {
+  "id": "brush-03-meta",
+  "kind": "page-meta",
+  "page": "brush-03",
+  "type": "artist-seal",
+  "chars": [
+   {
+    "char": "阮",
+    "codepoint": "U+962E",
+    "reading": "nguyễn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "伯",
+    "codepoint": "U+4F2F",
+    "reading": "bá",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "覺",
+    "codepoint": "U+89BA",
+    "reading": "giác",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   },
+   {
+    "char": "印",
+    "codepoint": "U+5370",
+    "reading": "ấn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled"
+   }
+  ],
+  "reading": "Nguyễn Bá Giác ấn",
+  "interpretation": "Red square artist's seal, lower left. Seal-script 2x2, read in traditional order right column top→bottom then left column: 阮 伯 / 覺 印 = 'Nguyễn Bá Giác ấn', 'seal of Nguyễn Bá Giác', presumably the grandfather's name.",
+  "reason": "Artist's seal, not a calligraphy entry; no reading is written for it on the page.",
+  "layout": "2x2",
+  "appearances": [
+   {
+    "image": "1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+    "box": [
+     205,
+     945,
+     100,
+     100
+    ],
+    "kind": "brush",
+    "page": "brush-03"
+   },
+   {
+    "image": "1784889343801_4177010543789007041_4177010543789007041_07453c341a59f15c0e066654b1a6282a.jpg",
+    "kind": "brush",
+    "page": "brush-03",
+    "box": null
+   }
+  ],
+  "flags": [
+   "needs-human: the seal reads 阮伯覺印 'Nguyễn Bá Giác ấn'. Is the grandfather's name Nguyễn Bá Giác (middle name Bá, not Bác)?"
+  ],
+  "resolved": true,
+  "resolution": "Seal reading. Right column: 阮 (阝+元), 伯 (亻+白). Left column: 覺 (symmetric 𦥑 brackets with 爻 over 冖 and 見); rejected 覽, which has 臣 and 𠂉 at the top, not symmetric brackets. Bottom left: seal form of 印. Pass A's '(con dấu đỏ)' was a description, not a reading. check_char: 阮 nguyễn 3, 伯 bá 4, 覺 giác 4, 印 ấn 4 sources."
+ }
+]

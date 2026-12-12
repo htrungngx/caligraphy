@@ -1,0 +1,586 @@
+[
+  {
+    "id": "D-28",
+    "meaning_vi": "Hạnh phúc, duyên may.",
+    "meaning_en": "Fortune; happiness and good luck by fate.",
+    "literal_en": "phúc (good fortune, blessing) + duyên (fate, affinity)",
+    "tourist_explanation": "Happiness and good luck brought by fate: phúc (good fortune, blessing) with duyên (fate, affinity).",
+    "cultural_note": {
+      "en": "In this catalog, Phúc duyên belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+      "vi": "Trong bộ chữ này, Phúc duyên thuộc mục Học hành thi cử – Cần mẫn thành công."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "hạnh phúc duyên may (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "FORTUNE (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/798F.json",
+        "quote": "phúc, may mắn"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/7DE3.json",
+        "quote": "duyên (spiritual thread that binds people, animals, and things that are fated to come together"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+        "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "needs family knowledge: Is Phúc duyên written or chosen on particular occasions, and what did the word mean to him?",
+      "family sense: compound not attested in hvdic (no result for 福緣), Wiktionary (no Vietnamese entry for 福緣 or phúc duyên); sense follows his printed gloss 'hạnh phúc duyên may' and English 'FORTUNE'."
+    ],
+    "say_en": "Good luck",
+    "usage": {
+      "vi": "Lời chúc hạnh phúc, duyên may; hợp làm lời chúc đầu năm.",
+      "en": "A wish for happiness and lucky chances; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "D-29",
+    "meaning_vi": "Sự tốt lành; điềm lành.",
+    "meaning_en": "Good fortune; an auspicious omen.",
+    "literal_en": "cát (auspicious, lucky) + tường (auspicious omen)",
+    "tourist_explanation": "An auspicious sign of good fortune: cát (auspicious, lucky) with tường (auspicious omen).",
+    "cultural_note": {
+      "en": "In this catalog, Cát tường belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+      "vi": "Trong bộ chữ này, Cát tường thuộc mục Học hành thi cử – Cần mẫn thành công."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "sự tốt lành (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5409-7965.json",
+        "quote": "Điềm lành, cũng như Cát triệu 吉兆."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "GOOD FOR TUNE (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5409-7965.json",
+        "quote": "Điềm lành, cũng như Cát triệu 吉兆."
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/5409.json",
+        "quote": "cát ((in compounds) auspicious, lucky)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/7965.json",
+        "quote": "điềm lành"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+        "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'GOOD FOR TUNE' (split word) read as 'good fortune'. Compound not found in Wiktionary with a Vietnamese definition.",
+      "needs family knowledge: Is Cát tường written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Good luck",
+    "usage": {
+      "vi": "Lời chúc điều lành, may mắn; hợp làm lời chúc đầu năm.",
+      "en": "A wish for good fortune and lucky signs; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "D-30",
+    "meaning_vi": "Việc làm có nghĩa lớn; lẽ phải to lớn, chính đáng.",
+    "meaning_en": "Great cause; a great principle of righteousness.",
+    "literal_en": "đại (big, great) + nghĩa (righteousness, what is right)",
+    "tourist_explanation": "A great cause, a righteous purpose: đại (big, great) with nghĩa (righteousness, what is right).",
+    "cultural_note": {
+      "en": "In this catalog, Đại nghĩa belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+      "vi": "Trong bộ chữ này, Đại nghĩa thuộc mục Học hành thi cử – Cần mẫn thành công."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "việc làm có nghĩa lớn (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5927-7FA9.json",
+        "quote": "Lẽ phải to lớn, chánh đáng."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "GREAT  CAUSE (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5927-7FA9.json",
+        "quote": "Lẽ phải to lớn, chánh đáng."
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5927.json",
+        "quote": "to, lớn"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/7FA9.json",
+        "quote": "Đường lối cư xử theo lẽ phải."
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+        "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'GREAT  CAUSE' written as 'Great cause; a great principle of righteousness.' (typo fixed, or a clarifying phrase added to his word).",
+      "needs family knowledge: Is Đại Nghĩa written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Great cause",
+    "usage": {
+      "vi": "Chữ nói về lẽ phải lớn lao, việc làm có nghĩa lớn; hợp để nhắc chí hướng cao đẹp.",
+      "en": "About a great principle and noble purpose; a reminder of high ideals."
+    }
+  },
+  {
+    "id": "D-31",
+    "meaning_vi": "Cơ duyên về với mình.",
+    "meaning_en": "Opportunity coming to oneself.",
+    "literal_en": "duyên (fate, affinity) + lai (to come)",
+    "tourist_explanation": "Opportunity coming to oneself: duyên (fate, affinity) with lai (to come).",
+    "cultural_note": {
+      "en": "In this catalog, Duyên lai belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+      "vi": "Trong bộ chữ này, Duyên lai thuộc mục Học hành thi cử – Cần mẫn thành công."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "cơ duyên về với mình (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "OPPORTUNITY COMING TO OURSELVES (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/7DE3.json",
+        "quote": "duyên (spiritual thread that binds people, animals, and things that are fated to come together"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6765.json",
+        "quote": "đến nơi"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+        "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "needs family knowledge: Is Duyên lai written or chosen on particular occasions, and what did the word mean to him?",
+      "family sense: compound not attested in hvdic (no result for 緣來), Wiktionary (no Vietnamese entry for 緣來 or duyên lai); sense follows his printed gloss and English 'OPPORTUNITY COMING TO OURSELVES'."
+    ],
+    "say_en": "Good chance",
+    "usage": {
+      "vi": "Lời chúc cơ hội tốt tìm đến mình; hợp làm lời chúc đầu năm.",
+      "en": "A wish for good opportunity to come your way; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "D-32",
+    "meaning_vi": "Vận phát triển tốt.",
+    "meaning_en": "Fortune for development; fortune that develops well.",
+    "literal_en": "hưng (to flourish, to raise up) + vận (fortune, luck)",
+    "tourist_explanation": "Fortune that grows and develops well: hưng (to flourish, to raise up) with vận (fortune, luck).",
+    "cultural_note": {
+      "en": "In this catalog, Hưng vận belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+      "vi": "Trong bộ chữ này, Hưng vận thuộc mục Học hành thi cử – Cần mẫn thành công."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "vận phát triển tốt (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "CORTUNE FOR DEVELOPMENT (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8208.json",
+        "quote": "Làm cho thịnh vượng, phát triển."
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/904B.json",
+        "quote": "sự may mắn, vận may"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+        "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "needs family knowledge: Is Hưng vận written or chosen on particular occasions, and what did the word mean to him?",
+      "family sense: compound not attested in hvdic (no result for 興運), Wiktionary (no Vietnamese entry for 興運 or hưng vận); sense follows his printed gloss and English 'CORTUNE FOR DEVELOPMENT' (read as 'fortune for development').",
+      "Printed English 'CORTUNE FOR DEVELOPMENT' (typo) written as 'Fortune for development'; 'fortune that develops well' follows his gloss 'vận phát triển tốt'."
+    ],
+    "say_en": "Good fortune",
+    "usage": {
+      "vi": "Lời chúc vận tốt phát triển, làm ăn khấm khá; hợp làm lời chúc đầu năm.",
+      "en": "A wish for a rising, growing fortune; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "D-33",
+    "meaning_vi": "Phong thái mạnh; sức mạnh, sinh lực.",
+    "meaning_en": "Strong bearing; spirit and vigour.",
+    "literal_en": "khí (air, breath, spirit) + thế (power, force)",
+    "tourist_explanation": "Strong bearing and spirit: khí (air, breath, spirit) with thế (power, force).",
+    "cultural_note": {
+      "en": "In this catalog, Khí thế belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+      "vi": "Trong bộ chữ này, Khí thế thuộc mục Học hành thi cử – Cần mẫn thành công."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "phong thái mạnh (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-kh%C3%AD_th%E1%BA%BF.json",
+        "quote": "momentum; strength; force; vigor; energy"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-kh%C3%AD_th%E1%BA%BF.json",
+        "quote": "momentum; strength; force; vigor; energy"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6C23.json",
+        "quote": "khí, hơi"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/52E2.json",
+        "quote": "thế lực"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+        "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "STRONG  LEIRING (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-phong_th%C3%A1i.json",
+        "quote": "manners and attitude; carriage; bearing"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'STRONG  LEIRING' read as 'STRONG BEARING' (typo), matching his gloss 'phong thái mạnh' (Wiktionary phong thái: 'manners and attitude; carriage; bearing'); 'spirit and vigour' is added from Wiktionary khí thế 'momentum; strength; force; vigor; energy'. Written 'Strong bearing; spirit and vigour'. 氣勢 has no hvdic entry.",
+      "needs family knowledge: Is Khí thế written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Strong spirit",
+    "usage": {
+      "vi": "Chữ chúc phong thái mạnh mẽ, tràn đầy sinh lực; hợp để tặng người cần thêm khí thế.",
+      "en": "Wishes a strong bearing and lively spirit; suits someone who needs energy."
+    }
+  },
+  {
+    "id": "D-34",
+    "meaning_vi": "Trung thành vì nghĩa.",
+    "meaning_en": "Faithfulness; loyalty and righteousness.",
+    "literal_en": "trung (loyal) + nghĩa (righteousness, what is right)",
+    "tourist_explanation": "Loyal and faithful because it is right: trung (loyal) with nghĩa (righteousness, what is right).",
+    "cultural_note": {
+      "en": "In this catalog, Trung nghĩa belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success). The Nguyễn Quốc Hùng dictionary quotes a line by Nguyễn Đình Chiểu (1822–1888, a Vietnamese poet known for his nationalist and anti-colonial writings): \"Làm người trung nghĩa đáng bia son\" (one who is loyal and righteous deserves a vermilion stele, a stone tablet of honour).",
+      "vi": "Trong bộ chữ này, Trung nghĩa thuộc mục Học hành thi cử – Cần mẫn thành công. Từ điển Nguyễn Quốc Hùng dẫn một câu thơ của Nguyễn Đình Chiểu (1822–1888, nhà thơ Việt Nam): \"Làm người trung nghĩa đáng bia son\"."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "trung thành vì nghĩa (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5FE0-7FA9.json",
+        "quote": "Thành thật và chỉ biết làm điều phải."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "FAITHFULNESS (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/w-5FE0-7FA9.json",
+        "quote": "trung nghĩa (loyalty)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-trung_ngh%C4%A9a.json",
+        "quote": "(literary) loyal, faithful"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5FE0.json",
+        "quote": "trung thành, làm hết bổn phận"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/7FA9.json",
+        "quote": "Đường lối cư xử theo lẽ phải."
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+        "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5FE0-7FA9.json",
+        "quote": "Làm người trung nghĩa đáng bia son"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:wikipedia",
+        "ref": "reference/web/enwiki-nguyen-dinh-chieu.md",
+        "quote": "was a Vietnamese poet who was known for his nationalist and anti-colonial writings."
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'FAITHFULNESS' written as 'Faithfulness; loyalty and righteousness.' (typo fixed, or a clarifying phrase added to his word).",
+      "needs family knowledge: Is Trung nghĩa written or chosen on particular occasions, and what did the word mean to him?",
+      "'a stone tablet of honour' is the drafter's gloss of 'bia son' (vermilion stele); a Vietnamese reader should confirm it."
+    ],
+    "say_en": "Loyalty",
+    "usage": {
+      "vi": "Chữ nói về lòng trung thành vì nghĩa; hợp để tặng người sống thủy chung.",
+      "en": "About faithfulness to what is right; suits a loyal person."
+    }
+  },
+  {
+    "id": "D-35",
+    "meaning_vi": "Sang trọng, rộng rãi; vẻ đẹp đẽ và cử chỉ lịch sự của đàn ông.",
+    "meaning_en": "Gentlemanliness: elegance, courtesy and generosity.",
+    "literal_en": "hào (generous, free-spirited) + hoa (splendid, glorious)",
+    "tourist_explanation": "The bearing of a refined, generous gentleman: hào (generous, free-spirited) with hoa (splendid, glorious).",
+    "cultural_note": {
+      "en": "In this catalog, Hào hoa belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+      "vi": "Trong bộ chữ này, Hào hoa thuộc mục Học hành thi cử – Cần mẫn thành công."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "sang trọng, rộng rãi (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-8C6A-83EF.json",
+        "quote": "Giàu có đẹp đẽ — Ngày nay ta còn hiểu là vẻ đẹp đẽ và cử chỉ lịch sự của đàn ông."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "GENTEMANLINESS (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-h%C3%A0o_hoa.json",
+        "quote": "generous and polite; liberal"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8C6A.json",
+        "quote": "phóng khoáng"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/83EF.json",
+        "quote": "Vẻ vang, vinh hiển"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+        "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "His printed gloss 'sang trọng, rộng rãi' kept and joined with hvdic 'vẻ đẹp đẽ và cử chỉ lịch sự của đàn ông'; Wiktionary 'generous and polite; liberal'. Printed English 'GENTEMANLINESS' read as 'gentlemanliness'.",
+      "needs family knowledge: Is Hào hoa written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Gentleman",
+    "usage": {
+      "vi": "Chữ khen người đàn ông lịch sự, rộng rãi, phong thái đẹp; hợp để tặng nam giới.",
+      "en": "Praises a man who is elegant, polite and generous; a gift for a gentleman."
+    }
+  },
+  {
+    "id": "D-36",
+    "meaning_vi": "Điều mong muốn trong lòng; điều ôm ấp trong lòng.",
+    "meaning_en": "Aspiration; ambition.",
+    "literal_en": "hoài (to cherish in the heart) + bão (to embrace)",
+    "tourist_explanation": "A cherished ambition, held close to the heart: hoài (to cherish in the heart) with bão (to embrace).",
+    "cultural_note": {
+      "en": "In this catalog, Hoài bão belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+      "vi": "Trong bộ chữ này, Hoài bão thuộc mục Học hành thi cử – Cần mẫn thành công."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "điều mong muốn trong lòng (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-61F7-62B1.json",
+        "quote": "Ôm ấp trong lòng — Điều ôm ấp trong lòng"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523206_4177010543789007041_4177010543789007041_eca79e8686a7d6dc72cb08c6d0de3f05.jpg",
+        "quote": "ASPIRATION (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-ho%C3%A0i_b%C3%A3o.json",
+        "quote": "aspiration; ambition"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/61F7.json",
+        "quote": "Ôm ấp trong lòng"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/62B1.json",
+        "quote": "Vòng tay mà ôm giữ"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+        "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "Printed English 'ASPIRATION' written as 'Aspiration; ambition.' (typo fixed, or a clarifying phrase added to his word).",
+      "needs family knowledge: Is Hoài bão written or chosen on particular occasions, and what did the word mean to him?"
+    ],
+    "say_en": "Ambition",
+    "usage": {
+      "vi": "Chữ nói về điều ấp ủ trong lòng; hợp để khích lệ người trẻ theo đuổi ước mơ.",
+      "en": "About a hope held in the heart; encourages young people to chase their dreams."
+    }
+  }
+]

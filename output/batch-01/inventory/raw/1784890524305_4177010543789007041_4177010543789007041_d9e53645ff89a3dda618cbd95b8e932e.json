@@ -1,0 +1,85 @@
+{
+ "file": "1784890524305_4177010543789007041_4177010543789007041_d9e53645ff89a3dda618cbd95b8e932e.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": "6",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 46,
+   "reading": "Tuệ",
+   "gloss_vi": "thông minh, sáng trí",
+   "english": "WISDOM",
+   "char_count": 1,
+   "position": "r1c1"
+  },
+  {
+   "number": 47,
+   "reading": "Hòa",
+   "gloss_vi": "êm thuận, yên ổn",
+   "english": "HARMONY",
+   "char_count": 1,
+   "position": "r1c2"
+  },
+  {
+   "number": 48,
+   "reading": "Minh",
+   "gloss_vi": "sáng suốt, có trí tuệ",
+   "english": "JUDIC IOUS (ENLGHTEN MENT)",
+   "char_count": 1,
+   "position": "r1c3"
+  },
+  {
+   "number": 49,
+   "reading": "Phật",
+   "gloss_vi": null,
+   "english": "BUDDHA",
+   "char_count": 1,
+   "position": "r2c1"
+  },
+  {
+   "number": 50,
+   "reading": "Thần",
+   "gloss_vi": null,
+   "english": "CONSECRTE",
+   "char_count": 1,
+   "position": "r2c2"
+  },
+  {
+   "number": 51,
+   "reading": "Long",
+   "gloss_vi": "con rồng,chỉ người tàigiỏi",
+   "english": "DRAGON",
+   "char_count": 1,
+   "position": "r2c3"
+  },
+  {
+   "number": 52,
+   "reading": "Bảo",
+   "gloss_vi": "vật trân quý",
+   "english": "PRECIOUS OBJCT",
+   "char_count": 1,
+   "position": "r3c1"
+  },
+  {
+   "number": 53,
+   "reading": "Yến",
+   "gloss_vi": "chim yến",
+   "english": "THE SWALLOW",
+   "char_count": 1,
+   "position": "r3c2"
+  },
+  {
+   "number": 54,
+   "reading": "Thông",
+   "gloss_vi": "hanh thông, thuận lợi",
+   "english": "FLOWING; PINE (TREC)",
+   "char_count": 1,
+   "position": "r3c3"
+  }
+ ],
+ "partial_entries_visible": null,
+ "legibility": "good",
+ "legibility_notes": "Entries 49, 50 have no gloss."
+}

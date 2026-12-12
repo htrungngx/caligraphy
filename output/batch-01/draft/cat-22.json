@@ -1,0 +1,668 @@
+[
+  {
+    "id": "TN-01",
+    "meaning_vi": "Cả đời được bình yên.",
+    "meaning_en": "A peaceful life: peace and safety throughout one's whole life.",
+    "literal_en": "nhất (one) + sinh (life) + bình (peaceful) + yên (calm)",
+    "tourist_explanation": "A wish for a whole life of peace and safety.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: nhất 一, sinh 生, bình 平, yên 安. Page of four-character idioms in the catalog.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): nhất 一, sinh 生, bình 平, yên 安. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "A PEACEFUL LIFE (printed English); cả đời Bình yên (printed Vietnamese title)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "A PEACEFUL LIFE (printed English); cả đời Bình yên (printed Vietnamese title)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/4E00.json",
+        "quote": "một, 1"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/751F.json",
+        "quote": "sống"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/5E73.json",
+        "quote": "bình (level, flat, peaceful (in compounds))"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/5B89.json",
+        "quote": "yên (calm; peaceful)"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "family sense: 一生平安 has no matching entry in hvdic (not_found), no English Wiktionary Han or Vietnamese page, no zh.wiktionary page and (reference/web/zh-wikisource-search-2026-12-12.md); the zh.wikisource hits are only modern court judgments quoting a WeChat handle, not uses of the saying",
+      "needs family knowledge: the printed Vietnamese title 'cả đời Bình yên' is a Vietnamese rendering of the phrase, not a Sino-Vietnamese reading (the reading shows 'Nhất sinh bình yên'); should the title be shown as 'cả đời Bình yên' or as the Sino-Vietnamese reading, and on what occasions is this phrase brushed or requested?"
+    ],
+    "say_en": "Peaceful life",
+    "usage": {
+      "vi": "Lời chúc cả đời được bình yên; hợp làm lời chúc đầu năm cho gia đình.",
+      "en": "A wish for peace and safety all through life; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "TN-02",
+    "meaning_vi": "Năm phúc đều đến nhà: phú, quý, thọ, khang, ninh.",
+    "meaning_en": "May the five blessings come to the home: happiness inside the house.",
+    "literal_en": "ngũ (five) + phúc (blessing) + lâm (to arrive) + môn (door, home)",
+    "tourist_explanation": "A wish that the five great blessings arrive at the home.",
+    "cultural_note": {
+      "en": "English Wiktionary says this phrase is usually used as an auspicious saying for the Lunar New Year, and defines the five blessings as longevity, wealth, health, virtue and a natural death. The printed gloss on the catalog page lists them differently: phú (wealth), quý (high rank), thọ (long life), khang (health), ninh (peace). All characters are Sino-Vietnamese (Hán) characters: ngũ 五, phúc 福, lâm 臨, môn 門. Page of four-character idioms in the catalog.",
+      "vi": "Từ điển Wiktionary tiếng Anh cho biết cụm này thường dùng làm lời chúc tốt lành dịp Tết Nguyên đán (Lunar New Year, trong cách dùng tiếng Trung), và nêu năm phúc là sống lâu, giàu có, khỏe mạnh, đức hạnh và chết tự nhiên. Lời chú in trên trang liệt kê khác: phú (giàu), quý (sang), thọ (sống lâu), khang (khỏe), ninh (yên ổn). Tất cả đều là chữ Hán (âm Hán Việt): ngũ 五, phúc 福, lâm 臨, môn 門. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "may the five blessings descend upon this home (namely: longevity, wealth, health, virtue and a natural death)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "5 phúc đều đến nhà: phú, quý, thọ, khang, ninh (printed Vietnamese gloss); HAPPY INSEDE OF THE HOUSE (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "may the five blessings descend upon this home (namely: longevity, wealth, health, virtue and a natural death)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "5 phúc đều đến nhà: phú, quý, thọ, khang, ninh (printed Vietnamese gloss); HAPPY INSEDE OF THE HOUSE (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/4E94.json",
+        "quote": "năm, 5"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/798F.json",
+        "quote": "phúc, may mắn"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/81E8.json",
+        "quote": "Tới, lời nói kính người đoái đến"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9580.json",
+        "quote": "cái cửa"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "Usually used as an auspicious saying for the Lunar New Year."
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "printed English 'HAPPY INSEDE OF THE HOUSE' reworded to 'May the five blessings come to the home: happiness inside the house' (typo fixed, five blessings added from the Wiktionary definition)"
+    ],
+    "say_en": "Five blessings",
+    "usage": {
+      "vi": "Lời chúc năm điều phúc đến nhà; hợp làm lời chúc đầu năm cho gia đình.",
+      "en": "A wish that the five blessings come to the home; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "TN-03",
+    "meaning_vi": "Trời ban cho phúc lành.",
+    "meaning_en": "May heaven bless you: the Official of Heaven bestows good fortune.",
+    "literal_en": "thiên (heaven) + quan (official) + tứ (to bestow) + phúc (blessing)",
+    "tourist_explanation": "A wish for heaven's blessing: the Official of Heaven bestows good fortune.",
+    "cultural_note": {
+      "en": "The Official of Heaven (thiên quan 天官) is one of three Daoist divinities and was revered as a bestower of good fortune, according to a catalogue page for a printed Chinese opera text titled 天官賜福 in the Morrison Collection (SOAS, London); the same page links him with the Lantern Festival on the 15th day of the first lunar month (上元, Shàngyuán). In a Ming-dynasty play text on Chinese Wikisource, 八義記 (Bayi ji, 'The Eight Righteous Ones'), a speaker calls 上元 the occasion when the Official of Heaven bestows good fortune (天官賜福之辰). The calligrapher glosses the phrase in Vietnamese as “Trời ban cho phúc lành” (heaven grants blessings), and his printed English reads “GODS BLESSING YOU”. All characters are Sino-Vietnamese (Hán) characters: thiên 天, quan 官, tứ 賜, phúc 福. Page of four-character idioms in the catalog.",
+      "vi": "Thiên quan 天官 (vị quan trời) là một trong ba vị thần của Đạo giáo, được tôn thờ là đấng ban phúc, theo trang mục lục của một văn bản kịch in bằng chữ Hán mang tên 天官賜福 trong bộ sưu tập Morrison (SOAS, Đại học London); trang đó cũng gắn ông với Tết Nguyên tiêu (Lễ hội đèn lồng) vào ngày rằm tháng Giêng âm lịch (上元, Thượng nguyên). Trong một văn bản kịch đời Minh trên Wikisource tiếng Trung, vở 八義記 (Bát nghĩa ký, “Tám người nghĩa khí”), một nhân vật gọi 上元 là dịp Thiên quan ban phúc (天官賜福之辰). Người viết chú giải bằng tiếng Việt là “Trời ban cho phúc lành”, và tiếng Anh in trên trang là “GODS BLESSING YOU”. Tất cả đều là chữ Hán (âm Hán Việt): thiên 天, quan 官, tứ 賜, phúc 福. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "Trời ban cho phúc lành (printed Vietnamese gloss); GODS BLESSING YOU (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "Trời ban cho phúc lành (printed Vietnamese gloss); GODS BLESSING YOU (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5929.json",
+        "quote": "trời, bầu trời"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5B98.json",
+        "quote": "quan, người làm việc cho nhà nước"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8CDC.json",
+        "quote": "ban ơn"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/798F.json",
+        "quote": "phúc, may mắn"
+      },
+      {
+        "field": "meaning_en",
+        "source": "web:babelstone",
+        "ref": "reference/web/morrison-tianguan-cifu.md",
+        "quote": "the Official of Heaven was revered as a bestower of good fortune"
+      },
+      {
+        "field": "meaning_en",
+        "source": "web:zh.wikisource",
+        "ref": "reference/web/zh-wikisource-search-2026-12-12.md",
+        "quote": "夫上元者。乃上界天官賜福之辰。"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "web:babelstone",
+        "ref": "reference/web/morrison-tianguan-cifu.md",
+        "quote": "the Official of Heaven was revered as a bestower of good fortune"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:babelstone",
+        "ref": "reference/web/morrison-tianguan-cifu.md",
+        "quote": "The \"Official of Heaven\" 天官, is one of three Daoist divinities"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:babelstone",
+        "ref": "reference/web/morrison-tianguan-cifu.md",
+        "quote": "the Official of Heaven was revered as a bestower of good fortune"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:zh.wikisource",
+        "ref": "reference/web/zh-wikisource-search-2026-12-12.md",
+        "quote": "夫上元者。乃上界天官賜福之辰。"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:babelstone",
+        "ref": "reference/web/morrison-tianguan-cifu-recheck-2026-12-12.md",
+        "quote": "The \"Official of Heaven\" 天官, who is associated with the Lantern festival on the 15th day of the first lunar month (上元節)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:zh.wikisource",
+        "ref": "reference/web/zh-wikisource-bayiji-02-recheck-2026-12-12.md",
+        "quote": "夫上元者。乃上界天官賜福之辰。"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "printed English 'GODS BLESSING YOU' reworded to 'May heaven bless you: the Official of Heaven bestows good fortune' (a single deity, the Official of Heaven, per the Morrison catalogue page); his Vietnamese gloss 'Trời ban cho phúc lành' is kept",
+      "needs family knowledge: on what occasions is this phrase brushed or requested?"
+    ],
+    "say_en": "Heaven's blessing",
+    "usage": {
+      "vi": "Lời chúc được trời ban phúc lành; hợp làm lời chúc đầu năm.",
+      "en": "A wish for heaven to bestow good fortune; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "TN-04",
+    "meaning_vi": "Thông minh, sáng suốt.",
+    "meaning_en": "Wisdom: intelligence and clear insight.",
+    "literal_en": "thông (intelligent) + minh (bright) + duệ (far-sighted) + trí (wisdom)",
+    "tourist_explanation": "A wish for intelligence and clear insight.",
+    "cultural_note": {
+      "en": "The four-character phrase appears, written 聰明叡知 (an older spelling: 叡 = 睿, 知 = 智), in the Zhongyong (Doctrine of the Mean, a Confucian classic), in a passage about the supreme sage (至聖), according to Chinese Wikisource. The printed gloss is “thông minh sáng suốt” and the printed English is “WISDOM”. All characters are Sino-Vietnamese (Hán) characters: thông 聰, minh 明, duệ 睿, trí 智. Page of four-character idioms in the catalog.",
+      "vi": "Cụm bốn chữ này xuất hiện, viết 聰明叡知 (cách viết cũ: 叡 = 睿, 知 = 智), trong sách Trung Dung (Zhongyong, một kinh điển Nho gia), ở đoạn nói về bậc chí thánh (至聖), theo Wikisource tiếng Trung. Lời chú in trên trang là “thông minh sáng suốt”, tiếng Anh in là “WISDOM”. Tất cả đều là chữ Hán (âm Hán Việt): thông 聰, minh 明, duệ 睿, trí 智. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "thông minh sáng suốt (printed Vietnamese gloss); WISDOM (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "thông minh sáng suốt (printed Vietnamese gloss); WISDOM (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8070.json",
+        "quote": "sáng suốt"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/660E.json",
+        "quote": "minh (bright; clear)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/777F.json",
+        "quote": "sáng suốt, hiểu thấu"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/667A.json",
+        "quote": "trí tuệ"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:zh.wikisource",
+        "ref": "reference/web/wikisource-zhongyong-congming-ruizhi.md",
+        "quote": "唯天下至聖，爲能聰明叡知，足以有臨也；"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "family sense: 聰明睿智 has no matching entry in hvdic (not_found), no English Wiktionary Han or Vietnamese page and no zh.wiktionary page; on zh.wikisource it occurs in 賈誼論 ('是故非聰明睿智不惑之主') and, written 聰明叡知, in the Zhongyong, in both cases without a definition (reference/web/zh-wikisource-search-2026-12-12.md, reference/web/wikisource-zhongyong-congming-ruizhi.md); the meaning rests on the printed gloss",
+      "needs family knowledge: on what occasions is this phrase brushed or requested?"
+    ],
+    "say_en": "Smart and wise",
+    "usage": {
+      "vi": "Lời chúc thông minh, sáng suốt; hợp để tặng học sinh và người ham học.",
+      "en": "A wish for intelligence and clear insight; suits students and learners."
+    }
+  },
+  {
+    "id": "TN-05",
+    "meaning_vi": "Chăm chỉ học tập để trở thành người có tài.",
+    "meaning_en": "Study hard and become a person of talent.",
+    "literal_en": "hiếu (to love) + học (to study) + thành (to accomplish) + tài (talent)",
+    "tourist_explanation": "A wish to love learning and grow into a capable person.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: hiếu 好, học 學, thành 成, tài 才. Page of four-character idioms in the catalog.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): hiếu 好, học 學, thành 成, tài 才. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "STUDY HARD (printed English; no Vietnamese gloss printed)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "STUDY HARD (printed English; no Vietnamese gloss printed)"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/597D.json",
+        "quote": "(only in compound) hiếu (to like, to be fond of)"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/5B78.json",
+        "quote": "học (to learn, to study)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/6210.json",
+        "quote": "làm xong, hoàn thành"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/624D.json",
+        "quote": "tài (ability; talent)"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "family sense: 好學成才 has no matching entry in hvdic (not_found), no English Wiktionary Han or Vietnamese page, no zh.wiktionary page and no zh.wikisource hit as a phrase (reference/web/zh-wikisource-search-2026-12-12.md)",
+      "printed English 'STUDY HARD' extended to 'Study hard and become a person of talent' from the four characters; no Vietnamese gloss is printed, so meaning_vi is written from the printed English and the characters",
+      "needs family knowledge: what Vietnamese gloss does the family use, and on what occasions is it brushed or requested?"
+    ],
+    "say_en": "Study and succeed",
+    "usage": {
+      "vi": "Lời chúc chăm học để thành người có tài; hợp để tặng học sinh.",
+      "en": "A wish to study hard and grow into a talented person; a gift for students."
+    }
+  },
+  {
+    "id": "TN-06",
+    "meaning_vi": "Công danh sự nghiệp thành công.",
+    "meaning_en": "A brilliant career: a meteoric rise and career success.",
+    "literal_en": "phi (to fly) + hoàng (yellow) + đằng (to leap) + đạt (to reach)",
+    "tourist_explanation": "A wish for a rapid and successful rise in one's career.",
+    "cultural_note": {
+      "en": "English Wiktionary gives the literal gloss in its entry header as 'the divine steed Huang flashes past'. All characters are Sino-Vietnamese (Hán) characters: phi 飛, hoàng 黃, đằng 騰, đạt 達. Page of four-character idioms in the catalog.",
+      "vi": "Wiktionary tiếng Anh nêu nghĩa đen ở đầu mục từ là 'the divine steed Huang flashes past' (con thần mã Hoàng lao vút qua). Tất cả đều là chữ Hán (âm Hán Việt): phi 飛, hoàng 黃, đằng 騰, đạt 達. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "meteoric rise; career success"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "công danh sự nghiệp thành công (printed Vietnamese gloss); BRILLIANT CAREER (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "meteoric rise; career success"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "công danh sự nghiệp thành công (printed Vietnamese gloss); BRILLIANT CAREER (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/98DB.json",
+        "quote": "bay"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9EC3.json",
+        "quote": "vàng, màu vàng"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9A30.json",
+        "quote": "ngựa nhảy chồm lên"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/9054.json",
+        "quote": "đạt (to reach; to attain)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "the divine steed Huang flashes past"
+      }
+    ],
+    "confidence": "high",
+    "flags": [],
+    "say_en": "Rising career",
+    "usage": {
+      "vi": "Lời chúc công danh, sự nghiệp thăng tiến nhanh; hợp cho người đi làm.",
+      "en": "A wish for a fast-rising, successful career; suits people at work."
+    }
+  },
+  {
+    "id": "TN-07",
+    "meaning_vi": "Mọi việc đều được như ý muốn.",
+    "meaning_en": "May everything be as desired; may you have all that you desire.",
+    "literal_en": "vạn (ten thousand) + sự (affair) + như (to be like) + ý (intention)",
+    "tourist_explanation": "A wish that all things turn out as you hope.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: vạn 萬, sự 事, như 如, ý 意. Page of four-character idioms in the catalog.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): vạn 萬, sự 事, như 如, ý 意. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-v%E1%BA%A1n_s%E1%BB%B1_nh%C6%B0_%C3%BD.json",
+        "quote": "May you have all that you desire!"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "EVERTHING IS AS DESIRED (printed English; older printing reads 'EVERYTHING IS AS DESIRED')"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-v%E1%BA%A1n_s%E1%BB%B1_nh%C6%B0_%C3%BD.json",
+        "quote": "May you have all that you desire!"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "EVERTHING IS AS DESIRED (printed English; older printing reads 'EVERYTHING IS AS DESIRED')"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/842C.json",
+        "quote": "vạn, mười nghìn"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/4E8B.json",
+        "quote": "việc"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/5982.json",
+        "quote": "như (to be like; as if; as though)"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/610F.json",
+        "quote": "ý (intention; point)"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "printed English 'EVERTHING IS AS DESIRED' (typo; an older printing reads 'EVERYTHING IS AS DESIRED') fixed in meaning_en, with the Wiktionary wording added",
+      "needs family knowledge: on what occasions is this phrase brushed or requested?"
+    ],
+    "say_en": "All you wish",
+    "usage": {
+      "vi": "Lời chúc mọi việc đều như ý; hợp làm lời chúc đầu năm.",
+      "en": "A wish that everything goes as you hope; suits a new-year blessing."
+    }
+  },
+  {
+    "id": "TN-08",
+    "meaning_vi": "Thuận buồm xuôi gió.",
+    "meaning_en": "Smooth sailing: things go smoothly.",
+    "literal_en": "nhất (one) + phàm (sail) + phong (wind) + thuận (smooth)",
+    "tourist_explanation": "A wish for a smooth journey and for things to go without trouble.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: nhất 一, phàm 帆, phong 風, thuận 順. Page of four-character idioms in the catalog.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): nhất 一, phàm 帆, phong 風, thuận 順. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "to have a favourable wind all the way"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "thuận buồm xuôi gió (printed Vietnamese gloss); GO SMOOTHLY (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "to have a favourable wind all the way"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "thuận buồm xuôi gió (printed Vietnamese gloss); GO SMOOTHLY (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/4E00.json",
+        "quote": "một, 1"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5E06.json",
+        "quote": "cánh buồm"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/98A8.json",
+        "quote": "gió"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9806.json",
+        "quote": "suôn sẻ"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "printed English 'GO SMOOTHLY' reworded to 'Smooth sailing: things go smoothly' (his Vietnamese gloss 'thuận buồm xuôi gió' is kept)",
+      "needs family knowledge: on what occasions is this phrase brushed or requested?"
+    ],
+    "say_en": "Smooth sailing",
+    "usage": {
+      "vi": "Lời chúc thuận buồm xuôi gió, mọi việc suôn sẻ; hợp cho người làm ăn.",
+      "en": "A wish that all goes smoothly; suits people at work or in business."
+    }
+  },
+  {
+    "id": "TN-09",
+    "meaning_vi": "Mọi điều đều thuận lợi; nói về thời tiết thuận lợi, mưa gió ôn hòa đúng lúc cho việc trồng trọt.",
+    "meaning_en": "Everything is favourable; it describes favourable weather, with moderate and timely wind and rain for raising crops.",
+    "literal_en": "phong (wind) + điều (to harmonize) + vũ (rain) + thuận (smooth)",
+    "tourist_explanation": "A wish for favourable conditions: gentle wind and timely rain, and by extension everything going well.",
+    "cultural_note": {
+      "en": "English Wiktionary defines it as favourable weather conditions (moderate and timely wind and rain) for raising crops. All characters are Sino-Vietnamese (Hán) characters: phong 風, điều 調, vũ 雨, thuận 順. Page of four-character idioms in the catalog.",
+      "vi": "Wiktionary tiếng Anh định nghĩa là điều kiện thời tiết thuận lợi (gió mưa ôn hòa, đúng lúc) cho việc trồng trọt. Tất cả đều là chữ Hán (âm Hán Việt): phong 風, điều 調, vũ 雨, thuận 順. Nằm trong trang các thành ngữ bốn chữ của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "to have favourable weather conditions (moderate and timely wind and rain) for raising crops"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "mọi điều đều thuận lợi (printed Vietnamese gloss); EVERYTHING IS FAVORABLE (printed English)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "to have favourable weather conditions (moderate and timely wind and rain) for raising crops"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523060_4177010543789007041_4177010543789007041_0f5bad73d2bc4bb3d00887531ffaa83c.jpg",
+        "quote": "mọi điều đều thuận lợi (printed Vietnamese gloss); EVERYTHING IS FAVORABLE (printed English)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/98A8.json",
+        "quote": "gió"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/8ABF.json",
+        "quote": "Điều hoà. Như điều quân"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/96E8.json",
+        "quote": "mưa"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9806.json",
+        "quote": "suôn sẻ"
+      },
+      {
+        "field": "cultural_note",
+        "source": "web:en.wiktionary",
+        "ref": "reference/web/wiktionary-en-chinese-idioms-2026-12-11.md",
+        "quote": "to have favourable weather conditions (moderate and timely wind and rain) for raising crops"
+      }
+    ],
+    "confidence": "high",
+    "flags": [],
+    "say_en": "All goes well",
+    "usage": {
+      "vi": "Lời chúc mọi điều thuận lợi, như mưa thuận gió hòa; hợp làm lời chúc đầu năm.",
+      "en": "A wish that everything is favourable, like good weather for crops; suits a new-year blessing."
+    }
+  }
+]

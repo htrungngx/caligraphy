@@ -1,0 +1,322 @@
+{
+ "page_id": "cat-12",
+ "pass": "A",
+ "images_used": [
+  "1784890523710_4177010543789007041_4177010543789007041_4c828c96cf2ef81adad8b36360d308c9.jpg"
+ ],
+ "section_heading": "B- CUỘC SỐNG - SỨC KHỎE",
+ "entries": [
+  {
+   "number": 1,
+   "reading": "An nhàn",
+   "gloss_vi": "rảnh rỗi vui với cuộc sống",
+   "english_printed": "LEISURED, LEISURELY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "安",
+     "codepoint": "U+5B89",
+     "components": "⿱宀女",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "閒",
+     "codepoint": "U+9592",
+     "components": "⿵門月",
+     "confidence": "medium",
+     "candidates": [
+      "U+9591"
+     ],
+     "note": "閒 (月 inside) vs 閑 (木 inside)"
+    }
+   ],
+   "box": [
+    190,
+    190,
+    120,
+    170
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 2,
+   "reading": "An Lạc",
+   "gloss_vi": "yên ổn và Vui vẻ",
+   "english_printed": "PEACE AND CONTENTHENT",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "安",
+     "codepoint": "U+5B89",
+     "components": "⿱宀女",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "樂",
+     "codepoint": "U+6A02",
+     "components": "⿱⿲白幺白木",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    440,
+    190,
+    120,
+    170
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 3,
+   "reading": "An Khang",
+   "gloss_vi": "bình yên & mạnh khỏe",
+   "english_printed": "HEALTHY END PEACEFUL",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "安",
+     "codepoint": "U+5B89",
+     "components": "⿱宀女",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "康",
+     "codepoint": "U+5EB7",
+     "components": "⿸广⿻隶水",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    690,
+    190,
+    120,
+    170
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 4,
+   "reading": "Bình An",
+   "gloss_vi": "yên ổn, bình yên",
+   "english_printed": "PEACE AND HAPPINESS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "平",
+     "codepoint": "U+5E73",
+     "components": "平",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "安",
+     "codepoint": "U+5B89",
+     "components": "⿱宀女",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    190,
+    505,
+    120,
+    170
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 5,
+   "reading": "Hạnh Phúc",
+   "gloss_vi": "may mắn có phúc",
+   "english_printed": "HAPPINESS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "幸",
+     "codepoint": "U+5E78",
+     "components": "⿱土羊",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": "⿰礻畐",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    440,
+    505,
+    120,
+    170
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 6,
+   "reading": "Khang lạc",
+   "gloss_vi": "sống khỏe sống vui",
+   "english_printed": "LIVE HAPPY EVER AFTER",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "康",
+     "codepoint": "U+5EB7",
+     "components": "⿸广⿻隶水",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "樂",
+     "codepoint": "U+6A02",
+     "components": "⿱⿲白幺白木",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    690,
+    505,
+    120,
+    170
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 7,
+   "reading": "Khang Phú",
+   "gloss_vi": "mạnh khỏe & giàu có",
+   "english_printed": "HEALTHY AND WEALTHY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "康",
+     "codepoint": "U+5EB7",
+     "components": "⿸广⿻隶水",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "富",
+     "codepoint": "U+5BCC",
+     "components": "⿱宀畐",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    190,
+    845,
+    120,
+    170
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 8,
+   "reading": "Khang Cường",
+   "gloss_vi": "mạnh khỏe & khí thế cao",
+   "english_printed": "HEAL THY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "康",
+     "codepoint": "U+5EB7",
+     "components": "⿸广⿻隶水",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "強",
+     "codepoint": "U+5F37",
+     "components": "⿰弘虫",
+     "confidence": "medium",
+     "candidates": [
+      "U+5F3A"
+     ],
+     "note": "強 vs simplified 强"
+    }
+   ],
+   "box": [
+    440,
+    845,
+    120,
+    170
+   ],
+   "notes": "Top to bottom."
+  },
+  {
+   "number": 9,
+   "reading": "Khang Ninh",
+   "gloss_vi": "mạnh khỏe & yên ổn",
+   "english_printed": "HEALTH AND PEACE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "康",
+     "codepoint": "U+5EB7",
+     "components": "⿸广⿻隶水",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "寧",
+     "codepoint": "U+5BE7",
+     "components": null,
+     "confidence": "medium",
+     "candidates": [
+      "U+5BD5"
+     ],
+     "note": "寧 vs variants"
+    }
+   ],
+   "box": [
+    690,
+    845,
+    120,
+    170
+   ],
+   "notes": "Top to bottom."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "DT-43",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 fixes confirmed: the Thiều Chửu line is now rendered correctly (duyên is the coming of quả from nhân), and nhân duyên and duyên phận are glossed.",
+  "cultural_note.en": "Style: 'So duyên is the link between a cause and its result, not the result itself.' is the drafter's own summary, and 'not the result itself' answers an earlier draft rather than the visitor. Prefer dropping the sentence, or 'So in Buddhist usage duyên names the conditions through which a cause yields its result.' Also, NQH gives duyên phận two senses separated by '—'; translate closely: 'duyên phận 緣分 as predestined ties in one's life, and also a marriage bond fixed in advance' (vi: '... và mối ràng buộc vợ chồng được định sẵn')."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,109 @@
+{
+ "file": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": null,
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 49,
+   "reading": "Phật",
+   "gloss_vi": null,
+   "english": "BUDDHA(?)",
+   "char_count": 1,
+   "position": "r1c1"
+  },
+  {
+   "number": 50,
+   "reading": "Thần",
+   "gloss_vi": null,
+   "english": "CONSECRTE(?)",
+   "char_count": 1,
+   "position": "r1c2"
+  },
+  {
+   "number": 51,
+   "reading": "Long",
+   "gloss_vi": "(con rồng, chỉ người tài giỏi)(?)",
+   "english": "DRAGON",
+   "char_count": 1,
+   "position": "r1c3"
+  },
+  {
+   "number": 52,
+   "reading": "Bảo",
+   "gloss_vi": "(vật trân quý)",
+   "english": "PRECIOUS OBJCT",
+   "char_count": 1,
+   "position": "r2c1"
+  },
+  {
+   "number": 53,
+   "reading": "Yến",
+   "gloss_vi": "(Chim yến)",
+   "english": "THE SWALLOW",
+   "char_count": 1,
+   "position": "r2c2"
+  },
+  {
+   "number": 54,
+   "reading": "Thông",
+   "gloss_vi": "(Hanh thông, thuận lợi)",
+   "english": "FLOWING; PINE(TREC)",
+   "char_count": 1,
+   "position": "r2c3"
+  },
+  {
+   "number": 55,
+   "reading": "Học",
+   "gloss_vi": null,
+   "english": "STUDY (KNOW LEDGE)",
+   "char_count": 1,
+   "position": "r3c1"
+  },
+  {
+   "number": 56,
+   "reading": "Thanh",
+   "gloss_vi": "(Tuổi trẻ, màu xanh)",
+   "english": "YOUTH",
+   "char_count": 1,
+   "position": "r3c2"
+  },
+  {
+   "number": 57,
+   "reading": "Thanh",
+   "gloss_vi": "(Trong sạch, nước trong)",
+   "english": "PURE; STAINLESS",
+   "char_count": 1,
+   "position": "r3c3"
+  },
+  {
+   "number": 58,
+   "reading": "Thành",
+   "gloss_vi": "(Thành thực, chân thật)",
+   "english": "FRANK; HONEST; SINCERE",
+   "char_count": 1,
+   "position": "r4c1"
+  },
+  {
+   "number": 59,
+   "reading": "Hậu",
+   "gloss_vi": "(Dày, chân thực)",
+   "english": "THICK; TRUTHFULNESS",
+   "char_count": 1,
+   "position": "r4c2"
+  },
+  {
+   "number": 60,
+   "reading": "Mỹ",
+   "gloss_vi": "(Đẹp, tốt)",
+   "english": "BEAUTIFUL",
+   "char_count": 1,
+   "position": "r4c3"
+  }
+ ],
+ "partial_entries_visible": "Left edge: fragments of adjacent page, unreadable.",
+ "legibility": "fair",
+ "legibility_notes": "Top row (49-51) washed out by glare; 49,50 glosses not visible. No printed page number seen. Left edge shows fragment of adjacent page."
+}

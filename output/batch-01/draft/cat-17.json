@@ -1,0 +1,766 @@
+[
+ {
+  "id": "D-01",
+  "meaning_vi": "Thi đỗ, đạt kết quả tốt trong thi cử.",
+  "meaning_en": "To pass an examination; to succeed in exams.",
+  "literal_en": "đỗ (to pass an exam) + đạt (to reach, to attain)",
+  "tourist_explanation": "A wish to pass exams: success in one's studies. The first syllable đỗ means to pass an exam; the second, đạt, means to reach or attain.",
+  "cultural_note": {
+   "en": "A 2011 report in the newspaper Tiền Phong describes a street near the Temple of Literature (Văn Miếu) in Hanoi, nicknamed 'the street of the ông đồ' (traditional calligraphy scholars). There, young people about to sit the university entrance exam asked for words such as Đỗ đạt, Đăng khoa ('to pass the examinations') or Đậu ('to pass'). On the second day of Tết (Lunar New Year) 2025, at the Spring Calligraphy Fair (Hội chữ Xuân) by Hồ Văn (Văn Lake), part of the Temple of Literature site, another calligrapher (not the author of this catalog) said that children ask for words of success and exam-passing (thành công, đỗ đạt). The phrase mixes scripts: đạt 達 is a Sino-Vietnamese (Hán) character, while đỗ 杜 is a Nôm use of a Chinese character. It is borrowed for the sound of the Vietnamese word đỗ, 'to pass an exam', not for its Chinese meaning (a kind of pear tree; to block).",
+   "vi": "Một bài báo Tiền Phong năm 2011 kể rằng ở con phố gần Văn Miếu – Quốc Tử Giám (Hà Nội) mà nhiều người gọi là phố ông đồ, khách chủ yếu là các bạn trẻ sắp thi tuyển sinh đại học, và nhiều bạn xin chữ Đỗ đạt, Đăng khoa, Đậu. Mùng 2 Tết năm 2025, tại Hội chữ Xuân ở Hồ Văn (Văn Miếu – Quốc Tử Giám), một ông đồ cho biết các bạn nhỏ xin chữ thành công, đỗ đạt. Cụm từ này kết hợp hai loại chữ: đạt 達 là chữ Hán (âm Hán Việt), còn đỗ 杜 là chữ Hán được dùng theo lối chữ Nôm, mượn âm để ghi từ đỗ (thi đỗ) của tiếng Việt, không mang nghĩa Hán (cây đỗ, một loài lê; lấp, ngăn chặn)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/675C.json",
+    "quote": "\"context\": \"đỗ quyên; đỗ trọng; đỗ xe; thi đỗ\", \"source\": \"vhn\", \"english\": \"a type of bird; tree with flat fruit, bark of tree has a lot of glued thread fibre used to make medicine; to park; to pass the examination\""
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "thi đỗ (printed Vietnamese gloss)"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9054.json",
+    "quote": "\"context\": \"diễn đạt; đỗ đạt; phát đạt\", \"source\": \"vhn\", \"english\": \"to express; to pass; to develop\""
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-%C4%91%E1%BB%97.json",
+    "quote": "form of đậu (to pass (an examination))"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "PASS EXAMINATIONS (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/9054.json",
+    "quote": "đạt (to reach; to attain)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-%C4%91%E1%BB%97.json",
+    "quote": "form of đậu (to pass (an examination))"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/675C.json",
+    "quote": "1. cây đỗ (còn gọi là cây đường lê)\n2. ngăn chặn"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/tienphong-si-tu-xin-chu-2011.md",
+    "quote": "nhiều bạn xin chữ “Đăng khoa”, “Đỗ đạt”, “Đậu”"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/tuoitre-hoi-chu-xuan-2025.md",
+    "quote": "các bạn nhỏ thì xin chữ thành công, đỗ đạt"
+   },
+   {
+    "field": "cultural_note",
+    "source": "resolved",
+    "ref": "output/batch-01/resolved/cat-17.json",
+    "quote": "杜 marked nom: used for the sound of Vietnamese đỗ \\\"to pass an exam\\\"; its Hán meaning is a pear tree / to block."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/tienphong-si-tu-xin-chu-2011-review.md",
+    "quote": "Khách hàng chủ yếu là các bạn trẻ, sẽ tham gia kì thi tuyển sinh đại học."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/tienphong-si-tu-xin-chu-2011-review.md",
+    "quote": "con phố gần Văn Miếu – Quốc Tử Giám mà nhiều người quen gọi là phố ông đồ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/tuoitre-hoi-chu-xuan-2025-review.md",
+    "quote": "Mùng 2 Tết, tại Hội chữ Xuân 2025, rất đông người dân, du khách đã đến để xin chữ ông đồ."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Sino-Vietnamese 達 / Nôm sound-use of 杜 for đỗ is from resolved/cat-17.json (resolution); the Hán meaning of 杜 differs.",
+   "wiktionary parsed qn-đỗ.json gives only 'form of đậu (to pass (an examination))'; the raw page states it is an alt form of đậu 'from northern Vietnam'.",
+   "Compound 杜達 not found as a word in hvdic or Wiktionary; sense rests on vnpf (đỗ đạt, 'to pass'), Wiktionary đỗ and the printed gloss."
+  ],
+  "say_en": "Pass exams",
+  "usage": {
+   "vi": "Lời chúc thi đỗ, đạt kết quả tốt; hợp cho học sinh, sinh viên trước kỳ thi.",
+   "en": "A wish to pass exams with good results; suits students before a test."
+  }
+ },
+ {
+  "id": "D-02",
+  "meaning_vi": "Được đỗ khoa cử: thi đỗ, có tên trên bảng (thời khoa cử).",
+  "meaning_en": "To pass the examinations (originally the old imperial civil-service exams).",
+  "literal_en": "đăng (to rise, to ascend) + khoa (examination)",
+  "tourist_explanation": "A wish to pass one's exams. The characters mean 'to ascend' (đăng) and 'examination' (khoa). Under the old civil-service examinations (khoa cử), the names of successful candidates were posted on a list.",
+  "cultural_note": {
+   "en": "A 2011 report in the newspaper Tiền Phong says that young people about to sit the university entrance exam asked the ông đồ (traditional calligraphy scholars) on a street near the Temple of Literature (Văn Miếu) in Hanoi for Đăng khoa. Under the old civil-service examinations (khoa cử), after the king graded the palace examination (Thi Đình), the final level, having one's name on the 'golden board' (bảng vàng) was the highest honour.",
+   "vi": "Một bài báo Tiền Phong năm 2011 cho biết các bạn trẻ sắp thi tuyển sinh đại học đến con phố gần Văn Miếu (Hà Nội) xin ông đồ chữ Đăng khoa. Thời khoa cử, ở kỳ thi Đình, sau khi vua chấm bài, được ghi danh trên bảng vàng là niềm vinh hiển tột cùng."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-767B-79D1.json",
+    "quote": "1. Lên bảng thi đậu (thời đại khoa cử)."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "được đỗ khoa cử (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-767B-79D1.json",
+    "quote": "đăng khoa ((archaic, literary) to pass the civil service examinations)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "PATSSING EXAMS (printed English, typo for PASSING)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/767B.json",
+    "quote": "Lên, trèo (từ chỗ thấp tới chỗ cao)."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/79D1.json",
+    "quote": "3. khoa cử, khoa thi"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/tienphong-si-tu-xin-chu-2011-review.md",
+    "quote": "Khách hàng chủ yếu là các bạn trẻ, sẽ tham gia kì thi tuyển sinh đại học."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/tienphong-si-tu-xin-chu-2011-review.md",
+    "quote": "nhiều bạn xin chữ “Đăng khoa”, “Đỗ đạt”, “Đậu”, hay “Trí”, “An”…"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:viwiki",
+    "ref": "reference/web/viwiki-khoa-cu-viet-nam-review.md",
+    "quote": "Sau khi vua chấm bài, học vị của các sĩ tử được quyết định và bảng vàng ghi danh là vinh hiển tột cùng."
+   },
+   {
+    "field": "tourist_explanation",
+    "source": "web:viwiki",
+    "ref": "reference/web/viwiki-khoa-cu-viet-nam-review.md",
+    "quote": "Dân chúng xem bảng yết danh những người thi đỗ kỳ thi Hương năm 1897"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:viwiki",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Đây cũng là kỳ thi cuối cùng để xếp loại tiến sĩ đã đỗ ở kỳ thi Hội trước đó."
+   },
+   {
+    "field": "tourist_explanation",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-767B-79D1.json",
+    "quote": "1. Lên bảng thi đậu (thời đại khoa cử)."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'PATSSING EXAMS' is a typo; rendered as 'passing exams' / 'to pass the examinations'.",
+   "Reading printed as 'Đăng Khoa' (capital K); normalising to 'Đăng khoa' for display is a house-style decision.",
+   "Printed gloss 'được đỗ khoa cử' kept; added 'thi đỗ, có tên trên bảng' from hvdic ('Lên bảng thi đậu (thời đại khoa cử)')."
+  ],
+  "say_en": "Exam success",
+  "usage": {
+   "vi": "Lời chúc thi đỗ, có tên trên bảng vàng; hợp cho học trò trước kỳ thi.",
+   "en": "A wish to pass the exams, in the old tradition of the examination lists; suits students."
+  }
+ },
+ {
+  "id": "D-03",
+  "meaning_vi": "Ham học, chăm học.",
+  "meaning_en": "Fond of learning; eager to study.",
+  "literal_en": "hiếu (to be fond of) + học (to study)",
+  "tourist_explanation": "Fond of learning: a person who loves to study.",
+  "cultural_note": {
+   "en": "The word appears in the Analects (Luận Ngữ), chapter Công Dã Tràng: Khổng Văn Tử (Kong Wenzi), an official of the state of Wei, was given the posthumous name Văn because he was 'quick-witted and fond of learning, and not ashamed to ask those below him' (敏而好學，不恥下問).",
+   "vi": "Từ này có trong sách Luận Ngữ, thiên Công Dã Tràng: Khổng Văn Tử, một đại phu nước Vệ, được đặt tên thụy là Văn vì 'mẫn nhi hiếu học, bất sỉ hạ vấn' (敏而好學，不恥下問), tức thông minh, ham học, không thẹn hỏi người kém mình."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-597D-5B78.json",
+    "quote": "Ham học, chăm học."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "ham học (printed Vietnamese gloss, first part)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-597D-5B78.json",
+    "quote": "“Hiếu học” 好學. Ham học."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5B78.json",
+    "quote": "học (to learn, to study)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "FOND OF LEARNING (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/597D.json",
+    "quote": "Một âm là hiếu, nghĩa là yêu thích."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-597D-5B78.json",
+    "quote": "“Mẫn nhi hiếu học, bất sỉ hạ vấn, thị dĩ vị chi Văn dã” 敏而好學, 不恥下問, 是以謂之文也 (Công Dã Tràng 公冶長)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-597D-5B78.json",
+    "quote": "§ “Khổng Văn Tử” 孔文子 là một đại phu nước Vệ, tên là Ngữ, thụy là Văn."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed gloss 'ham học,học tốt nhất': 'ham học' kept; 'học tốt nhất' (study best) is not supported by hvdic ('Ham học, chăm học') and was replaced by 'chăm học' (diligent in study).",
+   "needs family knowledge: Is Hiếu học typically given to students, or hung in a family's study?"
+  ],
+  "say_en": "Love learning",
+  "usage": {
+   "vi": "Chữ khen người ham học, chăm học; hợp để khích lệ trẻ em và học trò.",
+   "en": "Praises a love of study; encourages children and students."
+  }
+ },
+ {
+  "id": "D-04",
+  "meaning_vi": "Lòng quyết tâm mạnh mẽ, nhất định thực hiện cho được điều đã định.",
+  "meaning_en": "Willpower; determination.",
+  "literal_en": "ý (intention, will) + chí (will, aspiration)",
+  "tourist_explanation": "Willpower: the inner strength to keep going until a goal is reached. The calligrapher glosses it as \"quyết định hướng đi\" (deciding the direction one takes).",
+  "cultural_note": {
+   "en": "In this catalog, Ý chí belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success), alongside wishes for exam success.",
+   "vi": "Trong bộ chữ này, Ý chí thuộc mục Học hành thi cử – Cần mẫn thành công, bên cạnh các chữ cầu thi cử đỗ đạt."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-610F-5FD7.json",
+    "quote": "Cái lòng muốn mạnh mẽ, nhất định phải thực hiện cho bằng được."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-%C3%BD_ch%C3%AD.json",
+    "quote": "will; volition; determination; willpower"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-610F-5FD7.json",
+    "quote": "ý chí (willpower)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-%C3%BD_ch%C3%AD.json",
+    "quote": "will; volition; determination; willpower"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "WILLED (printed English; an adjective form of 'will')"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/610F.json",
+    "quote": "ý (intention; point)"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5FD7.json",
+    "quote": "\"context\": \"có chí, chí khí; tiêu chí; chí hiếu\", \"source\": \"vhn\", \"english\": \"have the will-power; criterion; very pious\""
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FD7.json",
+    "quote": "① Chí, nơi để tâm vào đấy gọi là chí. Như hữu chí cánh thành 有志竟成 có chí tất nên."
+   },
+   {
+    "field": "tourist_explanation",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "4. Ý chí (quyết định hướng đi) WILLED"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed Vietnamese gloss 'quyết định hướng đi' (decide the direction) does not match dictionary sense of ý chí (hvdic: 'Cái lòng muốn mạnh mẽ, nhất định phải thực hiện cho bằng được'); replaced with the dictionary sense. Printed English 'WILLED' replaced by 'Willpower; determination' (older printing capitalises the gloss: 'Quyết định hướng đi').",
+   "needs family knowledge: Is Ý chí given or displayed on a particular occasion, and what did 'quyết định hướng đi' mean to him?"
+  ],
+  "say_en": "Strong will",
+  "usage": {
+   "vi": "Chữ nhắc lòng quyết tâm làm cho bằng được; hợp để tặng người đang theo đuổi mục tiêu.",
+   "en": "A word for strong determination; suits someone pursuing a goal."
+  }
+ },
+ {
+  "id": "D-05",
+  "meaning_vi": "Ý chí vững vàng; giữ vững lòng mong muốn cao cả.",
+  "meaning_en": "Strong, steadfast will; firm resolve.",
+  "literal_en": "kiên (firm, steadfast) + chí (will, aspiration)",
+  "tourist_explanation": "A firm and steady will: the determination to hold to one's goals.",
+  "cultural_note": {
+   "en": "In this catalog, Kiên chí belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Trong bộ chữ này, Kiên chí thuộc mục Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5805-5FD7.json",
+    "quote": "Giữ vững lòng mong muốn cao cả."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "ý chí vững vàng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5805-5FD7.json",
+    "quote": "Giữ vững lòng mong muốn cao cả."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "STRONG WILL (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5805.json",
+    "quote": "1. bền vững\n2. cố sức\n3. không lo sợ"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5FD7.json",
+    "quote": "\"context\": \"có chí, chí khí; tiêu chí; chí hiếu\", \"source\": \"vhn\", \"english\": \"have the will-power; criterion; very pious\""
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FD7.json",
+    "quote": "① Chí, nơi để tâm vào đấy gọi là chí. Như hữu chí cánh thành 有志竟成 có chí tất nên."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "family sense: compound attested only in hvdic (Nguyễn Quốc Hùng: 'Giữ vững lòng mong muốn cao cả') and the catalog; not in wiktionary (堅志 and kiên chí both absent).",
+   "needs family knowledge: What did Kiên chí mean to him (his gloss 'ý chí vững vàng'), and was it given or displayed on any particular occasion?"
+  ],
+  "say_en": "Firm will",
+  "usage": {
+   "vi": "Chữ chúc ý chí vững vàng, không bỏ cuộc; hợp để tặng người cần thêm nghị lực.",
+   "en": "Wishes a steady, unshaken will; suits someone who needs resolve."
+  }
+ },
+ {
+  "id": "D-06",
+  "meaning_vi": "Cần cù, siêng năng.",
+  "meaning_en": "Diligence; being hard-working and assiduous.",
+  "literal_en": "cần (diligent, hard-working) + mẫn (quick, nimble)",
+  "tourist_explanation": "Diligence: being hard-working and assiduous.",
+  "cultural_note": {
+   "en": "This phrase appears in the title of its own section of the catalog: the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success).",
+   "vi": "Cụm từ này có trong chính tên mục của bộ chữ: Học hành thi cử – Cần mẫn thành công."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-52E4-654F.json",
+    "quote": "Chăm chỉ nhanh nhẹn."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "cần cù siêng năng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-52E4-654F.json",
+    "quote": "cần mẫn (industrious and quick-witted)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-c%E1%BA%A7n_m%E1%BA%ABn.json",
+    "quote": "industrious and clever; diligent, assiduous"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "DILIGENCE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/52E4.json",
+    "quote": "Chăm, chăm chỉ, siêng năng"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/654F.json",
+    "quote": "1. nhanh nhẹn, sáng suốt"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Dictionaries add 'quick-witted/nhanh nhẹn' for mẫn; his gloss 'cần cù siêng năng' keeps the modern diligent sense, which hvdic 勤 and Wiktionary qn 'cần mẫn' (diligent, assiduous) support.",
+   "needs family knowledge: Why did he name the section 'Cần mẫn thành công', and is Cần mẫn given or displayed on any particular occasion?"
+  ],
+  "say_en": "Hard work",
+  "usage": {
+   "vi": "Chữ khuyên siêng năng, chăm chỉ; hợp để khích lệ học trò và người đang làm việc.",
+   "en": "Encourages diligence; suits students and people at work."
+  }
+ },
+ {
+  "id": "D-07",
+  "meaning_vi": "Học tốt, đạt kết quả cao trong học tập.",
+  "meaning_en": "Good at learning; a good learner.",
+  "literal_en": "học (to study) + giỏi (good, skilled)",
+  "tourist_explanation": "A wish to do well in one's studies.",
+  "cultural_note": {
+   "en": "On the second day of Tết (Lunar New Year) 2025, at the Spring Calligraphy Fair (Hội chữ Xuân) by Hồ Văn (Văn Lake), part of the Temple of Literature (Văn Miếu – Quốc Tử Giám) site in Hanoi, another calligrapher (not the author of this catalog) said that children ask for words of success and exam-passing, and that some also ask for Học giỏi. The phrase mixes scripts: học 學 is a Sino-Vietnamese (Hán) character, while giỏi 𡤟 is a Nôm character.",
+   "vi": "Mùng 2 Tết năm 2025, tại Hội chữ Xuân ở Hồ Văn (Văn Miếu – Quốc Tử Giám, Hà Nội), một ông đồ cho biết các bạn nhỏ xin chữ thành công, đỗ đạt, và cũng có bạn xin chữ học giỏi. Cụm từ kết hợp hai loại chữ: học 學 là chữ Hán (âm Hán Việt), còn giỏi 𡤟 là chữ Nôm."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/2191F.json",
+    "quote": "\"context\": \"giỏi giang\", \"source\": \"vhn\", \"english\": \"good, well, fine, skilled\""
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "học tốt (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-gi%E1%BB%8Fi.json",
+    "quote": "(of people) good; competent"
+   },
+   {
+    "field": "meaning_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/2191F.json",
+    "quote": "\"context\": \"giỏi giang\", \"source\": \"vhn\", \"english\": \"good, well, fine, skilled\""
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "GOOD LEARNER (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5B78.json",
+    "quote": "học (to learn, to study)"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/2191F.json",
+    "quote": "\"context\": \"giỏi giang\", \"source\": \"vhn\", \"english\": \"good, well, fine, skilled\""
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/tuoitre-hoi-chu-xuan-2025-review.md",
+    "quote": "cũng có bạn xin chữ học giỏi"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-gi%E1%BB%8Fi.json",
+    "quote": "(education, of a student or their achievements, of a diploma) \"very good\""
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Mùng 2 Tết, tại Hội chữ Xuân 2025, rất đông người dân, du khách đã đến để xin chữ ông đồ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "các bạn nhỏ thì xin chữ thành công, đỗ đạt… cũng có bạn xin chữ học giỏi"
+   }
+  ],
+  "confidence": "high",
+  "flags": [],
+  "say_en": "Good student",
+  "usage": {
+   "vi": "Lời chúc học giỏi, đạt kết quả cao; hợp để tặng trẻ em và học sinh.",
+   "en": "A wish to do well in school; a gift for children and students."
+  }
+ },
+ {
+  "id": "D-08",
+  "meaning_vi": "Chăm chỉ, ngoan ngoãn.",
+  "meaning_en": "Diligent and obedient; hard-working and well-behaved.",
+  "literal_en": "chăm (diligent, hard-working) + ngoan (well-behaved)",
+  "tourist_explanation": "A wish to be hard-working and well-behaved. Ngoan is said especially of children.",
+  "cultural_note": {
+   "en": "Both syllables are written with Nôm characters. 頑 (ngoan) is borrowed only for its sound: in Hán (Classical Chinese) it means 'stupid' or 'stubborn', almost the opposite of Vietnamese ngoan, 'well-behaved'. 𢟙 (chăm) is a Nôm character for 'diligent'.",
+   "vi": "Cả hai âm tiết đều viết bằng chữ Nôm. Chữ 頑 (ngoan) chỉ được mượn âm: nghĩa Hán là ngu, ương bướng, cố chấp, gần như trái với 'ngoan' trong tiếng Việt. Chữ 𢟙 (chăm) là chữ Nôm ghi từ chăm (chăm chỉ)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "chăn chỉ ngoan ngoãn (printed; 'chăn' read as typo for 'chăm')"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/227D9.json",
+    "quote": "\"context\": \"chăm chút, chăm nom, chăm sóc, chăm chỉ\", \"source\": \"vhn\", \"english\": \"to nurse, to care for, to be studious\""
+   },
+   {
+    "field": "meaning_vi",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9811.json",
+    "quote": "\"context\": \"ngoan ngoãn\", \"source\": \"vhn\", \"english\": \"docile, obedient\""
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ngoan.json",
+    "quote": "(especially kids) good; well-behaved; well-mannered; submissive"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ch%C4%83m.json",
+    "quote": "diligent; hard-working"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "DILIGENT AND OBEDIENT (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ch%C4%83m.json",
+    "quote": "diligent; hard-working"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ngoan.json",
+    "quote": "(especially kids) good; well-behaved; well-mannered; submissive"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9811.json",
+    "quote": "2. (Tính) Cố chấp, ương bướng."
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/227D9.json",
+    "quote": "\"context\": \"chăm chút, chăm nom, chăm sóc, chăm chỉ\", \"source\": \"vhn\", \"english\": \"to nurse, to care for, to be studious\""
+   },
+   {
+    "field": "tourist_explanation",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ngoan.json",
+    "quote": "(especially kids) good; well-behaved; well-mannered; submissive"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9811.json",
+    "quote": "1. dốt nát, ngu xuẩn\n2. ngoan cố, bảo thủ"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9811.json",
+    "quote": "❷ Ương ngạnh, không nên hiểu lầm với tiếng ngoan như ngoan ngoãn, khôn ngoan."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed Vietnamese gloss 'chăn chỉ ngoan ngoãn': 'chăn chỉ' is almost certainly a typo for 'chăm chỉ'; drafted as 'Chăm chỉ, ngoan ngoãn'.",
+   "Compound chăm ngoan is listed only as a derived term under 'ngoan' in Wiktionary (no gloss); meaning is compositional, supported by Wiktionary chăm and ngoan and the printed gloss.",
+   "Resolution lists both 𢟙 and 頑 as Nôm; 頑 is a sound-borrowing (Wiktionary also derives ngoan from Sino-Vietnamese 愿 nguyện; not stated in published text).",
+   "needs family knowledge: Is Chăm ngoan given to or hung for children in his practice, and on what occasion?"
+  ],
+  "say_en": "Good child",
+  "usage": {
+   "vi": "Chữ khen đứa trẻ chăm chỉ, ngoan ngoãn; hợp để tặng trẻ em hoặc học trò.",
+   "en": "Praises a hard-working, well-behaved child; a gift for children and students."
+  }
+ },
+ {
+  "id": "D-09",
+  "meaning_vi": "Ý chí lớn lao, cao thượng.",
+  "meaning_en": "Noble will; lofty aspiration.",
+  "literal_en": "chí (will, aspiration) + cao (high, lofty)",
+  "tourist_explanation": "A wish for a high and noble will: to aim high in life.",
+  "cultural_note": {
+   "en": "In this catalog, Chí cao belongs to the section \"Học hành thi cử – Cần mẫn thành công\" (Study and exams – diligence and success), together with Ý chí (will) and Kiên chí (firm will).",
+   "vi": "Trong bộ chữ này, Chí cao thuộc mục Học hành thi cử – Cần mẫn thành công, cùng với Ý chí và Kiên chí."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "Ý chí cao cả (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "NOBLE WILL (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5FD7.json",
+    "quote": "\"context\": \"có chí, chí khí; tiêu chí; chí hiếu\", \"source\": \"vhn\", \"english\": \"have the will-power; criterion; very pious\""
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/9AD8.json",
+    "quote": "cao (high; tall)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+    "quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9AD8.json",
+    "quote": "3. cao thượng, thanh cao"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FD7.json",
+    "quote": "① Chí, nơi để tâm vào đấy gọi là chí. Như hữu chí cánh thành 有志竟成 có chí tất nên."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "family sense: compound not attested in hvdic, wiktionary (志高 and chí cao); meaning follows his gloss 'Ý chí cao cả' and the characters' senses (志 will, 高 high).",
+   "Printed Vietnamese gloss 'Ý chí cao cả' contains the headword 'chí cao'; rephrased as 'Ý chí lớn lao, cao thượng' with the same sense.",
+   "needs family knowledge: What did Chí cao ('Ý chí cao cả') mean to him, and for whom or on what occasion was it written?"
+  ],
+  "say_en": "High goals",
+  "usage": {
+   "vi": "Chữ chúc chí lớn, ý chí cao thượng; hợp để tặng người trẻ đang nuôi hoài bão.",
+   "en": "Wishes a great, noble ambition; suits a young person with big hopes."
+  }
+ }
+]

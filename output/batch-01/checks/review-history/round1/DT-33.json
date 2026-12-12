@@ -1,0 +1,16 @@
+{
+ "id": "DT-33",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Sense mismatch (style): phát minh ('to discover something new') is the 'open up' sense, not the growth/prosperity sense the catalog means. Thiều Chửu sense ③ in the same file fits better: 'Tốt lên, lớn lên, như phát dục 發育 lớn thêm, phát đạt 發達 nẩy nở thêm' → 'The Thiều Chửu dictionary gives phát đạt (to flourish, to expand) among the words built on this character, in the sense of growing and getting better.' (Avoid quoting phát tài there: hvdic prints it with the wrong characters 發射.)",
+  "tourist_explanation": "Phát means growth: to flourish and develop."
+ },
+ "checked_by": "opus"
+}

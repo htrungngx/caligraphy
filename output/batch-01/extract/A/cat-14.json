@@ -1,0 +1,316 @@
+{
+ "page_id": "cat-14",
+ "pass": "A",
+ "images_used": [
+  "1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 19,
+   "reading": "Phúc đáo",
+   "gloss_vi": "Phúc đến nhà",
+   "english_printed": "HAPPINESS COMES",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "到",
+     "codepoint": "U+5230",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    210,
+    285,
+    85,
+    180
+   ],
+   "notes": null
+  },
+  {
+   "number": 20,
+   "reading": "Đa Phúc",
+   "gloss_vi": "nhiều Phúc đến",
+   "english_printed": "VERY FOR TUNATE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "多",
+     "codepoint": "U+591A",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    435,
+    290,
+    85,
+    180
+   ],
+   "notes": null
+  },
+  {
+   "number": 21,
+   "reading": "Đại Phúc",
+   "gloss_vi": "có được Phúc lớn",
+   "english_printed": "GREAT HAPPINESS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "大",
+     "codepoint": "U+5927",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    655,
+    290,
+    85,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 22,
+   "reading": "Tĩnh tâm",
+   "gloss_vi": "lòng phải bình tĩnh",
+   "english_printed": "CALM MIND",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "靜",
+     "codepoint": "U+975C",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "心",
+     "codepoint": "U+5FC3",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    205,
+    565,
+    90,
+    170
+   ],
+   "notes": null
+  },
+  {
+   "number": 23,
+   "reading": "Tuệ Tâm",
+   "gloss_vi": "tầm lòng thông sáng",
+   "english_printed": "ENLIGHTENED HEART",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "慧",
+     "codepoint": "U+6167",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "心",
+     "codepoint": "U+5FC3",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    440,
+    575,
+    90,
+    160
+   ],
+   "notes": null
+  },
+  {
+   "number": 24,
+   "reading": "Chân Tâm",
+   "gloss_vi": "tấm lòng thành thật",
+   "english_printed": "SINCERITY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "真",
+     "codepoint": "U+771F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "心",
+     "codepoint": "U+5FC3",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    665,
+    565,
+    90,
+    170
+   ],
+   "notes": null
+  },
+  {
+   "number": 25,
+   "reading": "Hiếu Thuận",
+   "gloss_vi": "hiếu thuận với cha mẹ",
+   "english_printed": "DUTIFUN TO MIENTS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "孝",
+     "codepoint": "U+5B5D",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "順",
+     "codepoint": "U+9806",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    190,
+    890,
+    95,
+    200
+   ],
+   "notes": null
+  },
+  {
+   "number": 26,
+   "reading": "Hòa Thuận",
+   "gloss_vi": "trên thuận dưới hòa",
+   "english_printed": "HARMONY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "和",
+     "codepoint": "U+548C",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "順",
+     "codepoint": "U+9806",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    435,
+    890,
+    95,
+    195
+   ],
+   "notes": null
+  },
+  {
+   "number": 27,
+   "reading": "Hòa khí",
+   "gloss_vi": "yên ấm, hòa nhã",
+   "english_printed": "HARMONY ATMOSPHERE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "和",
+     "codepoint": "U+548C",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "氣",
+     "codepoint": "U+6C23",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    680,
+    885,
+    95,
+    200
+   ],
+   "notes": null
+  }
+ ]
+}

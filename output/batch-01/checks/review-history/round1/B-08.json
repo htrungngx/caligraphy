@@ -1,0 +1,16 @@
+{
+ "id": "B-08",
+ "meaning_ok": false,
+ "meaning_issue": "Same as B-06: the flag 'compound not attested in hvdic' is false. hvdic's 康 page gives '“khang cường” 康強 khỏe mạnh', which the cultural_note itself quotes.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "Reword: 'family sense: no word page for 康強 in hvdic or Wiktionary; hvdic lists it only as an example under 康 (“khang cường” 康強 khỏe mạnh).'",
+  "pronunciation": "Generator issue: the note 'smile while saying the \"oo\"' on 'kwuhng' has no 'oo' to refer to."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "BR-01-01",
+ "chars": [
+  {
+   "order": 1,
+   "char": "杜",
+   "codepoint": "U+675C",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  },
+  {
+   "order": 2,
+   "char": "達",
+   "codepoint": "U+9054",
+   "confidence": "medium",
+   "matches_ids": null,
+   "note": "Hand-brushed semi-cursive: 辶 + right component with central vertical and 3-4 horizontals; traditional (not 达), but 達 U+9054 vs 逹 U+902B cannot be separated in this hand."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg"
+ ]
+}

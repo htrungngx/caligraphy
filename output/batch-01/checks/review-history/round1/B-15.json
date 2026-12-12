@@ -1,0 +1,16 @@
+{
+ "id": "B-15",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Optional sourced fact (rule 7): under 利, hvdic gives the set phrase 'đại cát đại lợi' 大吉大利 'rất tốt lành và thuận lợi' (very auspicious and favorable). It contains this phrase and could replace the bare character glosses.",
+  "note": "Family-sense flag verified for 大利."
+ },
+ "checked_by": "opus"
+}

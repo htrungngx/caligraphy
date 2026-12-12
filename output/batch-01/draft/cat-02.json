@@ -1,0 +1,677 @@
+[
+ {
+  "id": "DT-10",
+  "meaning_vi": "lòng quyết tâm, điều mà lòng mình hướng tới",
+  "meaning_en": "Fortitude; will, resolve.",
+  "literal_en": "chí (will)",
+  "tourist_explanation": "Chí means will and resolve: a firm aim held in the heart.",
+  "cultural_note": {
+   "en": "The Thiều Chửu dictionary gives the saying hữu chí cánh thành (one who has will succeeds in the end). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu dẫn câu hữu chí cánh thành (có chí tất nên). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "ý chí (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FD7.json",
+    "quote": "Chí, nơi để tâm vào đấy gọi là chí"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "FORTITUDE (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ch%C3%AD.json",
+    "quote": "will; resolve; volition; determination"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FD7.json",
+    "quote": "Chí, nơi để tâm vào đấy gọi là chí"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-ch%C3%AD.json",
+    "quote": "will; resolve; volition; determination"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FD7.json",
+    "quote": "hữu chí cánh thành 有志竟成 có chí tất nên"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FD7.json",
+    "quote": "Ý hướng, quyết tâm, nơi để tâm vào đấy"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FD7.json",
+    "quote": "Điều mà lòng mình hướng tới"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed Vietnamese gloss 'ý chí' contains the headword (circular); changed to 'lòng quyết tâm, điều mà lòng mình hướng tới' (hvdic: 'Ý hướng, quyết tâm, nơi để tâm vào đấy'; Nguyễn Quốc Hùng 'Điều mà lòng mình hướng tới'; Wiktionary 'will; resolve; volition; determination').",
+   "Printed English 'FORTITUDE' presented as 'Fortitude; will, resolve.' ('fortitude' kept first; 'will, resolve' added from Wiktionary 'will; resolve; volition; determination').",
+   "needs family knowledge: On what occasions, and by whom, is Chí 志 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Strong will",
+  "usage": {
+   "vi": "Chữ nhắc về ý chí, lòng quyết tâm theo đuổi điều mình muốn.",
+   "en": "A word for strong will and the resolve to pursue your goal."
+  }
+ },
+ {
+  "id": "DT-11",
+  "meaning_vi": "sức mạnh, bạo dạn",
+  "meaning_en": "Courage, bravery; strong will.",
+  "literal_en": "dũng (courage)",
+  "tourist_explanation": "Dũng means courage: boldness that does not flinch from danger.",
+  "cultural_note": {
+   "en": "The Thiều Chửu dictionary gives dũng cảm (bold and tough, undaunted even by danger) as an example of the word. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu lấy dũng cảm (gan góc mạnh tợn, việc nguy hiểm cũng không chùn) làm ví dụ. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-52C7.json",
+    "quote": "Gan tợn hơn người cũng gọi là dũng"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "sức mạnh, bạo dạn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-52C7.json",
+    "quote": "Gan tợn hơn người cũng gọi là dũng"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "COURAGE STRONG WILL (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-d%C5%A9ng.json",
+    "quote": "(literary) courage; bravery"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-52C7.json",
+    "quote": "Gan tợn hơn người cũng gọi là dũng"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-d%C5%A9ng.json",
+    "quote": "(literary) courage; bravery"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-52C7.json",
+    "quote": "dũng cảm 勇敢 gan góc mạnh tợn, việc nguy hiểm cũng không chùn"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'COURAGE STRONG WILL' presented as 'Courage, bravery; strong will.' (punctuated as two glosses; 'bravery' added from Wiktionary '(literary) courage; bravery').",
+   "needs family knowledge: On what occasions, and by whom, is Dũng 勇 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Courage",
+  "usage": {
+   "vi": "Chữ cho sức mạnh và lòng can đảm, dám đối mặt thử thách.",
+   "en": "A word for strength and the courage to face a challenge."
+  }
+ },
+ {
+  "id": "DT-12",
+  "meaning_vi": "may mắn, được phúc",
+  "meaning_en": "Lucky; happiness.",
+  "literal_en": "hạnh (luck)",
+  "tourist_explanation": "Hạnh means luck and good fortune.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary explains hạnh as luck: when something one should have suffered for is escaped, that is called hạnh. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu giải nghĩa hạnh là may: việc đáng bị thiệt mà lại thoát thì gọi là hạnh. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5E78.json",
+    "quote": "May, hạnh phúc."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "may mắn, hạnh phúc (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5E78.json",
+    "quote": "May, hạnh phúc."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "LUCKY; HAPPINESS (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5E78.json",
+    "quote": "May, hạnh phúc."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5E78.json",
+    "quote": "Sự gì đáng bị thiệt mà lại thoát gọi là hạnh"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed Vietnamese gloss 'may mắn, hạnh phúc' contains the headword in 'hạnh phúc' (circular); changed to 'may mắn, được phúc' (hvdic Thiều Chửu: 'May, hạnh phúc').",
+   "needs family knowledge: On what occasions, and by whom, is Hạnh 幸 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Lucky",
+  "usage": {
+   "vi": "Lời chúc may mắn, hạnh phúc.",
+   "en": "A wish for luck and happiness."
+  }
+ },
+ {
+  "id": "DT-13",
+  "meaning_vi": "nghi thức, phép tắc cư xử",
+  "meaning_en": "Politeness, civility; ritual propriety.",
+  "literal_en": "lễ (ritual)",
+  "tourist_explanation": "Lễ means courtesy and proper conduct: the rites and manners that guide how people behave.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary describes lễ as the set rules that cover everything from quan (the coming-of-age rite), marriage, mourning and sacrifice to how one walks and speaks, and notes that Kinh Lễ (the Book of Rites, an ancient Chinese classic) is the name of a classic. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu mô tả lễ là các phép tắc từ quan (lễ đội mũ, lễ trưởng thành), hôn, tang, tế cho đến đi đứng nói năng, và ghi Kinh Lễ là tên một bộ kinh. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-79AE.json",
+    "quote": "đi đứng nói năng đều có cái phép nhất định phải như thế gọi là lễ"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "nghi lễ, lễ nghĩa (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-79AE.json",
+    "quote": "đi đứng nói năng đều có cái phép nhất định phải như thế gọi là lễ"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "POLITENESS, CIVILITY (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-79AE.json",
+    "quote": "lễ (ritual; etiquette; to kowtow; an offering; ceremony)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-79AE.json",
+    "quote": "đi đứng nói năng đều có cái phép nhất định phải như thế gọi là lễ"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-79AE.json",
+    "quote": "lễ (ritual; etiquette; to kowtow; an offering; ceremony)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-79AE.json",
+    "quote": "từ quan, hôn, tang, tế cho đến đi đứng nói năng"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-79AE.json",
+    "quote": "② Kinh Lễ."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed Vietnamese gloss 'nghi lễ, lễ nghĩa' contains the headword (circular); changed to 'nghi thức, phép tắc cư xử' (hvdic Thiều Chửu: 'các phép tắc ... đi đứng nói năng đều có cái phép nhất định phải như thế gọi là lễ').",
+   "Printed English 'POLITENESS, CIVILITY' presented as 'Politeness, civility; ritual propriety.' ('ritual propriety' added from Wiktionary 'lễ (ritual; etiquette; ...)' and Thiều Chửu).",
+   "needs family knowledge: On what occasions, and by whom, is Lễ 禮 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Politeness",
+  "usage": {
+   "vi": "Chữ nhắc về phép tắc, cách cư xử lịch sự với mọi người.",
+   "en": "A reminder of good manners and polite behaviour toward others."
+  }
+ },
+ {
+  "id": "DT-14",
+  "meaning_vi": "sự tình hợp với lẽ phải, đúng với đạo lí",
+  "meaning_en": "Righteousness, what is right and just; also meaning, and the bond of affection (tình nghĩa).",
+  "literal_en": "nghĩa (righteousness)",
+  "tourist_explanation": "Nghĩa means what is right and just; it also means meaning, and the bond of affection between people.",
+  "cultural_note": {
+   "en": "The Thiều Chửu dictionary lists kết nghĩa (to become sworn brothers or sisters) and nghĩa tử (adopted son) among the words built on this character, because a bond formed through kindness is called nghĩa. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu dẫn kết nghĩa (anh em kết nghĩa) và nghĩa tử (con nuôi), vì lấy ân cố kết với nhau là nghĩa. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7FA9.json",
+    "quote": "Sự phải chăng, lẽ phải chăng, nên"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "sự tình hợp với lẽ phải, đúng với đạo lí (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7FA9.json",
+    "quote": "Sự phải chăng, lẽ phải chăng, nên"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "MEANING; AFFECTION (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-7FA9.json",
+    "quote": "morality; duty"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7FA9.json",
+    "quote": "Sự phải chăng, lẽ phải chăng, nên"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-7FA9.json",
+    "quote": "morality; duty"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7FA9.json",
+    "quote": "Lấy ân cố kết với nhau là nghĩa, như kết nghĩa 結義 anh em kết nghĩa, nghĩa tử 義子 con nuôi"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7FA9.json",
+    "quote": "② Ý nghĩa, như văn nghĩa 文義 nghĩa văn"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7FA9.json",
+    "quote": "② Tình, (tình) nghĩa"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'MEANING; AFFECTION' presented as 'Righteousness, what is right and just; also meaning, and the bond of affection (tình nghĩa).' ('MEANING; AFFECTION' kept as secondary senses; 'righteousness, what is right and just' added first because that is the main sense of 義 (hvdic 'Sự phải chăng, lẽ phải chăng, nên'; Wiktionary 'morality; duty'); 'meaning' from hvdic 'Ý nghĩa, như văn nghĩa 文義'; 'affection' from hvdic 'Tình, (tình) nghĩa').",
+   "needs family knowledge: On what occasions, and by whom, is Nghĩa 義 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Doing right",
+  "usage": {
+   "vi": "Chữ nhắc sống ngay thẳng, đúng lẽ phải và giữ tình nghĩa.",
+   "en": "A reminder to do what is right and to keep the bonds of affection."
+  }
+ },
+ {
+  "id": "DT-15",
+  "meaning_vi": "đức khoan dung, từ ái, thiện lương",
+  "meaning_en": "The virtue of tolerance and kindness; benevolence.",
+  "literal_en": "nhân (benevolence)",
+  "tourist_explanation": "Nhân means benevolence: a kind and tolerant heart.",
+  "cultural_note": {
+   "en": "The Nguyễn Quốc Hùng dictionary cites a line of Đoạn trường tân thanh (a classic Vietnamese poem): 'bán mình là hiếu cứu người là nhân' (to sell oneself is filial piety, to save a person is benevolence). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Nguyễn Quốc Hùng dẫn câu trong Đoạn trường tân thanh: 'bán mình là hiếu cứu người là nhân'. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-4EC1.json",
+    "quote": "Yêu người không lợi riêng mình gọi là nhân"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "đức khoan dung, từ ái, thiện lương (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-4EC1.json",
+    "quote": "Yêu người không lợi riêng mình gọi là nhân"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "VIRTUE OF TOLERANCE AND KINDNESS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-nh%C3%A2n.json",
+    "quote": "mercy; humanity; benevolence"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-4EC1.json",
+    "quote": "Yêu người không lợi riêng mình gọi là nhân"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-nh%C3%A2n.json",
+    "quote": "mercy; humanity; benevolence"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-4EC1.json",
+    "quote": "bán mình là hiếu cứu người là nhân"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'VIRTUE OF TOLERANCE AND KINDNESS' presented as 'The virtue of tolerance and kindness; benevolence.' ('benevolence' added from Wiktionary 'mercy; humanity; benevolence' and hvdic 'Yêu người không lợi riêng mình').",
+   "needs family knowledge: On what occasions, and by whom, is Nhân 仁 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Kindness",
+  "usage": {
+   "vi": "Chữ nhắc về lòng khoan dung, tử tế với người khác.",
+   "en": "A reminder to be tolerant and kind to others."
+  }
+ },
+ {
+  "id": "DT-16",
+  "meaning_vi": "sự hiểu biết sáng suốt, thấu hiểu sự lí",
+  "meaning_en": "Intelligence; wisdom.",
+  "literal_en": "trí (wisdom)",
+  "tourist_explanation": "Trí means intelligence and wisdom: understanding things clearly.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary says that having many schemes and skilful talents is also called trí. A Tiền Phong newspaper report (July 2011) describes a street near the Temple of Literature (Văn Miếu – Quốc Tử Giám) in Hanoi, which many people call the 'street of the ông đồ' (traditional calligraphy scholars), during the university entrance exam season. Its customers were mainly young people about to sit the university entrance exam, and many asked for characters such as Đăng khoa ('to pass the examinations'), Đỗ đạt ('to pass'), Đậu ('to pass'), Trí (wisdom) and An (peace). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu ghi rằng nhiều mưu kế tài khéo cũng gọi là trí. Báo Tiền Phong (7/2011) kể về con phố gần Văn Miếu – Quốc Tử Giám (Hà Nội) mà nhiều người quen gọi là phố ông đồ, trong dịp thi đại học: khách chủ yếu là các bạn trẻ sắp dự kì thi tuyển sinh đại học, nhiều bạn xin chữ “Đăng khoa”, “Đỗ đạt”, “Đậu”, “Trí”, “An”. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "trí tuệ (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-667A.json",
+    "quote": "hiểu thấu sự lí gọi là trí"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "INTELLIGENCE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-667A.json",
+    "quote": "hiểu thấu sự lí gọi là trí"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-667A.json",
+    "quote": "nhiều mưu kế tài khéo cũng gọi là trí"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Khách hàng chủ yếu là các bạn trẻ, sẽ tham gia kì thi tuyển sinh đại học."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "nhiều bạn xin chữ “Đăng khoa”, “Đỗ đạt”, “Đậu”, hay “Trí”, “An”"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "con phố gần Văn Miếu – Quốc Tử Giám mà nhiều người quen gọi là phố ông đồ trong dịp thi đại học này"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-667A.json",
+    "quote": "hiểu thấu sự lí gọi là trí"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-667A.json",
+    "quote": "Sáng suốt, hiểu biết nhau — Sự hiểu biết"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed Vietnamese gloss 'trí tuệ' contains the headword (circular); changed to 'sự hiểu biết sáng suốt, thấu hiểu sự lí' (hvdic Thiều Chửu: 'hiểu thấu sự lí gọi là trí'; Nguyễn Quốc Hùng: 'Sáng suốt, hiểu biết … Sự hiểu biết').",
+   "Printed English 'INTELLIGENCE' presented as 'Intelligence; wisdom.' ('wisdom' added as a second gloss)."
+  ],
+  "say_en": "Wisdom",
+  "usage": {
+   "vi": "Chữ cho sự sáng suốt; thí sinh trước kỳ thi thường xin chữ Trí.",
+   "en": "A wish for clear understanding; students ask for it before an exam."
+  }
+ },
+ {
+  "id": "DT-17",
+  "meaning_vi": "lòng thành thực, tin theo",
+  "meaning_en": "Trust; honesty, keeping one's word.",
+  "literal_en": "tín (trust)",
+  "tourist_explanation": "Tín means trust: honesty and keeping one's word.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary defines tín as keeping to a promise ('không sai lời hẹn', not going back on one's word) and gives the example trung tín 忠信, glossed as 'tin thực' (truly trustworthy). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu định nghĩa tín là không sai lời hẹn và nêu ví dụ trung tín 忠信 (tin thực). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-4FE1.json",
+    "quote": "Tin, không sai lời hẹn là tín"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "lòng thành thực, tin theo (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-4FE1.json",
+    "quote": "Tin, không sai lời hẹn là tín"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "TRUST (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-4FE1.json",
+    "quote": "tín (trust; honesty)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-4FE1.json",
+    "quote": "Tin, không sai lời hẹn là tín"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-4FE1.json",
+    "quote": "tín (trust; honesty)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-4FE1.json",
+    "quote": "Tin, không sai lời hẹn là tín, như trung tín 忠信 tin thực"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'TRUST' presented as 'Trust; honesty, keeping one's word.' ('honesty' from Wiktionary 'tín (trust; honesty)', 'keeping one's word' from Thiều Chửu 'không sai lời hẹn').",
+   "needs family knowledge: On what occasions, and by whom, is Tín 信 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Trust",
+  "usage": {
+   "vi": "Chữ nhắc sống thành thật, đã hứa thì giữ lời.",
+   "en": "A reminder to be honest and keep your word."
+  }
+ },
+ {
+  "id": "DT-18",
+  "meaning_vi": "hết lòng thành thật, làm hết bổn phận của mình",
+  "meaning_en": "Loyal; faithful.",
+  "literal_en": "trung (loyalty)",
+  "tourist_explanation": "Trung means loyalty: wholehearted devotion to one's duty.",
+  "cultural_note": {
+   "en": "The Nguyễn Quốc Hùng dictionary cites a Vietnamese folk verse (ca dao): 'Làm tôi cứ ở cho trung' (as a subject, remain loyal). Another entry in the same dictionary page gives the phrase trung quân ái quốc 忠君愛國 (wholehearted devotion to the king and love of the country). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Nguyễn Quốc Hùng dẫn câu ca dao: 'Làm tôi cứ ở cho trung'. Trang từ điển cũng dẫn cụm trung quân ái quốc 忠君愛國 (hết lòng với vua, yêu nước). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "hết lòng thành thật, trung thành (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FE0.json",
+    "quote": "trung thành, làm hết bổn phận"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524608_4177010543789007041_4177010543789007041_cb2cb68c63bf9c48d5d8ea9b70fe038b.jpg",
+    "quote": "LOYAL; FAITHUL (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FE0.json",
+    "quote": "trung thành, làm hết bổn phận"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FE0.json",
+    "quote": "Làm tôi cứ ở cho trung"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FE0.json",
+    "quote": "“trung quân ái quốc” 忠君愛國 hết lòng với vua, yêu nước"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FE0.json",
+    "quote": "Thực, dốc lòng, hết bổn phận mình là trung"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FE0.json",
+    "quote": "Đức tính đem hết lòng thành thật xử sự với người"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed Vietnamese gloss 'hết lòng thành thật, trung thành' contains the headword (circular); changed to 'hết lòng thành thật, làm hết bổn phận của mình' (hvdic Thiều Chửu: 'Thực, hết lòng, hết bổn phận mình là trung'; 'Đức tính đem hết lòng thành thật xử sự với người').",
+   "Printed English 'LOYAL; FAITHUL' read as 'Loyal; faithful' (typo 'FAITHUL').",
+   "needs family knowledge: On what occasions, and by whom, is Trung 忠 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Loyalty",
+  "usage": {
+   "vi": "Chữ nhắc về lòng trung thành, hết lòng với bổn phận.",
+   "en": "A reminder of loyalty and of doing your duty fully."
+  }
+ }
+]

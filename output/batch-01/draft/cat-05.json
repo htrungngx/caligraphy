@@ -1,0 +1,702 @@
+[
+ {
+  "id": "DT-37",
+  "meaning_vi": "trái tim, tư tưởng, lòng dạ",
+  "meaning_en": "Mind, heart.",
+  "literal_en": "tâm (heart)",
+  "tourist_explanation": "Tâm means heart and mind.",
+  "cultural_note": {
+   "en": "The Nguyễn Quốc Hùng dictionary quotes a line from the verse tale Truyện Kiều (The Tale of Kiều; the dictionary cites it as Đoạn trường tân thanh): “Chữ Tâm kia mới bằng ba chữ tài” (the word “heart”, tâm, is worth three of the word “talent”, tài). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Nguyễn Quốc Hùng dẫn một câu trong Truyện Kiều (từ điển ghi là Đoạn trường tân thanh): “Chữ Tâm kia mới bằng ba chữ tài”. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FC3.json",
+    "quote": "1. lòng 2. tim"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "trái tim, tư tưởng, lòng dạ (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FC3.json",
+    "quote": "1. lòng 2. tim"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "MIND, HEART (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5FC3.json",
+    "quote": "tâm (heart; feeling)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FC3.json",
+    "quote": "1. lòng 2. tim"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5FC3.json",
+    "quote": "tâm (heart; feeling)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FC3.json",
+    "quote": "Đoạn trường tân thanh: » Chữ Tâm kia mới bằng ba chữ tài «"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FC3.json",
+    "quote": "1. (Danh) Trái tim.\n2. (Danh) Tư tưởng, ý niệm, cảm tình, lòng dạ."
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5FC3.json",
+    "quote": "1. (Danh) Trái tim.\n2. (Danh) Tư tưởng, ý niệm, cảm tình, lòng dạ."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: On what occasions, and by whom, is Tâm 心 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Heart",
+  "usage": {
+   "vi": "Chữ nhắc về tấm lòng, tâm tư của mình.",
+   "en": "A word for the heart and mind."
+  }
+ },
+ {
+  "id": "DT-38",
+  "meaning_vi": "vui, thích",
+  "meaning_en": "Joyful; optimistic.",
+  "literal_en": "lạc (joyful)",
+  "tourist_explanation": "Lạc means joyful and optimistic.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary lists three readings for 樂: nhạc (music), lạc (joyful, fond of) and nhạo (to like). Here it is read lạc. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu ghi 樂 có ba âm: nhạc (âm nhạc), lạc (vui, thích) và nhạo (yêu thích). Ở đây chữ đọc là lạc. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6A02.json",
+    "quote": "Một âm là lạc. Vui, thích."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "vui, thích (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6A02.json",
+    "quote": "Một âm là lạc. Vui, thích."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "JOYFUL; OPTIMISTIC (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6A02.json",
+    "quote": "Một âm là lạc. Vui, thích."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6A02.json",
+    "quote": "Nhạc, ngũ âm bát thanh đều gọi là âm nhạc cả … Một âm là lạc. Vui, thích. ③ Lại một âm là nhạo. Yêu thích"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "'OPTIMISTIC' in his printed English 'JOYFUL; OPTIMISTIC' is not stated by the dictionaries cited (Thiều Chửu: 'Vui, thích', joyful, fond of); his wording is kept.",
+   "needs family knowledge: On what occasions, and by whom, is Lạc 樂 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Joy",
+  "usage": {
+   "vi": "Lời chúc sống vui vẻ, lạc quan.",
+   "en": "A wish for a joyful and optimistic life."
+  }
+ },
+ {
+  "id": "DT-39",
+  "meaning_vi": "yêu quý, thích",
+  "meaning_en": "Love.",
+  "literal_en": "ái (love)",
+  "tourist_explanation": "Ái means love and fondness.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary gives ái mộ 愛慕 ('yêu mến': to hold dear, to be fond of) as its example of the first sense, 'yêu thích' (to love, to be fond of). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu nêu ái mộ 愛慕 (yêu mến) làm ví dụ cho nghĩa đầu tiên là “yêu thích”. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-611B.json",
+    "quote": "Yêu thích."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "yêu quý, thích (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-611B.json",
+    "quote": "Yêu thích."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "LOVE (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-611B.json",
+    "quote": "ái (love)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-611B.json",
+    "quote": "Yêu thích."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-611B.json",
+    "quote": "ái (love)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-611B.json",
+    "quote": "① Yêu thích. Như ái mộ 愛慕 yêu mến."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: On what occasions, and by whom, is Ái 愛 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Love",
+  "usage": {
+   "vi": "Chữ nói về tình yêu thương, sự yêu quý.",
+   "en": "A word for love and affection."
+  }
+ },
+ {
+  "id": "DT-40",
+  "meaning_vi": "lòng yêu mến, sự thân ái",
+  "meaning_en": "Love; sentiment; cordiality.",
+  "literal_en": "tình (feeling)",
+  "tourist_explanation": "Tình means love, feeling and warm affection.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary says that mừng, giận, thương, sợ, yêu, ghét, muốn are together called the seven feelings (thất tình). Here thương means sorrow, not love. It matches 哀 (sorrow) in the classical list from the Lễ Kí (the Book of Rites), quoted in a Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn): 喜 (joy), 怒 (anger), 哀 (sorrow), 懼 (fear), 愛 (love), 惡 (hatred) and 欲 (desire). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu ghi mừng, giận, thương, sợ, yêu, ghét, muốn gọi chung là thất tình (bảy tình). “Thương” ở đây là buồn thương, ứng với 哀 (ai) trong danh sách của Lễ Kí mà Từ điển trích dẫn dẫn: 喜 mừng, 怒 giận, 哀 buồn, 懼 sợ, 愛 yêu, 惡 ghét, 欲 muốn. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-60C5.json",
+    "quote": "Lòng thương yêu giữa người này và người khác"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "lòng yêu mến, sự thân ái (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-60C5.json",
+    "quote": "Lòng thương yêu giữa người này và người khác"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "LOVE; SENTIMENT; CORDIALITY (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-60C5.json",
+    "quote": "tình (ability to feel affection or compassion)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-60C5.json",
+    "quote": "Lòng thương yêu giữa người này và người khác"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-60C5.json",
+    "quote": "tình (ability to feel affection or compassion)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-60C5.json",
+    "quote": "như mừng, giận, thương, sợ, yêu, ghét, muốn gọi là thất tình"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-60C5.json",
+    "quote": "Hà vị nhân tình? Hỉ, nộ, ai, cụ, ái, ố, dục thất giả, phất học nhi năng” 何謂人情? 喜, 怒, 哀, 懼, 愛, 惡,欲七者, 弗學而能 (Lễ vận 禮運) Sao gọi là tình người? Mừng, giận, buồn, sợ, yêu, ghét, muốn, gọi là thất tình, không học cũng biết."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: On what occasions, and by whom, is Tình 情 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Affection",
+  "usage": {
+   "vi": "Chữ nói về tình cảm thân ái, lòng yêu mến.",
+   "en": "A word for warm feeling and cordiality."
+  }
+ },
+ {
+  "id": "DT-41",
+  "meaning_vi": "thật, thành thật",
+  "meaning_en": "Genuine; frank, candid.",
+  "literal_en": "chân (genuine)",
+  "tourist_explanation": "Chân means genuine, frank and candid.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary says that 真 is used in the same way as 眞 (chân); a Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) likewise says it is also written 眞. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu ghi chữ 真 dùng như chữ 眞 (chân); Từ điển trích dẫn cũng ghi chữ này còn viết là 眞. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-771F.json",
+    "quote": "Thành thật, có thật"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "thật, thành thật (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-771F.json",
+    "quote": "Thành thật, có thật"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "PRANK, CANDID (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-771F.json",
+    "quote": "chân (truth)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-771F.json",
+    "quote": "Thành thật, có thật"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-771F.json",
+    "quote": "chân (truth)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-771F.json",
+    "quote": "Dùng như chữ chân 眞"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-771F.json",
+    "quote": "10. Cũng viết là “chân” 眞."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'PRANK, CANDID' read as 'FRANK, CANDID' ('PRANK' is a typo); meaning_en 'Genuine; frank, candid' adds 'Genuine' from his printed Vietnamese 'thật, thành thật'.",
+   "needs family knowledge: On what occasions, and by whom, is Chân 真 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Honest",
+  "usage": {
+   "vi": "Chữ nhắc sống chân thật, thành thực.",
+   "en": "A reminder to be genuine and frank."
+  }
+ },
+ {
+  "id": "DT-42",
+  "meaning_vi": "đường đi, lẽ phải mà ai cũng phải theo",
+  "meaning_en": "Virtue, morality; the way (path).",
+  "literal_en": "đạo (way)",
+  "tourist_explanation": "Đạo means the Way: the path and the moral principles one should follow.",
+  "cultural_note": {
+   "en": "The calligrapher glosses it as 'đường đi, đạo lí' (the road, moral principle). Thiều Chửu's dictionary explains đạo lí (moral principle) as 'a fixed principle that everyone must follow', and gives examples such as vương đạo 王道 ('đạo lí của vương giả': the principle of a true ruler) and nhân đạo chủ nghĩa 人道主義 ('cái chủ nghĩa về đạo người': the doctrine concerning the way of people). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Nhà thư pháp ghi chữ này là “đường đi, đạo lí”. Từ điển Thiều Chửu giải thích đạo lí là “một cái lẽ nhất định ai cũng phải noi đấy mà theo”, với các ví dụ như vương đạo 王道 (đạo lí của vương giả) và nhân đạo chủ nghĩa 人道主義 (cái chủ nghĩa về đạo người). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9053.json",
+    "quote": "Đường đi — Lẽ phải mà ai cũng phải theo"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "đường đi, đạo lí (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9053.json",
+    "quote": "Đường đi — Lẽ phải mà ai cũng phải theo"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "VIRTUE, MORAL (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-9053.json",
+    "quote": "đạo (code of conduct; religion)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9053.json",
+    "quote": "Đường đi — Lẽ phải mà ai cũng phải theo"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-9053.json",
+    "quote": "đạo (code of conduct; religion)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9053.json",
+    "quote": "② Đạo lí, là một cái lẽ nhất định ai cũng phải noi đấy mà theo. Như nhân đạo chủ nghĩa 人道主義 cái chủ nghĩa về đạo người, vương đạo 王道 đạo lí của vương giả, bá đạo 霸道 đạo lí của bá giả"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed Vietnamese gloss 'đường đi, đạo lí' contains the headword in 'đạo lí' (circular); changed to 'đường đi, lẽ phải mà ai cũng phải theo' (hvdic: 'Đường đi — Lẽ phải mà ai cũng phải theo').",
+   "Printed English 'VIRTUE, MORAL' rendered as 'Virtue, morality; the way (path)': 'MORAL' is read as the noun 'morality', and 'the way (path)' is added from his printed Vietnamese 'đường đi'.",
+   "needs family knowledge: On what occasions, and by whom, is Đạo 道 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "The way",
+  "usage": {
+   "vi": "Chữ nhắc về đạo lý, con đường và lẽ phải mà ai cũng nên theo.",
+   "en": "A word for virtue and the right path that everyone should follow."
+  }
+ },
+ {
+  "id": "DT-43",
+  "meaning_vi": "mối liên kết đưa nhân tới quả; mối gắn kết do số phận",
+  "meaning_en": "Fate; predestined affinity.",
+  "literal_en": "duyên (fate, affinity)",
+  "tourist_explanation": "Duyên means fate: the predestined bond that brings people together.",
+  "cultural_note": {
+   "en": "The calligrapher glosses it as 'nhân duyên, cơ duyên' (karmic affinity, a favourable chance). Thiều Chửu's dictionary says that in Buddhist usage the coming of a result (quả) from a cause (nhân) is called duyên. A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) adds that nhân duyên 因緣 names the main cause and the supporting conditions in the Buddhist law of cause and result. So duyên is the link between a cause and its result, not the result itself. The Nguyễn Quốc Hùng dictionary glosses nhân duyên 因緣 as a Buddhist term for the bond between one person and another (in the narrow sense, a marriage bond that was fixed beforehand), and duyên phận 緣分 as a life's predestined ties, such as a marriage bond decided in advance. The character is printed in the form 缘; the dictionary entry is under the traditional form 緣. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Nhà thư pháp ghi chữ này là “nhân duyên, cơ duyên”. Từ điển Thiều Chửu ghi nhà Phật cho vì nhân mà được quả là duyên. Từ điển trích dẫn nói thêm rằng nhân duyên 因緣 chỉ lí do chính và các điều kiện phụ giúp thêm trong luật nhân quả của đạo Phật. Vậy duyên là mối liên kết giữa nhân và quả, không phải bản thân quả. Từ điển Nguyễn Quốc Hùng giải nhân duyên 因緣 là tiếng nhà Phật chỉ mối ràng buộc giữa người này với người khác (nghĩa hẹp là mối ràng buộc vợ chồng có sẵn từ trước), và duyên phận 緣分 là cuộc đời có những ràng buộc được định trước, như mối ràng buộc vợ chồng được định sẵn. Chữ được in dạng 缘; mục từ điển ghi ở dạng phồn thể 緣. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7DE3.json",
+    "quote": "Nhân, cái nhân kết thành cái gì gọi là duyên"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "nhân duyên, cơ duyên (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7DE3.json",
+    "quote": "Nhân, cái nhân kết thành cái gì gọi là duyên"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "FATE; PREDESTINED AFFINITY (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-7DE3.json",
+    "quote": "duyên (spiritual thread that binds people, animals, and things that are fated to come together; fate to meet a romantic partner)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7DE3.json",
+    "quote": "Nhân, cái nhân kết thành cái gì gọi là duyên"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-7DE3.json",
+    "quote": "duyên (spiritual thread that binds people, animals, and things that are fated to come together; fate to meet a romantic partner)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7DE3.json",
+    "quote": "Nhà Phật cho vì nhân mà được quả là duyên, như nhân duyên, duyên phận 緣分"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7DE3.json",
+    "quote": "Thuật ngữ Phật giáo: “Nhân duyên” 因緣 chỉ lí do chính và các điều kiện phụ giúp thêm trong luật Nhân quả"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-56E0-7DE3.json",
+    "quote": "Tiếng nhà Phật, chỉ mối ràng buộc giữa người này với người khác. Nghĩa hẹp là mối ràng buộc vợ chồng đã có sẵn từ trước."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7DE3-5206.json",
+    "quote": "Cuộc đời đã có những ràng buộc được định trước — Mối ràng buộc vợ chồng được định sẵn."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed Vietnamese gloss 'nhân duyên, cơ duyên' contains the headword (circular); changed to 'mối liên kết đưa nhân tới quả; mối gắn kết do số phận' (Thiều Chửu: 'Nhà Phật cho vì nhân mà được quả là duyên'; Wiktionary: 'spiritual thread that binds people ... that are fated to come together').",
+   "needs family knowledge: On what occasions, and by whom, is Duyên 缘 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Fate",
+  "usage": {
+   "vi": "Chữ nói về duyên số, mối gắn kết do số phận.",
+   "en": "A word for fate and a bond that destiny has brought together."
+  }
+ },
+ {
+  "id": "DT-44",
+  "meaning_vi": "tốt lành, việc vui mừng",
+  "meaning_en": "Good and lucky things; auspicious.",
+  "literal_en": "cát (auspicious)",
+  "tourist_explanation": "Cát means good and lucky things: whatever is auspicious.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary says that everything joyful is called cát, the opposite of hung 凶 (unlucky). The Nguyễn Quốc Hùng dictionary defines the compound cát tường 吉祥 as “điềm lành” (a good omen), the same as cát triệu 吉兆. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu ghi phàm việc gì vui mừng đều gọi là cát, đối lại với chữ hung 凶 (xấu). Từ điển Nguyễn Quốc Hùng định nghĩa cát tường 吉祥 là “điềm lành”, cũng như cát triệu 吉兆. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5409.json",
+    "quote": "Phàm việc gì vui mừng đều gọi là cát"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "tốt lành, việc vui mừng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5409.json",
+    "quote": "Phàm việc gì vui mừng đều gọi là cát"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "GOOD AND LUCKY THINGS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5409.json",
+    "quote": "cát ((in compounds) auspicious, lucky)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5409.json",
+    "quote": "Phàm việc gì vui mừng đều gọi là cát"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5409.json",
+    "quote": "cát ((in compounds) auspicious, lucky)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5409.json",
+    "quote": "① Tốt lành. Phàm việc gì vui mừng đều gọi là cát, đối lại với chữ hung 凶."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5409-7965.json",
+    "quote": "Điềm lành, cũng như Cát triệu 吉兆."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: On what occasions, and by whom, is Cát 吉 usually requested or displayed, and is it normally paired with other characters?",
+   "English changed from his printed 'GOOD AND LUCKY THINGS' to 'Good and lucky things; auspicious.' (added 'auspicious', the sense of 吉 in cát tường)"
+  ],
+  "say_en": "Lucky",
+  "usage": {
+   "vi": "Lời chúc những điều tốt lành, may mắn.",
+   "en": "A wish for good and lucky things."
+  }
+ },
+ {
+  "id": "DT-45",
+  "meaning_vi": "phúc lành, điềm lành",
+  "meaning_en": "Good omen; blessing.",
+  "literal_en": "tường (good omen)",
+  "tourist_explanation": "Tường means a good omen and a blessing.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary explains that a good omen is called tường 祥 and a bad omen bất tường 不祥 (not auspicious). The Nguyễn Quốc Hùng dictionary defines the compound cát tường 吉祥, which pairs it with cát (luck), as “điềm lành” (a good omen). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu ghi điềm tốt gọi là tường 祥, điềm xấu gọi là bất tường 不祥. Từ điển Nguyễn Quốc Hùng định nghĩa cát tường 吉祥, ghép với cát (may mắn), là “điềm lành”. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7965.json",
+    "quote": "2. điềm lành"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "phúc lành, điềm lành (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7965.json",
+    "quote": "2. điềm lành"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524369_4177010543789007041_4177010543789007041_49eae365ee84b06d03da1ddf6ae8fb0f.jpg",
+    "quote": "GOOD OMEN (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7965.json",
+    "quote": "2. điềm lành"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7965.json",
+    "quote": "① Ðiềm, điềm tốt gọi là tường 祥, điềm xấu gọi là bất tường 不祥."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5409-7965.json",
+    "quote": "Điềm lành, cũng như Cát triệu 吉兆."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7965.json",
+    "quote": "③ Phúc lành."
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7965.json",
+    "quote": "③ Phúc lành."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7965.json",
+    "quote": "① Ðiềm, điềm tốt gọi là tường 祥, điềm xấu gọi là bất tường 不祥."
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7965.json",
+    "quote": "① Ðiềm, điềm tốt gọi là tường 祥, điềm xấu gọi là bất tường 不祥."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: On what occasions, and by whom, is Tường 祥 usually requested or displayed, and is it normally paired with other characters?",
+   "English changed from his printed 'GOOD OMEN' to 'Good omen; blessing.' (added 'blessing', Thiều Chửu sense ③ 'Phúc lành')"
+  ],
+  "say_en": "Good omen",
+  "usage": {
+   "vi": "Lời chúc điềm lành, phúc lành.",
+   "en": "A wish for a good omen and blessings."
+  }
+ }
+]

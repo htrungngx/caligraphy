@@ -1,0 +1,16 @@
+{
+ "id": "TN-03",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 failure fixed. 上元 is glossed (Lantern Festival, 15th day of the first lunar month) and cited to morrison-tianguan-cifu-recheck-2026-12-12.md, whose quote is verbatim. 八義記 is glossed (Bayi ji, 'The Eight Righteous Ones'), with Ming dating per zh-wikisource-bayiji-02-recheck-2026-12-12.md. 'Cantonese/printed opera text' matches the live page. meaning_en has its full stop. vi uses Tết Nguyên tiêu / Thượng nguyên correctly.",
+  "evidence": "Optional: the English title 'The Eight Righteous Ones' and the 'Ming-dynasty' dating rest on the Wikisource category, not on a quoted line. Add the page's '明朝作品' notice to the recheck file if a quote is wanted."
+ },
+ "checked_by": "opus"
+}

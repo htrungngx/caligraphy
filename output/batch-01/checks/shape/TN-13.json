@@ -1,0 +1,41 @@
+{
+  "id": "TN-13",
+  "chars": [
+    {
+      "order": 1,
+      "char": "天",
+      "codepoint": "U+5929",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "道",
+      "codepoint": "U+9053",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "酬",
+      "codepoint": "U+916C",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 4,
+      "char": "勤",
+      "codepoint": "U+52E4",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg"
+  ]
+}

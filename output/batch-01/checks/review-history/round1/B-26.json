@@ -1,0 +1,17 @@
+{
+ "id": "B-26",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "Rule 8: the English cultural_note leaves Vietnamese/Sino-Vietnamese text unglossed: 'Thuận ứng, không làm trái' and the quotation 'Hòa thuận ư đạo đức' have no English, and the chapter name Thuyết quái truyện is not glossed. A foreign reader can't follow it. Sources themselves are accurate (hvdic w-548C-9806).",
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Both characters are Hán (Sino-Vietnamese) characters. The dictionary hvdic gives the senses 'Thuận ứng, không làm trái' (in accord, not going against) and 'Hòa mục thuận tòng' (living in accord), and cites the phrase 'Hòa thuận ư đạo đức' (in accord with the Way and virtue) from the Dịch Kinh (Book of Changes), in the chapter Thuyết quái truyện (Discussion of the Trigrams).",
+  "literal_en": "Optional: 'hòa (harmony) + thuận (agreeable, in accord)'; 'favorable' is not the sense in 和順. hvdic 9806 has '5. (Động) Thích hợp' and '8. (Tính) Điều hòa'.",
+  "meaning_vi": "Optional: his 'trên thuận dưới hòa' is kept correctly; hvdic (NQH) 'Ăn ở êm đẹp, biết nghe nhau, không chống nhau' would be a closer second meaning_vi source than 'Hòa mục thuận tòng'."
+ },
+ "checked_by": "opus"
+}

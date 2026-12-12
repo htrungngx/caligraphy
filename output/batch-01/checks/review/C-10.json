@@ -1,0 +1,15 @@
+{
+ "id": "C-10",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round 1 had no failures. Fresh review: printed gloss and English match photo 1784890523547; calligrapher_gloss carries 'HAVING A SENCEOF HONDUL' verbatim. The Kiều line is confirmed (Kiều thanking Kim Trọng for returning her hairpin: 'Chiếc thoa nào của mấy mươi, / Mà lòng trọng nghĩa khinh tài xiết bao!', reference/web/voh-truyen-kieu-full-text.md). The rendering 'how greatly the heart values righteousness and scorns wealth' is faithful. Optional: add the VOH file as cultural_note evidence, and render it as '(yet how greatly your heart values righteousness and scorns wealth)' to keep 'Mà' (yet) and the addressee."
+ },
+ "checked_by": "opus"
+}

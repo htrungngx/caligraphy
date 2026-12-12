@@ -1,0 +1,318 @@
+{
+ "page_id": "cat-10",
+ "pass": "A",
+ "images_used": [
+  "1784890524002_4177010543789007041_4177010543789007041_686a1e115a7310c4c82b8d0bcfcc6990.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 10,
+   "reading": "Tài Lộc",
+   "gloss_vi": "có Tài có Lộc",
+   "english_printed": "PROPENIY AND PAOFIT",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "財",
+     "codepoint": "U+8CA1",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "祿",
+     "codepoint": "U+797F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    230,
+    205,
+    95,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 11,
+   "reading": "Đắc Lộc",
+   "gloss_vi": "làm ăn được tốt lành",
+   "english_printed": "GET FORTUNE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "得",
+     "codepoint": "U+5F97",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "祿",
+     "codepoint": "U+797F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    470,
+    210,
+    95,
+    190
+   ],
+   "notes": null
+  },
+  {
+   "number": 12,
+   "reading": "Vận đáo",
+   "gloss_vi": "thời vận đến",
+   "english_printed": "OPPDC TUNITYCOMES",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "運",
+     "codepoint": "U+904B",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "到",
+     "codepoint": "U+5230",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    715,
+    220,
+    95,
+    175
+   ],
+   "notes": null
+  },
+  {
+   "number": 13,
+   "reading": "Chiêu Tài",
+   "gloss_vi": "mời của cải đến",
+   "english_printed": "INVITING PROPERTY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "招",
+     "codepoint": "U+62DB",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "財",
+     "codepoint": "U+8CA1",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    230,
+    550,
+    95,
+    170
+   ],
+   "notes": null
+  },
+  {
+   "number": 14,
+   "reading": "Đắc Tài",
+   "gloss_vi": "được của cải, tài lộc",
+   "english_printed": "OBTAINING PROPERTY",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "得",
+     "codepoint": "U+5F97",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "財",
+     "codepoint": "U+8CA1",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    470,
+    545,
+    95,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 15,
+   "reading": "Lai Tài",
+   "gloss_vi": "tài lộc đến",
+   "english_printed": "FORTUNE COMES TO THE HOUSE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "来",
+     "codepoint": "U+6765",
+     "components": null,
+     "confidence": "medium",
+     "candidates": [
+      "U+4F86 來"
+     ],
+     "note": "cursive/simplified-looking form; top stroke and 米 body; could be 來"
+    },
+    {
+     "order": 2,
+     "char": "財",
+     "codepoint": "U+8CA1",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    715,
+    550,
+    95,
+    185
+   ],
+   "notes": null
+  },
+  {
+   "number": 16,
+   "reading": "Tiến phát",
+   "gloss_vi": "tiến lên và phát triển",
+   "english_printed": "TOWROS DEVLOPMENT",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "進",
+     "codepoint": "U+9032",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "發",
+     "codepoint": "U+767C",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    215,
+    890,
+    100,
+    225
+   ],
+   "notes": null
+  },
+  {
+   "number": 17,
+   "reading": "Thành Đạt",
+   "gloss_vi": "thành công đạt kết quả tốt",
+   "english_printed": "SUCCESSFUL CAREER",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "成",
+     "codepoint": "U+6210",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "達",
+     "codepoint": "U+9054",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    470,
+    885,
+    100,
+    215
+   ],
+   "notes": null
+  },
+  {
+   "number": 18,
+   "reading": "Thành công",
+   "gloss_vi": "hoàn thành tốt công việc",
+   "english_printed": "SUCCESS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "成",
+     "codepoint": "U+6210",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "功",
+     "codepoint": "U+529F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    725,
+    875,
+    105,
+    205
+   ],
+   "notes": null
+  }
+ ]
+}

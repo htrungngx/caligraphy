@@ -1,0 +1,85 @@
+{
+ "file": "1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": "16",
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 10,
+   "reading": "Trọng nghĩa",
+   "gloss_vi": "(coi trọng việc nghĩa)",
+   "english": "HAVING A SENCEOF HONDUL",
+   "char_count": 2,
+   "position": "r1c1"
+  },
+  {
+   "number": 11,
+   "reading": "Nghĩa hiệp",
+   "gloss_vi": "(khẳng khái vì lẽ phải)",
+   "english": "CHIVALROUS, KNIGHTLY",
+   "char_count": 2,
+   "position": "r1c2"
+  },
+  {
+   "number": 12,
+   "reading": "Nghĩa cử",
+   "gloss_vi": "(hành động vì lợi ích quần chúng)",
+   "english": "AC TION FOR THE GOOD OF THE PUBLIC",
+   "char_count": 2,
+   "position": "r1c3"
+  },
+  {
+   "number": 13,
+   "reading": "Thanh cao",
+   "gloss_vi": "(trong sáng cao thượng)",
+   "english": "NOBLE AND PURE",
+   "char_count": 2,
+   "position": "r2c1"
+  },
+  {
+   "number": 14,
+   "reading": "Hy vọng",
+   "gloss_vi": "(mong chờ, ước mong, trông mong)",
+   "english": "HOPE",
+   "char_count": 2,
+   "position": "r2c2"
+  },
+  {
+   "number": 15,
+   "reading": "Hiền hòa",
+   "gloss_vi": "(hiền từ hòa nhã)",
+   "english": "MEEK AND AFFABLE",
+   "char_count": 2,
+   "position": "r2c3"
+  },
+  {
+   "number": 16,
+   "reading": "Thanh liêm",
+   "gloss_vi": "(trong sạch liêm khiết)",
+   "english": "PROBITY",
+   "char_count": 2,
+   "position": "r3c1"
+  },
+  {
+   "number": 17,
+   "reading": "Chân thành",
+   "gloss_vi": "(thật tâm mình)",
+   "english": "SINCERITY",
+   "char_count": 2,
+   "position": "r3c2"
+  },
+  {
+   "number": 18,
+   "reading": "Giác ngộ",
+   "gloss_vi": "(luôn tìm chân lý)",
+   "english": "TO ENLIGHTEN",
+   "char_count": 2,
+   "position": "r3c3"
+  }
+ ],
+ "partial_entries_visible": null,
+ "legibility": "good",
+ "legibility_notes": null
+}

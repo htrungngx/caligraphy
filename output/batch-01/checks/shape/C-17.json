@@ -1,0 +1,26 @@
+{
+  "id": "C-17",
+  "chars": [
+    {
+      "order": 1,
+      "char": "真",
+      "codepoint": "U+771F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "誠",
+      "codepoint": "U+8AA0",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523547_4177010543789007041_4177010543789007041_7fc41ae488a3bda170f36d449fd40225.jpg",
+    "source/batch-01/1784889343478_4177010543789007041_4177010543789007041_85176f4e2496fbf8bf3598d30a78a8e0.jpg"
+  ]
+}

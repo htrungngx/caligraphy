@@ -1,0 +1,15 @@
+{
+ "id": "TN-06",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "literal_en": "Optional (rule 22): in this idiom 飛黃 is the name of a divine horse ('the divine steed Huang', per the Wiktionary header already quoted in the cultural note). 'hoàng (yellow)' is the bare character sense; it could be 'hoàng (yellow; Huang, the divine steed)', but the current form is acceptable."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "DT-05",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "hvdic (Thiều Chửu) says 'Kinh Thi chia ra năm phúc', but the five blessings come from the Hồng Phạm chapter of the Kinh Thư (Shangshu, Book of Documents), not the Kinh Thi (Classic of Poetry), and the canonical list reads 壽、富、康寧、攸好德、考終命 (longevity first, then wealth, then 康寧). Repeating the slip under the calligrapher's name, and glossing it as 'an ancient collection of songs', publishes a false statement. Verified on zh.wikisource (saved as reference/web/wikisource-shangshu-hongfan-wufu.md). For Ninh it adds two more errors: in the Hồng Phạm the peace blessing is 康寧 (khang ninh) and is third, not 'the second'; and glossing 安寧 as 'an ninh' misleads, since an ninh in modern Vietnamese means (public) security.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "Ninh appears in the 'five blessings' (ngũ phúc) of the Hồng Phạm (Great Plan) chapter of the Kinh Thư (Book of Documents, a Chinese classic), where the third blessing is khang ninh 康寧, health and peace. This is a single Hán (Sino-Vietnamese) character.",
+  "cultural_note.vi": "Chữ ninh có trong ngũ phúc ở thiên Hồng Phạm của Kinh Thư: phúc thứ ba là khang ninh 康寧 (khỏe mạnh yên lành). Đây là một chữ Hán (âm Hán Việt).",
+  "evidence (replace the 福 item)": {
+   "field": "cultural_note",
+   "source": "web:wikisource",
+   "ref": "reference/web/wikisource-shangshu-hongfan-wufu.md",
+   "quote": "九、五福：一曰壽，二曰富[14]，三曰康寧，四曰攸好德，五曰考終命[15]。"
+  },
+  "note": "Sense chosen (yên ổn, not the homonymous 'thà/rather' sense ③ or quy ninh 'visit parents') is correct for calligraphy."
+ },
+ "checked_by": "opus"
+}

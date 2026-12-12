@@ -1,0 +1,15 @@
+{
+ "id": "D-35",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-2 failure fixed. literal_en is now 'hào (generous, free-spirited) + hoa (splendid, glorious)'. It agrees with the tourist_explanation and is supported by hvdic 8C6A 'phóng khoáng' and by the compound sense (Wiktionary 'generous and polite; liberal'). The duplicate evidence is removed."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "A-18",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note": "Gloss Hồ Văn as a lake, as in D-01/D-07: '…at the Spring Calligraphy Fair (Hội chữ Xuân) 2025 by Hồ Văn (Văn Lake), part of the Temple of Literature (Văn Miếu – Quốc Tử Giám) site in Hanoi…'. 'at Hồ Văn (at the Temple of Literature…)' does not tell a foreigner what Hồ Văn is. The quote, date, speaker and scope (các bạn nhỏ) all match reference/web/tuoitre-hoi-chu-xuan-2025-review.md."
+ },
+ "checked_by": "opus"
+}

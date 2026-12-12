@@ -1,0 +1,85 @@
+{
+ "file": "1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+ "kind": "catalog",
+ "section_heading": null,
+ "section_letter": null,
+ "page_number": null,
+ "heading_handwritten": null,
+ "entries": [
+  {
+   "number": 19,
+   "reading": "Thuận phát",
+   "gloss_vi": "(Lớn, ơn thuận lợi)(?)",
+   "english": "FAVORABLE AND PROSPEROUS",
+   "char_count": 2,
+   "position": "r1c1"
+  },
+  {
+   "number": 20,
+   "reading": "Hanh thông",
+   "gloss_vi": "(Mọi việc đều thuận lợi)",
+   "english": "EVERYTHINGS GOES SMOOTHLY",
+   "char_count": 2,
+   "position": "r1c2"
+  },
+  {
+   "number": 21,
+   "reading": "Hiển hách",
+   "gloss_vi": "(Hiển đạt, vẻ vang chói lọi)",
+   "english": "GLORIOUS; BRILLIANT",
+   "char_count": 2,
+   "position": "r1c3"
+  },
+  {
+   "number": 22,
+   "reading": "Hưng Long",
+   "gloss_vi": "(Phát đạt, giàu có)",
+   "english": "PROSPERITY",
+   "char_count": 2,
+   "position": "r2c1"
+  },
+  {
+   "number": 23,
+   "reading": "Cường Thịnh",
+   "gloss_vi": "(Lớn mạnh, thịnh vượng)",
+   "english": "PROSVERITY",
+   "char_count": 2,
+   "position": "r2c2"
+  },
+  {
+   "number": 24,
+   "reading": "Lạc Nghiệp",
+   "gloss_vi": "(Vui với nghề nghiệp)",
+   "english": "MADPINESS IN PROPESSION",
+   "char_count": 2,
+   "position": "r2c3"
+  },
+  {
+   "number": 25,
+   "reading": "Thời cơ",
+   "gloss_vi": "(Cơ hội thuận lợi)",
+   "english": "OPPORTUNITY (cut off; possibly more text below)",
+   "char_count": 2,
+   "position": "r3c1"
+  },
+  {
+   "number": 26,
+   "reading": "Khởi nghiệp",
+   "gloss_vi": "(Dấy lên sự nghiệpcủa mình)",
+   "english": "STATINH CAREER",
+   "char_count": 2,
+   "position": "r3c2"
+  },
+  {
+   "number": 27,
+   "reading": "Cơ hội",
+   "gloss_vi": "(Thời may hội nhập)",
+   "english": "OPPORTUNITY",
+   "char_count": 2,
+   "position": "r3c3"
+  }
+ ],
+ "partial_entries_visible": "Bottom of 25 English line 2 cut off.",
+ "legibility": "fair",
+ "legibility_notes": "Top row glare; bottom row English cropped at lower edge. No heading or page number visible; likely continues section B."
+}

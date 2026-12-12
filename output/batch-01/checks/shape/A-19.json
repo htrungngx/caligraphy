@@ -1,0 +1,25 @@
+{
+  "id": "A-19",
+  "chars": [
+    {
+      "order": 1,
+      "char": "順",
+      "codepoint": "U+9806",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "glare over cell; 川 + 頁 still distinct"
+    },
+    {
+      "order": 2,
+      "char": "發",
+      "codepoint": "U+767C",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "heavy glare; only the outline of 癶 top and 弓/殳 bottom is visible; variant form (發/発) cannot be verified"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg"
+  ]
+}

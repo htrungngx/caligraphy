@@ -1,0 +1,632 @@
+[
+ {
+  "id": "DT-55",
+  "meaning_vi": "Học tập, thu nhận hiểu biết.",
+  "meaning_en": "To study; learning and knowledge.",
+  "literal_en": "học (to learn, to study)",
+  "tourist_explanation": "Học means to study and learn.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) gives the example “học nhi bất yếm” 學而不厭 ('học hỏi không chán': to study without growing tired). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn nêu ví dụ “học nhi bất yếm” 學而不厭: học hỏi không chán. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B78.json",
+    "quote": "Nhờ thầy dạy để thêm hiểu biết — Thu thập hiểu biết bằng cách đọc sách cho thuộc — Bắt chước — Hiểu ra. Giác ngộ."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5B78.json",
+    "quote": "học (to learn, to study)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5B78.json",
+    "quote": "học (to learn, to study)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "STUDY (KNOW LEDGE) (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5B78.json",
+    "quote": "học (to learn, to study)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B78.json",
+    "quote": "2. (Động) Nghiên cứu, học tập. ◎Như: “học kĩ thuật” 學技術 học kĩ thuật, “học nhi bất yếm” 學而不厭 học hỏi không chán."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "No Vietnamese gloss is printed; meaning_vi is written from hvdic and Wiktionary.",
+   "Printed English 'STUDY (KNOW LEDGE)' has a stray space; rendered as 'To study; learning and knowledge'.",
+   "needs family knowledge: When is Học requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Study",
+  "usage": {
+   "vi": "Chữ cho học trò, nhắc việc học tập và hiểu biết.",
+   "en": "A word for students, about study and knowledge."
+  }
+ },
+ {
+  "id": "DT-56",
+  "meaning_vi": "Tuổi trẻ; màu xanh.",
+  "meaning_en": "Youth; the colour blue-green.",
+  "literal_en": "thanh (blue-green; young)",
+  "tourist_explanation": "Thanh means youth, and the same character is also the colour blue-green.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) lists the sense 'tuổi trẻ, trẻ' (young, youth) with the examples thanh niên 青年 ('tuổi trẻ': youth, young age) and thanh xuân 青春 ('tuổi trẻ (xuân xanh)': youth; xuân xanh means 'green spring'). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi nghĩa “tuổi trẻ, trẻ” với các ví dụ thanh niên 青年 (tuổi trẻ) và thanh xuân 青春 (tuổi trẻ, xuân xanh). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9752.json",
+    "quote": "9. (Tính) Tuổi trẻ, trẻ. ◎Như: “thanh niên” 青年 tuổi trẻ, “thanh xuân” 青春 tuổi trẻ (xuân xanh)."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "tuổi trẻ, màu xanh (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-9752.json",
+    "quote": "thanh ((only in compounds) grue (green or blue))"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "YOUTH (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9752.json",
+    "quote": "9. (Tính) Tuổi trẻ, trẻ. ◎Như: “thanh niên” 青年 tuổi trẻ, “thanh xuân” 青春 tuổi trẻ (xuân xanh)."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-9752.json",
+    "quote": "thanh ((only in compounds) grue (green or blue))"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9752.json",
+    "quote": "9. (Tính) Tuổi trẻ, trẻ. ◎Như: “thanh niên” 青年 tuổi trẻ, “thanh xuân” 青春 tuổi trẻ (xuân xanh)."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9752.json",
+    "quote": "xanh, màu xanh"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9752.json",
+    "quote": "1. (Danh) (1) Màu xanh lục."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'YOUTH' extended to 'Youth; the colour blue-green' from his printed Vietnamese 'tuổi trẻ, màu xanh'.",
+   "needs family knowledge: When is Thanh (青, youth) requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Youth",
+  "usage": {
+   "vi": "Chữ nói về tuổi trẻ, cũng là màu xanh.",
+   "en": "A word for youth, and also for the colour blue-green."
+  }
+ },
+ {
+  "id": "DT-57",
+  "meaning_vi": "Trong sạch; nước trong.",
+  "meaning_en": "Pure; stainless; clear and clean.",
+  "literal_en": "thanh (clear, pure, clean)",
+  "tourist_explanation": "Thanh (this one is 清, different from 青) means clear and pure, like clean water.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) lists the sense 'trong sạch, liêm khiết, cao khiết' (clean, honest, lofty) with the examples thanh bạch 清白, thanh tháo 清操 and thanh tiết 清節. Thiều Chửu's dictionary explains these three words as 'sạch, không thèm làm những sự không đáng làm' (clean, unwilling to do what is unworthy). The Nguyễn Quốc Hùng dictionary glosses thanh bạch alone as 'trong sạch, không nhơ bẩn' (clean, unstained), and Wiktionary as 'pure and upright'. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi nghĩa “trong sạch, liêm khiết, cao khiết” với các ví dụ thanh bạch 清白, thanh tháo 清操, thanh tiết 清節. Từ điển Thiều Chửu giải thích ba từ này là “sạch, không thèm làm những sự không đáng làm”. Từ điển Nguyễn Quốc Hùng giải riêng thanh bạch là “trong sạch, không nhơ bẩn”. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6E05.json",
+    "quote": "2. (Tính) Trong sạch, liêm khiết, cao khiết. ◎Như: “thanh bạch” 清白, “thanh tháo” 清操, “thanh tiết” 清節."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "trong sạch, nước trong (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-6E05.json",
+    "quote": "thanh (clear, pure, clean; peaceful)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "PURE; STAINLESS (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-6E05.json",
+    "quote": "thanh (clear, pure, clean; peaceful)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6E05.json",
+    "quote": "2. (Tính) Trong sạch, liêm khiết, cao khiết. ◎Như: “thanh bạch” 清白, “thanh tháo” 清操, “thanh tiết” 清節."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6E05.json",
+    "quote": "② Sạch, không thèm làm những sự không đáng làm gọi là thanh bạch 清白, là thanh tháo 清操, thanh tiết 清節, v.v."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6E05-767D.json",
+    "quote": "Trong sạch, không nhơ bẩn."
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-thanh_b%E1%BA%A1ch.json",
+    "quote": "(literary) pure and upright"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'PURE; STAINLESS' extended to 'Pure; stainless; clear and clean' from his printed Vietnamese 'trong sạch, nước trong'.",
+   "needs family knowledge: When is Thanh (清, pure) requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Pure",
+  "usage": {
+   "vi": "Chữ nhắc sống trong sạch, ngay thẳng.",
+   "en": "A reminder to live a pure and clean life."
+  }
+ },
+ {
+  "id": "DT-58",
+  "meaning_vi": "Thành thực, chân thật.",
+  "meaning_en": "Frank, honest, sincere.",
+  "literal_en": "thành (sincere, honest)",
+  "tourist_explanation": "Thành means sincere and honest: a genuine heart that does not deceive.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) gives two senses: the noun 'lòng chân thực' (a sincere heart) and the adjective 'thật, không dối' (genuine, not deceitful). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi hai nghĩa: danh từ “lòng chân thực” và tính từ “thật, không dối”. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8AA0.json",
+    "quote": "2. (Tính) Thật, không dối. ◎Như: “thành phác” 誠樸 thật thà, chân thật, “thành chí” 誠摯 khẩn thiết, thật tình."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "thành thực, chân thật (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-8AA0.json",
+    "quote": "thành (sincere; honest)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "FRANK; HONEST; SINCERE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-8AA0.json",
+    "quote": "thành (sincere; honest)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8AA0.json",
+    "quote": "1. (Danh) Lòng chân thực. ◇Vương Bột 王勃: “Cảm kiệt bỉ thành, cung sơ đoản dẫn” 敢竭鄙誠, 恭疏短引 (Đằng Vương Các tự 滕王閣序) Xin hết lòng thành quê kệch, cung kính làm bài từ ngắn "
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8AA0.json",
+    "quote": "2. (Tính) Thật, không dối. ◎Như: “thành phác” 誠樸 thật thà, chân thật, “thành chí” 誠摯 khẩn thiết, thật tình."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: When is Thành (誠) requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Honest",
+  "usage": {
+   "vi": "Chữ nhắc sống thành thực, chân thật.",
+   "en": "A reminder to be sincere and honest."
+  }
+ },
+ {
+  "id": "DT-59",
+  "meaning_vi": "Dày; chân thực.",
+  "meaning_en": "Thick; truthfulness (being genuine and truthful).",
+  "literal_en": "hậu (thick; honest, sincere)",
+  "tourist_explanation": "Hậu means thick, and by extension honest, sincere and kind-hearted, as in nhân hậu (kind, benevolent) and trung hậu lão thật (gentle and honest).",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) lists the sense 'không khe khắt, tốt lành' (not harsh, good) with the examples nhân hậu 仁厚 ('nhân từ': benevolent), khoan hậu 寬厚 ('khoan dung': tolerant) and trung hậu lão thật 忠厚老實 ('hiền lành thật thà': gentle and honest). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi nghĩa “không khe khắt, tốt lành” với các ví dụ nhân hậu 仁厚 (nhân từ), khoan hậu 寬厚 (khoan dung), trung hậu lão thật 忠厚老實 (hiền lành thật thà). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-539A.json",
+    "quote": "1. (Tính) Dày. § Đối lại với “bạc” 薄 mỏng. ◎Như: “hậu chỉ” 厚紙 giấy dày, “hậu thần” 厚脣 môi dày."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "dày, chân thực (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-539A.json",
+    "quote": "4. (Tính) Không khe khắt, tốt lành. ◎Như: “nhân hậu” 仁厚 nhân từ, “khoan hậu” 寬厚 khoan dung, “trung hậu lão thật” 忠厚老實 hiền lành thật thà."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "THICK; TRUTHFULNESS (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-539A.json",
+    "quote": "1. (Tính) Dày. § Đối lại với “bạc” 薄 mỏng. ◎Như: “hậu chỉ” 厚紙 giấy dày, “hậu thần” 厚脣 môi dày."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-539A.json",
+    "quote": "4. (Tính) Không khe khắt, tốt lành. ◎Như: “nhân hậu” 仁厚 nhân từ, “khoan hậu” 寬厚 khoan dung, “trung hậu lão thật” 忠厚老實 hiền lành thật thà."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-539A.json",
+    "quote": "4. (Tính) Không khe khắt, tốt lành. ◎Như: “nhân hậu” 仁厚 nhân từ, “khoan hậu” 寬厚 khoan dung, “trung hậu lão thật” 忠厚老實 hiền lành thật thà."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed 'chân thực' (genuine, truthful) is supported only indirectly by hvdic ('hiền lành thật thà' in the example trung hậu lão thật); kept as printed.",
+   "Printed English 'THICK; TRUTHFULNESS' rendered as 'Thick; truthfulness (being genuine and truthful)'.",
+   "needs family knowledge: When is Hậu requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Truthful",
+  "usage": {
+   "vi": "Chữ nhắc về sự chân thực, dày dặn trong tình người.",
+   "en": "A word for truthfulness, being genuine in what you say and do."
+  }
+ },
+ {
+  "id": "DT-60",
+  "meaning_vi": "Đẹp, tốt.",
+  "meaning_en": "Beautiful; good.",
+  "literal_en": "mỹ (beautiful, good)",
+  "tourist_explanation": "Mỹ means beautiful and good.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) gives hoa mĩ 華美 ('đẹp đẽ': beautiful) and mạo mĩ 貌美 ('mặt đẹp': a beautiful face) under the sense 'Đẹp, xinh' (beautiful, pretty), and hoàn mĩ 完美 ('hoàn hảo': perfect) and giá liêm vật mĩ 價廉物美 ('giá rẻ hàng tốt': low price, good goods) under 'Tốt, hay, ngon' (good, fine, tasty). It spells the syllable mĩ, another spelling of mỹ. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn nêu hoa mĩ 華美 (đẹp đẽ) và mạo mĩ 貌美 (mặt đẹp) ở nghĩa “Đẹp, xinh”, và hoàn mĩ 完美 (hoàn hảo), giá liêm vật mĩ 價廉物美 (giá rẻ hàng tốt) ở nghĩa “Tốt, hay, ngon”. Từ điển viết âm này là mĩ, một cách viết khác của mỹ. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7F8E.json",
+    "quote": "2. (Tính) Tốt, hay, ngon. ◎Như: “tiên mĩ” 鮮美 tươi ngon, “hoàn mĩ” 完美 hoàn hảo, “giá liêm vật mĩ” 價廉物美 giá rẻ hàng tốt."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "đẹp, tốt (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-7F8E.json",
+    "quote": "mĩ/mỹ (beautiful; pretty; good)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "BEAUTIFUL (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-7F8E.json",
+    "quote": "mĩ/mỹ (beautiful; pretty; good)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7F8E.json",
+    "quote": "2. (Tính) Tốt, hay, ngon. ◎Như: “tiên mĩ” 鮮美 tươi ngon, “hoàn mĩ” 完美 hoàn hảo, “giá liêm vật mĩ” 價廉物美 giá rẻ hàng tốt."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7F8E.json",
+    "quote": "1. (Tính) Đẹp, xinh. ◎Như: “hoa mĩ” 華美 đẹp đẽ, “mạo mĩ” 貌美 mặt đẹp, “tha trường đắc thập phân điềm mĩ” 她長得十分甜美 cô ta mười phần xinh đẹp."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-7F8E.json",
+    "quote": "1. (Tính) Đẹp, xinh. ◎Như: “hoa mĩ” 華美 đẹp đẽ, “mạo mĩ” 貌美 mặt đẹp, “tha trường đắc thập phân điềm mĩ” 她長得十分甜美 cô ta mười phần xinh đẹp."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'BEAUTIFUL' extended to 'Beautiful; good' from his printed Vietnamese 'đẹp, tốt'.",
+   "needs family knowledge: When is Mỹ requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Beautiful",
+  "usage": {
+   "vi": "Chữ để khen cái đẹp, cái tốt.",
+   "en": "A word in praise of what is beautiful and good."
+  }
+ },
+ {
+  "id": "DT-61",
+  "meaning_vi": "Mạnh, khỏe, cứng rắn.",
+  "meaning_en": "Strong, powerful.",
+  "literal_en": "cường (strong)",
+  "tourist_explanation": "Cường means strong, firm and powerful.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) gives the sense 'cứng cỏi, không chịu khuất phục' (firm, unyielding) with the example quật cường 倔強 ('cứng cỏi, cương ngạnh': firm and unbending). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi nghĩa “cứng cỏi, không chịu khuất phục” với ví dụ quật cường 倔強 (cứng cỏi, cương ngạnh). Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5F37.json",
+    "quote": "3. (Tính) Cứng cỏi, không chịu khuất phục. ◎Như: “quật cường” 倔強 cứng cỏi, cương ngạnh."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "mạnh, khỏe, cứng rắn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5F37.json",
+    "quote": "cường (strong)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "STRONG, POWERFUL (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-5F37.json",
+    "quote": "cường (strong)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5F37.json",
+    "quote": "3. (Tính) Cứng cỏi, không chịu khuất phục. ◎Như: “quật cường” 倔強 cứng cỏi, cương ngạnh."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: When is Cường requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Strong",
+  "usage": {
+   "vi": "Lời chúc mạnh khỏe, vững vàng.",
+   "en": "A wish for strength and power."
+  }
+ },
+ {
+  "id": "DT-62",
+  "meaning_vi": "Hanh thông, yên vui, thời vận tốt.",
+  "meaning_en": "Great fortune; peaceful and happy.",
+  "literal_en": "thái (smooth, peaceful)",
+  "tourist_explanation": "Thái means great fortune: things going smoothly, in peace and happiness.",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) says that Thái is also the name of a hexagram (quẻ, a six-line symbol) of the Kinh Dịch (I Ching, the Book of Changes); a short popular-dictionary summary of the character adds that this hexagram symbolises good fortune ('vận tốt'). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn ghi Thái còn là tên một quẻ trong Kinh Dịch; phần tóm tắt trong từ điển phổ thông ghi quẻ này tượng trưng cho vận tốt. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6CF0.json",
+    "quote": "1. (Tính) Hanh thông, thuận lợi. ◎Như: “thái vận” 泰運 vận mệnh hanh thông."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "hanh thông, yên vui, thời vận tốt (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6CF0.json",
+    "quote": "2. (Tính) Yên vui, bình yên, thư thích. ◎Như: “quốc thái dân an” 國泰民安 nước hòa bình dân yên ổn."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "GREAT FORTUNE; PEACEFUL AND HAPPY (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6CF0.json",
+    "quote": "1. (Tính) Hanh thông, thuận lợi. ◎Như: “thái vận” 泰運 vận mệnh hanh thông."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6CF0.json",
+    "quote": "2. (Tính) Yên vui, bình yên, thư thích. ◎Như: “quốc thái dân an” 國泰民安 nước hòa bình dân yên ổn."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6CF0.json",
+    "quote": "6. (Danh) Tên một quẻ trong kinh Dịch 易."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6CF0.json",
+    "quote": "3. một quẻ trong Kinh Dịch tượng trưng cho vận tốt"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6CF0.json",
+    "quote": "② Hanh thông, thời vận tốt gọi là thái."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "needs family knowledge: When is Thái requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Great fortune",
+  "usage": {
+   "vi": "Lời chúc may mắn lớn, yên vui, thời vận tốt.",
+   "en": "A wish for great fortune, peace and happiness."
+  }
+ },
+ {
+  "id": "DT-63",
+  "meaning_vi": "Việc mừng, lễ mừng; chúc mừng.",
+  "meaning_en": "Celebration; to congratulate.",
+  "literal_en": "khánh (to celebrate, joyful event)",
+  "tourist_explanation": "Khánh means a joyful event or celebration, and to congratulate. The calligrapher glosses it as 'khánh mừng, việc mừng' (a joyful celebration, a happy occasion).",
+  "cultural_note": {
+   "en": "A Sino-Vietnamese dictionary of classical citations (Từ điển trích dẫn) also lists 'phúc' (blessing) as a sense, citing the Dịch Kinh (the Book of Changes): “Tích thiện chi gia, tất hữu dư khánh” ('nhà nào tích lũy điều lành thì tất có thừa phúc': a house that accumulates good deeds will have surplus blessings). This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển trích dẫn còn ghi nghĩa “phúc”, dẫn Dịch Kinh: “Tích thiện chi gia, tất hữu dư khánh” (nhà nào tích lũy điều lành thì tất có thừa phúc). Nhà thư pháp ghi chữ này là “khánh mừng, việc mừng”. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6176.json",
+    "quote": "1. (Danh) Việc mừng, lễ mừng. ◎Như: “quốc khánh” 國慶 lễ lớn quốc gia, “xưng khánh” 稱慶 chúc thọ. ◇Thủy hử truyện 水滸傳: “Văn tri sư phụ tân lai trụ thì, ngã môn lân xá nhai p"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "khánh mừng, việc mừng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6176.json",
+    "quote": "1. (Danh) Việc mừng, lễ mừng. ◎Như: “quốc khánh” 國慶 lễ lớn quốc gia, “xưng khánh” 稱慶 chúc thọ. ◇Thủy hử truyện 水滸傳: “Văn tri sư phụ tân lai trụ thì, ngã môn lân xá nhai p"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "quote": "CELEBRATION, TOCONGRATULATE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6176.json",
+    "quote": "1. (Danh) Việc mừng, lễ mừng. ◎Như: “quốc khánh” 國慶 lễ lớn quốc gia, “xưng khánh” 稱慶 chúc thọ. ◇Thủy hử truyện 水滸傳: “Văn tri sư phụ tân lai trụ thì, ngã môn lân xá nhai p"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6176.json",
+    "quote": "2. (Danh) Phúc. ◇Dịch Kinh 易經: “Tích thiện chi gia, tất hữu dư khánh” 積善之家, 必有餘慶 (Khôn quái 坤卦) Nhà nào tích lũy điều lành thì tất có thừa phúc (để đến đời sau)."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6176.json",
+    "quote": "5. (Động) Chúc mừng, làm lễ mừng. ◎Như: “khánh chúc” 慶祝 chúc mừng. ◇Lão Xá 老舍: “Kì lão thái gia thập yêu dã bất phạ, chỉ phạ khánh bất liễu bát thập đại thọ” 祁老太爺什么也不怕,  只怕慶不了八十大壽 (Tứ thế đồng đường 四世同堂, Đệ nhất hồi) Cụ Kì không sợ chi cả, chỉ sợ không được làm lễ mừng thượng thọ tám mươi tuổi."
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6176.json",
+    "quote": "5. (Động) Chúc mừng, làm lễ mừng. ◎Như: “khánh chúc” 慶祝 chúc mừng. ◇Lão Xá 老舍: “Kì lão thái gia thập yêu dã bất phạ, chỉ phạ khánh bất liễu bát thập đại thọ” 祁老太爺什么也不怕,  只怕慶不了八十大壽 (Tứ thế đồng đường 四世同堂, Đệ nhất hồi) Cụ Kì không sợ chi cả, chỉ sợ không được làm lễ mừng thượng thọ tám mươi tuổi."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed gloss 'khánh mừng, việc mừng' repeats the headword; rephrased as 'Việc mừng, lễ mừng; chúc mừng' (hvdic: 'Việc mừng, lễ mừng').",
+   "Printed English 'TOCONGRATULATE' has missing spaces; rendered as 'to congratulate'.",
+   "needs family knowledge: When is Khánh requested or displayed, and what did the family say about it?"
+  ],
+  "say_en": "Celebrate",
+  "usage": {
+   "vi": "Chữ nói về việc mừng, lời chúc mừng.",
+   "en": "A word for celebration and congratulations."
+  }
+ }
+]

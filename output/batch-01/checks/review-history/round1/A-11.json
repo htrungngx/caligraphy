@@ -1,0 +1,21 @@
+{
+ "id": "A-11",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "The cultural_note evidence cites the page-10 photo (1784890524002_…686a1e…jpg) for the quote 'A- KINH DOANH – THƯƠNG MẠI (page heading)', but page 10 has no heading at all (checked both printings: the new one starts with '10' and the older one with '8'). The heading is printed only on page 9. The claim itself is true, because entries 10–18 continue section A's numbering, but the citation points at a photo that does not contain the quoted text (rules 1 and 16).",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "Family-sense flag verified with refcache.py word: hvdic has no result and Wiktionary has no page (neither the Hán nor the quốc ngữ form).",
+  "evidence[cultural_note]": {
+   "field": "cultural_note",
+   "source": "catalog",
+   "ref": "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+   "quote": "A- KINH DOANH – THƯƠNG MẠI (printed section heading on page 9; page 10 continues the section's numbering 10–18)"
+  }
+ },
+ "checked_by": "opus"
+}

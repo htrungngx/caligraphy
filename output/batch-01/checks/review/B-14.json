@@ -1,0 +1,17 @@
+{
+ "id": "B-14",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 fix confirmed. meaning_en, literal_en and tourist_explanation now use the great wild goose sense, backed by Thiều Chửu's 'Hồng là con nhạn lớn' cited under literal_en. The swan reading is credited to the Nôm lookup. 'mòng' is no longer glossed as a wild duck. The flamingo question stays with the family in the needs-family flag, and the rewrite of 'PLAMINGO' is flagged with both versions.",
+  "tourist_explanation": "Style (rule 25): 'the Nôm lookup' means little to a visitor. Write 'the Vietnamese Nôm Preservation Foundation's Nôm lookup'.",
+  "evidence": "Optional: Trần Văn Chánh on the same hvdic 9D3B page gives '(động) Ngỗng trời, chim hồng' (wild goose). That is a second statement of the goose sense for literal_en. Note that Nguyễn Quốc Hùng gives 'Con vịt trời' (wild duck), so the dictionaries do differ, and the current hedge is right."
+ },
+ "checked_by": "opus"
+}

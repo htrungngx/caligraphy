@@ -1,0 +1,41 @@
+{
+  "id": "TN-18",
+  "chars": [
+    {
+      "order": 1,
+      "char": "以",
+      "codepoint": "U+4EE5",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "和",
+      "codepoint": "U+548C",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 3,
+      "char": "為",
+      "codepoint": "U+70BA",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "為 (丶丿 top), not 爲"
+    },
+    {
+      "order": 4,
+      "char": "貴",
+      "codepoint": "U+8CB4",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890522977_4177010543789007041_4177010543789007041_d7f2860c3ea9ad76ca0e779b0b077200.jpg"
+  ]
+}

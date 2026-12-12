@@ -1,0 +1,41 @@
+{
+ "id": "D-02",
+ "meaning_ok": false,
+ "meaning_issue": "(1) Rule 3: his gloss 'được đỗ khoa cử' is accurate, yet meaning_vi replaces it ('Thi đỗ, được ghi tên lên bảng (thời khoa cử)') with no flag quoting both versions. (2) Rule 1 and the character-level rule: meaning_en cites wiktionary/767B.json, a single-character entry for 登 ('(historical) to succeed in imperial examinations'), as support for the whole word. Drop it. Wiktionary w-767B-79D1 plus the catalog are enough. The hvdic word entry could also back meaning_en. Sense and character identity are correct.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "(1) The tourist_explanation says 'the words literally mean \"to rise onto the exam list\"'. That contradicts literal_en (ascend + examination), because 科 does not mean 'list'. 'Lên bảng' is hvdic's paraphrase of the word, not a literal reading. (2) Tiền Phong is generalised to 'before exams, many young people'. The source says young people about to sit the university entrance exam, on a street near Văn Miếu. (3) Viwiki's 'bảng vàng ghi danh là vinh hiển tột cùng' belongs to the palace examination (Thi Đình), the final level. The note applies it to successful candidates in general, which breaks rule 6 (keep each claim in its source's context). (4) A stale flag says vnphon gives kh no note. vnphon now adds the 'loch' note, so the flag no longer matches the output.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_vi": "Được đỗ khoa cử: thi đỗ, có tên trên bảng (thời khoa cử).",
+  "flags[+]": "Printed gloss 'được đỗ khoa cử' kept; added 'thi đỗ, có tên trên bảng' from hvdic ('Lên bảng thi đậu (thời đại khoa cử)').",
+  "flags[-]": "remove 'Pronunciation (vnphon): kh has no note...' (fixed by the 2026-12-11 amendment)",
+  "evidence[-]": "meaning_en wiktionary reference/wiktionary/parsed/767B.json (character level)",
+  "tourist_explanation": "A wish to pass one's exams. The characters mean 'to ascend' (đăng) and 'examination' (khoa). Under the old civil-service examinations (khoa cử), the names of successful candidates were posted on a list.",
+  "cultural_note.en": "A 2011 report in the newspaper Tiền Phong says that young people about to sit the university entrance exam asked the ông đồ (traditional calligraphy scholars) on a street near the Temple of Literature (Văn Miếu) in Hanoi for Đăng khoa. Under the old civil-service examinations (khoa cử), after the king graded the palace examination (Thi Đình), the final level, having one's name on the 'golden board' (bảng vàng) was the highest honour.",
+  "cultural_note.vi": "Một bài báo Tiền Phong năm 2011 cho biết các bạn trẻ sắp thi tuyển sinh đại học đến con phố gần Văn Miếu (Hà Nội) xin ông đồ chữ Đăng khoa. Thời khoa cử, ở kỳ thi Đình, sau khi vua chấm bài, được ghi danh trên bảng vàng là niềm vinh hiển tột cùng.",
+  "evidence[+]": [
+   {
+    "field": "cultural_note",
+    "source": "web:tienphong",
+    "ref": "reference/web/tienphong-si-tu-xin-chu-2011-review.md",
+    "quote": "Khách hàng chủ yếu là các bạn trẻ, sẽ tham gia kì thi tuyển sinh đại học."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:viwiki",
+    "ref": "reference/web/viwiki-khoa-cu-viet-nam-review.md",
+    "quote": "Sau khi vua chấm bài, học vị của các sĩ tử được quyết định và bảng vàng ghi danh là vinh hiển tột cùng."
+   },
+   {
+    "field": "tourist_explanation",
+    "source": "web:viwiki",
+    "ref": "reference/web/viwiki-khoa-cu-viet-nam-review.md",
+    "quote": "Dân chúng xem bảng yết danh những người thi đỗ kỳ thi Hương năm 1897"
+   }
+  ]
+ },
+ "checked_by": "opus"
+}

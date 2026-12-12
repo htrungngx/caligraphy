@@ -1,0 +1,21 @@
+{
+ "id": "DT-04",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence (add)": {
+   "field": "cultural_note",
+   "source": "hvdic",
+   "ref": "reference/hvdic/parsed/w-5EB7.json",
+   "quote": "① Yên, như khang kiện 康健 yên mạnh"
+  },
+  "note": "The khang kiện claim in cultural_note has no quoted evidence item; add it. 'khang trang' in modern Vietnamese means spacious and well-kept; the 'street' sense is the dictionary's, so keep the attribution."
+ },
+ "checked_by": "opus"
+}

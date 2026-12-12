@@ -1,0 +1,237 @@
+{
+ "page_id": "cat-01",
+ "pass": "A",
+ "images_used": [
+  "1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Phúc",
+   "gloss_vi": "những sự tốt lành,số may",
+   "english_printed": "HAPPINESS",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": "⿰礻畐",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    220,
+    240,
+    120,
+    125
+   ],
+   "notes": null
+  },
+  {
+   "number": 2,
+   "reading": "Lộc",
+   "gloss_vi": "phúc, tốt lành, bổng lộc",
+   "english_printed": "FORTUNATE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "祿",
+     "codepoint": "U+797F",
+     "components": "⿰礻录",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    465,
+    240,
+    115,
+    130
+   ],
+   "notes": null
+  },
+  {
+   "number": 3,
+   "reading": "Thọ",
+   "gloss_vi": "lâu dài, sống lâu",
+   "english_printed": "LONGEVITY",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "壽",
+     "codepoint": "U+58FD",
+     "components": "⿱⿻士𡭔⿱工口寸",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    710,
+    255,
+    115,
+    115
+   ],
+   "notes": null
+  },
+  {
+   "number": 4,
+   "reading": "Khang",
+   "gloss_vi": "mạnh khỏe",
+   "english_printed": "GOOD HEALTH",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "康",
+     "codepoint": "U+5EB7",
+     "components": "⿸广隶",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    215,
+    545,
+    120,
+    125
+   ],
+   "notes": null
+  },
+  {
+   "number": 5,
+   "reading": "Ninh",
+   "gloss_vi": "yên ổn",
+   "english_printed": "SAFE AND SOUND",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "寧",
+     "codepoint": "U+5BE7",
+     "components": "⿱宀⿱心丁",
+     "confidence": "medium",
+     "candidates": [
+      "U+5BD5"
+     ],
+     "note": "form with 心 compressed; could be 寧 variant"
+    }
+   ],
+   "box": [
+    470,
+    545,
+    100,
+    120
+   ],
+   "notes": null
+  },
+  {
+   "number": 6,
+   "reading": "Đức",
+   "gloss_vi": "phẩm hạnh, đạo đức",
+   "english_printed": "MORALITY (VIRTUOUS)",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "德",
+     "codepoint": "U+5FB7",
+     "components": "⿰彳⿱十⿱罒⿱一心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    705,
+    545,
+    115,
+    120
+   ],
+   "notes": null
+  },
+  {
+   "number": 7,
+   "reading": "Phú",
+   "gloss_vi": "giàu có của cải,tiền bạc",
+   "english_printed": "RICH (WEALTH)",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "富",
+     "codepoint": "U+5BCC",
+     "components": "⿱宀畐",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    210,
+    865,
+    100,
+    130
+   ],
+   "notes": null
+  },
+  {
+   "number": 8,
+   "reading": "Quý",
+   "gloss_vi": "người được tôn kính, coi trọng, địa vị sang trọng",
+   "english_printed": "LUXURIOUS (NOBLE)",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "貴",
+     "codepoint": "U+8CB4",
+     "components": "⿱𠁧貝",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    455,
+    870,
+    115,
+    135
+   ],
+   "notes": null
+  },
+  {
+   "number": 9,
+   "reading": "An",
+   "gloss_vi": "ổn định, yên ổn",
+   "english_printed": "TRANQUILLITY; PEACEFUL(SAFE)",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "安",
+     "codepoint": "U+5B89",
+     "components": "⿱宀女",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    710,
+    895,
+    120,
+    115
+   ],
+   "notes": null
+  }
+ ]
+}

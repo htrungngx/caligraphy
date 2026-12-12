@@ -1,0 +1,665 @@
+[
+ {
+  "id": "A-19",
+  "meaning_vi": "Thuận lợi, phát đạt.",
+  "meaning_en": "Favorable and prosperous.",
+  "literal_en": "thuận (smooth, convenient) + phát (to prosper)",
+  "tourist_explanation": "A word for things going smoothly and prospering: thuận is smooth and convenient, and phát is to prosper.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. Among the words the Vietnamese Nôm Preservation Foundation's Nôm lookup lists, 順 (thuận) appears in thuận lợi and thuận tiện (advantage; convenient), and 發 (phát) in phát tài (to prosper).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Trong các từ mà công cụ tra cứu chữ Nôm của Quỹ Bảo tồn Di sản Nôm Việt Nam ghi, 順 (thuận) có trong thuận lợi, thuận tiện, và 發 (phát) có trong phát tài."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "Làm ăn thuận(?) lợi(?) (printed Vietnamese gloss, partly obscured by glare)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "FAVORABLE(?) AND PROSPEROUS (printed English, partly obscured by glare)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9806.json",
+    "quote": "1. suôn sẻ"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9806.json",
+    "quote": "thuận lòng; thuận lợi; thuận tiện; hoà thuận | to consent (to something); advantage; convenient; to live in peace"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/767C.json",
+    "quote": "phát tài, phát ngôn, phân phát; bách phát bách trúng (trăm phát trăm trúng) | to prosper, to speak, to distribute; a hundred bull's eyes"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/9806.json",
+    "quote": "thuận lòng; thuận lợi; thuận tiện; hoà thuận | to consent (to something); advantage; convenient; to live in peace"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/767C.json",
+    "quote": "phát tài, phát ngôn, phân phát; bách phát bách trúng (trăm phát trăm trúng) | to prosper, to speak, to distribute; a hundred bull's eyes"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_vi: the gloss under the glare was read as 'Làm ăn thuận(?) lợi(?)' (an earlier reading of the same line gave 'Lớn ơn thuận lợi'); only 'thuận lợi' is kept, and 'phát đạt' follows the printed English 'FAVORABLE(?) AND PROSPEROUS'.",
+   "family sense: compound 順發 (thuận phát) not attested: no hvdic word page and no Wiktionary page for the Hán form or the quốc ngữ form.",
+   "needs family knowledge: Who asks for 順發 (Thuận phát), and on what occasions is it written?"
+  ],
+  "say_en": "Smooth sailing",
+  "usage": {
+   "vi": "Lời chúc việc làm ăn thuận lợi, phát đạt.",
+   "en": "A wish for a business to go smoothly and prosper."
+  }
+ },
+ {
+  "id": "A-20",
+  "meaning_vi": "Mọi việc đều thuận lợi.",
+  "meaning_en": "Everything goes smoothly.",
+  "literal_en": "hanh (smoothly progressing) + thông (to go through)",
+  "tourist_explanation": "Everything goes smoothly. On one of his hand-brushed pages the calligrapher groups it with characters for luck in exams.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) defines 亨 (hanh) as 'thông suốt, thuận lợi' (unobstructed, favorable) and gives the example 時運亨通 (thời vận hanh thông), which it explains as fortune that is prosperous and flowing smoothly.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn giải nghĩa 亨 (hanh) là 'thông suốt, thuận lợi' và nêu ví dụ 時運亨通 (thời vận hanh thông), giải thích là thời vận thịnh đạt, trôi chảy."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "Mọi(?) việc(?) đều(?) thuận(?) lợi(?) (printed Vietnamese gloss, partly obscured by glare)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-hanh_th%C3%B4ng.json",
+    "quote": "easy, flowing"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "EVERYTHINGS(?) GOES SMOOTHLY(?) (printed English, partly obscured by glare)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-hanh_th%C3%B4ng.json",
+    "quote": "easy, flowing"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/4EA8.json",
+    "quote": "(Tính) Thông suốt, thuận lợi."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/4EA8.json",
+    "quote": "thời vận hanh thông” 時運亨通 thời vận thịnh đạt, trôi chảy"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/4EA8.json",
+    "quote": "hanh ((literary, or in compounds) smoothly progressing; prosperous)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/901A.json",
+    "quote": "thông (to go through; to pass through)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/4EA8.json",
+    "quote": "hanh ((literary, or in compounds) smoothly progressing; prosperous)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/901A.json",
+    "quote": "thông (to go through; to pass through)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890522739_4177010543789007041_4177010543789007041_cd36ea0e844e908e1ee0f31373b048e5.jpg",
+    "quote": "SMOOTM (handwritten English caption); Chữ cầu may mắn cho thi cử (printed Vietnamese note)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/4EA8.json",
+    "quote": "thời vận hanh thông” 時運亨通 thời vận thịnh đạt, trôi chảy"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_en: the handwritten caption on his brush page reads 'SMOOTM'; read as 'SMOOTH' and used only as context in tourist_explanation.",
+   "needs family knowledge: Beyond the brush page that groups 亨通 (Hanh thông) with luck in exams, who asks for it, and on what occasions is it written?"
+  ],
+  "say_en": "Smooth sailing",
+  "usage": {
+   "vi": "Lời chúc mọi việc làm ăn đều suôn sẻ.",
+   "en": "A wish that all one's work and business go smoothly."
+  }
+ },
+ {
+  "id": "A-21",
+  "meaning_vi": "Vẻ vang, rực rỡ.",
+  "meaning_en": "Glorious; brilliant.",
+  "literal_en": "hiển (glorious, conspicuous) + hách (brilliant, dazzling)",
+  "tourist_explanation": "A word of brilliant glory: hiển is glorious or conspicuous, hách is brilliant or dazzling, and the dictionaries read the pair as splendid and widely renowned.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Vietnamese Nôm Preservation Foundation's Nôm lookup lists the word hiển hách under both characters, glossed 'brilliant, glorious'. The Nguyễn Quốc Hùng dictionary explains it as glorious, with a name heard everywhere, and brilliant.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Công cụ tra cứu chữ Nôm của Quỹ Bảo tồn Di sản Nôm Việt Nam ghi từ hiển hách ở cả hai chữ, nghĩa tiếng Anh là 'rực rỡ, vẻ vang'. Từ điển Nguyễn Quốc Hùng giải nghĩa là vẻ vang, đâu cũng nghe danh, rực rỡ."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "Hiển đạt(?), vẻ vang chói(?) lọi(?) (printed Vietnamese gloss, partly obscured by glare)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-986F-8D6B.json",
+    "quote": "Vẻ vang, đâu cũng nghe danh — Rực rỡ."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "GLORIOUS(?); BRILLIANT(?) (printed English, partly obscured by glare)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-hi%E1%BB%83n_h%C3%A1ch.json",
+    "quote": "brilliant; glorious; splendid"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/986F.json",
+    "quote": "1. rõ rệt\n2. vẻ vang"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/8D6B.json",
+    "quote": "2. (Tính) Sáng rõ, chói lọi."
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/8D6B.json",
+    "quote": "hiển hách | brilliant, glorious"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/986F.json",
+    "quote": "hiển đạt, hiển hách; hiển linh; hiển nhiên | to  make one's way in life, glorious; to turn out be awe-inspiringly poweful"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/8D6B.json",
+    "quote": "hiển hách | brilliant, glorious"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-986F-8D6B.json",
+    "quote": "Vẻ vang, đâu cũng nghe danh — Rực rỡ."
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_vi rewritten: the glare-covered printed gloss reads 'Hiển đạt(?), vẻ vang chói(?) lọi(?)' (an earlier reading gave 'Hiển đạt, và vững chắc lợi'); the output uses 'Vẻ vang, rực rỡ', the sense given by the Nguyễn Quốc Hùng dictionary for the compound.",
+   "needs-human: glare covers the top row of the page; the gloss and the English 'GLORIOUS(?); BRILLIANT(?)' carry question marks. Please check them against the physical sheet.",
+   "needs family knowledge: Who asks for 顯赫 (Hiển hách), and on what occasions is it written?",
+   "meaning_vi/cultural_note: the Vietnamese Nôm Preservation Foundation row for 顯 is quoted in evidence exactly as printed there, including its typos ('to  make one's way in life', 'poweful'); the note uses only the hiển hách part."
+  ],
+  "say_en": "Glory",
+  "usage": {
+   "vi": "Lời chúc vẻ vang, rực rỡ cho sự nghiệp.",
+   "en": "A wish for a glorious, brilliant career."
+  }
+ },
+ {
+  "id": "A-22",
+  "meaning_vi": "Phát đạt, giàu có.",
+  "meaning_en": "Prosperity.",
+  "literal_en": "hưng (prosperous) + long (prosperous)",
+  "tourist_explanation": "Prosperity, said twice over: hưng and long each mean prosperous or flourishing.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) gives 興隆 (hưng long) as an example under 隆 (long), where it defines the character as 'hưng thịnh, hưng khởi' (flourishing, rising).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn nêu 興隆 (hưng long) làm ví dụ ở chữ 隆 (long), giải nghĩa là 'hưng thịnh, hưng khởi'."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "Phát đạt, giàu có (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8208-9686.json",
+    "quote": "Giàu có thịnh vượng."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "PROSPERITY (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8208-9686.json",
+    "quote": "Giàu có thịnh vượng."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9686.json",
+    "quote": "(Tính) Hưng thịnh, hưng khởi. ◎Như: “hưng long” 興隆"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/8208.json",
+    "quote": "hưng thịnh, hưng vong; phục hưng | prosperous; to restore to former prosperity"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/9686.json",
+    "quote": "Prosperous/Prosperity"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Good business",
+  "usage": {
+   "vi": "Lời chúc làm ăn phát đạt, giàu có.",
+   "en": "A wish for a business to prosper and grow rich."
+  }
+ },
+ {
+  "id": "A-23",
+  "meaning_vi": "Lớn mạnh, thịnh vượng.",
+  "meaning_en": "Prosperity; growing strong and thriving.",
+  "literal_en": "cường (strong) + thịnh (thriving)",
+  "tourist_explanation": "Growing strong and thriving: cường means strong and thịnh means thriving.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Vietnamese Nôm Preservation Foundation's Nôm lookup lists 盛 (thịnh) with the words 'cường thịnh; phồn thịnh', glossed 'prosperity; flourishing'.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Công cụ tra cứu chữ Nôm của Quỹ Bảo tồn Di sản Nôm Việt Nam ghi 盛 (thịnh) với các từ cường thịnh, phồn thịnh (nghĩa tiếng Anh: thịnh vượng; hưng thịnh)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "Lớn mạnh, thịnh vượng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "PROSVERITY (printed English, misspelt)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/76DB.json",
+    "quote": "cường thịnh; phồn thịnh | prosperity; flourishing"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5F37.json",
+    "quote": "cường (strong)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/76DB.json",
+    "quote": "prosperous; thriving; flourishing"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_en: printed 'PROSVERITY' is read as 'PROSPERITY' (a typo for his word); 'growing strong and thriving' is added from his printed Vietnamese gloss 'Lớn mạnh, thịnh vượng'.",
+   "family sense: no word page for 強盛 or 强盛 in hvdic or Wiktionary; the Vietnamese Nôm Preservation Foundation's Nôm lookup lists the word cường thịnh under 盛 (glossed \"prosperity\"), a character-level row that cannot support the meaning fields.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Good business",
+  "usage": {
+   "vi": "Lời chúc làm ăn lớn mạnh, thịnh vượng.",
+   "en": "A wish for a business to grow strong and thrive."
+  }
+ },
+ {
+  "id": "A-24",
+  "meaning_vi": "Vui với nghề nghiệp.",
+  "meaning_en": "Happiness in one's profession.",
+  "literal_en": "lạc (joyful) + nghiệp (trade, profession)",
+  "tourist_explanation": "Happiness in one's work: lạc is joyful, nghiệp is a trade or profession, so the phrase speaks of taking joy in one's livelihood.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The character 樂 has two readings; Thiều Chửu's dictionary lists 'nhạc' (music) first and then 'một âm là lạc: vui, thích' (another reading is lạc: joyful, fond of). The Vietnamese Nôm Preservation Foundation's Nôm lookup glosses 業 (nghiệp) as 'career, life-work'.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Chữ 樂 có hai âm; từ điển Thiều Chửu ghi âm nhạc (âm nhạc) trước, rồi 'một âm là lạc: vui, thích'. Công cụ tra cứu chữ Nôm của Quỹ Bảo tồn Di sản Nôm Việt Nam giải nghĩa 業 (nghiệp) là sự nghiệp (career, life-work)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "Vui với nghề nghiệp (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6A02-696D.json",
+    "quote": "Vui với công việc làm ăn hàng ngày."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "MADPINESS IN PROPESSION (printed English, misspelt)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6A02-696D.json",
+    "quote": "Vui với công việc làm ăn hàng ngày."
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/696D.json",
+    "quote": "sự nghiệp | career, life-work"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6A02.json",
+    "quote": "Một âm là “lạc”. (Tính) Vui, thích."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/696D.json",
+    "quote": "nghiệp (trade; profession; (Buddhism) karma)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/696D.json",
+    "quote": "nghiệp (trade; profession; (Buddhism) karma)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6A02.json",
+    "quote": "① Nhạc, ngũ âm bát thanh đều gọi là âm nhạc cả.\n② Một âm là lạc. Vui, thích."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "meaning_en: printed 'MADPINESS IN PROPESSION' is read as 'HAPPINESS IN PROFESSION' (typos for his words); the output adds 'one's' for natural English.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Happy work",
+  "usage": {
+   "vi": "Lời chúc vui với nghề nghiệp của mình.",
+   "en": "A wish to be happy in one's profession."
+  }
+ },
+ {
+  "id": "A-25",
+  "meaning_vi": "Cơ hội thuận lợi.",
+  "meaning_en": "Opportunity; a favorable moment.",
+  "literal_en": "thời (time) + cơ (chance)",
+  "tourist_explanation": "A word for the right moment: thời is time or moment, cơ is chance, and the dictionary describes a lucky chance that arrives just when it is needed.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Nguyễn Quốc Hùng dictionary defines the word as 'Cái dịp may đưa tới đúng lúc' (a lucky chance that arrives at just the right time).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển Nguyễn Quốc Hùng giải nghĩa từ này là 'Cái dịp may đưa tới đúng lúc'."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "Cơ hội thuận lợi (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6642-6A5F.json",
+    "quote": "Cái dịp may đưa tới đúng lúc."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "OPPORTUNITY ...(?) (printed English; the second line is cut off by the photo edge)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%E1%BB%9Di_c%C6%A1.json",
+    "quote": "opportunity (for doing something); chance"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6642-6A5F.json",
+    "quote": "Cái dịp may đưa tới đúng lúc."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6642.json",
+    "quote": "1. lúc 2. thời gian"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/6A5F.json",
+    "quote": "cơ hội; chuyên cơ; động cơ; vô cơ | chance; special aircraft; engine; inorganic"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "needs-human: the printed English runs onto a second line that is cut off at the bottom of the photo; meaning_en uses the visible 'OPPORTUNITY', the Vietnamese gloss and the dictionaries. Please read the second line on the physical sheet.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Chance",
+  "usage": {
+   "vi": "Lời chúc gặp thời cơ thuận lợi trong làm ăn.",
+   "en": "A wish to meet a favourable moment in one's business."
+  }
+ },
+ {
+  "id": "A-26",
+  "meaning_vi": "Dấy lên sự nghiệp của mình.",
+  "meaning_en": "Starting one's career.",
+  "literal_en": "khởi (to start) + nghiệp (trade, profession)",
+  "tourist_explanation": "Starting one's career: khởi means to start and nghiệp means a trade or profession. English Wiktionary also lists a modern sense of the word, 'startup company'.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. English Wiktionary lists the word with two senses: 'to start up a career' and 'startup company'.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Wiktionary tiếng Anh ghi từ này với hai nghĩa: bắt đầu sự nghiệp ('to start up a career') và công ty khởi nghiệp ('startup company')."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "Dấy lên sự nghiệpcủa mình (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-kh%E1%BB%9Fi_nghi%E1%BB%87p.json",
+    "quote": "to start up a career"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "STATINH CAREER (printed English, misspelt)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-kh%E1%BB%9Fi_nghi%E1%BB%87p.json",
+    "quote": "to start up a career"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-kh%E1%BB%9Fi_nghi%E1%BB%87p.json",
+    "quote": "startup company"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/8D77.json",
+    "quote": "To start something"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/696D.json",
+    "quote": "nghiệp (trade; profession; (Buddhism) karma)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/8D77.json",
+    "quote": "To start something"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/696D.json",
+    "quote": "nghiệp (trade; profession; (Buddhism) karma)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "meaning_en: printed 'STATINH CAREER' is read as 'STARTING CAREER' (a typo for his word); the output writes 'Starting one's career' for natural English. meaning_vi: the printed 'Dấy lên sự nghiệpcủa mình' is written with the missing space restored.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "New start",
+  "usage": {
+   "vi": "Lời chúc cho người mới bắt đầu gây dựng sự nghiệp.",
+   "en": "A wish for someone starting out on a new career or business."
+  }
+ },
+ {
+  "id": "A-27",
+  "meaning_vi": "Dịp may, thời cơ thuận lợi đến đúng lúc.",
+  "meaning_en": "Opportunity.",
+  "literal_en": "cơ (chance) + hội (occasion, opportunity)",
+  "tourist_explanation": "Opportunity. In this catalog the calligrapher glosses it 'Thời may hội nhập' (his words: 'lucky time' and 'integration'), while the dictionaries give a fitting chance: cơ is chance and hội is occasion.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of literary quotations) gives several senses for 機會, including the crucial point, as in a passage from the Tam quốc chí (Records of the Three Kingdoms) where 'tồn vong chi cơ hội' means the crucial point between survival and loss; and, separately, 'Dịp, thời cơ thích đáng' (a fitting chance or opportunity).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn nêu nhiều nghĩa của 機會, trong đó có nghĩa then chốt, chỗ trọng yếu nhất, như trong một đoạn Tam quốc chí có cụm 'tồn vong chi cơ hội' (then chốt của sự còn mất); và một nghĩa khác riêng là 'Dịp, thời cơ thích đáng'."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "Thời may hội nhập (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6A5F-6703.json",
+    "quote": "Dịp, thời cơ thích đáng."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784889344859_4177010543789007041_4177010543789007041_1646c58b410bcfb5c3e8c9ccc5121b26.jpg",
+    "quote": "OPPORTUNITY (printed English; the bottom of the text may be cut off by the photo edge)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-c%C6%A1_h%E1%BB%99i.json",
+    "quote": "opportunity"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/6A5F.json",
+    "quote": "cơ hội; chuyên cơ; động cơ; vô cơ | chance; special aircraft; engine; inorganic"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6703.json",
+    "quote": "3. (Danh) Thời cơ, dịp. ◎Như: “ki hội” 機會 cơ hội"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6A5F-6703.json",
+    "quote": "1. Then chốt, chỗ trọng yếu nhất. ◇Tam quốc chí 三國志: “Hán Trung tắc Ích Châu yết hầu, tồn vong chi cơ hội"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6A5F-6703.json",
+    "quote": "2. Dịp, thời cơ thích đáng."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "meaning_vi rewritten: printed 'Thời may hội nhập' vs 'Dịp may, thời cơ thuận lợi đến đúng lúc'; 'hội nhập' (to integrate) is not a sense of the word in hvdic or Wiktionary.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Chance",
+  "usage": {
+   "vi": "Lời chúc gặp dịp may đến đúng lúc trong làm ăn.",
+   "en": "A wish for a lucky chance to arrive at the right moment."
+  }
+ }
+]

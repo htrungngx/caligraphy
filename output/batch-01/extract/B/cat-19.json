@@ -1,0 +1,321 @@
+{
+  "page_id": "cat-19",
+  "pass": "B",
+  "images_used": [
+    "1784890523296_4177010543789007041_4177010543789007041_e29eb96178f703256b6b55ae83c00a21.jpg",
+    "1784889343165_4177010543789007041_4177010543789007041_71e17c8e3c672aa2283835a4739a0427.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 19,
+      "reading": "Đức hạnh",
+      "gloss_vi": "đức hạnh nết na",
+      "english_printed": "RIGHTEOUSNESS AND CHARACTER",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "德",
+          "codepoint": "U+5FB7",
+          "components": "⿰彳⿱⿱十罒⿱一心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "行",
+          "codepoint": "U+884C",
+          "components": "⿰彳亍",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        200,
+        170,
+        90,
+        170
+      ],
+      "notes": "Vertical, read top to bottom: 德 (đức) 行 (hạnh)."
+    },
+    {
+      "number": 20,
+      "reading": "Ngoan ngoãn",
+      "gloss_vi": null,
+      "english_printed": "OBEDIENT, DOCILE, WELL - BEHAED",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "頑",
+          "codepoint": "U+9811",
+          "components": "⿰元頁",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "阮",
+          "codepoint": "U+962E",
+          "components": "⿰阝元",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Shape clearly ⿰阝元 = 阮 (normally read nguyễn); used here for 'ngoãn'. Left could conceivably be a variant of another radical, but looks like 阝."
+        }
+      ],
+      "box": [
+        440,
+        160,
+        85,
+        170
+      ],
+      "notes": "Vertical, read top to bottom: 頑 (ngoan) 阮 (ngoãn). No gloss line printed."
+    },
+    {
+      "number": 21,
+      "reading": "Trí tuệ",
+      "gloss_vi": "thông minh hiểu rộng",
+      "english_printed": "WISDOM",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "智",
+          "codepoint": "U+667A",
+          "components": "⿱知日",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "慧",
+          "codepoint": "U+6167",
+          "components": "⿱⿱彗心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        675,
+        175,
+        90,
+        175
+      ],
+      "notes": "Vertical, read top to bottom: 智 (trí) 慧 (tuệ)."
+    },
+    {
+      "number": 22,
+      "reading": "Đức độ",
+      "gloss_vi": "có đức và độ lượng",
+      "english_printed": "RIGTH EOLISNESS AND GENEROSITY",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "德",
+          "codepoint": "U+5FB7",
+          "components": "⿰彳⿱⿱十罒⿱一心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "度",
+          "codepoint": "U+5EA6",
+          "components": "⿸广⿱廿又",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        200,
+        475,
+        90,
+        180
+      ],
+      "notes": "Vertical, read top to bottom: 德 (đức) 度 (độ)."
+    },
+    {
+      "number": 23,
+      "reading": "Cần cù",
+      "gloss_vi": "chăm chỉ, siêng năng",
+      "english_printed": "LABORIOUS; INDUSTRIOUS",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "勤",
+          "codepoint": "U+52E4",
+          "components": "⿰堇力",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "劬",
+          "codepoint": "U+52AC",
+          "components": "⿰句力",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Cursive-ish; left looks like 句 (勹 enclosing 口), right 力."
+        }
+      ],
+      "box": [
+        440,
+        490,
+        85,
+        165
+      ],
+      "notes": "Vertical, read top to bottom: 勤 (cần) 劬 (cù)."
+    },
+    {
+      "number": 24,
+      "reading": "Thông minh",
+      "gloss_vi": null,
+      "english_printed": "INTELLIGENT",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "聰",
+          "codepoint": "U+8070",
+          "components": "⿰耳⿱囪心",
+          "confidence": "medium",
+          "candidates": [
+            "聡 U+8061"
+          ],
+          "note": "Upper right appears as a box (囪) rather than 公, so 聰."
+        },
+        {
+          "order": 2,
+          "char": "明",
+          "codepoint": "U+660E",
+          "components": "⿰日月",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        680,
+        480,
+        95,
+        180
+      ],
+      "notes": "Vertical, read top to bottom: 聰 (thông) 明 (minh). No gloss line printed."
+    },
+    {
+      "number": 25,
+      "reading": "Gia giáo",
+      "gloss_vi": "nhà có giáo dục tốt",
+      "english_printed": "GOOD PAMILY EDUCATION",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "家",
+          "codepoint": "U+5BB6",
+          "components": "⿱宀豕",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "教",
+          "codepoint": "U+6559",
+          "components": "⿰孝攵",
+          "confidence": "medium",
+          "candidates": [
+            "敎 U+654E"
+          ],
+          "note": "Brush form: left is 耂 over a 子-like stroke group, right 攵; could be encoded as 敎 variant."
+        }
+      ],
+      "box": [
+        175,
+        800,
+        100,
+        215
+      ],
+      "notes": "Vertical, read top to bottom: 家 (gia) 教 (giáo)."
+    },
+    {
+      "number": 26,
+      "reading": "Phúc hậu",
+      "gloss_vi": "có phúc dày",
+      "english_printed": "LONGTERM FOR TUNE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "福",
+          "codepoint": "U+798F",
+          "components": "⿰礻畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "厚",
+          "codepoint": "U+539A",
+          "components": "⿸厂㫗",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        440,
+        805,
+        95,
+        205
+      ],
+      "notes": "Vertical, read top to bottom: 福 (phúc) 厚 (hậu)."
+    },
+    {
+      "number": 27,
+      "reading": "Khả ái",
+      "gloss_vi": "con người đáng yêu",
+      "english_printed": "LOVEABLE",
+      "layout": "vertical",
+      "chars": [
+        {
+          "order": 1,
+          "char": "可",
+          "codepoint": "U+53EF",
+          "components": "⿹丁口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "愛",
+          "codepoint": "U+611B",
+          "components": "⿱爫⿱冖⿱心夊",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Brush form, cursive lower part; overall shape matches 愛."
+        }
+      ],
+      "box": [
+        700,
+        810,
+        90,
+        200
+      ],
+      "notes": "Vertical, read top to bottom: 可 (khả) 愛 (ái)."
+    }
+  ]
+}

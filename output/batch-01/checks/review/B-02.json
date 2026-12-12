@@ -1,0 +1,15 @@
+{
+ "id": "B-02",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "The Sử Kí attribution checks out: the line is from the Annals of Qin Shi Huang in Records of the Grand Historian, and 'appears in' is correctly scoped. 'CONTENTHENT' is flagged correctly."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "DT-40",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Mistranslated list. Thiều Chửu's 'mừng, giận, thương, sợ, yêu, ghét, muốn' is the classical seven feelings 喜怒哀懼愛惡欲, where thương renders 哀 'sorrow, grief', not 'love'. The draft gives 'joy, anger, love, fear, affection, hatred and desire', which loses sorrow and lists love twice. That is a homonym error on the modern sense of thương.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "The Thiều Chửu dictionary (on hvdic.thivien.net) says that joy, anger, sorrow, fear, love, hatred and desire are together called the seven feelings (thất tình). This is a single Hán (Sino-Vietnamese) character.",
+  "tourist_explanation": "Tình means love, feeling and warm affection."
+ },
+ "checked_by": "opus"
+}

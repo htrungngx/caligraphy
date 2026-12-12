@@ -1,0 +1,15 @@
+{
+ "id": "DT-63",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence_note": "'to congratulate' rests on the catalog only as cited; add hvdic sense 5 '5. (Động) Chúc mừng, làm lễ mừng. ◎Như: “khánh chúc” 慶祝 chúc mừng.' under meaning_en and meaning_vi."
+ },
+ "checked_by": "opus"
+}

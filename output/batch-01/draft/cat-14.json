@@ -1,0 +1,694 @@
+[
+ {
+  "id": "B-19",
+  "meaning_vi": "Phúc đến nhà.",
+  "meaning_en": "Happiness comes; good fortune arrives.",
+  "literal_en": "phúc (good fortune) + đáo (to arrive)",
+  "tourist_explanation": "Phúc Đáo means that good fortune arrives: 福 (phúc) is good fortune, and 到 (đáo) is to arrive.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. Wiktionary glosses 福 (phúc) as 'good fortune; good luck; happiness'; the Từ điển trích dẫn (a Sino-Vietnamese dictionary of classical citations) defines 到 (đáo) as 'Đến nơi' (to arrive) and gives the example 到家 (đáo gia), 'về đến nhà' (to arrive home).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Wiktionary giải nghĩa 福 (phúc) là phúc, may mắn, hạnh phúc; Từ điển trích dẫn giải nghĩa 到 (đáo) là 'Đến nơi' và nêu ví dụ 到家 (đáo gia), 'về đến nhà'."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "Phúc đến nhà (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "HAPPINESS COMES (printed English)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5230.json",
+    "quote": "(Động) Đến nơi. ◎Như: “đáo gia” 到家 về đến nhà."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5230.json",
+    "quote": "1. (Động) Đến nơi."
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_en: his printed 'HAPPINESS COMES' is kept first; 'good fortune arrives' is added from the senses of 福 and 到.",
+   "family sense: compound not attested in hvdic (no result for 福到); no Wiktionary page for 福到 or 'phúc đáo'; meaning follows his gloss 'Phúc đến nhà' and the senses of the characters (福 good fortune, 到 arrive).",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Happiness",
+  "usage": {
+   "vi": "Lời chúc phúc đến nhà.",
+   "en": "A wish for happiness and blessing to come to the house."
+  }
+ },
+ {
+  "id": "B-20",
+  "meaning_vi": "Nhiều phúc đến.",
+  "meaning_en": "Very fortunate; blessed with much good fortune.",
+  "literal_en": "đa (many) + phúc (good fortune)",
+  "tourist_explanation": "Đa Phúc means very fortunate, blessed with much good fortune: 多 (đa) is many or much, and 福 (phúc) is good fortune.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. Wiktionary glosses 福 (phúc) as 'good fortune; good luck; happiness'; Thiều Chửu's dictionary defines 多 (đa) as 'Nhiều' (many, much).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Wiktionary giải nghĩa 福 (phúc) là phúc, may mắn, hạnh phúc; từ điển Thiều Chửu giải nghĩa 多 (đa) là 'Nhiều'."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "nhiều Phúc đến (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "VERY FOR TUNATE (printed English, split across the line)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/591A.json",
+    "quote": "① Nhiều."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/591A.json",
+    "quote": "① Nhiều."
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_en: printed 'VERY FOR TUNATE' is read as 'very fortunate'; 'blessed with much good fortune' follows the printed Vietnamese gloss 'nhiều Phúc đến'.",
+   "family sense: compound not attested in hvdic (no result for 多福); no Wiktionary page for 多福 or 'đa phúc'; meaning follows his gloss 'nhiều Phúc đến' and the senses of the characters (多 many, 福 good fortune).",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Much happiness",
+  "usage": {
+   "vi": "Lời chúc nhiều phúc đến với gia đình.",
+   "en": "A wish for many blessings to come to a family."
+  }
+ },
+ {
+  "id": "B-21",
+  "meaning_vi": "Có được phúc lớn.",
+  "meaning_en": "Great happiness; great good fortune.",
+  "literal_en": "đại (great) + phúc (good fortune)",
+  "tourist_explanation": "Đại Phúc means great happiness, great good fortune: 大 (đại) is big or great, and 福 (phúc) is good fortune.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. Wiktionary glosses 大 (đại) as 'big; great' and 福 (phúc) as 'good fortune; good luck; happiness'.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Wiktionary giải nghĩa 大 (đại) là lớn và 福 (phúc) là phúc, may mắn, hạnh phúc."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "có được Phúc lớn (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "GREAT HAPPINESS (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5927.json",
+    "quote": "đại (big; great)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5927.json",
+    "quote": "đại (big; great)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "meaning_en: his printed 'GREAT HAPPINESS' is kept first; 'great good fortune' is added from the senses of 福 (good fortune) and his Vietnamese gloss 'có được Phúc lớn'.",
+   "family sense: compound not attested in hvdic (no result for 大福); no Vietnamese entry in Wiktionary (it has 大福 only as Chinese) and no page for 'đại phúc'; meaning follows his gloss 'có được Phúc lớn' and the senses of the characters (大 great, 福 good fortune).",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Great happiness",
+  "usage": {
+   "vi": "Lời chúc được phúc lớn.",
+   "en": "A wish for great happiness and good fortune."
+  }
+ },
+ {
+  "id": "B-22",
+  "meaning_vi": "Lòng phải bình tĩnh.",
+  "meaning_en": "Calm mind.",
+  "literal_en": "tĩnh (quiet, calm) + tâm (heart, mind)",
+  "tourist_explanation": "Tĩnh Tâm means a calm mind: 静 (tĩnh) is quiet or calm, and 心 (tâm) is the heart or mind.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The first is printed in the simplified form 静 (also the Japanese form); the form looked up in the dictionaries is 靜. The Từ điển phổ thông (a general Sino-Vietnamese dictionary) defines 靜 (tĩnh) as 'yên lặng' (quiet) and 'yên ổn' (peaceful, settled); Wiktionary glosses 心 (tâm) as 'heart; feeling'.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Chữ thứ nhất in dạng giản thể 静 (cũng là dạng chữ Nhật); dạng dùng để tra từ điển là 靜. Từ điển phổ thông giải nghĩa 靜 (tĩnh) là 'yên lặng' và 'yên ổn'; Wiktionary giải nghĩa 心 (tâm) là tim, tình cảm."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "lòng phải bình tĩnh (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "CALM MIND (printed English)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "resolved",
+    "ref": "output/batch-01/resolved/cat-14.json",
+    "quote": "the printed form is the simplified/Japanese 静 U+9759"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/975C.json",
+    "quote": "1. yên lặng 2. yên ổn"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5FC3.json",
+    "quote": "tâm (heart; feeling)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/975C.json",
+    "quote": "1. yên lặng 2. yên ổn"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5FC3.json",
+    "quote": "tâm (heart; feeling)"
+   }
+  ],
+  "confidence": "low",
+  "flags": [
+   "family sense: compound not attested in hvdic (no result for 靜心); no Vietnamese entry in Wiktionary (it has 靜心 only as Chinese) and no page for 'tĩnh tâm'; meaning follows his gloss 'lòng phải bình tĩnh' and the senses of the characters (靜 quiet, 心 heart).",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Calm mind",
+  "usage": {
+   "vi": "Lời nhắc giữ lòng bình tĩnh trong cuộc sống.",
+   "en": "A reminder to keep a calm mind in daily life."
+  }
+ },
+ {
+  "id": "B-23",
+  "meaning_vi": "Tấm lòng thông sáng.",
+  "meaning_en": "Enlightened heart.",
+  "literal_en": "tuệ (wisdom, intelligence) + tâm (heart)",
+  "tourist_explanation": "Tuệ Tâm means an enlightened heart, one that sees clearly: 慧 (tuệ) is wisdom, and 心 (tâm) is the heart.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Nguyễn Quốc Hùng dictionary defines the word as 'Lòng dạ sáng suốt' (a clear-sighted heart and mind). The Vietnamese Nôm Preservation Foundation's Nôm lookup lists 慧 (tuệ) in the word 'trí tuệ' and glosses it 'intelligence'.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển Nguyễn Quốc Hùng giải nghĩa từ này là 'Lòng dạ sáng suốt'. Công cụ tra cứu chữ Nôm của Hội Bảo tồn Di sản Chữ Nôm (Vietnamese Nôm Preservation Foundation) xếp 慧 (tuệ) trong từ 'trí tuệ' và giải nghĩa là sự thông minh."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "tầm lòng thông sáng (printed Vietnamese gloss; tầm is read as tấm)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6167-5FC3.json",
+    "quote": "Lòng dạ sáng suốt."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "ENLIGHTENED HEART (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6167-5FC3.json",
+    "quote": "Lòng dạ sáng suốt."
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/6167.json",
+    "quote": "trí tuệ | intelligence"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5FC3.json",
+    "quote": "tâm (heart; feeling)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/6167.json",
+    "quote": "trí tuệ | intelligence"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5FC3.json",
+    "quote": "tâm (heart; feeling)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6167.json",
+    "quote": "1. (Danh) Trí thông minh, tài trí."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "meaning_vi: printed 'tầm lòng thông sáng' is corrected to 'Tấm lòng thông sáng' (tầm read as a typo for tấm).",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Wisdom",
+  "usage": {
+   "vi": "Lời nhắc giữ tấm lòng thông sáng.",
+   "en": "A reminder to keep a clear and wise heart."
+  }
+ },
+ {
+  "id": "B-24",
+  "meaning_vi": "Tấm lòng thành thật.",
+  "meaning_en": "Sincerity.",
+  "literal_en": "chân (true, sincere) + tâm (heart)",
+  "tourist_explanation": "Chân Tâm means sincerity, a heart that is true: 真 (chân) is true or sincere, and 心 (tâm) is the heart.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of classical citations) gives the senses 'Lòng trong sạch tốt lành' (a pure, good heart) and 'Thành tâm thật ý' (earnest and genuine), and a Buddhist sense: 'Tâm chân thật' (the true mind). Wiktionary glosses 心 (tâm) as 'heart; feeling'.",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn nêu các nghĩa 'Lòng trong sạch tốt lành' và 'Thành tâm thật ý', cùng một nghĩa trong Phật giáo: 'Tâm chân thật'. Wiktionary giải nghĩa 心 (tâm) là tim, tình cảm."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "tấm lòng thành thật (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-771F-5FC3.json",
+    "quote": "Thành tâm thật ý."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "SINCERITY (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-771F-5FC3.json",
+    "quote": "Thành tâm thật ý."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-771F-5FC3.json",
+    "quote": "Lòng trong sạch tốt lành."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-771F-5FC3.json",
+    "quote": "Thuật ngữ Phật giáo: Tâm chân thật"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/771F.json",
+    "quote": "chân thật; chân chất, chân thành; chân dung, chân tướng | frank; sincere; portrait,true face"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5FC3.json",
+    "quote": "tâm (heart; feeling)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/771F.json",
+    "quote": "chân thật; chân chất, chân thành; chân dung, chân tướng | frank; sincere; portrait,true face"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5FC3.json",
+    "quote": "tâm (heart; feeling)"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Honest heart",
+  "usage": {
+   "vi": "Lời nhắc sống bằng tấm lòng thành thật.",
+   "en": "A reminder to live with a sincere heart."
+  }
+ },
+ {
+  "id": "B-25",
+  "meaning_vi": "Hết lòng phụng dưỡng và vâng lời cha mẹ.",
+  "meaning_en": "Dutiful to one's parents; filial.",
+  "literal_en": "hiếu (filial piety) + thuận (to follow, to obey)",
+  "tourist_explanation": "Hiếu Thuận means being a good child to one's parents: 孝 (hiếu) is filial piety, and 順 (thuận) is to follow or obey.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of classical citations) says the word originally referred to a person of fine conduct, in tune with the people, who is loved and respected, and later usually means devoting oneself to caring for one's parents and following their wishes. The Nguyễn Quốc Hùng dictionary gives 'Hết lòng với cha mẹ và biết vâng lời' (devoted to one's parents and obedient). Under 順 (thuận), the Từ điển phổ thông lists 'thuận theo, hàng phục' (to follow, to yield).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn cho biết từ này nguyên chỉ người đức hạnh tốt đẹp, thuận lòng thiên hạ, được người ta yêu kính, về sau thường chỉ việc hết lòng phụng dưỡng cha mẹ, thuận tòng ý chí cha mẹ. Từ điển Nguyễn Quốc Hùng ghi 'Hết lòng với cha mẹ và biết vâng lời'. Ở chữ 順 (thuận), Từ điển phổ thông nêu 'thuận theo, hàng phục'."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "hiếu thuận với cha mẹ (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B5D-9806.json",
+    "quote": "Sau thường chỉ hết lòng phụng dưỡng cha mẹ, thuận tòng ý chí cha mẹ."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "DUTIFUN TO MIENTS (printed English, misspelt)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-hi%E1%BA%BFu_thu%E1%BA%ADn.json",
+    "quote": "filial (to one's parents); dutiful"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B5D-9806.json",
+    "quote": "Nguyên chỉ người đức hạnh tốt đẹp, thuận lòng thiên hạ, được người ta yêu kính."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B5D-9806.json",
+    "quote": "Hết lòng với cha mẹ và biết vâng lời."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9806.json",
+    "quote": "2. thuận theo, hàng phục"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/5B5D.json",
+    "quote": "hiếu (filial piety)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9806.json",
+    "quote": "2. thuận theo, hàng phục"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5B5D-9806.json",
+    "quote": "Hết lòng với cha mẹ và biết vâng lời."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "meaning_vi rewritten to avoid repeating the headword: printed 'hiếu thuận với cha mẹ' vs 'Hết lòng phụng dưỡng và vâng lời cha mẹ'.",
+   "meaning_en: printed 'DUTIFUN TO MIENTS' is read as 'DUTIFUL TO PARENTS'; rendered 'Dutiful to one's parents; filial' ('filial' added from Wiktionary).",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Respect parents",
+  "usage": {
+   "vi": "Lời nhắc con cháu hiếu thuận, phụng dưỡng cha mẹ.",
+   "en": "A reminder for children to honour and care for their parents."
+  }
+ },
+ {
+  "id": "B-26",
+  "meaning_vi": "Trên thuận dưới hòa.",
+  "meaning_en": "Harmony.",
+  "literal_en": "hòa (harmony) + thuận (in accord, agreeable)",
+  "tourist_explanation": "Hòa Thuận means harmony, people living in accord: 和 (hòa) is harmony, and 順 (thuận) is to be in accord or agree.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of classical citations) gives four senses: 'Thuận ứng, không làm trái' (in accord, not going against); 'Hòa mục thuận tòng' (living in concord and compliance); 'Tính tình tốt lành hòa ái ôn thuận' (a good, kind and gentle temperament); and 'Điều hòa thích hợp' (harmonious and fitting). For the first it cites the phrase 'Hòa thuận ư đạo đức' (roughly, 'in harmony with the Way and its virtue') as appearing in the Dịch Kinh (Book of Changes), in the chapter Thuyết quái truyện (Discussion of the Trigrams). The Nguyễn Quốc Hùng dictionary gives 'Ăn ở êm đẹp, biết nghe nhau, không chống nhau' (living together agreeably, listening to one another, not opposing one another).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn nêu bốn nghĩa: 'Thuận ứng, không làm trái'; 'Hòa mục thuận tòng'; 'Tính tình tốt lành hòa ái ôn thuận'; 'Điều hòa thích hợp'. Ở nghĩa đầu, từ điển dẫn câu 'Hòa thuận ư đạo đức' trong Dịch Kinh, thiên Thuyết quái truyện. Từ điển Nguyễn Quốc Hùng ghi 'Ăn ở êm đẹp, biết nghe nhau, không chống nhau'."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "trên thuận dưới hòa (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-9806.json",
+    "quote": "Ăn ở êm đẹp, biết nghe nhau, không chống nhau."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "HARMONY (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-548C-9806.json",
+    "quote": "hòa thuận (to concord; to be in accord)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-9806.json",
+    "quote": "Thuận ứng, không làm trái."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-9806.json",
+    "quote": "Hòa mục thuận tòng."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-9806.json",
+    "quote": "Hòa thuận ư đạo đức"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-9806.json",
+    "quote": "Thuyết quái truyện"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-9806.json",
+    "quote": "Tính tình tốt lành hòa ái ôn thuận."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-9806.json",
+    "quote": "Điều hòa thích hợp."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-9806.json",
+    "quote": "Ăn ở êm đẹp, biết nghe nhau, không chống nhau."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/548C.json",
+    "quote": "hoà (peace, harmony)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-9806.json",
+    "quote": "Thuận ứng, không làm trái."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Harmony",
+  "usage": {
+   "vi": "Lời chúc gia đình trên thuận dưới hòa.",
+   "en": "A wish for harmony in the family."
+  }
+ },
+ {
+  "id": "B-27",
+  "meaning_vi": "Yên ấm, hòa nhã.",
+  "meaning_en": "A harmonious atmosphere.",
+  "literal_en": "hòa (harmony) + khí (air, spirit)",
+  "tourist_explanation": "Hòa Khí means a harmonious atmosphere, a friendly and peaceful feeling: 和 (hòa) is harmony, and 氣 (khí) is air or spirit.",
+  "cultural_note": {
+   "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of classical citations) gives three senses: the harmonious qi (vital energy) of heaven and earth, with yin and yang in accord and all things born; a gentle, friendly manner; and getting along together in harmony. The Nguyễn Quốc Hùng dictionary gives 'Sự êm đẹp của đôi bên' (a pleasant state between two sides).",
+   "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn nêu ba nghĩa: khí của trời đất, âm dương điều hợp, vạn vật sinh sản; thái độ ôn hòa thân thiện; hòa mục dung hợp. Từ điển Nguyễn Quốc Hùng ghi 'Sự êm đẹp của đôi bên'."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "yên ấm, hòa nhã (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-6C23.json",
+    "quote": "Thái độ ôn hòa thân thiện."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890523848_4177010543789007041_4177010543789007041_afe7d2d8e4e4330fa4990d9ca91190d0.jpg",
+    "quote": "HARMONY ATMOSPHERE (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-548C-6C23.json",
+    "quote": "hoà khí (harmonious atmosphere)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-6C23.json",
+    "quote": "Khí của trời đất, âm dương điều hợp, vạn vật sinh sản."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/548C.json",
+    "quote": "hoà (peace, harmony)"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/6C23.json",
+    "quote": "khí (gas; air; spirit)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/548C.json",
+    "quote": "hoà (peace, harmony)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/6C23.json",
+    "quote": "khí (gas; air; spirit)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-6C23.json",
+    "quote": "Thái độ ôn hòa thân thiện."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-6C23.json",
+    "quote": "Hòa mục dung hợp."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-548C-6C23.json",
+    "quote": "Sự êm đẹp của đôi bên."
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "meaning_en: printed 'HARMONY ATMOSPHERE' is smoothed to 'A harmonious atmosphere'.",
+   "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+  ],
+  "say_en": "Harmony",
+  "usage": {
+   "vi": "Lời chúc không khí gia đình yên ấm, hòa nhã.",
+   "en": "A wish for a warm and peaceful atmosphere at home."
+  }
+ }
+]

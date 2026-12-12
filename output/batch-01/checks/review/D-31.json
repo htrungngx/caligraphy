@@ -1,0 +1,15 @@
+{
+ "id": "D-31",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "flags": "Rule 26 nit: his 'OURSELVES' became 'oneself' in meaning_en and tourist_explanation. Add a flag quoting both ('OPPORTUNITY COMING TO OURSELVES' → 'Opportunity coming to oneself'). His wording is published in calligrapher_gloss and the sense is unchanged, so this does not fail the entry."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "E-02",
+  "chars": [
+    {
+      "order": 1,
+      "char": "福",
+      "codepoint": "U+798F",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    },
+    {
+      "order": 2,
+      "char": "祿",
+      "codepoint": "U+797F",
+      "confidence": "medium",
+      "matches_ids": null,
+      "note": "Right part 彔 vs 录 (禄 U+7984) not decisively separable in calligraphic print; read as 祿"
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890523124_4177010543789007041_4177010543789007041_b337c770a1e8c44b543b230bc06b9e5c.jpg"
+  ]
+}

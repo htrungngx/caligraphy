@@ -1,0 +1,480 @@
+[
+ {
+  "id": "DT-28",
+  "page": "cat-04",
+  "number": 28,
+  "reading": "Vinh",
+  "characters": [
+   {
+    "char": "榮",
+    "codepoint": "U+69AE",
+    "reading": "vinh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Vinh",
+   "gloss_vi": "giàu sang, hiển đạt, vẻ vang",
+   "english": "EMINENCE",
+   "english_pass_a": "EMINENCE",
+   "gloss_vi_pass_a": "giàu sang, hiển đạt, vẻ vang"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "box": [
+     185,
+     250,
+     120,
+     115
+    ],
+    "kind": "catalog",
+    "page": "cat-04"
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-04",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-29",
+  "page": "cat-04",
+  "number": 29,
+  "reading": "Quang",
+  "characters": [
+   {
+    "char": "光",
+    "codepoint": "U+5149",
+    "reading": "quang",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Quang",
+   "gloss_vi": "ánh sáng, sáng sủa, rực rỡ",
+   "english": "GLORY",
+   "english_pass_a": "GLORY",
+   "gloss_vi_pass_a": "ánh sáng, sáng sủa, rực rỡ"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "box": [
+     420,
+     250,
+     115,
+     110
+    ],
+    "kind": "catalog",
+    "page": "cat-04"
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-04",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-30",
+  "page": "cat-04",
+  "number": 30,
+  "reading": "Thịnh",
+  "characters": [
+   {
+    "char": "盛",
+    "codepoint": "U+76DB",
+    "reading": "thịnh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thịnh",
+   "gloss_vi": "hưng vượng, phồn vinh, phong phú",
+   "english": "PROSPEROUS",
+   "english_pass_a": "PROSPEROUS",
+   "gloss_vi_pass_a": "hưng vượng, phồn vinh, phong phú"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "box": [
+     650,
+     255,
+     120,
+     115
+    ],
+    "kind": "catalog",
+    "page": "cat-04"
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-04",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-31",
+  "page": "cat-04",
+  "number": 31,
+  "reading": "Thành",
+  "characters": [
+   {
+    "char": "成",
+    "codepoint": "U+6210",
+    "reading": "thành",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thành",
+   "gloss_vi": "hoàn thành, đã xong",
+   "english": "SUCCEED",
+   "english_pass_a": "SUCCEED",
+   "gloss_vi_pass_a": "hoàn thành, đã xong"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "box": [
+     195,
+     560,
+     115,
+     115
+    ],
+    "kind": "catalog",
+    "page": "cat-04"
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-04",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-32",
+  "page": "cat-04",
+  "number": 32,
+  "reading": "Đạt",
+  "characters": [
+   {
+    "char": "達",
+    "codepoint": "U+9054",
+    "reading": "đạt",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Đạt",
+   "gloss_vi": "hoàn thành mục đích",
+   "english": "SUCCEED",
+   "english_pass_a": "SUCCEED",
+   "gloss_vi_pass_a": "hoàn thành mục đích"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "box": [
+     430,
+     560,
+     115,
+     115
+    ],
+    "kind": "catalog",
+    "page": "cat-04"
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-04",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-33",
+  "page": "cat-04",
+  "number": 33,
+  "reading": "Phát",
+  "characters": [
+   {
+    "char": "發",
+    "codepoint": "U+767C",
+    "reading": "phát",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Phát",
+   "gloss_vi": "khai mở, hưng thịnh",
+   "english": "GROWTH",
+   "english_pass_a": "GROWTH",
+   "gloss_vi_pass_a": "khai mở, hưng thịnh"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "box": [
+     660,
+     550,
+     120,
+     120
+    ],
+    "kind": "catalog",
+    "page": "cat-04"
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-04",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-34",
+  "page": "cat-04",
+  "number": 34,
+  "reading": "Hưng",
+  "characters": [
+   {
+    "char": "興",
+    "codepoint": "U+8208",
+    "reading": "hưng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hưng",
+   "gloss_vi": "nổi lên, làm cho thịnh vượng",
+   "english": "PROSPEROUS",
+   "english_pass_a": "PROSPEROUS",
+   "gloss_vi_pass_a": "nổi lên, làm cho thịnh vượng"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "box": [
+     180,
+     895,
+     125,
+     120
+    ],
+    "kind": "catalog",
+    "page": "cat-04"
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-04",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-35",
+  "page": "cat-04",
+  "number": 35,
+  "reading": "Huy",
+  "characters": [
+   {
+    "char": "輝",
+    "codepoint": "U+8F1D",
+    "reading": "huy",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Huy",
+   "gloss_vi": "ánh sáng rực rỡ",
+   "english": "BRIGHT LIGHT",
+   "english_pass_a": "BRIGHT LIGHT",
+   "gloss_vi_pass_a": "ánh sáng rực rỡ"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "box": [
+     435,
+     895,
+     115,
+     125
+    ],
+    "kind": "catalog",
+    "page": "cat-04"
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-04",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-36",
+  "page": "cat-04",
+  "number": 36,
+  "reading": "Hoàng",
+  "characters": [
+   {
+    "char": "煌",
+    "codepoint": "U+714C",
+    "reading": "hoàng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hoàng",
+   "gloss_vi": "sáng sủa, tương lai tươi sáng",
+   "english": "BRIGHT FUYURE",
+   "english_pass_a": "BRIGHT FUYURE",
+   "gloss_vi_pass_a": "sáng sủa, tương lai tươi sáng"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "box": [
+     685,
+     880,
+     125,
+     125
+    ],
+    "kind": "catalog",
+    "page": "cat-04"
+   },
+   {
+    "image": "1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg",
+    "kind": "catalog",
+    "page": "cat-04",
+    "box": null
+   }
+  ],
+  "notes": [
+   "Heading text is badly printed in the primary image ('Hoàng' barely legible); confirmed as 'Hoàng' from the alternate image. English typo 'FUYURE' kept as printed."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Heading is faint in the new photo but clearly '36. Hoàng' in the older printing. Glyph is 煌 (火 + 皇), meaning bright/brilliant, matching the gloss 'sáng sủa'. check_char: 煌 hoàng 3 sources (hvdic, vnpf, wiktionary), Hán-Việt."
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "id": "A-07",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Good. His gloss and English are kept, the sources are word-level, and the 'PROS PERITY' spacing is handled."
+ },
+ "checked_by": "opus"
+}

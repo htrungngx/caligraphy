@@ -1,0 +1,26 @@
+{
+  "id": "A-07",
+  "chars": [
+    {
+      "order": 1,
+      "char": "盛",
+      "codepoint": "U+76DB",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": "calligraphic form of 盛 with 皿 tucked inside 成 frame; identity 盛"
+    },
+    {
+      "order": 2,
+      "char": "旺",
+      "codepoint": "U+65FA",
+      "confidence": "high",
+      "matches_ids": null,
+      "note": null
+    }
+  ],
+  "checked_by": "opus",
+  "images": [
+    "source/batch-01/1784890524072_4177010543789007041_4177010543789007041_c0296eada3a3402286d945719c81d8b9.jpg",
+    "source/batch-01/1784889343978_4177010543789007041_4177010543789007041_6e1a7d1201eb4dfe07e0bdc1a8358fb1.jpg"
+  ]
+}

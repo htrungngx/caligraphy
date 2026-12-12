@@ -1,0 +1,242 @@
+{
+  "page_id": "cat-01",
+  "pass": "B",
+  "images_used": [
+    "1784890524677_4177010543789007041_4177010543789007041_bc497ab04e9cdc42cc4058d300b1238d.jpg",
+    "1784889344413_4177010543789007041_4177010543789007041_d3a5bdd9f17df43eea5fa14023fa6675.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": 1,
+      "reading": "Phúc",
+      "gloss_vi": "những sự tốt lành,số may",
+      "english_printed": "HAPPINESS",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "福",
+          "codepoint": "U+798F",
+          "components": "⿰礻畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        215,
+        240,
+        125,
+        115
+      ],
+      "notes": "Single character. Gloss printed with no space after comma."
+    },
+    {
+      "number": 2,
+      "reading": "Lộc",
+      "gloss_vi": "phúc, tốt lành, bổng lộc",
+      "english_printed": "FORTUNATE",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "禄",
+          "codepoint": "U+7984",
+          "components": "⿰礻录",
+          "confidence": "medium",
+          "candidates": [
+            "U+797F 祿"
+          ],
+          "note": "Brush form; left radical drawn as 礻 (ネ shape), which matches U+7984. The traditional form 祿 U+797F (⿰示彔) is the main alternative; the two differ only in radical/phonetic styling."
+        }
+      ],
+      "box": [
+        455,
+        235,
+        120,
+        125
+      ],
+      "notes": "Single character."
+    },
+    {
+      "number": 3,
+      "reading": "Thọ",
+      "gloss_vi": "lâu dài, sống lâu",
+      "english_printed": "LONGEVITY",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "壽",
+          "codepoint": "U+58FD",
+          "components": "⿱士⿱一⿱工⿱一⿱口寸",
+          "confidence": "high",
+          "candidates": [],
+          "note": "Standard brush 壽 (士 / 工 / 口 / 寸 stacks visible)."
+        }
+      ],
+      "box": [
+        700,
+        250,
+        105,
+        115
+      ],
+      "notes": "Single character."
+    },
+    {
+      "number": 4,
+      "reading": "Khang",
+      "gloss_vi": "mạnh khỏe",
+      "english_printed": "GOOD HEALTH",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "康",
+          "codepoint": "U+5EB7",
+          "components": "⿸广隶",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        215,
+        545,
+        115,
+        120
+      ],
+      "notes": "Single character. Alternate (older printing) capitalises the gloss: 'Mạnh khỏe'."
+    },
+    {
+      "number": 5,
+      "reading": "Ninh",
+      "gloss_vi": "yên ổn",
+      "english_printed": "SAFE AND SOUND",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "寧",
+          "codepoint": "U+5BE7",
+          "components": "⿱⿱宀心⿱罒丁",
+          "confidence": "medium",
+          "candidates": [
+            "U+5BD5 寕",
+            "U+5BD7 寗",
+            "U+752F 甯"
+          ],
+          "note": "Brush form: 宀 on top, a compressed middle (心/罒 written as a cursive cluster), 丁 at bottom. Overall shape matches the common brush 寧, but the 心 and 罒 are merged so variant forms cannot be ruled out visually."
+        }
+      ],
+      "box": [
+        465,
+        545,
+        110,
+        120
+      ],
+      "notes": "Single character. Same glyph in the alternate image."
+    },
+    {
+      "number": 6,
+      "reading": "Đức",
+      "gloss_vi": "phẩm hạnh, đạo đức",
+      "english_printed": "MORALITY (VIRTUOUS)",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "德",
+          "codepoint": "U+5FB7",
+          "components": "⿰彳悳",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        705,
+        550,
+        110,
+        110
+      ],
+      "notes": "Single character. English printed on two lines: 'MORALITY' / '(VIRTUOUS)'."
+    },
+    {
+      "number": 7,
+      "reading": "Phú",
+      "gloss_vi": "giàu có của cải,tiền bạc",
+      "english_printed": "RICH (WEALTH)",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "富",
+          "codepoint": "U+5BCC",
+          "components": "⿱宀畐",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        205,
+        865,
+        95,
+        135
+      ],
+      "notes": "Single character. Gloss has an opening parenthesis but no closing one in this printing; alternate printing shows '(Giàu có của cải,tiền bạc)'."
+    },
+    {
+      "number": 8,
+      "reading": "Quý",
+      "gloss_vi": "người được tôn kính, coi trọng, địa vị sang trọng",
+      "english_printed": "LUXURIOUS (NOBLE)",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "貴",
+          "codepoint": "U+8CB4",
+          "components": "⿱⿻中一貝",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        455,
+        865,
+        110,
+        140
+      ],
+      "notes": "Single character. Gloss wraps over two lines; English on two lines 'LUXURIOUS' / '(NOBLE)'."
+    },
+    {
+      "number": 9,
+      "reading": "An",
+      "gloss_vi": "ổn định, yên ổn",
+      "english_printed": "TRANQUILLITY; PEACEFUL(SAFE)",
+      "layout": "single",
+      "chars": [
+        {
+          "order": 1,
+          "char": "安",
+          "codepoint": "U+5B89",
+          "components": "⿱宀女",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        705,
+        880,
+        120,
+        110
+      ],
+      "notes": "Single character. English printed on two lines: 'TRANQUILLITY;' / 'PEACEFUL(SAFE)'."
+    }
+  ]
+}

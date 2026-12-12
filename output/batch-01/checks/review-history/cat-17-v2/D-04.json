@@ -1,0 +1,16 @@
+{
+ "id": "D-04",
+ "meaning_ok": true,
+ "meaning_issue": "Minor: vnpf/610F 'ý chí (lòng mong muốn)' means desire, which is weaker than determination. The hvdic word entry and Wiktionary word entries carry the sense. The printed gloss 'quyết định hướng đi' / WILLED was replaced and the flag quotes both versions. That is acceptable, and the family question is open.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": "Minor: the section heading is cited from output/batch-01/inventory-summary.md. Cite the page image instead (the heading is printed on it: 'D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG').",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence[cultural_note].ref": "source/batch-01/1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg",
+  "evidence[cultural_note].quote": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG (printed section heading)"
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "D-22",
+ "meaning_ok": false,
+ "meaning_issue": "literal_en gives độ the wrong sense. His gloss is 'có đức và độ lượng', so độ here means magnanimity or tolerance. The cited hvdic 5EA6 has that sense: '(Danh) Khí lượng (của người). ◎Như: “khoát đạt đại độ” 豁達大度 ý nói người có độ lượng lớn bao dong cả được mọi người.' 'Measure, degree' misleads readers and contradicts meaning_en ('generosity'). The tourist_explanation repeats it.",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "literal_en": "đức (virtue) + độ (magnanimity, tolerance)",
+  "evidence_literal_en_do": {
+   "field": "literal_en",
+   "source": "hvdic",
+   "ref": "reference/hvdic/parsed/5EA6.json",
+   "quote": "(Danh) Khí lượng (của người). ◎Như: “khoát đạt đại độ” 豁達大度 ý nói người có độ lượng lớn bao dong cả được mọi người."
+  },
+  "tourist_explanation": "Righteousness and generosity. The two syllables are đức (virtue) and độ (magnanimity, tolerance).",
+  "note": "Family-sense flag confirmed: hvdic has no page for 德度, and Wiktionary has neither 德度 nor 'đức độ'."
+ },
+ "checked_by": "opus"
+}

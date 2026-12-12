@@ -1,0 +1,627 @@
+[
+ {
+  "id": "DT-28",
+  "meaning_vi": "giàu sang, hiển đạt, vẻ vang",
+  "meaning_en": "Eminence; glory, honour.",
+  "literal_en": "vinh (glory)",
+  "tourist_explanation": "Vinh means glory, eminence and honour.",
+  "cultural_note": {
+   "en": "The Thiều Chửu dictionary gives vinh diệu and vinh hoa (glory and splendour) as words built on this character. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu dẫn vinh diệu, vinh hoa trong các từ ghép. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-69AE.json",
+    "quote": "Vẻ vang, như vinh diệu 榮耀"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "giàu sang, hiển đạt, vẻ vang (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-69AE.json",
+    "quote": "Vẻ vang, như vinh diệu 榮耀"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "EMINENCE (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-69AE.json",
+    "quote": "glory, honour"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-69AE.json",
+    "quote": "Vẻ vang, như vinh diệu 榮耀"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-69AE.json",
+    "quote": "glory, honour"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-69AE.json",
+    "quote": "Vẻ vang, như vinh diệu 榮耀, vinh hoa 榮華"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'EMINENCE' presented as 'Eminence; glory, honour.' ('eminence' kept first; 'glory, honour' added from Wiktionary 'glory, honour' and hvdic 'Vẻ vang').",
+   "The Vietnamese gloss 'giàu sang, hiển đạt' rests on the printed gloss alone; hvdic gives only 'Vẻ vang'.",
+   "needs family knowledge: On what occasions, and by whom, is Vinh 榮 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Glory",
+  "usage": {
+   "vi": "Lời chúc vinh hiển, vẻ vang.",
+   "en": "A wish for honour and glory."
+  }
+ },
+ {
+  "id": "DT-29",
+  "meaning_vi": "ánh sáng, sáng sủa, rực rỡ",
+  "meaning_en": "Glory; light, brightness.",
+  "literal_en": "quang (light)",
+  "tourist_explanation": "Quang means light and brightness, and by extension glory.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary explains that quang lâm and quang giáng (words for someone coming to visit) express that the visit is an honour to the host. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu giải thích quang lâm, quang giáng: người ta tới mình là vẻ vang cho mình. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5149.json",
+    "quote": "Vẻ vang, như quang lâm 光臨"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "ánh sáng, sáng sủa, rực rỡ (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5149.json",
+    "quote": "Vẻ vang, như quang lâm 光臨"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "GLORY (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5149.json",
+    "quote": "Vẻ vang, như quang lâm 光臨"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5149.json",
+    "quote": "quang lâm 光臨, quang giáng 光降 người ta tới đến mình là vẻ vang cho mình"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'GLORY' presented as 'Glory; light, brightness.' ('glory' kept first; 'light, brightness' added from the printed Vietnamese 'ánh sáng, sáng sủa').",
+   "needs family knowledge: On what occasions, and by whom, is Quang 光 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Light",
+  "usage": {
+   "vi": "Lời chúc một tương lai sáng sủa, rực rỡ.",
+   "en": "A wish for a bright and shining future."
+  }
+ },
+ {
+  "id": "DT-30",
+  "meaning_vi": "hưng vượng, phồn vinh, phong phú",
+  "meaning_en": "Prosperous; thriving.",
+  "literal_en": "thịnh (prosperous)",
+  "tourist_explanation": "Thịnh means prosperous and thriving.",
+  "cultural_note": {
+   "en": "The Nguyễn Quốc Hùng dictionary gives hưng thịnh (to rise and prosper) as an example, and describes thịnh as growing more abundant and better each day. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Nguyễn Quốc Hùng dẫn hưng thịnh làm ví dụ, và mô tả thịnh là ngày thêm nhiều, thêm tốt đẹp hơn. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-76DB.json",
+    "quote": "Thịnh, đầy đủ đông đúc"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "hưng vượng, phồn vinh, phong phú (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-76DB.json",
+    "quote": "Thịnh, đầy đủ đông đúc"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "PROSPEROUS (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-76DB.json",
+    "quote": "prosperous; thriving; flourishing"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-76DB.json",
+    "quote": "Thịnh, đầy đủ đông đúc"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/w-76DB.json",
+    "quote": "prosperous; thriving; flourishing"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-76DB.json",
+    "quote": "Ngày thêm nhiều, thêm tốt đẹp hơn lên. Td: Hưng thịnh"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'PROSPEROUS' presented as 'Prosperous; thriving.' ('thriving' added from Wiktionary 'prosperous; thriving; flourishing').",
+   "needs family knowledge: On what occasions, and by whom, is Thịnh 盛 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Thriving",
+  "usage": {
+   "vi": "Lời chúc làm ăn hưng vượng, cuộc sống phồn vinh.",
+   "en": "A wish to prosper and thrive."
+  }
+ },
+ {
+  "id": "DT-31",
+  "meaning_vi": "làm xong, nên việc",
+  "meaning_en": "To succeed; to complete, to accomplish.",
+  "literal_en": "thành (to complete)",
+  "tourist_explanation": "Thành means to succeed, to complete or accomplish something.",
+  "cultural_note": {
+   "en": "A 2025 report in the newspaper Tuổi Trẻ Online describes the Spring Calligraphy Fair (Hội chữ Xuân) at Hồ Văn (Văn Lake), part of the Temple of Literature (Văn Miếu – Quốc Tử Giám) site in Hanoi. On the second day of Tết (Lunar New Year), another calligrapher (not the author of this catalog), the ông đồ Nguyễn Đức Vọng, said that children ask for the words thành công (success) and đỗ đạt (passing exams). This character is the first syllable of thành công (success). It is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Bài báo Tuổi Trẻ Online năm 2025 về Hội chữ Xuân tại Hồ Văn (thuộc khu Văn Miếu – Quốc Tử Giám, Hà Nội) cho biết, vào Mùng 2 Tết, ông đồ Nguyễn Đức Vọng (một ông đồ khác, không phải tác giả quyển mẫu chữ này) kể các bạn nhỏ xin chữ thành công, đỗ đạt. Chữ này là âm tiết thứ nhất của từ thành công. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "hoàn thành, đã xong (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6210.json",
+    "quote": "làm xong, hoàn thành"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "SUCCEED (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%C3%A0nh.json",
+    "quote": "(transitive) to achieve one's goal, to become, to turn into"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6210.json",
+    "quote": "làm xong, hoàn thành"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-th%C3%A0nh.json",
+    "quote": "(transitive) to achieve one's goal, to become, to turn into"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "các bạn nhỏ thì xin chữ thành công, đỗ đạt"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Mùng 2 Tết, tại Hội chữ Xuân 2025, rất đông người dân, du khách đã đến để xin chữ ông đồ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "ông Vọng cho hay"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Hội chữ Xuân 2025, Hồ Văn (Văn Miếu Quốc Tử Giám), report from Mùng 2 Tết; speaker ông đồ Nguyễn Đức Vọng"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6210.json",
+    "quote": "Nên việc. Xong việc"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed Vietnamese gloss 'hoàn thành, đã xong' contains the headword in 'hoàn thành' (circular); changed to 'làm xong, nên việc' (hvdic Nguyễn Quốc Hùng: 'Nên việc. Xong việc').",
+   "Printed English 'SUCCEED' presented as 'To succeed; to complete, to accomplish.' ('succeed' kept first; 'to complete, to accomplish' added from the printed Vietnamese 'hoàn thành, đã xong')."
+  ],
+  "say_en": "Success",
+  "usage": {
+   "vi": "Lời chúc nên việc, thành công; trẻ em thường xin chữ thành công.",
+   "en": "A wish to succeed in what you do; children ask for success."
+  }
+ },
+ {
+  "id": "DT-32",
+  "meaning_vi": "hoàn thành mục đích",
+  "meaning_en": "To succeed; to attain one's aim.",
+  "literal_en": "đạt (to reach)",
+  "tourist_explanation": "Đạt means to succeed, to reach or attain one's aim.",
+  "cultural_note": {
+   "en": "A 2025 report in the newspaper Tuổi Trẻ Online describes the Spring Calligraphy Fair (Hội chữ Xuân) at Hồ Văn (Văn Lake), part of the Temple of Literature (Văn Miếu – Quốc Tử Giám) site in Hanoi. On the second day of Tết (Lunar New Year), another calligrapher (not the author of this catalog), the ông đồ Nguyễn Đức Vọng, said that children ask for the words thành công (success) and đỗ đạt (passing exams). This character is the second syllable of đỗ đạt (passing exams). It is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Bài báo Tuổi Trẻ Online năm 2025 về Hội chữ Xuân tại Hồ Văn (thuộc khu Văn Miếu – Quốc Tử Giám, Hà Nội) cho biết, vào Mùng 2 Tết, ông đồ Nguyễn Đức Vọng (một ông đồ khác, không phải tác giả quyển mẫu chữ này) kể các bạn nhỏ xin chữ thành công, đỗ đạt. Chữ này là âm tiết thứ hai của từ đỗ đạt. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9054.json",
+    "quote": "Thành việc, Thành công"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "hoàn thành mục đích (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9054.json",
+    "quote": "Thành việc, Thành công"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "SUCCEED (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-%C4%91%E1%BA%A1t.json",
+    "quote": "to reach; to attain"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-9054.json",
+    "quote": "Thành việc, Thành công"
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/qn-%C4%91%E1%BA%A1t.json",
+    "quote": "to reach; to attain"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "các bạn nhỏ thì xin chữ thành công, đỗ đạt"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Mùng 2 Tết, tại Hội chữ Xuân 2025, rất đông người dân, du khách đã đến để xin chữ ông đồ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "ông Vọng cho hay"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Hội chữ Xuân 2025, Hồ Văn (Văn Miếu Quốc Tử Giám), report from Mùng 2 Tết; speaker ông đồ Nguyễn Đức Vọng"
+   }
+  ],
+  "confidence": "high",
+  "flags": [
+   "Printed English 'SUCCEED' presented as 'To succeed; to attain one's aim.' ('succeed' kept; 'to attain one's aim' added from the printed Vietnamese 'hoàn thành mục đích' and Wiktionary 'to reach; to attain')."
+  ],
+  "say_en": "Success",
+  "usage": {
+   "vi": "Lời chúc đạt được mục đích, thành công như ý.",
+   "en": "A wish to reach your aim and succeed."
+  }
+ },
+ {
+  "id": "DT-33",
+  "meaning_vi": "khai mở, hưng thịnh",
+  "meaning_en": "Growth; to flourish, to develop.",
+  "literal_en": "phát (to flourish)",
+  "tourist_explanation": "Phát means growth: to flourish and develop.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary gives phát dục (to grow) and phát đạt (to flourish, to expand) among the words built on this character, in the sense of getting better and growing. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu dẫn phát dục (lớn thêm) và phát đạt (nẩy nở thêm) trong các từ ghép, với nghĩa tốt lên, lớn lên. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-767C.json",
+    "quote": "Hưng khởi, hưng thịnh"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "khai mở, hưng thịnh (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-767C.json",
+    "quote": "Hưng khởi, hưng thịnh"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "GROWTH (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-767C.json",
+    "quote": "Hưng khởi, hưng thịnh"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-767C.json",
+    "quote": "③ Tốt lên, lớn lên, như phát dục 發育 lớn thêm, phát đạt 發達 nẩy nở thêm"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'GROWTH' presented as 'Growth; to flourish, to develop.' ('to flourish, to develop' added from hvdic 'Hưng khởi, hưng thịnh' and Thiều Chửu 'Tốt lên, lớn lên').",
+   "needs family knowledge: On what occasions, and by whom, is Phát 發 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Growth",
+  "usage": {
+   "vi": "Lời chúc phát triển, hưng thịnh.",
+   "en": "A wish to grow and flourish."
+  }
+ },
+ {
+  "id": "DT-34",
+  "meaning_vi": "nổi lên, làm cho thịnh vượng",
+  "meaning_en": "Prosperous; to rise up, to thrive.",
+  "literal_en": "hưng (to rise, thrive)",
+  "tourist_explanation": "Hưng means to rise up and thrive; prosperous.",
+  "cultural_note": {
+   "en": "The Thiều Chửu dictionary explains trung hưng (restoration): a family or nation that has declined and then rises to prosperity again. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu giải thích trung hưng: một nhà hay một nước trải qua một hồi suy lại có một hồi thịnh nữa. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8208.json",
+    "quote": "Hưng vượng 興旺 thịnh vượng."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "nổi lên, làm cho thịnh vượng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8208.json",
+    "quote": "Hưng vượng 興旺 thịnh vượng."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "PROSPEROUS (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8208.json",
+    "quote": "Hưng vượng 興旺 thịnh vượng."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8208.json",
+    "quote": "trung hưng 中興 giữa quãng lại thịnh, một nhà hay một nước trải qua một hồi suy lại có một hồi thịnh nữa gọi là trung hưng"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'PROSPEROUS' presented as 'Prosperous; to rise up, to thrive.' ('prosperous' kept first; 'to rise up, to thrive' from the printed Vietnamese 'nổi lên' and hvdic 'Hưng vượng 興旺 thịnh vượng').",
+   "needs family knowledge: On what occasions, and by whom, is Hưng 興 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Thriving",
+  "usage": {
+   "vi": "Lời chúc hưng vượng, ngày càng thịnh đạt.",
+   "en": "A wish to rise up and thrive."
+  }
+ },
+ {
+  "id": "DT-35",
+  "meaning_vi": "ánh sáng rực rỡ",
+  "meaning_en": "Bright light; radiance.",
+  "literal_en": "huy (radiance)",
+  "tourist_explanation": "Huy means bright light, radiance.",
+  "cultural_note": {
+   "en": "The Thiều Chửu dictionary says that achieving glory is called quang huy (glory, radiance), a word that pairs this character with the character quang. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Thiều Chửu ghi làm nên vẻ vang gọi là quang huy, từ ghép chữ này với chữ quang. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8F1D.json",
+    "quote": "Sáng sủa, rực rỡ."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "ánh sáng rực rỡ (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8F1D.json",
+    "quote": "Sáng sủa, rực rỡ."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "BRIGHT LIGHT (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8F1D.json",
+    "quote": "Sáng sủa, rực rỡ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-8F1D.json",
+    "quote": "Làm nên vẻ vang gọi là quang huy 光輝"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'BRIGHT LIGHT' presented as 'Bright light; radiance.' ('radiance' added from hvdic 'Sáng sủa, rực rỡ').",
+   "needs family knowledge: On what occasions, and by whom, is Huy 輝 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Bright light",
+  "usage": {
+   "vi": "Lời chúc rạng rỡ, sáng sủa.",
+   "en": "A wish for radiance and brightness."
+  }
+ },
+ {
+  "id": "DT-36",
+  "meaning_vi": "sáng sủa, tương lai tươi sáng",
+  "meaning_en": "Bright; a bright future.",
+  "literal_en": "hoàng (bright)",
+  "tourist_explanation": "Hoàng means bright; the calligrapher's gloss adds a bright future (tương lai tươi sáng).",
+  "cultural_note": {
+   "en": "The Nguyễn Quốc Hùng dictionary gives huy hoàng (brilliant, radiant) as its example, a word that pairs this character with huy. This is a single Hán (Sino-Vietnamese) character.",
+   "vi": "Từ điển Nguyễn Quốc Hùng dẫn huy hoàng làm ví dụ, từ ghép chữ này với chữ huy. Đây là một chữ Hán (âm Hán Việt)."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-714C.json",
+    "quote": "Sáng sủa, sáng láng."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "sáng sủa, tương lai tươi sáng (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-714C.json",
+    "quote": "Sáng sủa, sáng láng."
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+    "quote": "BRIGHT FUYURE (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-714C.json",
+    "quote": "Sáng sủa, sáng láng."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-714C.json",
+    "quote": "Sáng sủa, rực rỡ. Thí dụ: Huy hoàng."
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'BRIGHT FUYURE' read as 'BRIGHT FUTURE' (typo 'FUYURE') and shown as 'Bright; a bright future.'",
+   "family sense: 'tương lai tươi sáng' (a bright future) is not attested for 煌: hvdic gives 'Sáng sủa, sáng láng' (Thiều Chửu) and 'Sáng sủa, rực rỡ. Thí dụ: Huy hoàng.' (Nguyễn Quốc Hùng); the English Wiktionary entry for 煌 has no definitions; the Nôm lookup (VNPF) has one row, 'twinkle star'.",
+   "needs family knowledge: On what occasions, and by whom, is Hoàng 煌 usually requested or displayed, and is it normally paired with other characters?"
+  ],
+  "say_en": "Bright future",
+  "usage": {
+   "vi": "Lời chúc một tương lai tươi sáng.",
+   "en": "A wish for a bright future."
+  }
+ }
+]

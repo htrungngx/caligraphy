@@ -1,0 +1,17 @@
+{
+ "id": "DT-42",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Keep the grandfather's sense first: 'Virtue, morality; the Way (path).' Printed 'VIRTUE, MORAL' (MORAL used as a noun) is reasonably rendered as 'morality'; if the order is changed, add a flag quoting both versions (rule 15).",
+  "cultural_note.en": "Optional: Thiều Chửu sense ② (đạo lí, the principle everyone must follow; nhân đạo, the way of humanity) is closer to the catalog's 'virtue, moral' than Daoism.",
+  "tourist_explanation": "Đạo means the Way: the path and the moral principles one should follow."
+ },
+ "checked_by": "opus"
+}

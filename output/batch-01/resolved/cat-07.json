@@ -1,0 +1,529 @@
+[
+ {
+  "id": "DT-55",
+  "page": "cat-07",
+  "number": 55,
+  "reading": "Học",
+  "characters": [
+   {
+    "char": "學",
+    "codepoint": "U+5B78",
+    "reading": "học",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Học",
+   "gloss_vi": null,
+   "english": "STUDY (KNOW LEDGE)",
+   "english_pass_a": "STUDY (KNOW LEDGE)",
+   "gloss_vi_pass_a": null
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "box": [
+     150,
+     215,
+     115,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-07"
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-56",
+  "page": "cat-07",
+  "number": 56,
+  "reading": "Thanh",
+  "characters": [
+   {
+    "char": "青",
+    "codepoint": "U+9752",
+    "reading": "thanh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thanh",
+   "gloss_vi": "tuổi trẻ, màu xanh",
+   "english": "YOUTH",
+   "english_pass_a": "YOUTH",
+   "gloss_vi_pass_a": "(tuổi trẻ, màu xanh)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "box": [
+     410,
+     230,
+     110,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-07"
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-57",
+  "page": "cat-07",
+  "number": 57,
+  "reading": "Thanh",
+  "characters": [
+   {
+    "char": "清",
+    "codepoint": "U+6E05",
+    "reading": "thanh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thanh",
+   "gloss_vi": "trong sạch, nước trong",
+   "english": "PURE; STAINLESS",
+   "english_pass_a": "PURE; STAINLESS",
+   "gloss_vi_pass_a": "(trong sạch, nước trong)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "box": [
+     675,
+     225,
+     115,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-07"
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-58",
+  "page": "cat-07",
+  "number": 58,
+  "reading": "Thành",
+  "characters": [
+   {
+    "char": "誠",
+    "codepoint": "U+8AA0",
+    "reading": "thành",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thành",
+   "gloss_vi": "thành thực, chân thật",
+   "english": "FRANK; HONEST; SINCERE",
+   "english_pass_a": "FRANK; HONEST; SINCERE",
+   "gloss_vi_pass_a": "(thành thực, chân thật)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "box": [
+     145,
+     540,
+     135,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-07"
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-59",
+  "page": "cat-07",
+  "number": 59,
+  "reading": "Hậu",
+  "characters": [
+   {
+    "char": "厚",
+    "codepoint": "U+539A",
+    "reading": "hậu",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Hậu",
+   "gloss_vi": "dày, chân thực",
+   "english": "THICK; TRUTHFULNESS",
+   "english_pass_a": "THICK; TRUTHFULNESS",
+   "gloss_vi_pass_a": "(dày, chân thực)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "box": [
+     420,
+     540,
+     115,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-07"
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-60",
+  "page": "cat-07",
+  "number": 60,
+  "reading": "Mỹ",
+  "characters": [
+   {
+    "char": "美",
+    "codepoint": "U+7F8E",
+    "reading": "mỹ",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Mỹ",
+   "gloss_vi": "đẹp, tốt",
+   "english": "BEAUTIFUL",
+   "english_pass_a": "BEAUTIFUL",
+   "gloss_vi_pass_a": "(đẹp, tốt)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "box": [
+     685,
+     525,
+     120,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-07"
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-61",
+  "page": "cat-07",
+  "number": 61,
+  "reading": "Cường",
+  "characters": [
+   {
+    "char": "強",
+    "codepoint": "U+5F37",
+    "reading": "cường",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Cường",
+   "gloss_vi": "mạnh, khỏe, cứng rắn",
+   "english": "STRONG, POWERFUL",
+   "english_pass_a": "STRONG, POWERFUL",
+   "gloss_vi_pass_a": "(mạnh, khỏe, cứng rắn)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "box": [
+     150,
+     910,
+     120,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-07"
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-62",
+  "page": "cat-07",
+  "number": 62,
+  "reading": "Thái",
+  "characters": [
+   {
+    "char": "泰",
+    "codepoint": "U+6CF0",
+    "reading": "thái",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thái",
+   "gloss_vi": "hanh thông, yên vui, thời vận tốt",
+   "english": "GREAT FORTUNE; PEACEFUL AND HAPPY",
+   "english_pass_a": "GREAT FORTUNE; PEACEFUL AND HAPPY",
+   "gloss_vi_pass_a": "(hanh thông, yên vui, thời vận tốt)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "box": [
+     415,
+     910,
+     135,
+     130
+    ],
+    "kind": "catalog",
+    "page": "cat-07"
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "DT-63",
+  "page": "cat-07",
+  "number": 63,
+  "reading": "Khánh",
+  "characters": [
+   {
+    "char": "慶",
+    "codepoint": "U+6176",
+    "reading": "khánh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Khánh",
+   "gloss_vi": "khánh mừng, việc mừng",
+   "english": "CELEBRATION, TOCONGRATULATE",
+   "english_pass_a": "CELEBRATION, TOCONGRATULATE",
+   "gloss_vi_pass_a": "(khánh mừng, việc mừng)"
+  },
+  "layout": "single",
+  "appearances": [
+   {
+    "image": "1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg",
+    "box": [
+     700,
+     895,
+     135,
+     150
+    ],
+    "kind": "catalog",
+    "page": "cat-07"
+   },
+   {
+    "image": "1784889344126_4177010543789007041_4177010543789007041_a672068880d57d1589d8fd1027809d14.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   },
+   {
+    "image": "1784889344053_4177010543789007041_4177010543789007041_c5f65c63585bcac2d9a077ef8c184552.jpg",
+    "kind": "catalog",
+    "page": "cat-07",
+    "box": null
+   }
+  ],
+  "notes": [],
+  "flags": [],
+  "resolved": true
+ }
+]

@@ -1,0 +1,19 @@
+{
+ "id": "DT-45",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "The note mistranslates and picks the wrong sense. Thiều Chửu: 'Tang ba năm, tới một năm gọi là tiểu tường, tới một năm nữa gọi là đại tường' = in the three-year mourning, the rite at the first year is tiểu tường and at the second year đại tường (death-anniversary rites). The draft says 'mourning for one year is called tiểu tường', which is wrong. Also, on an auspicious 'good omen' piece, the only cultural line is about mourning rites, which misleads a visitor about the sense meant in calligraphy.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "The Thiều Chửu dictionary (on hvdic.thivien.net) explains that a good omen is called tường, and a bad omen bất tường ('not auspicious'). Paired with cát (luck), it forms cát tường, 'a good omen'. This is a single Hán (Sino-Vietnamese) character.",
+  "cultural_note.vi": "Từ điển Thiều Chửu (trên hvdic.thivien.net) ghi điềm tốt gọi là tường, điềm xấu gọi là bất tường; ghép với cát thành cát tường (điềm lành). Đây là một chữ Hán (âm Hán Việt).",
+  "evidence": "cultural_note: hvdic w-7965.json 'Ðiềm, điềm tốt gọi là tường 祥, điềm xấu gọi là bất tường 不祥.' (note the Ð is U+00D0 in the file) and hvdic w-5409-7965.json 'Điềm lành, cũng như Cát triệu 吉兆.'",
+  "pronunciation_note": "Style: the generated note 'smile while saying the \"oo\"' appears although the respelling twuhng has no 'oo' (systemic in vnphon for ươ; also B-13).",
+  "tourist_explanation": "Tường means a good omen; blessing."
+ },
+ "checked_by": "opus"
+}

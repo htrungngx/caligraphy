@@ -1,0 +1,124 @@
+[
+  {
+    "id": "BR-02-01",
+    "meaning_vi": "Gia đình; nhà.",
+    "meaning_en": "Family; home. The calligrapher's own caption under the character reads “GiA (MY FAMILY LOVE)”.",
+    "literal_en": "gia (home, family)",
+    "tourist_explanation": "The character for family and home. Under it the calligrapher wrote “GiA (MY FAMILY LOVE)”.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: gia 家. Under the character the calligrapher wrote the caption “GiA (MY FAMILY LOVE)”. Brushed by hand on a calligraphy page of the collection.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): gia 家. Dưới chữ, người viết ghi: “GiA (MY FAMILY LOVE)”. Là chữ viết tay trên một trang thư pháp của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5BB6.json",
+        "quote": "1. nhà"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/w-5BB6.json",
+        "quote": "gia (home, family)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+        "quote": "GiA (MY FAMILY LOVE) (handwritten caption beneath the character)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5BB6.json",
+        "quote": "1. nhà"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/w-5BB6.json",
+        "quote": "gia (home, family)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+        "quote": "GiA (MY FAMILY LOVE) (handwritten caption beneath the character)"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/5BB6.json",
+        "quote": "gia (home, family)"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "his handwritten caption 'GiA (MY FAMILY LOVE)' is kept in the published text and credited to him; the dictionary sense 'Family; home' (Wiktionary: 'gia (home, family)') is stated beside it",
+      "needs family knowledge: what is the meaning of the caption 'MY FAMILY LOVE', and why was this character brushed large on its own page?"
+    ],
+    "say_en": "Family",
+    "usage": {
+      "vi": "Chữ viết tay về gia đình, ghi kèm lời \"my family love\".",
+      "en": "A handwritten word for family, captioned by the calligrapher \"my family love\"."
+    }
+  },
+  {
+    "id": "BR-02-02",
+    "meaning_vi": "Tôi yêu gia đình của tôi.",
+    "meaning_en": "I love my family.",
+    "literal_en": "ái (love) + nhân (person) + gia (home, family)",
+    "tourist_explanation": "The three characters mean love, person and home. Under them the calligrapher wrote “Tôi yêu gia đình của tôi” (I love my family); on the line above, under the large 家, he wrote “GiA (MY FAMILY LOVE)”.",
+    "cultural_note": {
+      "en": "All characters are Sino-Vietnamese (Hán) characters: ái 愛, nhân 人, gia 家. Brushed by hand on a calligraphy page of the collection.",
+      "vi": "Tất cả đều là chữ Hán (âm Hán Việt): ái 愛, nhân 人, gia 家. Là chữ viết tay trên một trang thư pháp của bộ chữ."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+        "quote": "Tôi yêu gia đình của tôi (handwritten Vietnamese line under the characters)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890522900_4177010543789007041_4177010543789007041_e718a9d38c253ba7ccfc09b7b9b89d5b.jpg",
+        "quote": "Tôi yêu gia đình của tôi (handwritten Vietnamese line under the characters)"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/611B.json",
+        "quote": "ái (love)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/4EBA.json",
+        "quote": "người"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/5BB6.json",
+        "quote": "gia (home, family)"
+      }
+    ],
+    "confidence": "low",
+    "flags": [
+      "family sense: 愛人家 has no matching entry in hvdic (not_found), no English Wiktionary Han or Vietnamese page, no zh.wiktionary page and no zh.wikisource hit as a phrase (reference/web/zh-wikisource-search-2026-12-12.md); zh.wikisource hits split the characters across two words (愛 + 人家)",
+      "the handwritten line under the characters is a Vietnamese translation, not a reading; the reading uses the characters' own Sino-Vietnamese syllables",
+      "needs human: the English caption “MY FAMILY LOVE” is written on the GiA line under the large 家; does it also translate 愛人家?",
+      "needs family knowledge: is it read 'Ái nhân gia' in the family, and is it meant as 'love one's family'? (In modern Chinese 愛人 also means 'spouse', and 人家 alone can mean 'family; household' (rénjiā) or 'others' (rénjia), per reference/web/wiktionary-en-renjia-2026-12-12.md.)"
+    ],
+    "say_en": "Family love",
+    "usage": {
+      "vi": "Câu viết tay thể hiện tình yêu dành cho gia đình.",
+      "en": "A handwritten line expressing love for one's family."
+    }
+  }
+]

@@ -1,0 +1,239 @@
+{
+  "page_id": "brush-03",
+  "pass": "B",
+  "images_used": [
+    "1784890522806_4177010543789007041_4177010543789007041_539e26c15108677eb1ba76c846f01163.jpg",
+    "1784889343801_4177010543789007041_4177010543789007041_07453c341a59f15c0e066654b1a6282a.jpg"
+  ],
+  "section_heading": null,
+  "entries": [
+    {
+      "number": null,
+      "reading": "Bách nhẫn Vạn sư(?) thành",
+      "gloss_vi": "(Nhẫn nhịn trăm(?) điều(?) thì muôn việc thành công)",
+      "english_printed": null,
+      "layout": "horizontal",
+      "chars": [
+        {
+          "order": 1,
+          "char": "百",
+          "codepoint": "U+767E",
+          "components": "⿱一白",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "忍",
+          "codepoint": "U+5FCD",
+          "components": "⿱刃心",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 3,
+          "char": "萬",
+          "codepoint": "U+842C",
+          "components": "⿱艹禺",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 4,
+          "char": "事",
+          "codepoint": "U+4E8B",
+          "components": "事",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 5,
+          "char": "成",
+          "codepoint": "U+6210",
+          "components": "⿵戊丁",
+          "confidence": "high",
+          "candidates": [],
+          "note": "Brushed semi-cursive form, structure clear."
+        }
+      ],
+      "box": [
+        240,
+        85,
+        530,
+        110
+      ],
+      "notes": "Horizontal, read left to right: 百 Bách, 忍 nhẫn, 萬 Vạn, 事 sự, 成 thành. Handwritten blue-ink reading: the dot under 'sư' is not visible (likely 'sự'). gloss_vi holds the handwritten parenthetical explanation below (no separate heading on the page); 'trăm điều' is hard to read in the handwriting. No English line for this phrase."
+    },
+    {
+      "number": null,
+      "reading": "Gia hòa vạn sự hưng",
+      "gloss_vi": "(Gia đình hòa thuận thì mọi việc đều tốt đẹp)",
+      "english_printed": "FAMILY HARMONY PROSPEITY",
+      "layout": "horizontal",
+      "chars": [
+        {
+          "order": 1,
+          "char": "家",
+          "codepoint": "U+5BB6",
+          "components": "⿱宀豕",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "和",
+          "codepoint": "U+548C",
+          "components": "⿰禾口",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 3,
+          "char": "萬",
+          "codepoint": "U+842C",
+          "components": "⿱艹禺",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 4,
+          "char": "事",
+          "codepoint": "U+4E8B",
+          "components": "事",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 5,
+          "char": "興",
+          "codepoint": "U+8208",
+          "components": "⿳⿲𦥑同一八",
+          "confidence": "high",
+          "candidates": [],
+          "note": "Semi-cursive brush form."
+        }
+      ],
+      "box": [
+        195,
+        340,
+        665,
+        150
+      ],
+      "notes": "Horizontal, read left to right: 家 Gia, 和 hòa, 萬 vạn, 事 sự, 興 hưng. gloss_vi is the handwritten parenthetical line. English handwritten 'PROSPEITY' (typo kept)."
+    },
+    {
+      "number": null,
+      "reading": "Nghĩa tình chung thủy",
+      "gloss_vi": "(Mãi mải bên nhau)",
+      "english_printed": "LOYA LTY",
+      "layout": "horizontal",
+      "chars": [
+        {
+          "order": 1,
+          "char": "義",
+          "codepoint": "U+7FA9",
+          "components": "⿱𦍌我",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 2,
+          "char": "情",
+          "codepoint": "U+60C5",
+          "components": "⿰忄青",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 3,
+          "char": "終",
+          "codepoint": "U+7D42",
+          "components": "⿰糹冬",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        },
+        {
+          "order": 4,
+          "char": "始",
+          "codepoint": "U+59CB",
+          "components": "⿰女台",
+          "confidence": "high",
+          "candidates": [],
+          "note": null
+        }
+      ],
+      "box": [
+        210,
+        670,
+        650,
+        170
+      ],
+      "notes": "Horizontal, read left to right: 義 Nghĩa, 情 tình, 終 chung, 始 thủy (始 read 'thủy'). Tilde on 'Nghĩa' written after the 'a'. Parenthetical has a hỏi mark on the second word ('mải'), kept as written; closing parenthesis written as a comma-like stroke. English handwritten 'LOYA LTY' (split kept)."
+    },
+    {
+      "number": null,
+      "reading": null,
+      "gloss_vi": null,
+      "english_printed": null,
+      "layout": "2x2",
+      "chars": [
+        {
+          "order": 1,
+          "char": "阮",
+          "codepoint": "U+962E",
+          "components": "⿰阝元",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Seal script."
+        },
+        {
+          "order": 2,
+          "char": "伯",
+          "codepoint": "U+4F2F",
+          "components": "⿰亻白",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Seal script."
+        },
+        {
+          "order": 3,
+          "char": "覺",
+          "codepoint": "U+89BA",
+          "components": "⿱⿳𦥯冖見",
+          "confidence": "medium",
+          "candidates": [
+            "U+899A 覚"
+          ],
+          "note": "Seal script; top component drawn as stacked horizontal frames."
+        },
+        {
+          "order": 4,
+          "char": "印",
+          "codepoint": "U+5370",
+          "components": "⿰𠃛卩",
+          "confidence": "medium",
+          "candidates": [],
+          "note": "Seal script."
+        }
+      ],
+      "box": [
+        205,
+        945,
+        100,
+        100
+      ],
+      "notes": "Secondary inscription: red square artist's seal at lower left. 2x2 grid, read in traditional order right column top→bottom (阮, 伯) then left column (覺, 印). No handwritten reading given for it, so reading is null."
+    }
+  ]
+}

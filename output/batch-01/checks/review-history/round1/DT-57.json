@@ -1,0 +1,16 @@
+{
+ "id": "DT-57",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "cultural_note.en lists thanh bạch 清白, thanh tháo 清操 and thanh tiết 清節 with no English gloss (rule 8).",
+ "cultural_ok": false,
+ "cultural_issue": "The cultural_note evidence quote is the bare compound list ('băng thanh ngọc khiết … thanh bạch …'), which does not state the sense 'clean, honest, lofty' it is cited for (rules 1, 11); the line that does state it is under meaning_vi only.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "The dictionary hvdic lists the sense 'clean, honest, lofty' (trong sạch, liêm khiết, cao khiết) with the examples thanh bạch 清白 (pure and clean, unstained), thanh tháo 清操 (pure conduct) and thanh tiết 清節 (pure integrity).",
+  "evidence": "Replace the cultural_note quote with '2. (Tính) Trong sạch, liêm khiết, cao khiết. ◎Như: “thanh bạch” 清白, “thanh tháo” 清操, “thanh tiết” 清節.' The English glosses of the three compounds are not in hvdic's line; take them from hvdic word pages (refcache word) or keep them as plain translations of 清 + second syllable and say nothing more."
+ },
+ "checked_by": "opus"
+}

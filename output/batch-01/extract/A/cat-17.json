@@ -1,0 +1,316 @@
+{
+ "page_id": "cat-17",
+ "pass": "A",
+ "images_used": [
+  "1784890523465_4177010543789007041_4177010543789007041_c6f918a90335ef20f659c936e2be9052.jpg"
+ ],
+ "section_heading": "D- HỌC HÀNH THI CỬ- CẦN MẪN THÀNH CÔNG",
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Đỗ đạt",
+   "gloss_vi": "thi đỗ",
+   "english_printed": "PASS EXAMINATIONS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "杜",
+     "codepoint": "U+675C",
+     "components": "⿰木土",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "達",
+     "codepoint": "U+9054",
+     "components": "⿺辶𦎫",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    215,
+    215,
+    100,
+    170
+   ],
+   "notes": null
+  },
+  {
+   "number": 2,
+   "reading": "Đăng Khoa",
+   "gloss_vi": "được đỗ khoa cử",
+   "english_printed": "PATSSING EXAMS",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "登",
+     "codepoint": "U+767B",
+     "components": "⿱癶豆",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "科",
+     "codepoint": "U+79D1",
+     "components": "⿰禾斗",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    455,
+    225,
+    90,
+    170
+   ],
+   "notes": null
+  },
+  {
+   "number": 3,
+   "reading": "Hiếu học",
+   "gloss_vi": "ham học,học tốt nhất",
+   "english_printed": "FOND OF LEARNING",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "好",
+     "codepoint": "U+597D",
+     "components": "⿰女子",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "學",
+     "codepoint": "U+5B78",
+     "components": "⿱⿲⿱𦥑冖子",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    680,
+    225,
+    100,
+    175
+   ],
+   "notes": null
+  },
+  {
+   "number": 4,
+   "reading": "Ý chí",
+   "gloss_vi": "quyết định hướng đi",
+   "english_printed": "WILLED",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "意",
+     "codepoint": "U+610F",
+     "components": "⿱音心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "志",
+     "codepoint": "U+5FD7",
+     "components": "⿱士心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    205,
+    500,
+    90,
+    190
+   ],
+   "notes": null
+  },
+  {
+   "number": 5,
+   "reading": "Kiên chí",
+   "gloss_vi": "ý chí vững vàng",
+   "english_printed": "STRONG WILL",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "堅",
+     "codepoint": "U+5805",
+     "components": "⿱臤土",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "志",
+     "codepoint": "U+5FD7",
+     "components": "⿱士心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    450,
+    510,
+    90,
+    190
+   ],
+   "notes": null
+  },
+  {
+   "number": 6,
+   "reading": "Cần mẫn",
+   "gloss_vi": "cần cù siêng năng",
+   "english_printed": "DILIGENCE",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "勤",
+     "codepoint": "U+52E4",
+     "components": "⿰堇力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "敏",
+     "codepoint": "U+654F",
+     "components": "⿰每攵",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    680,
+    525,
+    100,
+    175
+   ],
+   "notes": null
+  },
+  {
+   "number": 7,
+   "reading": "Học giỏi",
+   "gloss_vi": "học tốt",
+   "english_printed": "GOOD LEARNER",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "學",
+     "codepoint": "U+5B78",
+     "components": "⿱⿲⿱𦥑冖子",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": null,
+     "codepoint": null,
+     "components": "⿱⿰女子⿰右右",
+     "confidence": "low",
+     "candidates": [],
+     "note": "unclear stacked glyph; top looks like 好, bottom two 右-like parts; may be a Nôm form for giỏi"
+    }
+   ],
+   "box": [
+    185,
+    815,
+    100,
+    200
+   ],
+   "notes": null
+  },
+  {
+   "number": 8,
+   "reading": "Chăm ngoan",
+   "gloss_vi": "chăn chỉ ngoan ngoãn",
+   "english_printed": "DILIGENT AND OBEDIENT",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": null,
+     "codepoint": null,
+     "components": "⿰忄針",
+     "confidence": "low",
+     "candidates": [],
+     "note": "left 忄; right part resembles 針 without 金 radical or 卝; unclear"
+    },
+    {
+     "order": 2,
+     "char": "頑",
+     "codepoint": "U+9811",
+     "components": "⿰元頁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    440,
+    810,
+    90,
+    200
+   ],
+   "notes": null
+  },
+  {
+   "number": 9,
+   "reading": "Chí cao",
+   "gloss_vi": "Ý chí cao cả",
+   "english_printed": "NOBLE WILL",
+   "layout": "vertical",
+   "chars": [
+    {
+     "order": 1,
+     "char": "志",
+     "codepoint": "U+5FD7",
+     "components": "⿱士心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "高",
+     "codepoint": "U+9AD8",
+     "components": "⿱亠冋",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    700,
+    830,
+    90,
+    200
+   ],
+   "notes": null
+  }
+ ]
+}

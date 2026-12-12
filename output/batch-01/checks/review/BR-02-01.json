@@ -1,0 +1,16 @@
+{
+ "id": "BR-02-01",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 failure is fixed: his caption 'GiA (MY FAMILY LOVE)' is in meaning_en, tourist_explanation and cultural_note and is credited to him. Checked against the photo: the caption sits directly under the large 家.",
+  "cultural_note.en": "Style: 'All characters are Sino-Vietnamese (Hán) characters: gia 家.' reads oddly for one character. Write 'The character 家 (gia) is Sino-Vietnamese (Hán).' (and 'Chữ 家 (gia) là chữ Hán.')"
+ },
+ "checked_by": "opus"
+}

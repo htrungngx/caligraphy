@@ -1,0 +1,16 @@
+{
+ "id": "C-13",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "Rule 8: the English cultural_note quotes a Vietnamese verse line, 'Cho thanh cao mới được phần thanh cao', with no English rendering, so a foreign reader cannot understand it. D-15, D-18 and D-24 translate their quotations.",
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "cultural_note.en": "...(The Tale of Kiều, a classic Vietnamese verse novel): \"Cho thanh cao mới được phần thanh cao\" (roughly: only the pure and lofty receive a pure and lofty lot).",
+  "note": "The translation is an approximation. Have the family or an editor confirm it, or drop the quotation if no one can. The attribution to Đoạn trường tân thanh is as hvdic (Nguyễn Quốc Hùng) gives it."
+ },
+ "checked_by": "opus"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "DT-35",
+ "chars": [
+  {
+   "order": 1,
+   "char": "輝",
+   "codepoint": "U+8F1D",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "Left component shows ⺌/一/儿 marks of 光 (three left-side marks), right 軍; 輝 rather than 煇 (火 left) or 辉."
+  }
+ ],
+ "checked_by": "opus",
+ "images": [
+  "source/batch-01/1784890524449_4177010543789007041_4177010543789007041_3f5bb54d363070e88c336d08bb9518b6.jpg",
+  "source/batch-01/1784889344269_4177010543789007041_4177010543789007041_14fd18d918cb3e35fff2f035b1d36d42.jpg"
+ ]
+}

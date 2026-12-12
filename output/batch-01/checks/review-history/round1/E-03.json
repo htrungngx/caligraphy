@@ -1,0 +1,16 @@
+{
+ "id": "E-03",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "To revive and bring prosperity; growing wealth.",
+  "note": "Style only. Avoid mixing an infinitive with a gerund ('improving'). His sense of becoming wealthy is kept, and is supported by hvdic 'Làm cho hưng thịnh'. Section heading: 'What the heart wishes comes true' is an accurate rendering of Tâm tưởng sự thành 心想事成 (Wiktionary: 'may your dreams come true, wish you the best!; to have one's wishes come true', reference/wiktionary/raw/w-5FC3-60F3-4E8B-6210.json; the parsed file has no definition, so cite the raw file). Optional: the phrase is a wish, so 'May what the heart wishes come true' keeps its blessing mood."
+ },
+ "checked_by": "opus"
+}

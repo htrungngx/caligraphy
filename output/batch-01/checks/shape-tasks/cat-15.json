@@ -1,0 +1,164 @@
+[
+ {
+  "id": "C-01",
+  "cell_number": 1,
+  "reading": "Diên thọ",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+  "approx_box": [
+   250,
+   235,
+   85,
+   180
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg"
+  ]
+ },
+ {
+  "id": "C-02",
+  "cell_number": 2,
+  "reading": "Trường thọ",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+  "approx_box": [
+   495,
+   240,
+   85,
+   175
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg"
+  ]
+ },
+ {
+  "id": "C-03",
+  "cell_number": 3,
+  "reading": "Khánh Thọ",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+  "approx_box": [
+   730,
+   245,
+   85,
+   170
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg"
+  ]
+ },
+ {
+  "id": "C-04",
+  "cell_number": 4,
+  "reading": "Dũng khí",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+  "approx_box": [
+   245,
+   555,
+   90,
+   185
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg"
+  ]
+ },
+ {
+  "id": "C-05",
+  "cell_number": 5,
+  "reading": "Dũng cảm",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+  "approx_box": [
+   495,
+   555,
+   85,
+   180
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg"
+  ]
+ },
+ {
+  "id": "C-06",
+  "cell_number": 6,
+  "reading": "Dũng mãnh",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+  "approx_box": [
+   740,
+   555,
+   80,
+   180
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg"
+  ]
+ },
+ {
+  "id": "C-07",
+  "cell_number": 7,
+  "reading": "Chí Khí",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+  "approx_box": [
+   230,
+   865,
+   95,
+   205
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg"
+  ]
+ },
+ {
+  "id": "C-08",
+  "cell_number": 8,
+  "reading": "Bản lĩnh",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+  "approx_box": [
+   490,
+   865,
+   95,
+   205
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg"
+  ]
+ },
+ {
+  "id": "C-09",
+  "cell_number": 9,
+  "reading": "Hào kiệt",
+  "title_printed": null,
+  "n_chars": 2,
+  "layout": "vertical",
+  "primary_image": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+  "approx_box": [
+   745,
+   865,
+   90,
+   195
+  ],
+  "alternate_images": [
+   "source/batch-01/1784889343548_4177010543789007041_4177010543789007041_cd14faa592dd667c5d6c2db387c9ec75.jpg"
+  ]
+ }
+]

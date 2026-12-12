@@ -1,0 +1,29 @@
+{
+ "id": "D-07",
+ "meaning_ok": false,
+ "meaning_issue": "Sense correct and adequately sourced (VNPF 𡤟 row + catalog for meaning_vi; Wiktionary giỏi + catalog for meaning_en). Evidence-only failure, Rule 11: both VNPF 2191F quotes give only the english field without the row's context ('giỏi giang').",
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": false,
+ "cultural_issue": "Text verified live (Tuổi Trẻ 2025-01-30), but Rule 6: the date/place claim (Mùng 2 Tết, Hội chữ Xuân 2025, Hồ Văn) and the 'children ask for thành công, đỗ đạt' claim have no evidence item in this entry; only 'cũng có bạn xin chữ học giỏi' is quoted. The 'resolved' quote is a paraphrase with '...'.",
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "evidence[vnpf 2191F].quote": "\"context\": \"giỏi giang\", \"source\": \"vhn\", \"english\": \"good, well, fine, skilled\"",
+  "evidence+": [
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "Mùng 2 Tết, tại Hội chữ Xuân 2025, rất đông người dân, du khách đã đến để xin chữ ông đồ."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:tuoitre",
+    "ref": "reference/web/live-recheck-tienphong-tuoitre-viwiki-2026-12-11.md",
+    "quote": "các bạn nhỏ thì xin chữ thành công, đỗ đạt… cũng có bạn xin chữ học giỏi\", ông Vọng cho hay."
+   }
+  ]
+ },
+ "checked_by": "opus"
+}

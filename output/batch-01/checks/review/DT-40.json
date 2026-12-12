@@ -1,0 +1,16 @@
+{
+ "id": "DT-40",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 fix confirmed. The list is complete and correct: Lễ Kí (Lễ vận) 喜怒哀懼愛惡欲 = joy, anger, sorrow, fear, love, hatred, desire; the TDTD line in w-60C5.json gives the same seven ('Mừng, giận, buồn, sợ, yêu, ghét, muốn'), so thương = 哀 follows from the parallel order.",
+  "cultural_note.en": "Style (rule 8): gloss the Vietnamese words where they appear: 'Thiều Chửu's dictionary says that mừng, giận, thương, sợ, yêu, ghét, muốn (joy, anger, sorrow, fear, love, hatred, desire) are together called the seven feelings (thất tình). Here thương means sorrow, not love...'"
+ },
+ "checked_by": "opus"
+}

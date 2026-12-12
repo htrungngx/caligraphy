@@ -1,0 +1,17 @@
+{
+ "id": "DT-08",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "Printed English is 'LUXURIOUS (NOBLE)'; the draft makes 'Noble' the head and folds 'luxurious' into a parenthesis ('of high and luxurious standing', not natural English) without a flag quoting both versions (rules 3 and 15). Demoting 'luxurious' is justified (貴 is noble/honoured; hvdic 'Sang, quý hiển'), but it must be flagged.",
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Noble; honoured and valued, of high standing.",
+  "tourist_explanation": "Noble; honoured and valued, of high standing.",
+  "flags (add)": "Printed English 'LUXURIOUS (NOBLE)': 'noble' made the main gloss and 'luxurious' dropped, because 貴 means noble, honoured (hvdic 'Sang, quý hiển'; Wiktionary 'that one holds honorable or respectable')."
+ },
+ "checked_by": "opus"
+}

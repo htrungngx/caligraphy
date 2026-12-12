@@ -1,0 +1,235 @@
+{
+ "page_id": "cat-07",
+ "pass": "A",
+ "images_used": [
+  "1784890524223_4177010543789007041_4177010543789007041_c73b6617201e1c589b1e5e8d0ff6ec4b.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 55,
+   "reading": "Học",
+   "gloss_vi": null,
+   "english_printed": "STUDY (KNOW LEDGE)",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "學",
+     "codepoint": "U+5B78",
+     "components": "⿱⿲臼爻⿵冖子",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    95,
+    215,
+    225,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 56,
+   "reading": "Thanh",
+   "gloss_vi": "(tuổi trẻ, màu xanh)",
+   "english_printed": "YOUTH",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "青",
+     "codepoint": "U+9752",
+     "components": "⿱龶月",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    350,
+    215,
+    225,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 57,
+   "reading": "Thanh",
+   "gloss_vi": "(trong sạch, nước trong)",
+   "english_printed": "PURE; STAINLESS",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "清",
+     "codepoint": "U+6E05",
+     "components": "⿰氵青",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    605,
+    215,
+    235,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 58,
+   "reading": "Thành",
+   "gloss_vi": "(thành thực, chân thật)",
+   "english_printed": "FRANK; HONEST; SINCERE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "誠",
+     "codepoint": "U+8AA0",
+     "components": "⿰言成",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    95,
+    535,
+    225,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 59,
+   "reading": "Hậu",
+   "gloss_vi": "(dày, chân thực)",
+   "english_printed": "THICK; TRUTHFULNESS",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "厚",
+     "codepoint": "U+539A",
+     "components": "⿸厂⿱日子",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    350,
+    535,
+    225,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 60,
+   "reading": "Mỹ",
+   "gloss_vi": "(đẹp, tốt)",
+   "english_printed": "BEAUTIFUL",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "美",
+     "codepoint": "U+7F8E",
+     "components": "⿱羊大",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    605,
+    535,
+    235,
+    140
+   ],
+   "notes": null
+  },
+  {
+   "number": 61,
+   "reading": "Cường",
+   "gloss_vi": "(mạnh, khỏe, cứng rắn)",
+   "english_printed": "STRONG, POWERFUL",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "強",
+     "codepoint": "U+5F37",
+     "components": "⿰弘蟲",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    95,
+    900,
+    225,
+    160
+   ],
+   "notes": null
+  },
+  {
+   "number": 62,
+   "reading": "Thái",
+   "gloss_vi": "(hanh thông, yên vui, thời vận tốt)",
+   "english_printed": "GREAT FORTUNE; PEACEFUL AND HAPPY",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "泰",
+     "codepoint": "U+6CF0",
+     "components": "⿱⿻大二水",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    350,
+    900,
+    225,
+    160
+   ],
+   "notes": null
+  },
+  {
+   "number": 63,
+   "reading": "Khánh",
+   "gloss_vi": "(khánh mừng, việc mừng)",
+   "english_printed": "CELEBRATION, TOCONGRATULATE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "慶",
+     "codepoint": "U+6176",
+     "components": "⿸广⿱心⿻夂文",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    605,
+    900,
+    235,
+    160
+   ],
+   "notes": null
+  }
+ ]
+}

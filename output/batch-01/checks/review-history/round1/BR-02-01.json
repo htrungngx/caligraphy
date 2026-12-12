@@ -1,0 +1,17 @@
+{
+ "id": "BR-02-01",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": false,
+ "english_issue": "The grandfather's handwritten caption 'GiA (MY FAMILY LOVE)' sits directly under the large 家 on his own brush page but appears in no published field; the page reads to a visitor as a bare dictionary entry. 'Family; home' is the correct dictionary sense and should stay, but his caption must stay visible and attributed (respectful treatment of his handwriting; rules 3/15).",
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "meaning_en": "Family; home. The calligrapher's own caption reads 'my family love'.",
+  "tourist_explanation": "The character for family and home. Under it the calligrapher wrote 'MY FAMILY LOVE'.",
+  "cultural_note.vi": "Add: 'Dưới chữ, người viết ghi: GiA (MY FAMILY LOVE).' (and the English equivalent in cultural_note.en)"
+ },
+ "checked_by": "opus"
+}

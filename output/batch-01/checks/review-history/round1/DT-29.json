@@ -1,0 +1,16 @@
+{
+ "id": "DT-29",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "tourist_explanation": "Quang means light and brightness, and by extension glory.",
+  "cultural_note.en": "Optional: 'quang lâm and quang giáng (someone coming to visit) are an honour to the host' reads more naturally than '(a visit from someone)'."
+ },
+ "checked_by": "opus"
+}

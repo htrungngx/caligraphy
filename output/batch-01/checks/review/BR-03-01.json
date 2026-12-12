@@ -1,0 +1,17 @@
+{
+ "id": "BR-03-01",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Regression fixed. calligrapher_gloss again publishes his handwritten line '(Nhẫn nhịn trăm(?) điều(?) thì muôn việc thành công)' with its uncertain words marked, plus an accurate brush-page legibility note. That satisfies rule 32 per check-review.md. meaning_vi agrees with his sense and with 百 (bách, hundred), so it contradicts nothing. Checked against both photos: 'trăm điều' is legible in 1784890522806…; the older photo has the glare. The family-sense flag is accurate (refcache word: hvdic not_found, no Wiktionary Han or qn page, no zh.wiktionary or zh.wikisource hit).",
+  "flags": "Wording: the first flag says 'printed typo corrected: sư → sự', but on this page the caption is handwritten. Write 'handwritten caption: sư read as sự (dot not visible)'.",
+  "reading": "As before, report to the owner rather than change here: the stored reading capitalises 'Vạn', copying the handwriting."
+ },
+ "checked_by": "opus"
+}

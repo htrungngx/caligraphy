@@ -1,0 +1,16 @@
+{
+ "id": "D-34",
+ "meaning_ok": true,
+ "meaning_issue": null,
+ "english_ok": true,
+ "english_issue": null,
+ "cultural_ok": true,
+ "cultural_issue": null,
+ "pronunciation_ok": true,
+ "pronunciation_issue": null,
+ "suggested_fix": {
+  "note": "Round-1 failure fixed: Nguyễn Đình Chiểu is glossed with a cited Wikipedia source, and the dictionary is named. 'Vermilion stele' faithfully renders 'bia son' (bia = stele, son = vermilion). The added 'a stone tablet of honour' is the drafter's explanation and is flagged. It fits the line's sense (deserving commemoration), and no source contradicts it, so I accept it. I found no dictionary entry for 'bia son'. Recommended wording, so the explanation is not read as a quoted definition: '(one who is loyal and righteous deserves a vermilion stele, that is, to be honoured with a commemorative stone)'. Keep the flag.",
+  "cultural_note.vi": "Style: the Vietnamese note could add 'nổi tiếng với thơ văn yêu nước, chống thực dân' to match the English."
+ },
+ "checked_by": "opus"
+}

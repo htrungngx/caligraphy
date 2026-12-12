@@ -1,0 +1,786 @@
+[
+  {
+    "id": "C-01",
+    "meaning_vi": "Chúc sống lâu.",
+    "meaning_en": "Wishing long life; to extend one's years.",
+    "literal_en": "diên (to extend) + thọ (long life)",
+    "tourist_explanation": "A wish for long life: 延 (diên) means to extend, and 壽 (thọ) means long life, so the phrase means to lengthen one's years.",
+    "cultural_note": {
+      "en": "Both characters are Hán (Sino-Vietnamese) characters. The Nguyễn Quốc Hùng dictionary defines the word as 'Kéo dài tuổi thọ, tức sống lâu' (to lengthen one's life span, that is, to live long) and, under the character 延 (diên), the Từ điển trích dẫn gives 延壽 as an example meaning 'thêm thọ' (added longevity). It appears in the section 'Chúc thọ – Sức mạnh – Ý thức' (Wishes for long life – strength – will) of the catalog.",
+      "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển Nguyễn Quốc Hùng giải nghĩa là 'Kéo dài tuổi thọ, tức sống lâu' và, ở chữ 延 (diên), Từ điển trích dẫn nêu 延壽 làm ví dụ, nghĩa là 'thêm thọ'. Cụm từ nằm trong mục 'Chúc thọ – Sức mạnh – Ý thức' của danh mục."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "chúc sống lâu (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5EF6-58FD.json",
+        "quote": "Kéo dài tuổi thọ, tức sống lâu."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "HICH LONG LIFE (printed English; probably WISH LONG LIFE)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5EF6-58FD.json",
+        "quote": "Kéo dài tuổi thọ, tức sống lâu."
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5EF6.json",
+        "quote": "“diên thọ” 延壽 thêm thọ"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5EF6.json",
+        "quote": "Kéo dài"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/58FD.json",
+        "quote": "thọ, sống lâu"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/5EF6.json",
+        "quote": "Kéo dài"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/58FD.json",
+        "quote": "thọ, sống lâu"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "meaning_en: printed 'HICH LONG LIFE' is most likely 'WISH LONG LIFE' (it matches his Vietnamese gloss 'chúc sống lâu'); the wish sense is kept as 'Wishing long life', and 'to extend one's years' is added from the dictionary line 'Kéo dài tuổi thọ'.",
+      "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+    ],
+    "say_en": "Long life",
+    "usage": {
+      "vi": "Lời chúc người cao tuổi sống lâu.",
+      "en": "A wish for long life, given to an older person."
+    }
+  },
+  {
+    "id": "C-02",
+    "meaning_vi": "Chúc sống lâu.",
+    "meaning_en": "To be long-lived; long life.",
+    "literal_en": "trường (long) + thọ (long life)",
+    "tourist_explanation": "A wish for long life: 長 (trường) means long, and 壽 (thọ) means long life, so the phrase means to be long-lived.",
+    "cultural_note": {
+      "en": "Both characters are Hán (Sino-Vietnamese) characters. The Nguyễn Quốc Hùng dictionary defines the word as 'Sống lâu' (to live long). The Vietnamese Nôm Preservation Foundation's Nôm lookup lists 長 (trường) in the entries 'trường kỳ; trường thành; trường thọ', glossed 'long-term, protracted; long wall; long-lived'. It appears in the section 'Chúc thọ – Sức mạnh – Ý thức' (Wishes for long life – strength – will) of the catalog.",
+      "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển Nguyễn Quốc Hùng giải nghĩa là 'Sống lâu'. Công cụ tra cứu chữ Nôm của Hội Bảo tồn Di sản Chữ Nôm (Vietnamese Nôm Preservation Foundation) xếp 長 (trường) trong các mục 'trường kỳ; trường thành; trường thọ', nghĩa là 'long-term, protracted; long wall; long-lived' (lâu dài; thành dài; sống lâu). Cụm từ nằm trong mục 'Chúc thọ – Sức mạnh – Ý thức' của danh mục."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "chúc sống lâu (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-9577-58FD.json",
+        "quote": "Sống lâu."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "TO BE LONG LIVED (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-9577-58FD.json",
+        "quote": "Sống lâu."
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "literal_en",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/9577.json",
+        "quote": "trường kỳ; trường thành; trường thọ | long-term, protracted; long wall; long-lived"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/58FD.json",
+        "quote": "thọ, sống lâu"
+      },
+      {
+        "field": "cultural_note",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/9577.json",
+        "quote": "trường kỳ; trường thành; trường thọ | long-term, protracted; long wall; long-lived"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/58FD.json",
+        "quote": "thọ, sống lâu"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "meaning_en: his printed 'TO BE LONG LIVED' is kept as 'To be long-lived'; 'long life' is added from the sense of 壽.",
+      "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+    ],
+    "say_en": "Long life",
+    "usage": {
+      "vi": "Lời chúc người cao tuổi sống lâu; người lớn tuổi hay xin chữ thọ.",
+      "en": "A wish for long life; older people often ask for thọ."
+    }
+  },
+  {
+    "id": "C-03",
+    "meaning_vi": "Mừng thọ, sống lâu.",
+    "meaning_en": "Celebrating longevity.",
+    "literal_en": "khánh (to celebrate) + thọ (long life)",
+    "tourist_explanation": "Khánh Thọ means celebrating long life: 慶 (khánh) means to celebrate, and 壽 (thọ) means long life.",
+    "cultural_note": {
+      "en": "Both characters are Hán (Sino-Vietnamese) characters. The Nguyễn Quốc Hùng dictionary defines the word as 'Mừng được sống lâu' (rejoicing at living long). The Vietnamese Nôm Preservation Foundation's Nôm lookup lists 慶 (khánh) in the entries 'khánh chúc, khánh hạ; quốc khánh', glossed 'to wish well, to hold great rejoicings'. It appears in the section 'Chúc thọ – Sức mạnh – Ý thức' (Wishes for long life – strength – will) of the catalog.",
+      "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển Nguyễn Quốc Hùng giải nghĩa là 'Mừng được sống lâu'. Công cụ tra cứu chữ Nôm của Hội Bảo tồn Di sản Chữ Nôm (Vietnamese Nôm Preservation Foundation) xếp 慶 (khánh) trong các mục 'khánh chúc, khánh hạ; quốc khánh', nghĩa là 'to wish well, to hold great rejoicings' (chúc mừng, làm lễ mừng lớn). Cụm từ nằm trong mục 'Chúc thọ – Sức mạnh – Ý thức' của danh mục."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "mừng thọ sống lâu (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-6176-58FD.json",
+        "quote": "Mừng được sống lâu."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "CELEBRATING LONGEVITY (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-6176-58FD.json",
+        "quote": "Mừng được sống lâu."
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "literal_en",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/6176.json",
+        "quote": "khánh chúc, khánh hạ; quốc khánh | to wish well, to hold great rejoicings"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/58FD.json",
+        "quote": "thọ, sống lâu"
+      },
+      {
+        "field": "cultural_note",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/6176.json",
+        "quote": "khánh chúc, khánh hạ; quốc khánh | to wish well, to hold great rejoicings"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/58FD.json",
+        "quote": "thọ, sống lâu"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+    ],
+    "say_en": "Long life",
+    "usage": {
+      "vi": "Lời mừng thọ cho người cao tuổi.",
+      "en": "A greeting to celebrate an elder's long life."
+    }
+  },
+  {
+    "id": "C-04",
+    "meaning_vi": "Chí khí mạnh mẽ.",
+    "meaning_en": "Strong will; courage.",
+    "literal_en": "dũng (brave) + khí (spirit)",
+    "tourist_explanation": "Dũng Khí means courage and a strong will: 勇 (dũng) is brave, and 氣 (khí) is spirit.",
+    "cultural_note": {
+      "en": "Both characters are Hán (Sino-Vietnamese) characters. The Nguyễn Quốc Hùng dictionary defines the word as 'Tấm lòng mạnh mẽ, không lùi bước' (a strong heart that does not retreat) and 'Vẻ mạnh mẽ, không biết sợ' (a strong, fearless air). The Từ điển trích dẫn gives 'Khí phách, can đảm' (spirit, courage) and quotes the Tả truyện (the Zuo Commentary, an ancient Chinese chronicle), in the passage Tào Quế luận chiến (Cao Gui on the conduct of battle): 'Phù chiến, dũng khí dã, nhất cổ tác khí, tái nhi suy, tam nhi kiệt'. The dictionary explains it as: in war it is a matter of spirit; at the first drum the troops are keen, at the second their keenness falls, at the third it is exhausted. It appears in the section 'Chúc thọ – Sức mạnh – Ý thức' (Wishes for long life – strength – will) of the catalog.",
+      "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển Nguyễn Quốc Hùng giải nghĩa là 'Tấm lòng mạnh mẽ, không lùi bước' và 'Vẻ mạnh mẽ, không biết sợ'. Từ điển trích dẫn ghi 'Khí phách, can đảm' và dẫn Tả truyện, thiên Tào Quế luận chiến: 'Phù chiến, dũng khí dã, nhất cổ tác khí, tái nhi suy, tam nhi kiệt' (chiến tranh là chuyện của khí phách; tiếng trống thứ nhất thì quân hăng hái, tiếng thứ hai thì giảm, lần thứ ba thì hết). Cụm từ nằm trong mục 'Chúc thọ – Sức mạnh – Ý thức' của danh mục."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "chí khí mạnh mẽ (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-52C7-6C23.json",
+        "quote": "Tấm lòng mạnh mẽ, không lùi bước."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "STRONG WILL (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-d%C5%A9ng_kh%C3%AD.json",
+        "quote": "courage; nerve"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-52C7-6C23.json",
+        "quote": "Tấm lòng mạnh mẽ, không lùi bước."
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-52C7-6C23.json",
+        "quote": "Vẻ mạnh mẽ, không biết sợ."
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-52C7-6C23.json",
+        "quote": "Khí phách, can đảm."
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-52C7-6C23.json",
+        "quote": "Tào Quế luận chiến"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-52C7-6C23.json",
+        "quote": "Phù chiến, dũng khí dã, nhất cổ tác khí, tái nhi suy, tam nhi kiệt"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-52C7-6C23.json",
+        "quote": "Sự chiến tranh, nói về khí phách"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "literal_en",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/52C7.json",
+        "quote": "dũng cảm; dũng sĩ | brave, courageous; valiant man"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/6C23.json",
+        "quote": "khí (gas; air; spirit)"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "meaning_en: his printed 'STRONG WILL' is kept first; 'courage' is added from the Wiktionary gloss of dũng khí ('courage; nerve').",
+      "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+    ],
+    "say_en": "Courage",
+    "usage": {
+      "vi": "Lời chúc có chí khí mạnh mẽ, không lùi bước.",
+      "en": "A wish for strength of will and courage that does not back down."
+    }
+  },
+  {
+    "id": "C-05",
+    "meaning_vi": "Mạnh dạn, dám làm.",
+    "meaning_en": "Brave; bold, daring to act.",
+    "literal_en": "dũng (brave) + cảm (daring)",
+    "tourist_explanation": "Dũng Cảm means brave and daring: 勇 (dũng) is brave, and 敢 (cảm) is to dare.",
+    "cultural_note": {
+      "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of classical citations) gives the word as 'Có dũng khí, có đảm lượng' (having courage and daring) and quotes the Sử Kí (Records of the Grand Historian), in the chapter Thích khách liệt truyện (Biographies of the Assassins), where someone from the state of Tề (Qi) says that Nhiếp Chánh (Nie Zheng) was a 'dũng cảm' (brave) man. It appears in the section 'Chúc thọ – Sức mạnh – Ý thức' (Wishes for long life – strength – will) of the catalog.",
+      "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn giải nghĩa là 'Có dũng khí, có đảm lượng' và dẫn Sử Kí, thiên Thích khách liệt truyện, nơi có người nước Tề nói Nhiếp Chánh (Nhiếp Chính) là người 'dũng cảm'. Cụm từ nằm trong mục 'Chúc thọ – Sức mạnh – Ý thức' của danh mục."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "mạnh dạn, dám làm (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-52C7-6562.json",
+        "quote": "Có dũng khí, có đảm lượng."
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-d%C5%A9ng_c%E1%BA%A3m.json",
+        "quote": "brave; courageous"
+      },
+      {
+        "field": "meaning_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-52C7-6562.json",
+        "quote": "dũng cảm, gan dạ, táo bạo"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-52C7-6562.json",
+        "quote": "Có dũng khí, có đảm lượng."
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-52C7-6562.json",
+        "quote": "Chí Tề, Tề nhân hoặc ngôn Nhiếp Chánh dũng cảm sĩ dã"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-52C7-6562.json",
+        "quote": "Thích khách liệt truyện"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "literal_en",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/52C7.json",
+        "quote": "dũng cảm; dũng sĩ | brave, courageous; valiant man"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/6562.json",
+        "quote": "cảm ((in compounds) daring; to dare)"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "Printed English 'PROPENIY AND PAOFIT' on this card repeats the garbled caption of entry A-10 (Tài Lộc) and does not describe 勇敢, so it is not used; meaning_en follows the dictionaries and his Vietnamese gloss 'mạnh dạn, dám làm'.",
+      "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+    ],
+    "say_en": "Brave",
+    "usage": {
+      "vi": "Lời chúc mạnh dạn, dám làm.",
+      "en": "A wish to be bold and to dare to act."
+    }
+  },
+  {
+    "id": "C-06",
+    "meaning_vi": "Mạnh mẽ.",
+    "meaning_en": "Brave and strong.",
+    "literal_en": "dũng (brave) + mãnh (strong, fierce)",
+    "tourist_explanation": "Dũng Mãnh means brave and strong: 勇 (dũng) is brave, and 猛 (mãnh) is strong or fierce.",
+    "cultural_note": {
+      "en": "Both characters are Hán (Sino-Vietnamese) characters. Wiktionary glosses the word as 'bold and powerful'; the Từ điển trích dẫn defines 猛 (mãnh) as 'Mạnh, dũng cảm' (strong, brave). It appears in the section 'Chúc thọ – Sức mạnh – Ý thức' (Wishes for long life – strength – will) of the catalog.",
+      "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Wiktionary giải nghĩa từ này là táo bạo và mạnh mẽ; Từ điển trích dẫn giải nghĩa 猛 (mãnh) là 'Mạnh, dũng cảm'. Cụm từ nằm trong mục 'Chúc thọ – Sức mạnh – Ý thức' của danh mục."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "mạnh mẽ (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-d%C5%A9ng_m%C3%A3nh.json",
+        "quote": "bold and powerful"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "BRVE AND STRONG (printed English, misspelt)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-d%C5%A9ng_m%C3%A3nh.json",
+        "quote": "bold and powerful"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "literal_en",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/52C7.json",
+        "quote": "dũng cảm; dũng sĩ | brave, courageous; valiant man"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/731B.json",
+        "quote": "(Tính) Mạnh, dũng cảm."
+      },
+      {
+        "field": "cultural_note",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/52C7.json",
+        "quote": "dũng cảm; dũng sĩ | brave, courageous; valiant man"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/731B.json",
+        "quote": "(Tính) Mạnh, dũng cảm."
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-d%C5%A9ng_m%C3%A3nh.json",
+        "quote": "bold and powerful"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "meaning_en: printed 'BRVE AND STRONG' is read as 'BRAVE AND STRONG'.",
+      "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+    ],
+    "say_en": "Strong",
+    "usage": {
+      "vi": "Lời chúc mạnh mẽ, dũng cảm.",
+      "en": "A wish to be strong and brave."
+    }
+  },
+  {
+    "id": "C-07",
+    "meaning_vi": "Có ý chí mạnh mẽ.",
+    "meaning_en": "Strong will.",
+    "literal_en": "chí (will) + khí (spirit)",
+    "tourist_explanation": "Chí Khí means a strong will and spirit: 志 (chí) is will or aspiration, and 氣 (khí) is spirit.",
+    "cultural_note": {
+      "en": "Both characters are Hán (Sino-Vietnamese) characters. The Nguyễn Quốc Hùng dictionary defines the word as 'Lòng muốn cao cả và nghị lực mạnh mẽ' (lofty aspiration and strong determination); Wiktionary glosses it 'spirit; backbone; resolve'. It appears in the section 'Chúc thọ – Sức mạnh – Ý thức' (Wishes for long life – strength – will) of the catalog.",
+      "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển Nguyễn Quốc Hùng giải nghĩa là 'Lòng muốn cao cả và nghị lực mạnh mẽ'; Wiktionary giải nghĩa là tinh thần, cốt cách, quyết tâm. Cụm từ nằm trong mục 'Chúc thọ – Sức mạnh – Ý thức' của danh mục."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "có ý chí mạnh mẽ (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5FD7-6C23.json",
+        "quote": "Lòng muốn cao cả và nghị lực mạnh mẽ."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "STRONG WILL (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-ch%C3%AD_kh%C3%AD.json",
+        "quote": "spirit; backbone; resolve"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "literal_en",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/5FD7.json",
+        "quote": "có chí, chí khí; tiêu chí; chí hiếu | have the will-power; criterion; very pious"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/6C23.json",
+        "quote": "khí (gas; air; spirit)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/5FD7.json",
+        "quote": "có chí, chí khí; tiêu chí; chí hiếu | have the will-power; criterion; very pious"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/6C23.json",
+        "quote": "khí (gas; air; spirit)"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-5FD7-6C23.json",
+        "quote": "Lòng muốn cao cả và nghị lực mạnh mẽ."
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-ch%C3%AD_kh%C3%AD.json",
+        "quote": "spirit; backbone; resolve"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+    ],
+    "say_en": "Strong will",
+    "usage": {
+      "vi": "Lời chúc có ý chí mạnh mẽ.",
+      "en": "A wish for a strong will and firm resolve."
+    }
+  },
+  {
+    "id": "C-08",
+    "meaning_vi": "Bản thân vững vàng.",
+    "meaning_en": "Skill and spirit; ability and a steady, confident character.",
+    "literal_en": "bản (one's own) + lĩnh (to lead, to take charge)",
+    "tourist_explanation": "Bản Lĩnh means skill together with a steady, confident character: 本 (bản) is one's own, and 領 (lĩnh) is to lead or take charge, so the word means one's own ability.",
+    "cultural_note": {
+      "en": "Both characters are Hán (Sino-Vietnamese) characters. The Từ điển trích dẫn (a Sino-Vietnamese dictionary of classical citations) defines the word as 'Tài học, tài nghệ, tài năng' (learning, craft, talent). Under 本, Thiều Chửu's dictionary lists 本領 as 'cái năng lực của mình, không phải cầu gì ở ngoài' (one's own ability, which need not be sought from outside). Wiktionary gives 'skill, ability' and 'the personality of a capable and confident person who dares to take responsibility and does not back down in the face of difficulties or obstacles'. It appears in the section 'Chúc thọ – Sức mạnh – Ý thức' (Wishes for long life – strength – will) of the catalog.",
+      "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển trích dẫn giải nghĩa là 'Tài học, tài nghệ, tài năng'. Ở chữ 本, từ điển Thiều Chửu ghi 本領 là 'cái năng lực của mình, không phải cầu gì ở ngoài'. Wiktionary nêu 'skill, ability' (tài năng) và tính cách của người có năng lực, tự tin, dám nhận trách nhiệm, không lùi bước trước khó khăn. Cụm từ nằm trong mục 'Chúc thọ – Sức mạnh – Ý thức' của danh mục."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "bản thân vững vãng (printed Vietnamese gloss; vãng is read as vàng)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-b%E1%BA%A3n_l%C4%A9nh.json",
+        "quote": "skill, ability"
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "SKILL AND SPIRIT (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-b%E1%BA%A3n_l%C4%A9nh.json",
+        "quote": "skill, ability"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-672C-9818.json",
+        "quote": "1. Tài học, tài nghệ, tài năng."
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/672C.json",
+        "quote": "bổn lĩnh 本領 cái năng lực của mình, không phải cầu gì ở ngoài"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-b%E1%BA%A3n_l%C4%A9nh.json",
+        "quote": "skill, ability"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-b%E1%BA%A3n_l%C4%A9nh.json",
+        "quote": "the personality of a capable and confident person who dares to take responsibility and does not back down in the face of difficulties or obstacles"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "literal_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/672C.json",
+        "quote": "bản (basis; origin)"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/9818.json",
+        "quote": "Đứng đầu — Nắm giữ việc chỉ huy"
+      },
+      {
+        "field": "literal_en",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/672C.json",
+        "quote": "Của mình, bổn thân 本身 thân mình, bổn quốc 本國 nước mình, bổn vị 本位 cái địa vị của mình, bổn lĩnh 本領 cái năng lực của mình, không phải cầu gì ở ngoài"
+      }
+    ],
+    "confidence": "medium",
+    "flags": [
+      "meaning_vi: printed 'bản thân vững vãng' is corrected to 'Bản thân vững vàng' (vãng read as a typo for vàng).",
+      "meaning_en: his printed 'SKILL AND SPIRIT' is kept first; 'ability and a steady, confident character' is added from Wiktionary ('skill, ability'; 'the personality of a capable and confident person').",
+      "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+    ],
+    "say_en": "Confidence",
+    "usage": {
+      "vi": "Lời chúc bản thân vững vàng, tự tin.",
+      "en": "A wish for a steady, confident character."
+    }
+  },
+  {
+    "id": "C-09",
+    "meaning_vi": "Người có chí lớn tài cao.",
+    "meaning_en": "A person with great will and talent; a hero.",
+    "literal_en": "hào (heroic) + kiệt (outstanding)",
+    "tourist_explanation": "Hào Kiệt means a person of great talent and will, a hero: 豪 (hào) is heroic, and 傑 (kiệt) is outstanding.",
+    "cultural_note": {
+      "en": "Both characters are Hán (Sino-Vietnamese) characters. The Nguyễn Quốc Hùng dictionary defines the word as 'Tài sức hơn đời' (talent and strength surpassing one's age) and quotes a line from the Vietnamese verse translation of Chinh phụ ngâm khúc (The Song of a Soldier's Wife), a classical poem: 'Chàng tuổi trẻ vốn dòng hào kiệt' (young as he is, he comes of heroic stock). Wiktionary labels the word archaic: 'a man with outstanding abilities, a hero'. It appears in the section 'Chúc thọ – Sức mạnh – Ý thức' (Wishes for long life – strength – will) of the catalog.",
+      "vi": "Cả hai chữ đều là chữ Hán (âm Hán Việt). Từ điển Nguyễn Quốc Hùng giải nghĩa là 'Tài sức hơn đời' và dẫn một câu trong bản dịch Chinh phụ ngâm khúc: 'Chàng tuổi trẻ vốn dòng hào kiệt'. Wiktionary ghi là từ cổ: người có tài năng xuất chúng, anh hùng. Cụm từ nằm trong mục 'Chúc thọ – Sức mạnh – Ý thức' của danh mục."
+    },
+    "extra_topics": [],
+    "evidence": [
+      {
+        "field": "meaning_vi",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "người có chí lớn tài cao (printed Vietnamese gloss)"
+      },
+      {
+        "field": "meaning_vi",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-8C6A-5091.json",
+        "quote": "Tài sức hơn đời."
+      },
+      {
+        "field": "meaning_en",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "A PERSON WITH GREAT WILL AND TALENT (printed English)"
+      },
+      {
+        "field": "meaning_en",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-h%C3%A0o_ki%E1%BB%87t.json",
+        "quote": "a man with outstanding abilities, a hero"
+      },
+      {
+        "field": "cultural_note",
+        "source": "hvdic",
+        "ref": "reference/hvdic/parsed/w-8C6A-5091.json",
+        "quote": "Chàng tuổi trẻ vốn dòng hào kiệt"
+      },
+      {
+        "field": "cultural_note",
+        "source": "catalog",
+        "ref": "source/batch-01/1784890523617_4177010543789007041_4177010543789007041_cf4a82d4af5b7fbe34cbd7fdcf22a951.jpg",
+        "quote": "C- CHÚC THỌ - SỨC MẠNH - Ý THỨC (printed section heading)"
+      },
+      {
+        "field": "literal_en",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/8C6A.json",
+        "quote": "anh hào, hào khí; hào phóng | hero, spirit; open-handed"
+      },
+      {
+        "field": "literal_en",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/5091.json",
+        "quote": "hào kiệt, kiệt xuất, tuấn kiệt | hero, preeminent, talent"
+      },
+      {
+        "field": "cultural_note",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/8C6A.json",
+        "quote": "anh hào, hào khí; hào phóng | hero, spirit; open-handed"
+      },
+      {
+        "field": "cultural_note",
+        "source": "vnpf",
+        "ref": "reference/vnpf/parsed/5091.json",
+        "quote": "hào kiệt, kiệt xuất, tuấn kiệt | hero, preeminent, talent"
+      },
+      {
+        "field": "cultural_note",
+        "source": "wiktionary",
+        "ref": "reference/wiktionary/parsed/qn-h%C3%A0o_ki%E1%BB%87t.json",
+        "quote": "(archaic) a man with outstanding abilities, a hero"
+      }
+    ],
+    "confidence": "high",
+    "flags": [
+      "needs family knowledge: Who asks for this word, and on what occasions is it written?"
+    ],
+    "say_en": "Hero",
+    "usage": {
+      "vi": "Lời chúc người có chí lớn, tài cao.",
+      "en": "A wish for someone of great will and talent."
+    }
+  }
+]
