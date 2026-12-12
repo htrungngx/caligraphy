@@ -1,0 +1,8 @@
+# Site + an in-cluster Cloudflare Tunnel connector. Use this instead of ../base when the
+# tunnel does not already run somewhere that can reach the cluster's Services.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: xin-chu
+resources:
+  - ../base
+  - deployment.yaml

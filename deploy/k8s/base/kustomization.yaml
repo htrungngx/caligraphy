@@ -1,0 +1,14 @@
+# The site: Namespace, Deployment, Service, PDB and a Traefik Ingress (host: xinchu.htrung.dev).
+# Route the Cloudflare Tunnel to Traefik, or apply ../cloudflared to run a connector in-cluster.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: xin-chu
+resources:
+  - namespace.yaml
+  - deployment.yaml
+  - service.yaml
+  - pdb.yaml
+  - ingress.yaml
+images:
+  - name: ghcr.io/htrungngx/caligraphy
+    newTag: latest
