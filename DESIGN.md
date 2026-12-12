@@ -1,6 +1,6 @@
 # Design: Xin chữ, the calligrapher's word page
 
-> Status: **v2.1** (2026-12-12): muted reds, warm gold, Northern plants (đào and kumquat). v2.0 was the festive redesign. v1 (a cream Đông Hồ print with hairline plates) read as generic, so the owner asked for the Tết look on every page by default. The tokens in `site/src/styles/tokens.css` are the source of truth; where this file and the CSS disagree, the CSS wins. Product facts are in `PRODUCT.md`, and the cultural copy and its sources are in `docs/research/tet-calligraphy.md`.
+> Status: **v2.2** (2026-12-12): brighter, clearer reds and gold; a reworked night mode; a fuller fall of đào petals and kumquat leaves. v2.1 muted the reds and brought the Northern plants, and v2.0 was the festive redesign. v1 (a cream Đông Hồ print with hairline plates) read as generic, so the owner asked for the Tết look on every page by default. The tokens in `site/src/styles/tokens.css` are the source of truth; where this file and the CSS disagree, the CSS wins. Product facts are in `PRODUCT.md`, and the cultural copy and its sources are in `docs/research/tet-calligraphy.md`.
 
 ## 1. The idea
 
@@ -19,23 +19,23 @@ What we refuse:
 
 | Token | Material | Light | Dark (night stall) | Role |
 |---|---|---|---|---|
-| `--lacquer` → `--ground` | sơn mài, an oxblood lacquer | `#6E2620` | `#251210` | page ground, hero |
-| `--ground-deep` | shadow under the awning | `#571D18` | `#1A0C0A` | header, footer, filter bar |
-| `--red-paper` → `--paper` | giấy điều, with gold flecks (`--flecks`) | `#A8443A` | `#5E2620` | the paper his words are on |
-| `--gold` → `--head`, `--line`, `--accent` | nhũ vàng, warm gold leaf | `#D9AC4F` | `#D9AC4F` | headings, rods, the one primary action, links, focus, the show screen |
-| `--cream` → `--text` | rice paper | `#FBECD0` | `#F3E3C3` | body text on red |
+| `--lacquer` → `--ground` | sơn mài, a warm lacquer red | `#882A20` | `#33120F` (wine) | page ground, hero |
+| `--ground-deep` | shadow under the awning | `#6E2119` | `#240C0A` | header, footer, filter bar |
+| `--red-paper` → `--paper` | giấy điều, with gold flecks (`--flecks`) | `#B8493A` | `#7C2C24` | the paper his words are on |
+| `--gold` → `--head`, `--line`, `--accent` | nhũ vàng, bright gold leaf | `#E8B84E` | `#E8B84E` | headings, rods, the one primary action, links, focus, the show screen |
+| `--cream` → `--text` | rice paper | `#FFF3DA` | `#F8E8C8` | body text on red |
 | `--ink` → `--ink-tint` | mực tàu | `#1A1310` | gold in dark | his brushwork, text on gold |
 | `--leaf`, `--kumquat` | kumquat leaves and fruit | `#3F7A3A`, `#EE8A2A` | same | the kumquat drawing only |
 
-The reds are deliberately muted (v2.1: saturation about 50%, down from about 75%), and the paper is clearly lighter than the ground (1.8:1). Saturated red on red made the page hard to read and its parts hard to tell apart. The gold is a warm gold leaf, not a lemon yellow.
+The reds sit between v2.0's saturated red (about 75%, hard to read on) and v2.1's muted oxblood (about 55%, too dull, *xỉn*): about 60% saturation at a brighter lightness. The paper is clearly lighter than the ground (1.7:1), and the gold is a bright gold leaf, not a lemon yellow. At night the ground is a deep wine, not brown-black, so the red paper and the gold ink still glow.
 
 Rules:
 - **Text on red is cream; headings are gold on the ground.** Gold on the red *paper* is too faint (2.8:1) for text, so headings on a paper sheet are cream (`Plate` sets `--head`).
 - **The primary action is gold leaf with ink text** (8.7:1). There is at most one per view.
-- **The show screen is gold-leaf paper with black ink** (with light gold flecks), the most legible pair for an elderly reader at arm's length; its one action is lacquer red with cream text. At night it turns to plain lacquer with cream and gold.
+- **The show screen is gold-leaf paper with black ink** (with light gold flecks), the most legible pair for an elderly reader at arm's length; its one action is lacquer red with cream text. At night it is a wine ground lit from the top like a lantern, with cream text and a gold action.
 - **Dark mode is the stall at night:** near-black lacquer, deep red paper, and his ink in gold (*chữ nhũ vàng*).
 - **Seasons:** the red-paper look is the same all year. `season` in `site.config.ts` only controls the blossoms and petals: `'tet'` (the default) always shows them, `'auto'` shows them around Tết, and `'everyday'` never does.
-- Contrast (measured): light: cream/ground 9.2, secondary text/ground 6.7, gold/ground 5.1, cream/paper 5.1, ink/gold 8.7, ink/paper 3.1 (the brushwork graphic); dark: cream/ground 14.1, secondary/ground 9.8, gold/ground 8.5, cream/paper 9.4, gold ink/paper 5.6; show screen: ink/gold 8.7, secondary text/gold 4.9, cream/red action 9.2.
+- Contrast (measured): light: cream/ground 8.0, secondary text/ground 5.9, gold/ground 4.8, cream/paper 4.7, ink/gold 10.0, ink/paper 3.5 (the brushwork graphic); dark: cream/ground 14.1, secondary/ground 9.7, gold/ground 9.2, cream/paper 7.7, gold ink/paper 5.1; show screen: ink/gold 10.0, secondary text/gold 5.3, cream/red action 8.0.
 
 ## 3. Type
 
@@ -100,11 +100,11 @@ HOME (mobile)                         WORD (mobile)              SHOW (for him, 
 
 One authored moment, on the home hero: **the paper is hung, then the ink is pulled.** The diamond swings into place (from 38° to 45° with a fade, 700ms), then his 福 is revealed top to bottom (a `clip-path` inset, 420ms, starting at 380ms). The show screen keeps its print pull (520ms) and seal stamp.
 
-Ambient motion: five petals drift down the hero on a slow, staggered 14s loop.
+Ambient motion: đào petals and kumquat leaves fall through the home hero (18 pieces) and the word list's header (10). Each piece has its own column, size, speed (11–20s), delay and sideways sway, and tumbles as it falls, so the fall never reads as a loop. The fall rides on `translate` and the sway on `transform`, so no layout work happens per frame. Nothing falls on the show screen: he must not be distracted.
 
 Response motion: tags fill in 120ms, buttons press 1px, and scrolls swing 0.6° on hover.
 
-`prefers-reduced-motion: reduce` removes the hang, the pulls, the swing and the drift: the petals rest in place, and content is always visible without JS.
+`prefers-reduced-motion: reduce` removes the hang, the pulls, the swing and the fall: the petals and leaves rest, scattered, and content is always visible without JS.
 
 ## 7. Raises (borrowed disciplines, not looks)
 

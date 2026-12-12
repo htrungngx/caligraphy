@@ -19,11 +19,15 @@ const extra = {
   vi: { wishes: 'Lọc theo điều mong ước' },
   en: { wishes: 'Filter by wish' },
 }[lang];
+import Petals from '../../../components/Petals.astro';
 ---
 <BaseLayout lang={lang} title={s.words.title} description={s.words.lede} altPath={altPath}>
-  <div class="wrap intro">
-    <h1>{s.words.title}</h1>
-    <p class="lede">{s.words.lede}</p>
+  <div class="intro-band">
+    <Petals count={10} />
+    <div class="wrap intro">
+      <h1>{s.words.title}</h1>
+      <p class="lede">{s.words.lede}</p>
+    </div>
   </div>
 
   <div class="filter" data-rack data-lang={lang}>
@@ -54,7 +58,8 @@ const extra = {
 </BaseLayout>
 
 <style>
-  .intro { padding-top: var(--s-7); display: grid; gap: var(--s-3); }
+  .intro-band { position: relative; isolation: isolate; }
+  .intro { position: relative; z-index: 1; padding-block: var(--s-7) var(--s-2); display: grid; gap: var(--s-3); }
 
   .filter {
     position: sticky;

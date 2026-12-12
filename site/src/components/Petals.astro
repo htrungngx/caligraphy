@@ -1,42 +1,66 @@
 ---
-/** A few peach-blossom petals drifting down through the Tết hero. Decorative; still under reduced motion. */
-const petals = [
-  { x: 8, d: 0, s: 1, k: 'dao' },
-  { x: 27, d: 4.5, s: 0.8, k: 'dao' },
-  { x: 48, d: 2, s: 1.1, k: 'dao' },
-  { x: 66, d: 6.5, s: 0.9, k: 'dao' },
-  { x: 86, d: 3, s: 1, k: 'dao' },
-];
+/**
+ * Đào petals and kumquat leaves drifting down, swaying as they fall. Decorative (aria-hidden).
+ * Each piece has its own column, size, speed, delay and sway, so the fall never looks like a loop.
+ * Under reduced motion they rest, scattered, where they would be mid-fall.
+ */
+interface Props { count?: number }
+const { count = 16 } = Astro.props;
+// A fixed pseudo-random sequence: the same build always draws the same fall.
+let seed = 7;
+const rnd = () => ((seed = (seed * 9301 + 49297) % 233280) / 233280);
+const pieces = Array.from({ length: count }, (_, i) => ({
+  k: i % 3 === 2 ? 'leaf' : 'petal',
+  x: Math.round(rnd() * 96 + 2),
+  d: +(rnd() * 14).toFixed(1),
+  t: +(11 + rnd() * 9).toFixed(1),
+  s: +(0.7 + rnd() * 0.6).toFixed(2),
+  w: Math.round(18 + rnd() * 40),
+  r: Math.round(rnd() * 360),
+  y: Math.round(rnd() * 80 + 5),
+}));
 ---
 <div class="petals tet-only" aria-hidden="true">
-  {petals.map((p) => (
-    <span class:list={['petal', `petal--${p.k}`]} style={`--x:${p.x}%;--d:${p.d}s;--s:${p.s}`} />
+  {pieces.map((p) => (
+    <span
+      class:list={['piece', `piece--${p.k}`]}
+      style={`--x:${p.x}%;--d:${p.d}s;--t:${p.t}s;--s:${p.s};--w:${p.w}px;--r:${p.r}deg;--y:${p.y}%`}
+    />
   ))}
 </div>
 <style>
-  .petals { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
-  .petal {
+  .petals { position: absolute; inset: 0; overflow: hidden; pointer-events: none; container-type: size; }
+  .piece {
     position: absolute;
-    top: -2rem;
     left: var(--x);
-    width: calc(14px * var(--s));
-    height: calc(18px * var(--s));
-    border-radius: 50% 50% 50% 0;
-    border: 1.5px solid var(--blossom-ink);
-    background: var(--blossom-dao);
-    opacity: 0.9;
-    transform: rotate(30deg);
+    top: var(--y);
+    width: calc(17px * var(--s));
+    height: calc(21px * var(--s));
+    border: 1.4px solid var(--blossom-ink);
+    opacity: 0.85;
+    transform: rotate(var(--r));
   }
-  /* Reduced motion: petals rest where they would be mid-fall. */
-  .petal { top: calc(20% + var(--d) * 9%); }
+  .piece--petal { background: var(--blossom-dao); border-radius: 60% 60% 60% 8%; }
+  .piece--leaf { background: var(--leaf); width: calc(12px * var(--s)); height: calc(27px * var(--s)); border-radius: 100% 0 100% 0; }
   @media (prefers-reduced-motion: no-preference) {
-    .petal { top: -2rem; animation: drift 14s linear var(--d) infinite; }
-    @keyframes drift {
-      0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
-      10% { opacity: 0.9; }
-      50% { transform: translate(-2.5rem, 50vh) rotate(160deg); }
-      90% { opacity: 0.9; }
-      100% { transform: translate(1rem, 105vh) rotate(320deg); opacity: 0; }
+    .piece {
+      top: -2rem;
+      opacity: 0;
+      will-change: translate, transform;
+      animation:
+        fall var(--t) linear var(--d) infinite,
+        sway calc(var(--t) / 3) ease-in-out var(--d) infinite alternate;
+    }
+    @keyframes fall {
+      0% { translate: 0 0; opacity: 0; }
+      8% { opacity: 0.9; }
+      88% { opacity: 0.9; }
+      100% { translate: 0 calc(100cqh + 3rem); opacity: 0; }
+    }
+    /* the fall rides on `translate`, the sideways drift and tumble on `transform`: no layout work per frame */
+    @keyframes sway {
+      from { transform: translateX(calc(var(--w) * -1)) rotate(var(--r)); }
+      to { transform: translateX(var(--w)) rotate(calc(var(--r) + 220deg)); }
     }
   }
 </style>
