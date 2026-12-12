@@ -1,10 +1,13 @@
 ---
-/** One word: his ink on the field plate, how to say it, what it means, when to use it, and the show button. */
+/**
+ * One word: his ink on the paper, its name, how to say it, what it means and when to use it.
+ * It is also the page the visitor shows him: the ink and the Vietnamese name are large, and on the English
+ * page the line he can say to the guest (the English word, spelled in Vietnamese letters) is written for him.
+ */
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Plate from '../../../components/Plate.astro';
 import Ink from '../../../components/Ink.astro';
 import Cartouche from '../../../components/Cartouche.astro';
-import Button from '../../../components/Button.astro';
 import Icon from '../../../components/Icon.astro';
 import SayIt from '../../../components/SayIt.astro';
 import { WORDS, type Word } from '../../../lib/words';
@@ -37,8 +40,9 @@ const scripts = [...new Set(word.chars.map((c) => s.word.script[c.script]))].joi
     </div>
 
     <div class="word__text">
-      <h1 lang="vi">{word.reading}</h1>
+      <h1 lang="vi" style={`--reading-size:${word.reading.length > 10 ? "clamp(2.6rem, 9vw, 3.6rem)" : word.reading.length > 5 ? "clamp(3.2rem, 13vw, 5rem)" : "clamp(4rem, 20vw, 7rem)"}`}>{word.reading}</h1>
       {word.title_vi && <p class="word__title" lang="vi">{word.title_vi}</p>}
+      <p class="word__hint">{s.word.showThis}</p>
 
       <div class="chars">
         <ul>
@@ -61,10 +65,13 @@ const scripts = [...new Set(word.chars.map((c) => s.word.script[c.script]))].joi
       <h2>{s.word.usage}</h2>
       <p>{word.usage[lang]}</p>
 
-      <div class="word__show">
-        <Button href={href(`/show/${word.id}/`)}><Icon name="show" />{s.word.show}</Button>
-        <p class="muted">{s.word.showHint}</p>
-      </div>
+      {lang === 'en' && (
+        <section class="for-him" lang="vi" aria-label={s.word.forHim}>
+          <p class="for-him__label">{s.word.forHim}:</p>
+          <p class="for-him__word" lang="en">{word.sayEn.word}</p>
+          <p class="for-him__vi">{word.sayEn.vi}</p>
+        </section>
+      )}
     </div>
   </div>
 </BaseLayout>
@@ -78,6 +85,8 @@ const scripts = [...new Set(word.chars.map((c) => s.word.script[c.script]))].joi
   .word__grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--s-4); }
   .word__ink { display: grid; place-items: center; min-width: 0; }
   .word__ink { --ink-max: min(60vh, 28rem); width: 100%; }
+  /* he reads the name at arm's length: as large as the old calligrapher screen, smaller for long names */
+  .word__text h1 { font-size: var(--reading-size); line-height: 1.05; overflow-wrap: anywhere; }
   .word__title { font-size: var(--step-1); color: var(--text-2); margin-top: var(--s-2); }
   .chars { margin-top: var(--s-4); }
   .chars ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-4); }
@@ -87,7 +96,13 @@ const scripts = [...new Set(word.chars.map((c) => s.word.script[c.script]))].joi
   .chars p { font-size: var(--step--1); margin-top: var(--s-2); }
   .word__text > * + * { margin-top: var(--s-4); }
   .word__text h2, .word__text :global(h2) { font-size: var(--step-2); margin-top: var(--s-6); }
-  .word__show { display: grid; justify-items: start; gap: var(--s-3); margin-top: var(--s-6); }
+  .word__hint { display: flex; gap: var(--s-2); color: var(--text-2); max-width: var(--measure); }
+  /* a cream slip for him, like the cartouche: ink on rice paper, the most legible pair at arm's length */
+  .for-him { margin-top: var(--s-6); padding: var(--s-4) var(--s-5); background: var(--cream); color: var(--ink); border-radius: 3px; box-shadow: var(--hang); }
+  .word__text > .for-him { margin-top: var(--s-6); }
+  .for-him__label { font-size: var(--step--1); }
+  .for-him__word { font: 800 var(--step-2) / var(--lh-tight) var(--font-display); margin-top: var(--s-1); }
+  .for-him__vi { font-size: var(--step-1); color: color-mix(in srgb, var(--ink) 75%, var(--cream)); }
 
   @media (min-width: 64rem) {
     .word { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--s-5); align-items: start; }

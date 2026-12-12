@@ -44,16 +44,6 @@
   --festive-text: var(--field-text);
   --festive-head: var(--head);
 
-  /* the show screen: gold-leaf paper and black ink, the most legible pair for him */
-  --show-ground: var(--gold);
-  --show-flecks:
-    radial-gradient(circle at 30% 40%, rgb(255 236 180 / 0.55) 0 1px, transparent 1.8px) 0 0 / 31px 37px,
-    radial-gradient(circle at 70% 20%, rgb(150 104 30 / 0.25) 0 1px, transparent 1.6px) 0 0 / 47px 43px;
-  --show-text: var(--ink);
-  --show-text-2: color-mix(in srgb, var(--ink) 72%, var(--gold));
-  --show-accent: var(--lacquer);
-  --show-on-accent: var(--cream);
-
   /* gold flecks in the red paper (giấy điều nhũ vàng) */
   --flecks:
     radial-gradient(circle at 23% 31%, color-mix(in srgb, var(--gold) 55%, transparent) 0 0.8px, transparent 1.4px) 0
@@ -114,28 +104,14 @@
 }
 
 :root[data-theme='dark'] {
-  /* The stall at night: a deep wine ground, clearly red paper, bright gold ink and lanterns.
-     Measured: cream/ground 14.1, text-2/ground 9.7, gold/ground 9.2, cream/paper 7.7, gold ink/paper 5.1. */
-  --lacquer: #33120f;
-  --red-paper: #7c2c24;
-  --cream: #f8e8c8;
-  --ground-deep: #240c0a;
-  --ink-tint: var(--gold); /* gold-ink calligraphy on dark red paper */
+  /* The stall at night: a warm night-black ground, and his red paper as bright as by day, lit by lanterns.
+     Red is never the dark surface: dark red reads as dried and dull, so at night only the paper is red.
+     Measured: cream/ground 17.1, text-2/ground 11.6, gold/ground 10.2, cream/paper 4.7, ink/paper 3.5 (graphic),
+     paper vs ground 3.6. */
+  --lacquer: #15110f;
+  --ground-deep: #0e0b0a;
   --tag: color-mix(in srgb, #fff 10%, var(--lacquer));
-  --flecks:
-    radial-gradient(circle at 23% 31%, color-mix(in srgb, var(--gold) 45%, transparent) 0 0.8px, transparent 1.4px) 0
-      0 / 37px 41px,
-    radial-gradient(circle at 71% 64%, color-mix(in srgb, var(--gold) 35%, transparent) 0 0.6px, transparent 1.2px) 0
-      0 / 53px 29px;
-  /* at night the show screen is red paper lit by a lantern: cream text, gold action */
-  --show-ground: radial-gradient(120% 80% at 50% 0%, #5a1e18, var(--lacquer) 70%);
-  --show-flecks: none;
-  --show-text: var(--cream);
-  --show-text-2: color-mix(in srgb, var(--cream) 82%, var(--lacquer));
-  --show-accent: var(--gold);
-  --show-on-accent: var(--ink);
   --blossom-ink: #9a6446; /* branches stay visible against the night ground */
-  --show-bar: var(--lacquer);
-  --hang: 0 1px 0 rgb(0 0 0 / 0.35), 0 16px 32px -14px rgb(0 0 0 / 0.75);
+  --hang: 0 1px 0 rgb(0 0 0 / 0.4), 0 18px 36px -12px rgb(0 0 0 / 0.85), 0 0 48px -8px rgb(232 184 78 / 0.18);
   color-scheme: dark;
 }

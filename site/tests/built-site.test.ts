@@ -9,7 +9,7 @@ const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const built = existsSync(join(DIST, 'index.html'));
 const SKIP_MSG = 'dist/index.html is missing: run `pnpm build` first';
 
-const list = words as { id: string; sayEn: { vi: string } }[];
+const list = words as { id: string; sayEn: { word: string; vi: string } }[];
 const SAMPLE = ['DT-01', 'A-04', 'TN-16', 'BR-01-03'];
 const LANGS = ['vi', 'en'] as const;
 
@@ -39,44 +39,45 @@ describe.skipIf(!built)(SKIP_MSG, () => {
     });
   });
 
-  describe('word and show pages', () => {
+  describe('word pages', () => {
     it.each(list.map((w) => [w.id] as const))('%s has word pages in both languages', (id) => {
       for (const lang of LANGS) {
         expect(existsSync(join(DIST, lang, 'words', id, 'index.html'))).toBe(true);
       }
     });
 
-    it.each(list.map((w) => [w.id] as const))('%s has a show page in Vietnamese', (id) => {
-      const rel = `show/${id}/index.html`;
-      expect(existsSync(join(DIST, rel))).toBe(true);
-      expect(parseRel(rel).querySelector('html')?.getAttribute('lang')).toBe('vi');
+    it('builds no separate calligrapher screen: the word page is the one he is shown', () => {
+      expect(existsSync(join(DIST, 'show'))).toBe(false);
     });
 
-    it.each(SAMPLE.map((id) => [id] as const))('%s word page has one primary button to its show page', (id) => {
+    it.each(SAMPLE.map((id) => [id] as const))('%s word page links to no show screen', (id) => {
       for (const lang of LANGS) {
-        const root = parseRel(`${lang}/words/${id}/index.html`);
-        const primary = root.querySelectorAll('.btn--primary');
-        expect(primary).toHaveLength(1);
-        expect(primary[0].getAttribute('href')?.endsWith(`/show/${id}/`)).toBe(true);
+        expect(read(`${lang}/words/${id}/index.html`)).not.toContain('/show/');
       }
     });
   });
 
-  describe('show page content', () => {
-    it('DT-01 shows the Vietnamese ask, the English word and the say_en reading', () => {
-      const html = read('show/DT-01/index.html');
+  describe('the line he says to the guest', () => {
+    it('DT-01 English page carries the English word and its Vietnamese-letter spelling, in Vietnamese', () => {
+      const root = parseRel('en/words/DT-01/index.html');
       const entry = list.find((w) => w.id === 'DT-01');
       expect(entry).toBeDefined();
-      expect(html).toContain('Xin ông viết chữ');
-      expect(html).toContain('Happiness');
-      expect(html).toContain(entry!.sayEn.vi);
+      const slip = root.querySelector('.for-him');
+      expect(slip?.getAttribute('lang')).toBe('vi');
+      expect(slip?.textContent).toContain('Nói với khách');
+      expect(slip?.textContent).toContain(entry!.sayEn.word);
+      expect(slip?.textContent).toContain(entry!.sayEn.vi);
+    });
+
+    it('the Vietnamese page has no such line: the guest speaks Vietnamese', () => {
+      expect(parseRel('vi/words/DT-01/index.html').querySelector('.for-him')).toBeNull();
     });
   });
 
   describe('structure of sample pages', () => {
     const samplePages = [
       ...LANGS.map((lang) => `${lang}/index.html`),
-      ...SAMPLE.flatMap((id) => LANGS.map((lang) => `${lang}/words/${id}/index.html`).concat(`show/${id}/index.html`)),
+      ...SAMPLE.flatMap((id) => LANGS.map((lang) => `${lang}/words/${id}/index.html`)),
     ];
 
     it.each(samplePages)('%s has lang, a title, one h1 and alt on every img', (rel) => {

@@ -51,7 +51,7 @@ const vi: Intro = {
       },
       {
         title: 'Đưa điện thoại cho ông',
-        body: 'Bấm "Đưa cho ông đồ xem". Màn hình hiện chữ lớn bằng tiếng Việt để ông biết cần viết chữ nào.',
+        body: 'Mở trang của chữ bạn chọn và đưa ông xem. Chữ to và tên chữ cho ông biết cần viết chữ nào.',
       },
       {
         title: 'Ông viết cho bạn',
@@ -116,7 +116,7 @@ const en: Intro = {
       },
       {
         title: 'Show him your phone',
-        body: 'Tap "Show to the calligrapher". A large screen in Vietnamese tells him which word to write.',
+        body: 'Open the page of the word you chose and show it to him. The large ink and its Vietnamese name tell him which word to write.',
       },
       {
         title: 'He writes it for you',

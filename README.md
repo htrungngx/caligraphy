@@ -4,7 +4,7 @@
 
 At Tết, the Lunar New Year, many Vietnamese people *xin chữ*: they ask an ông đồ, a scholar-calligrapher, to brush a word of good wishes for the year ahead. This repository holds the digitized catalog of one calligrapher, our grandfather, and the bilingual website that visitors open by scanning a QR code at his table.
 
-A visitor who knows nothing about the custom can learn what it means, pick a word that matches their wish, and show him a large "please write this" screen in Vietnamese. When he has finished, they can thank him with a bank transfer.
+A visitor who knows nothing about the custom can learn what it means, pick a word that matches their wish, and show him the word's page, with his ink and its name written large. When he has finished, they can thank him with a bank transfer.
 
 > The catalog is his work: every word, brush photo and meaning was approved by him (batch 01, 215 words, 2026-12-12). Please treat it with care: cultural claims on the site come only from sources listed in [`docs/research/tet-calligraphy.md`](docs/research/tet-calligraphy.md).
 
@@ -37,15 +37,13 @@ A visitor who knows nothing about the custom can learn what it means, pick a wor
  /words/           choose by wish (health, study, family…) or search,
    │               with or without Vietnamese accents
    ▼
- /words/<id>/      his brushwork, how to say it, meaning, when to use it
+ /words/<id>/      his brushwork, its name set large, how to say it, meaning,
+   │               when to use it; on the English page, a slip for him with
+   │               the English word spelled in Vietnamese letters ("LONG LAI")
    │
-   ▼  "Show to the calligrapher"
- /show/<id>/  ──── phone turned toward him ───▶  large Vietnamese screen:
-                                                 the word, its meaning, and an
-                                                 English word to say back, spelled
-                                                 in Vietnamese letters ("LONG LAI")
+   ▼  phone turned toward him: he reads the same page
    │
-   ▼  "Ông viết xong rồi" (he has finished)
+   ▼  he has finished
  /pay/             VietQR bank-transfer code (shown once bank details are set)
 ```
 
@@ -61,7 +59,7 @@ A visitor who knows nothing about the custom can learn what it means, pick a wor
 ├── site/                    The website (Astro 5, TypeScript, plain CSS)
 │   ├── src/
 │   │   ├── components/      Reusable pieces: Plate, Ink, Cartouche, Seal, WordPrint, SayIt, PayQR…
-│   │   ├── pages/           Routes: [lang]/, [lang]/words/, [lang]/words/[id], show/[id], [lang]/pay
+│   │   ├── pages/           Routes: [lang]/, [lang]/words/, [lang]/words/[id], [lang]/pay
 │   │   ├── layouts/         BaseLayout (fonts, theme pre-paint, header, footer)
 │   │   ├── content/         Bilingual intro copy (sourced claims only)
 │   │   ├── data/            words.json (generated), wishes, wish map
@@ -210,7 +208,7 @@ The visual world is the **Đông Hồ woodblock print**. There are five pigments
 | vermilion | *son* | The seal and the one primary action only |
 | indigo | *chàm* | Links and focus |
 
-The site uses one typeface, Be Vietnam Pro, which was designed for Vietnamese diacritics, and the Nom Na Tong font for Nôm characters. Plates (double-ruled frames), vertical cartouches and square seals come from the printmaker's vocabulary. Motion is limited to one "print pull" reveal on the show screen, and it respects reduced-motion settings.
+The site uses one typeface, Be Vietnam Pro, which was designed for Vietnamese diacritics, and the Nom Na Tong font for Nôm characters. The look is a Tết calligraphy stall: his black ink on red paper with gold flecks, hung from gold rods, with đào blossom and kumquat, the Northern Tết plants. At night the ground turns black and the red paper stays as bright as by day. Motion is one "paper hung, ink pulled" moment on the home page and falling petals and leaves, and all of it respects reduced-motion settings.
 
 All text pairs meet a contrast of at least 4.5:1 in both themes. The full system, with tokens and rationale, is in [`DESIGN.md`](DESIGN.md).
 
