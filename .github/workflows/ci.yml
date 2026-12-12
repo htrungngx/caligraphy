@@ -99,4 +99,6 @@ jobs:
           for i in $(seq 1 20); do curl -fsS http://localhost:8080/healthz && break; sleep 1; done
           curl -fsS http://localhost:8080/vi/ | grep -q '<html lang="vi"'
           curl -fsS http://localhost:8080/en/words/DT-01/ | grep -q '<html lang="en"'
+          # old calligrapher-screen links now land on the Vietnamese word page
+          test "$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' http://localhost:8080/show/DT-01/)" = "301 http://localhost:8080/vi/words/DT-01/"
           docker rm -f web

@@ -29,14 +29,8 @@ const vi = {
     meaning: 'Nghĩa',
     usage: 'Dùng khi',
     script: { han: 'chữ Hán', nom: 'chữ Nôm' },
-    show: 'Đưa cho ông đồ xem',
-    showHint: 'Màn hình chữ lớn để ông biết cần viết chữ nào.',
-  },
-  show: {
-    ask: 'Xin ông viết chữ',
-    sayToGuest: 'Nói với khách',
-    back: 'Quay lại',
-    done: 'Ông viết xong rồi',
+    showThis: 'Đưa ông đồ xem trang này để ông biết cần viết chữ nào.',
+    forHim: 'Nói với khách',
   },
   pay: {
     title: 'Gửi lộc cho ông đồ',
@@ -73,14 +67,8 @@ const en: typeof vi = {
     meaning: 'Meaning',
     usage: 'When to use',
     script: { han: 'Chinese character (Hán)', nom: 'Vietnamese Nôm character' },
-    show: 'Show to the calligrapher',
-    showHint: 'Opens a large screen in Vietnamese so he knows which word to write.',
-  },
-  show: {
-    ask: 'Xin ông viết chữ',
-    sayToGuest: 'Nói với khách',
-    back: 'Back',
-    done: 'He has finished',
+    showThis: 'Show this page to the calligrapher, so he knows which word to write.',
+    forHim: 'Nói với khách', // for him, so always in Vietnamese
   },
   pay: {
     title: 'Give thanks to the calligrapher',
