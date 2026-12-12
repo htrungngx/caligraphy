@@ -231,7 +231,7 @@ The build output, `site/dist/`, is plain static files, so it can go on any stati
   kubectl --context tesseract -n xin-chu rollout restart deploy/xin-chu   # pick up a new :latest image
   ```
 
-  The image `ghcr.io/htrungngx/caligraphy` is built and published by `.github/workflows/release.yml` on every push to `main` (tags `latest` and `sha-<short>`), and on `v*` tags. The repository is public, so the image is too, and the cluster needs no pull secret.
+  The image `docker.io/dckb9xz/xin-chu` is built and pushed to Docker Hub by `.github/workflows/release.yml` on every push to `main` (tags `latest` and `sha-<short>`), and on `v*` tags. It uses the repository secrets `DOCKER_USERNAME` and `DOCKER_PASSWORD`. The image is public, so the cluster needs no pull secret.
 
   The Cloudflare Tunnel runs outside the cluster. Give it a public hostname `xinchu.htrung.dev` → the Traefik service, the same way as the other sites. `deploy/k8s/cloudflared/` is an optional overlay that runs a tunnel connector inside the cluster instead. It needs a `cloudflared-token` secret, which is created by hand and never committed.
 

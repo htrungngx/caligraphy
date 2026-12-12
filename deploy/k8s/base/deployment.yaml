@@ -28,7 +28,7 @@ spec:
             matchLabels: { app.kubernetes.io/name: xin-chu }
       containers:
         - name: web
-          image: ghcr.io/htrungngx/caligraphy:latest # pinned per release by kustomize `images:`
+          image: docker.io/dckb9xz/xin-chu:latest # pinned per release by kustomize `images:`
           ports:
             - { name: http, containerPort: 8080 }
           readinessProbe:

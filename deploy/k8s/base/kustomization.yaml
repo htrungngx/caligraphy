@@ -10,5 +10,5 @@ resources:
   - pdb.yaml
   - ingress.yaml
 images:
-  - name: ghcr.io/htrungngx/caligraphy
+  - name: docker.io/dckb9xz/xin-chu
     newTag: latest

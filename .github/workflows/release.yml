@@ -8,7 +8,9 @@ on:
 
 permissions:
   contents: read
-  packages: write
+
+env:
+  IMAGE: docker.io/dckb9xz/xin-chu
 
 concurrency:
   group: release-${{ github.ref }}
@@ -16,7 +18,7 @@ concurrency:
 
 jobs:
   image:
-    name: Build and push to GHCR
+    name: Build and push to Docker Hub
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -26,14 +28,14 @@ jobs:
 
       - uses: docker/login-action@v3
         with:
-          registry: ghcr.io
-          username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
+          registry: docker.io
+          username: ${{ secrets.DOCKER_USERNAME }}
+          password: ${{ secrets.DOCKER_PASSWORD }}
 
       - id: meta
         uses: docker/metadata-action@v5
         with:
-          images: ghcr.io/${{ github.repository }}
+          images: ${{ env.IMAGE }}
           tags: |
             type=raw,value=latest,enable={{is_default_branch}}
             type=sha,format=short
