@@ -8,7 +8,7 @@ This is a static, bilingual (Vietnamese/English) site. A visitor scans a QR code
 pnpm install
 pnpm prepare-data   # words.json + ink cut-outs + Nôm font subset, from ../output/batch-01/entries.json
 pnpm dev            # http://localhost:4321
-pnpm check && pnpm build && pnpm test
+pnpm verify         # lint, format, data, types, build, tests (what CI runs)
 ```
 
 For QA, add `?theme=light|dark` and `?season=tet|everyday` to any URL.
