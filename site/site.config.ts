@@ -23,10 +23,15 @@ export interface SiteConfig {
   /** Blossoms and petals. 'tet' = always (the default look); 'auto' = only around Tết (see src/lib/season.ts);
    *  'everyday' = never. The red-paper look itself is the same in every season. */
   season: Season;
+  /** Visit counts with Cloudflare Web Analytics: no cookies, no personal data, nothing to consent to.
+   *  Paste the site token from Cloudflare (Analytics & Logs > Web Analytics > the site > Manage site: the
+   *  `"token"` in the snippet, 32 letters and digits). It is public by design: it is in every page. Empty: off. */
+  analytics?: { cloudflareToken?: string };
 }
 
 export const config: SiteConfig = {
   calligrapher: {},
   payment: { enabled: false },
   season: 'tet',
+  analytics: { cloudflareToken: '' },
 };

@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { parse, type HTMLElement } from 'node-html-parser';
 import words from '../src/data/words.json';
+import { config } from '../site.config';
 
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const built = existsSync(join(DIST, 'index.html'));
@@ -106,6 +107,20 @@ describe.skipIf(!built)(SKIP_MSG, () => {
 
     it.each(LANGS.map((l) => [l] as const))('%s pages register it', (lang) => {
       expect(read(`${lang}/index.html`)).toContain('serviceWorker');
+    });
+  });
+
+  describe('analytics', () => {
+    it('loads the Cloudflare beacon only when a well-formed token is set in site.config.ts', () => {
+      const token = config.analytics?.cloudflareToken?.trim() ?? '';
+      const on = /^[a-f0-9]{32}$/i.test(token);
+      for (const lang of LANGS) {
+        const tags = parseRel(`${lang}/index.html`).querySelectorAll(
+          'script[src^="https://static.cloudflareinsights.com/"]',
+        );
+        const beacons = tags.map((t) => JSON.parse(t.getAttribute('data-cf-beacon') ?? '{}'));
+        expect(beacons).toEqual(on ? [{ token }] : []);
+      }
     });
   });
 
