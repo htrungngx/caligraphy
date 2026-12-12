@@ -136,3 +136,11 @@ svg {
 .muted {
   color: var(--text-2);
 }
+
+/* Tết-only decoration (blossoms, petals): present in the markup, shown only in the Tết season. */
+.tet-only {
+  display: none;
+}
+:root[data-season='tet'] .tet-only {
+  display: block;
+}

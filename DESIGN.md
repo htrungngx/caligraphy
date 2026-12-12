@@ -31,6 +31,8 @@ Rules:
 - **Secondary text** is `--ink` at 72% opacity, never a grey of its own.
 - **Seasons:** `data-season="tet"` puts the hero and the show screen on `--hoe`. `data-season="everyday"` puts them on `--diep`, with `--hoe` only in thin carved rules. Default: Tết from the 15th of the 12th lunar month to the 15th of the 1st, set in `site.config.ts`; it can be overridden.
 - **Dark mode is a night market under lanterns:** the ground is ink-dark and the paper panels are lifted slightly. His ink is inverted to `--ink` dark-mode colour through the transparent cut-out, and `--hoe` stays as the lantern light. By default it follows `prefers-color-scheme`; a toggle stores the choice in `localStorage`.
+- **Tết is festive (v1.2, 2026-12-12):** in the Tết season the home hero and the footer become **red paper** (giấy điều, `--festive` `#A81F16`) with cream text (`#FFF4D8`, 6.7:1) and a gold headline (`#FFD24A`, 5.1:1). This is the one place red works as a field: Tết couplets are red paper, so here it is the subject, not an accent. His prints in the hero and in "popular words" sit on hòe-yellow paper. At night the red becomes lacquer (`#4A1410`; text 11.4:1, gold 9.2:1). The show screen stays on hòe, because the one red primary button must stand out for him. Ordinary days are unchanged.
+- **Blossoms** (`Blossom.astro`) are original Đông Hồ-style drawings with flat colour and an ink outline. Mai (yellow apricot, `#F7C531`) is the South's Tết flower; đào (pink peach, `#F2A3B5`) is the North's. They appear only at Tết (`.tet-only`), are always decorative (`aria-hidden`), and grow from *behind* the print: they never cover his brushwork.
 - Contrast (measured): ink/điệp 14.8, ink/hòe 8.9, secondary text/hòe 4.9, white/son 6.1, chàm/điệp 8.8; dark: ink/ground 15.3, on-accent/son 5.0, chàm/ground 8.8, Tết field text 12.4. Every text pair is ≥ 4.5:1.
 
 ## 3. Type
@@ -92,7 +94,7 @@ HOME (mobile)                         WORD (mobile)              SHOW (for him, 
 
 One authored moment: **the print pull.** When the visitor opens the show screen, the ink appears as if a woodblock were being lifted off paper. A `clip-path` inset reveal runs from top to bottom in 520ms with `cubic-bezier(.16,1,.3,1)`, and the seal stamps down (scale 1.06 → 1 and opacity 0 → 1, 180ms) once the reveal ends. The same pull, at 320ms, plays once on the home hero ink after the first paint.
 
-Everything else is response motion only: chips toggle with a 120ms fill, buttons press 1px, and theme changes cross-fade at 200ms. There are no scroll-triggered section fades. `prefers-reduced-motion: reduce` removes both reveals, and content is visible by default (motion never hides content before JS).
+Everything else is response motion only: chips toggle with a 120ms fill, buttons press 1px, and theme changes cross-fade at 200ms. There are no scroll-triggered section fades. At Tết, five blossom petals drift slowly down the hero (a 14s loop, staggered). This is the only ambient motion, and under reduced motion the petals rest in place. `prefers-reduced-motion: reduce` removes both reveals, and content is visible by default (motion never hides content before JS).
 
 ## 7. Raises (borrowed disciplines, not looks)
 
