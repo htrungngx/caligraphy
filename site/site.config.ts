@@ -20,12 +20,13 @@ export interface SiteConfig {
     account?: string;
     accountName?: string;
   };
-  /** 'auto' = Tết look from 15th of lunar month 12 to 15th of month 1 (see src/lib/season.ts). */
+  /** Blossoms and petals. 'tet' = always (the default look); 'auto' = only around Tết (see src/lib/season.ts);
+   *  'everyday' = never. The red-paper look itself is the same in every season. */
   season: Season;
 }
 
 export const config: SiteConfig = {
   calligrapher: {},
   payment: { enabled: false },
-  season: 'auto',
+  season: 'tet',
 };

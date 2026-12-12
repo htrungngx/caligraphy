@@ -87,8 +87,15 @@ const back = href(`/vi/words/${word.id}/`);
     overflow: hidden;
     min-height: 100dvh;
     padding: var(--s-5);
-    background: var(--field);
-    color: var(--field-text);
+    background: var(--show-ground);
+    color: var(--show-text);
+    /* inside, the primary action is red on gold paper (gold on lacquer at night) */
+    --accent: var(--show-accent);
+    --on-accent: var(--show-on-accent);
+    --text: var(--show-text);
+    --text-2: var(--show-text-2);
+    --head: var(--show-text);
+    --line: var(--show-text);
   }
   /* Read at arm's length by an elderly reader: the ask and the word are the largest things on screen. */
   .show__inner { max-width: 44rem; min-height: calc(100dvh - 2 * var(--s-5)); margin-inline: auto;
@@ -106,7 +113,7 @@ const back = href(`/vi/words/${word.id}/`);
   .show__word { font: 700 var(--step-2) / 1.1 var(--font-body); }
   .show__word-vi { font: 400 var(--step-2) / 1.1 var(--font-body); color: var(--text-2); }
   .show__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); margin-top: auto;
-    position: sticky; bottom: 0; padding-block: var(--s-3); background: var(--field); }
+    position: sticky; bottom: 0; padding-block: var(--s-3); background: var(--show-ground); }
   .show__inner { gap: var(--s-4); }
 
   @media (prefers-reduced-motion: no-preference) {
