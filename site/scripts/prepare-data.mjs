@@ -243,7 +243,8 @@ async function main() {
 
   // Words file
   await fs.mkdir(path.dirname(WORDS_OUT), { recursive: true });
-  await fs.writeFile(WORDS_OUT, JSON.stringify(words, null, 2) + '\n');
+  // NFC: decomposed accents (e.g. 'ô' + U+0300) render with a detached mark in many fonts.
+  await fs.writeFile(WORDS_OUT, (JSON.stringify(words, null, 2) + '\n').normalize('NFC'));
 
   // Font
   const chars = new Set(UI_CHARS);

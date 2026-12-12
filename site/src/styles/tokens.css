@@ -29,7 +29,7 @@
   --ink-tint: var(--ink);           /* colour of his brushwork */
 
   /* type */
-  --font-display: 'Bricolage Grotesque', 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-display: 'Be Vietnam Pro', system-ui, sans-serif;
   --font-body: 'Be Vietnam Pro', system-ui, sans-serif;
   --font-han: 'Nom Na Tong', 'Noto Serif TC', 'Songti TC', serif;
   --step--1: 0.84rem;

@@ -65,7 +65,7 @@ const extra = {
     margin-top: var(--s-6);
     padding-block: var(--s-4);
   }
-  .filter__inner { display: grid; gap: var(--s-3); }
+  .filter__inner { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-3); }
 
   .filter__search { position: relative; display: block; }
   .filter__search :global(.filter__icon) {
@@ -92,12 +92,13 @@ const extra = {
 
   .chips {
     display: flex;
+    min-width: 0;
     gap: var(--s-2);
     overflow-x: auto;
     padding-block: var(--s-1);
     scrollbar-width: thin;
   }
-  .chips > * { flex: none; }
+  .chips > :global(*) { flex: none; }
 
   .count { font-size: var(--step--1); color: var(--text-2); }
 

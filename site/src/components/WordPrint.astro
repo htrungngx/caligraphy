@@ -18,7 +18,7 @@ const meaning = shortMeaning(word, lang);
   </span>
 </Plate>
 <style>
-  .print__body { display: grid; grid-template-rows: auto auto 1fr; gap: var(--s-2); height: 100%; }
+  .print__body { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; grid-template-rows: auto auto 1fr; gap: var(--s-2); height: 100%; }
   .print__ink { display: grid; place-items: center; padding-block: var(--s-2); }
   .print__ink :global(.ink) { height: clamp(7.5rem, 28vw, 11rem); }
   .print__reading { font: 700 var(--step-2) / 1.05 var(--font-display); }

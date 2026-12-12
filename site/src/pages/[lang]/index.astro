@@ -125,13 +125,14 @@ const stepSeals = ['一', '二', '三', '四'];
 <style>
   .hero { background: var(--field); color: var(--field-text); border-bottom: var(--rule) solid var(--line); }
   .hero__grid > * { min-width: 0; }
-  .hero__grid { display: grid; gap: var(--s-5); padding-block: var(--s-5) var(--s-7); }
+  .hero__grid { display: grid; gap: var(--s-4); padding-block: var(--s-4) var(--s-7); }
   .hero__print { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-4); align-items: start; }
-  .hero__print { --ink-max: clamp(11rem, 34vh, 26rem); }
+  .hero__print { --ink-max: clamp(8rem, 22vh, 26rem); }
   .hero__label { display: grid; justify-items: center; gap: var(--s-3); }
   .hero__caption { margin-top: var(--s-3); font-size: var(--step--1); color: var(--text-2); }
   .hero__text > * + * { margin-top: var(--s-4); }
-  .hero__text h1 { font-size: var(--step-5); max-width: 14ch; }
+  .hero__text h1 { font-size: var(--step-4); max-width: 14ch; }
+  .hero__text > .lede { font-size: var(--step-0); }
   .hero .lede { color: color-mix(in srgb, var(--field-text) 80%, transparent); }
   .hero__prompt { font: 600 var(--step-1) / 1.2 var(--font-body); padding-top: var(--s-3); }
   .chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2); }
@@ -150,7 +151,7 @@ const stepSeals = ['一', '二', '三', '四'];
   .steps h3 { font-size: var(--step-1); margin-bottom: var(--s-1); }
   .note { font-size: var(--step--1); }
 
-  .rack { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s-4); }
+  .rack { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
   .rack li { display: grid; }
 
   .pair { display: grid; gap: var(--s-7); }
@@ -159,18 +160,20 @@ const stepSeals = ['一', '二', '三', '四'];
   .name { font: 700 var(--step-2) / 1.1 var(--font-display); }
 
   @media (min-width: 48rem) {
-    .rack { grid-template-columns: repeat(3, 1fr); }
-    .steps { grid-template-columns: repeat(2, 1fr); gap: var(--s-6) var(--s-7); }
+    .rack { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-6) var(--s-7); }
   }
   @media (min-width: 64rem) {
+    .hero__text h1 { font-size: var(--step-5); }
+    .hero__text > .lede { font-size: var(--step-1); }
     .hero__grid { grid-template-columns: 6fr 6fr; align-items: center; gap: var(--s-7); padding-block: var(--s-7) var(--s-8); }
     .hero__plate { order: 2; }
     .hero__print { --ink-max: min(58vh, 30rem); }
     .story { grid-template-columns: 7fr 5fr; align-items: start; }
     .pair { grid-template-columns: 1fr 1fr; }
-    .steps { grid-template-columns: repeat(4, 1fr); }
+    .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .steps li { grid-template-columns: 1fr; }
-    .rack { grid-template-columns: repeat(6, 1fr); }
+    .rack { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   }
 
   /* The print pull: hero ink lifts off the block once, after first paint (DESIGN.md §6). */

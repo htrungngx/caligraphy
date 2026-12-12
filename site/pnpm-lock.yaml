@@ -11,9 +11,6 @@ importers:
       '@fontsource/be-vietnam-pro':
         specifier: ^5.3.1
         version: 5.3.1
-      '@fontsource/bricolage-grotesque':
-        specifier: ^5.3.1
-        version: 5.3.1
       astro:
         specifier: ^5.18.2
         version: 5.18.2(@types/node@26.6.12)(rollup@4.70.2)(typescript@5.9.3)(yaml@2.9.1)
@@ -452,9 +449,6 @@ packages:
 
   '@fontsource/be-vietnam-pro@5.3.1':
     resolution: {integrity: sha512-IRgg84p2LEwImHh9JfPUdBPouFkanusHC5ADv9wabs3jhjwkOmCQuihK1SIksvgTcuP31fttcKV6ghbICE5uvw==}
-
-  '@fontsource/bricolage-grotesque@5.3.1':
-    resolution: {integrity: sha512-8b93vJLxxTPwxuqu/FCYLsne2aUdHhG+Ls5mLwaN1rqBrFv3P6ReIWtxGjlcjfTvOdAW9Vuap53THxF6DErM9A==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -2659,8 +2653,6 @@ snapshots:
     optional: true
 
   '@fontsource/be-vietnam-pro@5.3.1': {}
-
-  '@fontsource/bricolage-grotesque@5.3.1': {}
 
   '@img/colour@1.1.0': {}
 
