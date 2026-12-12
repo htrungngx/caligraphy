@@ -4,7 +4,6 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { parse, type HTMLElement } from 'node-html-parser';
 import words from '../src/data/words.json';
-import { config } from '../site.config';
 
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const built = existsSync(join(DIST, 'index.html'));
@@ -111,16 +110,19 @@ describe.skipIf(!built)(SKIP_MSG, () => {
   });
 
   describe('analytics', () => {
-    it('loads the Cloudflare beacon only when a well-formed token is set in site.config.ts', () => {
-      const token = config.analytics?.cloudflareToken?.trim() ?? '';
-      const on = /^[a-f0-9]{32}$/i.test(token);
-      for (const lang of LANGS) {
-        const tags = parseRel(`${lang}/index.html`).querySelectorAll(
-          'script[src^="https://static.cloudflareinsights.com/"]',
-        );
-        const beacons = tags.map((t) => JSON.parse(t.getAttribute('data-cf-beacon') ?? '{}'));
-        expect(beacons).toEqual(on ? [{ token }] : []);
-      }
+    // Cloudflare adds its Web Analytics beacon at the edge (automatic setup), so no token is ever in the repo.
+    it.each(LANGS.map((l) => [l] as const))('%s pages carry no analytics token or beacon of their own', (lang) => {
+      expect(read(`${lang}/index.html`)).not.toContain('cloudflareinsights');
+      expect(read(`${lang}/index.html`)).not.toContain('data-cf-beacon');
+    });
+
+    it('the security policy lets the beacon Cloudflare adds load and report', () => {
+      const headers = readFileSync(
+        fileURLToPath(new URL('../../deploy/security-headers.conf', import.meta.url)),
+        'utf8',
+      );
+      expect(headers).toMatch(/script-src [^;]*https:\/\/static\.cloudflareinsights\.com/);
+      expect(headers).toMatch(/connect-src [^;]*https:\/\/cloudflareinsights\.com/);
     });
   });
 

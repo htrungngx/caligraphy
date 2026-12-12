@@ -52,7 +52,7 @@ A visitor who knows nothing about the custom can learn what it means, pick a wor
 - **Tết decoration:** the red-paper look is the same all year. The đào blossom, kumquat and falling petals show at Tết by default, and `season` in the config can limit them to the Tết window or turn them off.
 - **No server:** the site is static HTML, CSS and a little JavaScript, so it loads quickly on patchy mobile data at a crowded stall.
 - **Works offline:** pages a visitor has opened, both home pages and both word lists keep working with no signal. A page never opened shows a short note in both languages.
-- **Optional, cookie-free visit counts** (Cloudflare Web Analytics), off until a token is set.
+- **Optional, cookie-free visit counts:** Cloudflare Web Analytics, added by Cloudflare at its edge, so no token is kept in this repo (see Deployment).
 
 ## Repository layout
 
@@ -154,7 +154,6 @@ The family changes the site in one file, [`site/site.config.ts`](site/site.confi
 | `calligrapher.name`, `portrait`, `bio` | Shown in "The calligrapher at this table". Left empty until the family provides them; the site never invents them. The questions to ask him are in [`docs/calligrapher-interview.md`](docs/calligrapher-interview.md). |
 | `payment.enabled`, `bank` (VietQR BIN), `account`, `accountName` | Shows a VietQR bank-transfer code on `/vi/pay/` and `/en/pay/`. Nothing appears until all fields are set. |
 | `season` | `'auto'` (by the Tết calendar, 2025–2035), `'tet'` or `'everyday'`. |
-| `analytics.cloudflareToken` | Turns on [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/): page views and popular words, with no cookies and no personal data. Get the token in the Cloudflare dashboard under Analytics & Logs → Web Analytics → Add a site (`xinchu.htrung.dev`), then copy the `token` from the snippet. Leave the dashboard's automatic setup off, so visits are not counted twice. Empty: off. |
 
 Bank details are public by nature once printed on a QR code, but they are still reviewed by the code owner (see `.github/CODEOWNERS`).
 
@@ -241,6 +240,8 @@ The build output, `site/dist/`, is plain static files, so it can go on any stati
 
   The Cloudflare Tunnel runs outside the cluster. Give it a public hostname `xinchu.htrung.dev` → the Traefik service, the same way as the other sites. `deploy/k8s/cloudflared/` is an optional overlay that runs a tunnel connector inside the cluster instead. It needs a `cloudflared-token` secret, which is created by hand and never committed.
 
+**Visit counts.** Cloudflare Web Analytics counts page views and popular words, with no cookies and no personal data. Turn it on in the Cloudflare dashboard (Analytics & Logs → Web Analytics → Add a site → `xinchu.htrung.dev`), and choose **automatic setup**. Cloudflare then adds its script to pages as they pass through, so no token is kept in this repo or in the image. The site's security policy (`deploy/security-headers.conf`) already allows that script.
+
 Print the QR code at the table only after `SITE_URL` points at the final domain.
 
 ## Contributing
@@ -263,7 +264,7 @@ Pull requests are reviewed by the code owners listed in [`.github/CODEOWNERS`](.
 | Website (spec tickets T01–T11) | Done; two rounds of design review fixes applied |
 | Calligrapher's name, portrait and bio | Waiting for the family; interview questions in `docs/calligrapher-interview.md` |
 | Offline use | Done: pages already opened, both home pages and both word lists work with no signal |
-| Visit counts | Built (Cloudflare Web Analytics); waiting for the site token |
+| Visit counts | Ready: turn on Cloudflare Web Analytics' automatic setup for `xinchu.htrung.dev` |
 | Deploys | Automatic: live within about 5 minutes of a release |
 | VietQR payment | Built; waiting for bank details |
 | Re-photograph entries A-19, A-20 and A-21 | Needed: the scans are too noisy to cut out |

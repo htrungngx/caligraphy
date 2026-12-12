@@ -21,9 +21,6 @@ interface Props {
   /** Path of the same page in the other language, for the language switch. */
   altPath?: string;
 }
-// Cloudflare Web Analytics: only a well-formed token is used, so a typo can never inject markup.
-const cfToken = config.analytics?.cloudflareToken?.trim() ?? '';
-const cfBeacon = /^[a-f0-9]{32}$/i.test(cfToken) ? JSON.stringify({ token: cfToken }) : '';
 const { lang, title, description, altPath } = Astro.props;
 const s = t(lang);
 const fullTitle = title === s.siteName ? title : `${title} · ${s.siteName}`;
@@ -84,7 +81,6 @@ const fullTitle = title === s.siteName ? title : `${title} · ${s.siteName}`;
         });
       }
     </script>
-    {cfBeacon && <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={cfBeacon}></script>}
   </body>
 </html>
 
