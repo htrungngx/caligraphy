@@ -8,11 +8,11 @@
 
 :root {
   /* materials of a Tết calligraphy stall (DESIGN.md §2) */
-  /* Reds are muted (saturation ≈ 50%) so the page stays calm and the paper reads clearly against the ground. */
-  --lacquer: #6e2620; /* sơn mài: the ground, an oxblood lacquer */
-  --red-paper: #a8443a; /* giấy điều: the paper his words are written on; 1.8:1 lighter than the ground */
-  --gold: #d9ac4f; /* nhũ vàng: warm gold leaf, headings, the scroll rods */
-  --cream: #fbecd0; /* rice cream: text on red */
+  /* Clear, warm reds (saturation ≈ 60%): bright enough to feel festive, calm enough to read on. */
+  --lacquer: #882a20; /* sơn mài: the ground, a warm lacquer red */
+  --red-paper: #b8493a; /* giấy điều: the paper his words are written on; 1.7:1 lighter than the ground */
+  --gold: #e8b84e; /* nhũ vàng: bright gold leaf, headings, the scroll rods */
+  --cream: #fff3da; /* rice cream: text on red */
   --ink: #1a1310; /* mực tàu: his ink, text on gold */
   --leaf: #3f7a3a; /* lá dong: blossom leaves only */
 
@@ -22,11 +22,11 @@
   --son: var(--lacquer);
   --cham: var(--gold);
 
-  /* roles. Measured contrast: cream/ground 9.2, text-2/ground 6.7, gold/ground 5.1, cream/paper 5.1,
-     ink/gold 8.7, ink/paper 3.1 (his brushwork, a graphic). Gold on paper (2.8) is never used for text:
+  /* roles. Measured contrast: cream/ground 8.0, text-2/ground 5.9, gold/ground 4.8, cream/paper 4.7,
+     ink/gold 10.0, ink/paper 3.5 (his brushwork, a graphic). Gold on paper is never used for text:
      headings on a paper sheet are cream (Plate sets --head). */
   --ground: var(--lacquer);
-  --ground-deep: #571d18; /* header, footer, the filter bar */
+  --ground-deep: #6e2119; /* header, footer, the filter bar */
   --paper: var(--red-paper);
   --text: var(--cream);
   --text-2: color-mix(in srgb, var(--cream) 82%, var(--lacquer));
@@ -114,20 +114,28 @@
 }
 
 :root[data-theme='dark'] {
-  /* night stall under lanterns (contrast measured in DESIGN.md §2) */
-  --lacquer: #251210;
-  --red-paper: #5e2620;
-  --gold: #d9ac4f;
-  --cream: #f3e3c3;
-  --ground-deep: #1a0c0a;
+  /* The stall at night: a deep wine ground, clearly red paper, bright gold ink and lanterns.
+     Measured: cream/ground 14.1, text-2/ground 9.7, gold/ground 9.2, cream/paper 7.7, gold ink/paper 5.1. */
+  --lacquer: #33120f;
+  --red-paper: #7c2c24;
+  --cream: #f8e8c8;
+  --ground-deep: #240c0a;
   --ink-tint: var(--gold); /* gold-ink calligraphy on dark red paper */
-  --tag: color-mix(in srgb, #fff 6%, var(--lacquer));
-  --show-ground: var(--lacquer);
-  --show-flecks: none; /* flecks belong to gold paper, not the night ground */
+  --tag: color-mix(in srgb, #fff 10%, var(--lacquer));
+  --flecks:
+    radial-gradient(circle at 23% 31%, color-mix(in srgb, var(--gold) 45%, transparent) 0 0.8px, transparent 1.4px) 0
+      0 / 37px 41px,
+    radial-gradient(circle at 71% 64%, color-mix(in srgb, var(--gold) 35%, transparent) 0 0.6px, transparent 1.2px) 0
+      0 / 53px 29px;
+  /* at night the show screen is red paper lit by a lantern: cream text, gold action */
+  --show-ground: radial-gradient(120% 80% at 50% 0%, #5a1e18, var(--lacquer) 70%);
+  --show-flecks: none;
   --show-text: var(--cream);
-  --show-text-2: color-mix(in srgb, var(--cream) 80%, var(--lacquer));
+  --show-text-2: color-mix(in srgb, var(--cream) 82%, var(--lacquer));
   --show-accent: var(--gold);
   --show-on-accent: var(--ink);
-  --blossom-ink: #f6e3b4;
+  --blossom-ink: #9a6446; /* branches stay visible against the night ground */
+  --show-bar: var(--lacquer);
+  --hang: 0 1px 0 rgb(0 0 0 / 0.35), 0 16px 32px -14px rgb(0 0 0 / 0.75);
   color-scheme: dark;
 }
