@@ -11,7 +11,7 @@ const meaning = shortMeaning(word, lang);
 <Plate as="a" href={href(`/${lang}/words/${word.id}/`)} class="print">
   <span class="print__body">
   <span class="print__ink">
-    <Ink id={word.ink} ratio={word.inkRatio} photo={word.inkPhoto} alt="" sizes="(min-width: 64rem) 16rem, 45vw" eager={eager} />
+    <Ink id={word.ink} ratio={word.inkRatio} photo={word.inkPhoto} text={word.chars.map((c) => c.char ?? "□").join("")} alt="" sizes="(min-width: 64rem) 16rem, 45vw" eager={eager} />
   </span>
   <span class="print__reading" lang="vi">{word.reading}</span>
   <span class="print__meaning">{meaning}</span>

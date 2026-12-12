@@ -102,7 +102,7 @@ async function inkFromCrop(file) {
     .greyscale()
     .normalise()
     .resize({ width: meta.width * scale, kernel: 'lanczos3' })
-    .blur(0.45 * scale)
+    .blur(0.3 * scale)
     .raw()
     .toBuffer({ resolveWithObject: true });
   const { width, height } = info;

@@ -29,7 +29,7 @@ const scripts = [...new Set(word.chars.map((c) => s.word.script[c.script]))].joi
       <Plate tone="field">
         <div class="word__grid">
           <div class="word__ink">
-            <Ink id={word.ink} ratio={word.inkRatio} photo={word.inkPhoto} alt={alt} eager />
+            <Ink id={word.ink} ratio={word.inkRatio} photo={word.inkPhoto} text={word.chars.map((c) => c.char ?? "□").join("")} alt={alt} eager />
           </div>
           <Cartouche chars={word.chars} reading={word.reading} size="lg" />
         </div>
