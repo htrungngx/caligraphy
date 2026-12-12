@@ -6,7 +6,11 @@ import wishMap from './wish-map.json';
 
 export type WishId = 'health' | 'wealth' | 'study' | 'family' | 'longevity' | 'peace' | 'virtue' | 'dreams';
 
-export interface Wish { id: WishId; seal: string; label: { vi: string; en: string } }
+export interface Wish {
+  id: WishId;
+  seal: string;
+  label: { vi: string; en: string };
+}
 
 export const WISHES: Wish[] = [
   { id: 'health', seal: '康', label: { vi: 'Sức khỏe', en: 'Health' } },

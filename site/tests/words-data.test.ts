@@ -12,15 +12,7 @@ const inkDir = fileURLToPath(new URL('../public/generated/ink/', import.meta.url
 type Entry = (typeof words)[number];
 const list = words as Entry[];
 
-const FORBIDDEN = [
-  'evidence',
-  'flags',
-  'cultural_note',
-  'calligrapher_gloss',
-  'appearances',
-  'questions',
-  'approval',
-];
+const FORBIDDEN = ['evidence', 'flags', 'cultural_note', 'calligrapher_gloss', 'appearances', 'questions', 'approval'];
 
 describe('words.json', () => {
   it('has 215 words with unique ids', () => {
@@ -29,15 +21,7 @@ describe('words.json', () => {
   });
 
   it.each(list.map((w) => [w.id, w] as const))('%s has all required text fields', (_id, w) => {
-    const nonEmpty = [
-      w.reading,
-      w.meaning?.vi,
-      w.meaning?.en,
-      w.usage?.vi,
-      w.usage?.en,
-      w.sayEn?.word,
-      w.sayEn?.vi,
-    ];
+    const nonEmpty = [w.reading, w.meaning?.vi, w.meaning?.en, w.usage?.vi, w.usage?.en, w.sayEn?.word, w.sayEn?.vi];
     for (const value of nonEmpty) {
       expect(typeof value === 'string' && value.trim().length > 0).toBe(true);
     }

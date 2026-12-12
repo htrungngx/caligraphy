@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 120,
+  "singleQuote": true,
+  "semi": true,
+  "trailingComma": "all",
+  "ignorePatterns": [
+    "dist",
+    ".astro",
+    "public/generated",
+    "src/data/words.json",
+    "src/data/wish-map.json",
+    "pnpm-lock.yaml"
+  ]
+}

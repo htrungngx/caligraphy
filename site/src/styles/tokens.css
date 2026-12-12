@@ -15,18 +15,18 @@
   --cham: #2c4370;
 
   /* roles */
-  --ground: var(--diep);            /* page */
-  --paper: #fffdf8;                 /* inside a plate */
+  --ground: var(--diep); /* page */
+  --paper: #fffdf8; /* inside a plate */
   --text: var(--ink);
   --text-2: color-mix(in srgb, var(--ink) 74%, transparent);
   --line: var(--ink);
-  --field: var(--diep);             /* hero / show screen ground, set by season */
+  --field: var(--diep); /* hero / show screen ground, set by season */
   --field-text: var(--ink);
   --accent: var(--son);
   --on-accent: #fffdf8;
   --link: var(--cham);
   --focus: var(--cham);
-  --ink-tint: var(--ink);           /* colour of his brushwork */
+  --ink-tint: var(--ink); /* colour of his brushwork */
 
   /* type */
   --font-display: 'Be Vietnam Pro', system-ui, sans-serif;
@@ -44,8 +44,15 @@
   --measure: 66ch;
 
   /* space (4 · 8 · 12 · 16 · 24 · 32 · 48 · 72 · 112) */
-  --s-1: 0.25rem; --s-2: 0.5rem; --s-3: 0.75rem; --s-4: 1rem; --s-5: 1.5rem;
-  --s-6: 2rem; --s-7: 3rem; --s-8: 4.5rem; --s-9: 7rem;
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4.5rem;
+  --s-9: 7rem;
 
   /* print */
   --rule: 2px;
@@ -83,7 +90,7 @@
   color-scheme: dark;
 }
 :root[data-theme='dark'][data-season='tet'] {
-  --field: #2a1d12;              /* lantern-lit brown; hòe stays as the light */
+  --field: #2a1d12; /* lantern-lit brown; hòe stays as the light */
   --field-text: #f3dfa6;
   --ink-tint: var(--hoe);
 }

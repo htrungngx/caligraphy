@@ -6,7 +6,15 @@ import type { Lang } from '../i18n';
 
 export interface Intro {
   story: { title: string; paras: string[] };
-  poem: { title: string; intro: string; open: string[]; close: string[]; openEn?: string[]; closeEn?: string[]; credit: string };
+  poem: {
+    title: string;
+    intro: string;
+    open: string[];
+    close: string[];
+    openEn?: string[];
+    closeEn?: string[];
+    credit: string;
+  };
   steps: { title: string; items: { title: string; body: string }[]; note: string };
   calligrapher: { title: string; fallbackName: string; body: string };
   featured: { title: string; lede: string };
@@ -28,7 +36,8 @@ const vi: Intro = {
   },
   poem: {
     title: 'Một bài thơ nổi tiếng',
-    intro: 'Năm 1936, nhà thơ Vũ Đình Liên viết bài "Ông đồ", về ông đồ già ngồi bên phố mỗi độ xuân về rồi dần bị lãng quên.',
+    intro:
+      'Năm 1936, nhà thơ Vũ Đình Liên viết bài "Ông đồ", về ông đồ già ngồi bên phố mỗi độ xuân về rồi dần bị lãng quên.',
     open: POEM_OPEN,
     close: POEM_CLOSE,
     credit: 'Vũ Đình Liên, "Ông đồ" (1936)',
@@ -36,9 +45,18 @@ const vi: Intro = {
   steps: {
     title: 'Cách xin chữ',
     items: [
-      { title: 'Chọn điều bạn mong', body: 'Sức khỏe, bình an, học hành hay làm ăn. Mỗi chữ ở đây có nghĩa và lúc nên dùng.' },
-      { title: 'Đưa điện thoại cho ông', body: 'Bấm "Đưa cho ông đồ xem". Màn hình hiện chữ lớn bằng tiếng Việt để ông biết cần viết chữ nào.' },
-      { title: 'Ông viết cho bạn', body: 'Ông thường giảng nghĩa chữ trong lúc viết. Hầu hết mọi người chỉ xin một đến hai chữ.' },
+      {
+        title: 'Chọn điều bạn mong',
+        body: 'Sức khỏe, bình an, học hành hay làm ăn. Mỗi chữ ở đây có nghĩa và lúc nên dùng.',
+      },
+      {
+        title: 'Đưa điện thoại cho ông',
+        body: 'Bấm "Đưa cho ông đồ xem". Màn hình hiện chữ lớn bằng tiếng Việt để ông biết cần viết chữ nào.',
+      },
+      {
+        title: 'Ông viết cho bạn',
+        body: 'Ông thường giảng nghĩa chữ trong lúc viết. Hầu hết mọi người chỉ xin một đến hai chữ.',
+      },
       { title: 'Cảm ơn ông', body: 'Cảm ơn và gửi một khoản nhỏ tiền giấy mực, như thường lệ.' },
     ],
     note: 'Đây là gợi ý theo tinh thần chân thành, tôn trọng, không phải quy tắc bắt buộc. Nếu muốn chụp ảnh, hãy xin phép ông trước.',
@@ -76,19 +94,34 @@ const en: Intro = {
   },
   poem: {
     title: 'A famous poem',
-    intro: 'In 1936 the poet Vũ Đình Liên published "Ông đồ", about an old scholar who writes beside a busy street every spring and is slowly forgotten.',
+    intro:
+      'In 1936 the poet Vũ Đình Liên published "Ông đồ", about an old scholar who writes beside a busy street every spring and is slowly forgotten.',
     open: POEM_OPEN,
     close: POEM_CLOSE,
-    openEn: ['Every year when the peach trees bloom', 'we see the old scholar again,', 'laying out his ink and red paper', 'beside the crowded street.'],
+    openEn: [
+      'Every year when the peach trees bloom',
+      'we see the old scholar again,',
+      'laying out his ink and red paper',
+      'beside the crowded street.',
+    ],
     closeEn: ['This year the peach trees bloom again,', 'but the old scholar is gone.'],
     credit: 'Vũ Đình Liên, "Ông đồ" (1936). English: our translation.',
   },
   steps: {
     title: 'How to ask for a word',
     items: [
-      { title: 'Choose what you wish for', body: 'Health, peace, study or business. Every word here comes with its meaning and when it is given.' },
-      { title: 'Show him your phone', body: 'Tap "Show to the calligrapher". A large screen in Vietnamese tells him which word to write.' },
-      { title: 'He writes it for you', body: 'He will often explain the word as he writes. Most people ask for one or two.' },
+      {
+        title: 'Choose what you wish for',
+        body: 'Health, peace, study or business. Every word here comes with its meaning and when it is given.',
+      },
+      {
+        title: 'Show him your phone',
+        body: 'Tap "Show to the calligrapher". A large screen in Vietnamese tells him which word to write.',
+      },
+      {
+        title: 'He writes it for you',
+        body: 'He will often explain the word as he writes. Most people ask for one or two.',
+      },
       { title: 'Thank him', body: 'Say thank you (cảm ơn ông) and offer a small sum for paper and ink, as is usual.' },
     ],
     note: 'These are friendly tips in the spirit of sincerity and respect, not formal rules. Please ask before taking his photo.',
@@ -106,7 +139,7 @@ const en: Intro = {
     title: 'Brush, ink and red paper',
     paras: [
       'He writes with a soft brush and Chinese-style ink. The paper is usually red, sometimes pink or yellow: colours of luck and good fortune in Vietnamese tradition.',
-      'Words may be written in chữ Hán (Chinese characters), in chữ Nôm (a script built from Chinese characters to write Vietnamese; the earliest firmly dated inscription is from 1209), or in today\'s Latin alphabet. His sample book holds Hán and Nôm characters.',
+      "Words may be written in chữ Hán (Chinese characters), in chữ Nôm (a script built from Chinese characters to write Vietnamese; the earliest firmly dated inscription is from 1209), or in today's Latin alphabet. His sample book holds Hán and Nôm characters.",
     ],
   },
   after: {

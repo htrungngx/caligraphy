@@ -32,7 +32,11 @@ const ALPHA_BBOX_MIN = 16; // alpha needed for a pixel to count toward the trim 
 const SECTION_ORDER = ['DT', 'A', 'B', 'C', 'D', 'E', 'TN', 'BR'];
 const UI_CHARS = '福祿壽書字';
 
-const exists = (p) => fs.access(p).then(() => true, () => false);
+const exists = (p) =>
+  fs.access(p).then(
+    () => true,
+    () => false,
+  );
 const mtime = async (p) => (await fs.stat(p)).mtimeMs;
 
 // ---------- 1. words.json ----------
@@ -45,7 +49,10 @@ function validate(entries) {
 
   for (const e of entries) {
     const id = e?.id;
-    if (!str(id)) { bad(String(id), 'id', id); continue; }
+    if (!str(id)) {
+      bad(String(id), 'id', id);
+      continue;
+    }
     if (seen.has(id)) bad(id, 'id (duplicate)', id);
     seen.add(id);
     const section = id.split('-')[0];
@@ -108,13 +115,17 @@ async function inkFromCrop(file) {
   const { width, height } = info;
   const rgba = Buffer.alloc(width * height * 4); // zeroed: RGB stays 0,0,0
   const cut = (light, dark) => {
-    let ink = 0, mid = 0;
+    let ink = 0,
+      mid = 0;
     for (let i = 0; i < width * height; i++) {
       const lum = data[i] / 255;
       const t = Math.min(1, Math.max(0, (light - lum) / (light - dark)));
       const a = Math.round(t * t * (3 - 2 * t) * 255); // smoothstep: crisp edge, soft 1–2px antialias
       rgba[i * 4 + 3] = a;
-      if (a > 20) { ink++; if (a < 200) mid++; }
+      if (a > 20) {
+        ink++;
+        if (a < 200) mid++;
+      }
     }
     return ink ? mid / ink : 0;
   };
@@ -132,13 +143,16 @@ async function makePhoto(id) {
   const input = path.join(CROPS, `${id}.jpg`);
   const meta = await sharp(input).metadata();
   for (const w of INK_WIDTHS) {
-    await sharp(input).rotate().greyscale().normalise()
+    await sharp(input)
+      .rotate()
+      .greyscale()
+      .normalise()
       .resize({ width: Math.min(w, meta.width * 3), kernel: 'lanczos3' })
-      .webp({ quality: WEBP_QUALITY }).toFile(path.join(INK_DIR, `${id}-${w}.webp`));
+      .webp({ quality: WEBP_QUALITY })
+      .toFile(path.join(INK_DIR, `${id}-${w}.webp`));
   }
   return Math.round((meta.width / meta.height) * 1000) / 1000;
 }
-
 
 // Catalog crops sometimes catch a line of printed caption text at an edge ("WEALTH AND").
 // Split the ink into bands separated by blank rows (or columns); drop thin bands that sit at the
@@ -148,32 +162,43 @@ function stripEdgeBands(crop, axis) {
   const { rgba, width, height } = crop;
   const len = axis === 'y' ? height : width;
   const span = axis === 'y' ? width : height;
-  const counts = new Array(len).fill(0);
+  const counts = new Uint32Array(len);
   for (let y = 0; y < height; y++)
-    for (let x = 0; x < width; x++)
-      if (rgba[(y * width + x) * 4 + 3] >= 128) counts[axis === 'y' ? y : x]++;
+    for (let x = 0; x < width; x++) if (rgba[(y * width + x) * 4 + 3] >= 128) counts[axis === 'y' ? y : x]++;
   const inked = counts.map((c) => c > Math.max(1, span * 0.01));
   const bands = [];
-  for (let i = 0; i < len; ) {
-    if (!inked[i]) { i++; continue; }
-    let j = i, gap = 0, end = i;
-    while (j < len && gap < 3) { if (inked[j]) { end = j; gap = 0; } else gap++; j++; }
-    let mass = 0; for (let k = i; k <= end; k++) mass += counts[k];
+  for (let i = 0; i < len;) {
+    if (!inked[i]) {
+      i++;
+      continue;
+    }
+    let j = i,
+      gap = 0,
+      end = i;
+    while (j < len && gap < 3) {
+      if (inked[j]) {
+        end = j;
+        gap = 0;
+      } else gap++;
+      j++;
+    }
+    let mass = 0;
+    for (let k = i; k <= end; k++) mass += counts[k];
     bands.push({ a: i, b: end, mass });
     i = end + 1;
   }
   if (bands.length < 2) return 0;
-  const main = bands.reduce((m, b) => (b.mass > m.mass ? b : m));
-  const mainSize = main.b - main.a + 1;
+  const primary = bands.reduce((m, b) => (b.mass > m.mass ? b : m));
+  const mainSize = primary.b - primary.a + 1;
   let dropped = 0;
   for (const b of bands) {
-    if (b === main) continue;
+    if (b === primary) continue;
     const size = b.b - b.a + 1;
     const atEdge = b.a < len * 0.15 || b.b > len * 0.85;
     if (atEdge && size < mainSize * 0.3) {
       for (let k = b.a; k <= b.b; k++)
         for (let o = 0; o < span; o++) {
-          const idx = axis === 'y' ? (k * width + o) : (o * width + k);
+          const idx = axis === 'y' ? k * width + o : o * width + k;
           rgba[idx * 4 + 3] = 0;
         }
       dropped++;
@@ -184,7 +209,10 @@ function stripEdgeBands(crop, axis) {
 
 // Bounding box of visible ink, expanded by PAD_RATIO and clamped to the image.
 function trimBox({ rgba, width, height }) {
-  let minX = width, minY = height, maxX = -1, maxY = -1;
+  let minX = width,
+    minY = height,
+    maxX = -1,
+    maxY = -1;
   for (let y = 0; y < height; y++) {
     for (let x = 0; x < width; x++) {
       if (rgba[(y * width + x) * 4 + 3] >= ALPHA_BBOX_MIN) {
@@ -209,8 +237,7 @@ async function makeInk(id, crop) {
   stripEdgeBands(crop, 'y');
   stripEdgeBands(crop, 'x');
   const box = trimBox(crop);
-  const cut = sharp(crop.rgba, { raw: { width: crop.width, height: crop.height, channels: 4 } })
-    .extract(box);
+  const cut = sharp(crop.rgba, { raw: { width: crop.width, height: crop.height, channels: 4 } }).extract(box);
   const ratio = Math.round((box.width / box.height) * 1000) / 1000;
   const written = [];
   let skipped = true;
@@ -220,10 +247,7 @@ async function makeInk(id, crop) {
     if ((await exists(out)) && (await mtime(out)) > inputTime) continue;
     skipped = false;
     const targetW = Math.min(w, box.width); // never upscale
-    await cut.clone()
-      .resize({ width: targetW })
-      .webp({ quality: WEBP_QUALITY, alphaQuality: 100 })
-      .toFile(out);
+    await cut.clone().resize({ width: targetW }).webp({ quality: WEBP_QUALITY, alphaQuality: 100 }).toFile(out);
     written.push(out);
   }
   return { ratio, skipped, written };
@@ -256,9 +280,7 @@ async function main() {
 
   const words = entries
     .map(toWord)
-    .sort((a, b) =>
-      sectionRank(a.id) - sectionRank(b.id) ||
-      a.id.localeCompare(b.id, 'en', { numeric: true }));
+    .toSorted((a, b) => sectionRank(a.id) - sectionRank(b.id) || a.id.localeCompare(b.id, 'en', { numeric: true }));
 
   // Inks
   await fs.mkdir(INK_DIR, { recursive: true });
@@ -276,7 +298,8 @@ async function main() {
     }
     const result = await makeInk(word.id, ink);
     word.inkRatio = result.ratio;
-    if (result.skipped) inksSkipped++; else inksWritten++;
+    if (result.skipped) inksSkipped++;
+    else inksWritten++;
   }
 
   if (photos.length) console.log(`Shown as photos (scan too noisy for a cut-out; re-photograph): ${photos.join(', ')}`);
@@ -293,11 +316,13 @@ async function main() {
   }
   const text = [...chars].join('');
   const fontBytes = await subsetNom(text);
-  console.log(`Nôm subset: ${[...chars].length} distinct characters requested, ${fontBytes} bytes -> ${path.relative(SITE, FONT_OUT)}`);
+  console.log(
+    `Nôm subset: ${chars.size} distinct characters requested, ${fontBytes} bytes -> ${path.relative(SITE, FONT_OUT)}`,
+  );
 
   console.log(
     `Summary: ${words.length} words; inks written ${inksWritten}, skipped ${inksSkipped} (${INK_WIDTHS.length} widths each); ` +
-    `font ${(fontBytes / 1024).toFixed(1)} KiB (${fontBytes} bytes)`,
+      `font ${(fontBytes / 1024).toFixed(1)} KiB (${fontBytes} bytes)`,
   );
 }
 

@@ -24,7 +24,9 @@ function walk(dir: string): string[] {
 }
 
 function htmlFiles(): string[] {
-  return walk(DIST).filter((f) => f.endsWith('.html')).map((f) => f.slice(DIST.length));
+  return walk(DIST)
+    .filter((f) => f.endsWith('.html'))
+    .map((f) => f.slice(DIST.length));
 }
 
 describe.skipIf(!built)(SKIP_MSG, () => {
@@ -74,10 +76,7 @@ describe.skipIf(!built)(SKIP_MSG, () => {
   describe('structure of sample pages', () => {
     const samplePages = [
       ...LANGS.map((lang) => `${lang}/index.html`),
-      ...SAMPLE.flatMap((id) => [
-        ...LANGS.map((lang) => `${lang}/words/${id}/index.html`),
-        `show/${id}/index.html`,
-      ]),
+      ...SAMPLE.flatMap((id) => LANGS.map((lang) => `${lang}/words/${id}/index.html`).concat(`show/${id}/index.html`)),
     ];
 
     it.each(samplePages)('%s has lang, a title, one h1 and alt on every img', (rel) => {

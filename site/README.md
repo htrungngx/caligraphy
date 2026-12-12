@@ -15,22 +15,22 @@ For QA, add `?theme=light|dark` and `?season=tet|everyday` to any URL.
 
 ## What the family can change (`site.config.ts`)
 
-| Field | Effect |
-|---|---|
-| `calligrapher.name`, `portrait`, `bio` | Shown in "The calligrapher at this table". Leave them empty rather than guess. |
+| Field                                                             | Effect                                                                                                   |
+| ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `calligrapher.name`, `portrait`, `bio`                            | Shown in "The calligrapher at this table". Leave them empty rather than guess.                           |
 | `payment.enabled` + `bank` (VietQR BIN), `account`, `accountName` | Shows a VietQR bank-transfer code on `/vi/pay/` and `/en/pay/`. Nothing is shown until all four are set. |
-| `season` | Use `'auto'` (Tết look from about 15 days before Tết to 14 days after), `'tet'` or `'everyday'`. |
+| `season`                                                          | Use `'auto'` (Tết look from about 15 days before Tết to 14 days after), `'tet'` or `'everyday'`.         |
 
 ## Pages
 
-| URL | For | What |
-|---|---|---|
-| `/` | everyone | sends you to `/vi/` or `/en/` |
-| `/{vi,en}/` | visitors | intro to xin chữ, how to ask, wishes, popular words |
-| `/{vi,en}/words/` | visitors | all words; filter by wish (`?wish=health`) or search (`?q=phuc`) |
-| `/{vi,en}/words/<id>/` | visitors | meaning, how to say it, when to use it, "Show to the calligrapher" |
-| `/show/<id>/` | the calligrapher | always in Vietnamese and in large type; includes the English word written for him |
-| `/{vi,en}/pay/` | visitors | thank-you gift; the VietQR code appears once configured |
+| URL                    | For              | What                                                                              |
+| ---------------------- | ---------------- | --------------------------------------------------------------------------------- |
+| `/`                    | everyone         | sends you to `/vi/` or `/en/`                                                     |
+| `/{vi,en}/`            | visitors         | intro to xin chữ, how to ask, wishes, popular words                               |
+| `/{vi,en}/words/`      | visitors         | all words; filter by wish (`?wish=health`) or search (`?q=phuc`)                  |
+| `/{vi,en}/words/<id>/` | visitors         | meaning, how to say it, when to use it, "Show to the calligrapher"                |
+| `/show/<id>/`          | the calligrapher | always in Vietnamese and in large type; includes the English word written for him |
+| `/{vi,en}/pay/`        | visitors         | thank-you gift; the VietQR code appears once configured                           |
 
 Each word has a stable URL, so QR codes can be printed per word later.
 
