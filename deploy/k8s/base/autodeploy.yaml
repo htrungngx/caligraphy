@@ -94,8 +94,10 @@ spec:
                   if [[ "${running}" == "${latest}" ]]; then echo "up to date"; exit 0; fi
 
                   # leave a rollout in progress alone: the next run checks again
-                  read -r want updated ready < <(kubectl get deploy "${DEPLOY}" \
-                    -o jsonpath='{.spec.replicas} {.status.updatedReplicas} {.status.readyReplicas}')
+                  # a here-string, not < <(…): jsonpath prints no trailing newline, so `read` would hit EOF,
+                  # return 1, and `set -e` would end the job before it ever rolls
+                  read -r want updated ready <<< "$(kubectl get deploy "${DEPLOY}" \
+                    -o jsonpath='{.spec.replicas} {.status.updatedReplicas} {.status.readyReplicas}')"
                   if [[ "${updated:-0}" != "${want}" || "${ready:-0}" != "${want}" || -z "${running}" || "${running}" == *$'\n'* ]]; then
                     echo "a rollout is in progress; skipping"; exit 0
                   fi
