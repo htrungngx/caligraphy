@@ -151,7 +151,7 @@ The family changes the site in one file, [`site/site.config.ts`](site/site.confi
 
 | Field | Effect |
 |---|---|
-| `calligrapher.name`, `portrait`, `bio` | Shown in "The calligrapher at this table". Left empty until the family provides them; the site never invents them. The questions to ask him are in [`docs/calligrapher-interview.md`](docs/calligrapher-interview.md). |
+| `calligrapher.name`, `portrait`, `bio` | Shown in "The calligrapher at this table". Left empty until the family provides them; the site never invents them. |
 | `payment.enabled`, `bank` (VietQR BIN), `account`, `accountName` | Shows a VietQR bank-transfer code on `/vi/pay/` and `/en/pay/`. Nothing appears until all fields are set. |
 | `season` | `'auto'` (by the Tết calendar, 2025–2035), `'tet'` or `'everyday'`. |
 
@@ -262,7 +262,7 @@ Pull requests are reviewed by the code owners listed in [`.github/CODEOWNERS`](.
 |---|---|
 | Batch 01 catalog (215 words) | Done and approved by the calligrapher |
 | Website (spec tickets T01–T11) | Done; two rounds of design review fixes applied |
-| Calligrapher's name, portrait and bio | Waiting for the family; interview questions in `docs/calligrapher-interview.md` |
+| Calligrapher's name, portrait and bio | Waiting for the family |
 | Offline use | Done: pages already opened, both home pages and both word lists work with no signal |
 | Visit counts | Ready: turn on Cloudflare Web Analytics' automatic setup for `xinchu.htrung.dev` |
 | Deploys | Automatic: live within about 5 minutes of a release |
