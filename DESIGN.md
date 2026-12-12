@@ -1,13 +1,13 @@
 # Design: Xin chữ, the calligrapher's word page
 
-> Status: **v2.0** (2026-12-12): the festive redesign. v1 (a cream Đông Hồ print with hairline plates) read as generic, so the owner asked for the Tết look on every page by default. The tokens in `site/src/styles/tokens.css` are the source of truth; where this file and the CSS disagree, the CSS wins. Product facts are in `PRODUCT.md`, and the cultural copy and its sources are in `docs/research/tet-calligraphy.md`.
+> Status: **v2.1** (2026-12-12): muted reds, warm gold, Northern plants (đào and kumquat). v2.0 was the festive redesign. v1 (a cream Đông Hồ print with hairline plates) read as generic, so the owner asked for the Tết look on every page by default. The tokens in `site/src/styles/tokens.css` are the source of truth; where this file and the CSS disagree, the CSS wins. Product facts are in `PRODUCT.md`, and the cultural copy and its sources are in `docs/research/tet-calligraphy.md`.
 
 ## 1. The idea
 
-**One world: a calligrapher's table on a Tết pavement.** Red paper hangs everywhere, his ink is black, gold leaf flecks the paper, and mai and đào branches stand in buckets. Every surface on the page is one of those materials, never an abstract box.
+**One world: a calligrapher's table on a Tết pavement.** Red paper hangs everywhere, his ink is black, gold leaf flecks the paper, and đào branches and kumquat trees stand beside it, as in the North. Every surface on the page is one of those materials, never an abstract box.
 
 - **The site is the stall.** The page ground is lacquer red, and his words hang as **câu đối strips**: a gold rod, a strip of red paper with a cut bottom edge, and his ink on it.
-- **The hero is chữ Phúc hung as a diamond of red paper,** the way it is hung at Tết, with a mai branch growing from behind it.
+- **The hero is chữ Phúc hung as a diamond of red paper,** the way it is hung at Tết, with a đào branch growing from behind it and a kumquat sprig below.
 - **His hand is the hero.** Every word is *his* ink, cut out of the catalog photo, never a font. Fonts set the characters only as a label beside it.
 
 What we refuse:
@@ -19,21 +19,23 @@ What we refuse:
 
 | Token | Material | Light | Dark (night stall) | Role |
 |---|---|---|---|---|
-| `--lacquer` → `--ground` | sơn mài, the stall's red | `#9E1C14` | `#2A0A07` | page ground, hero |
-| `--ground-deep` | shadow under the awning | `#7D140E` | `#1D0705` | header, footer, filter bar |
-| `--red-paper` → `--paper` | giấy điều, with gold flecks (`--flecks`) | `#C8301F` | `#6B130D` | the paper his words are on |
-| `--gold` → `--head`, `--line`, `--accent` | nhũ vàng, gold leaf | `#F5C542` | `#F2BE3C` | headings, rods, the one primary action, links, focus |
-| `--cream` → `--text` | rice paper | `#FFF1D0` | `#F6E3B4` | body text on red |
-| `--ink` → `--ink-tint` | mực tàu | `#17100D` | gold in dark | his brushwork, text on gold |
-| `--leaf` | lá dong | `#3F7A3A` | same | blossom leaves only |
+| `--lacquer` → `--ground` | sơn mài, an oxblood lacquer | `#6E2620` | `#251210` | page ground, hero |
+| `--ground-deep` | shadow under the awning | `#571D18` | `#1A0C0A` | header, footer, filter bar |
+| `--red-paper` → `--paper` | giấy điều, with gold flecks (`--flecks`) | `#A8443A` | `#5E2620` | the paper his words are on |
+| `--gold` → `--head`, `--line`, `--accent` | nhũ vàng, warm gold leaf | `#D9AC4F` | `#D9AC4F` | headings, rods, the one primary action, links, focus, the show screen |
+| `--cream` → `--text` | rice paper | `#FBECD0` | `#F3E3C3` | body text on red |
+| `--ink` → `--ink-tint` | mực tàu | `#1A1310` | gold in dark | his brushwork, text on gold |
+| `--leaf`, `--kumquat` | kumquat leaves and fruit | `#3F7A3A`, `#EE8A2A` | same | the kumquat drawing only |
+
+The reds are deliberately muted (v2.1: saturation about 50%, down from about 75%), and the paper is clearly lighter than the ground (1.8:1). Saturated red on red made the page hard to read and its parts hard to tell apart. The gold is a warm gold leaf, not a lemon yellow.
 
 Rules:
-- **Text on red is cream; headings are gold.** Gold on the red *paper* (3.3:1) is used only for large type. Gold on the lacquer ground is 4.9:1.
-- **The primary action is gold leaf with ink text** (11.6:1). There is at most one per view.
-- **The show screen is gold paper with black ink,** the most legible pair for an elderly reader at arm's length; its one action is red with cream text. At night it turns to lacquer with cream and gold.
+- **Text on red is cream; headings are gold on the ground.** Gold on the red *paper* is too faint (2.8:1) for text, so headings on a paper sheet are cream (`Plate` sets `--head`).
+- **The primary action is gold leaf with ink text** (8.7:1). There is at most one per view.
+- **The show screen is gold-leaf paper with black ink** (with light gold flecks), the most legible pair for an elderly reader at arm's length; its one action is lacquer red with cream text. At night it turns to plain lacquer with cream and gold.
 - **Dark mode is the stall at night:** near-black lacquer, deep red paper, and his ink in gold (*chữ nhũ vàng*).
 - **Seasons:** the red-paper look is the same all year. `season` in `site.config.ts` only controls the blossoms and petals: `'tet'` (the default) always shows them, `'auto'` shows them around Tết, and `'everyday'` never does.
-- Contrast (measured): light: cream/ground 7.1, secondary text/ground 5.2, gold/ground 4.9, cream/paper 4.8, ink/gold 11.6, ink/paper 3.5 (the brushwork graphic); dark: cream/ground 14.5, gold/ground 10.7, cream/paper 9.6, gold ink/paper 7.1; show screen: ink/gold 11.6, secondary text/gold 5.9, cream/red action 7.1.
+- Contrast (measured): light: cream/ground 9.2, secondary text/ground 6.7, gold/ground 5.1, cream/paper 5.1, ink/gold 8.7, ink/paper 3.1 (the brushwork graphic); dark: cream/ground 14.1, secondary/ground 9.8, gold/ground 8.5, cream/paper 9.4, gold ink/paper 5.6; show screen: ink/gold 8.7, secondary text/gold 4.9, cream/red action 9.2.
 
 ## 3. Type
 
@@ -58,7 +60,7 @@ Scale: `--step--1` 0.84rem · `--step-0` 1.0625rem (body 17px) · `--step-1` 1.3
 - **Ink (`<Ink>`):** his brushwork, a transparent WebP cut from the catalog photo, tinted through CSS `mask-image`: black on red paper, gold at night. Noisy scans fall back to typed characters.
 - **Buttons:** pills. The primary is gold with ink text; the secondary is a gold outline with cream text. The minimum tap target is 48px.
 - **Wish tags (`<Chip>`):** dark-red pills with cream text. When selected they turn gold with ink text and show a check icon, so state is never shown by colour alone.
-- **Blossoms (`<Blossom>`, `<Petals>`):** original drawings in the flat, outlined print style: mai (yellow, the South's Tết flower) and đào (pink, the North's). They come as a branch, a sprig or a single flower. A single flower separates home sections instead of a rule. Blossoms are decorative (`aria-hidden`) and grow from *behind* the paper, so they never cover his brushwork.
+- **Blossoms (`<Blossom>`, `<Petals>`):** original drawings in the flat, outlined print style, of the **Northern** Tết plants: đào (pink peach blossom) and a quất (kumquat) branch with orange fruit and green leaves. The calligrapher is from the North, where mai (the yellow apricot, the South's flower) is not part of Tết. They come as a branch, a sprig or a single flower or fruit; the petals that drift down are đào. A single flower separates home sections instead of a rule. Blossoms are decorative (`aria-hidden`) and grow from *behind* the paper, so they never cover his brushwork.
 
 ## 5. Layout
 

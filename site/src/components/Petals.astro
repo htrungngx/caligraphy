@@ -1,11 +1,11 @@
 ---
-/** A few blossom petals drifting down through the Tết hero. Decorative; still under reduced motion. */
+/** A few peach-blossom petals drifting down through the Tết hero. Decorative; still under reduced motion. */
 const petals = [
-  { x: 8, d: 0, s: 1, k: 'mai' },
+  { x: 8, d: 0, s: 1, k: 'dao' },
   { x: 27, d: 4.5, s: 0.8, k: 'dao' },
-  { x: 48, d: 2, s: 1.1, k: 'mai' },
+  { x: 48, d: 2, s: 1.1, k: 'dao' },
   { x: 66, d: 6.5, s: 0.9, k: 'dao' },
-  { x: 86, d: 3, s: 1, k: 'mai' },
+  { x: 86, d: 3, s: 1, k: 'dao' },
 ];
 ---
 <div class="petals tet-only" aria-hidden="true">
@@ -23,11 +23,10 @@ const petals = [
     height: calc(18px * var(--s));
     border-radius: 50% 50% 50% 0;
     border: 1.5px solid var(--blossom-ink);
-    background: var(--blossom-mai);
+    background: var(--blossom-dao);
     opacity: 0.9;
     transform: rotate(30deg);
   }
-  .petal--dao { background: var(--blossom-dao); }
   /* Reduced motion: petals rest where they would be mid-fall. */
   .petal { top: calc(20% + var(--d) * 9%); }
   @media (prefers-reduced-motion: no-preference) {
