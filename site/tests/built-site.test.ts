@@ -74,6 +74,41 @@ describe.skipIf(!built)(SKIP_MSG, () => {
     });
   });
 
+  describe('offline support (service worker)', () => {
+    const sw = () => read('sw.js');
+
+    it('is built at /sw.js as valid JavaScript', () => {
+      expect(existsSync(join(DIST, 'sw.js'))).toBe(true);
+      // parses as a script: a syntax error here would silently leave the site with no offline support
+      expect(() => new Function(sw())).not.toThrow();
+    });
+
+    it('names its page cache after this build, so a new release replaces the old pages', () => {
+      expect(sw()).toMatch(/const PAGES = 'xinchu-pages-[a-z0-9]+';/);
+    });
+
+    it('precaches both home pages and both word lists', () => {
+      for (const p of ['vi/', 'en/', 'vi/words/', 'en/words/']) expect(sw()).toContain(`'${p}'`);
+    });
+
+    it('has an offline note in both languages', () => {
+      expect(sw()).toContain('Chưa có mạng');
+      expect(sw()).toContain('You are offline');
+    });
+
+    it('never stores a whole word list of ink at once (215 words, hundreds of files)', () => {
+      const limit = Number(/const MAX_INK_PER_PAGE = (\d+)/.exec(sw())?.[1]);
+      const inkOn = (rel: string) => new Set(read(rel).match(/\/generated\/[^"'\s)>,]+/g) ?? []).size;
+      expect(inkOn('vi/index.html')).toBeLessThanOrEqual(limit);
+      expect(inkOn('vi/words/DT-01/index.html')).toBeLessThanOrEqual(limit);
+      expect(inkOn('vi/words/index.html')).toBeGreaterThan(limit);
+    });
+
+    it.each(LANGS.map((l) => [l] as const))('%s pages register it', (lang) => {
+      expect(read(`${lang}/index.html`)).toContain('serviceWorker');
+    });
+  });
+
   describe('structure of sample pages', () => {
     const samplePages = [
       ...LANGS.map((lang) => `${lang}/index.html`),
