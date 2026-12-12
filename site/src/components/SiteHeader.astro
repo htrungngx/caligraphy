@@ -16,6 +16,7 @@ const altHref = href(altPath ?? `/${other}/`);
     </a>
     <nav aria-label={lang === 'vi' ? 'Chính' : 'Main'}>
       <a href={href(`/${lang}/words/`)}>{s.nav.words}</a>
+      <a href={href(`/${lang}/about/`)}>{s.nav.about}</a>
     </nav>
     <div class="tools">
       <a class="tool" href={altHref} hreflang={other} lang={other} aria-label={s.lang.label} data-lang-switch={other}>
@@ -57,7 +58,7 @@ const altHref = href(altPath ?? `/${other}/`);
   .brand { display: inline-flex; align-items: center; gap: var(--s-3); color: var(--head); text-decoration: none;
     font: 800 var(--step-1) / 1 var(--font-display); }
   nav { margin-right: auto; }
-  nav a { color: var(--text); font-weight: 600; text-decoration: none; padding: var(--s-2); }
+  nav a { color: var(--text); font-weight: 600; text-decoration: none; padding: var(--s-2); white-space: nowrap; }
   nav a:hover { text-decoration: underline; }
   .tools { display: flex; gap: var(--s-2); }
   .tool { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; min-width: 44px; justify-content: center;
