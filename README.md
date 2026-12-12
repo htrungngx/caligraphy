@@ -49,8 +49,10 @@ A visitor who knows nothing about the custom can learn what it means, pick a wor
 
 - **Two languages:** Vietnamese and English, with a language switch on every page.
 - **Two themes:** light and dark, following the system setting, with a toggle.
-- **Two seasons:** a Tết look (the yellow *hòe* field of Đông Hồ prints) from about 15 days before Tết to 14 days after, and a calm paper look for the rest of the year (weddings, birthdays, exams).
-- **No server and no tracking:** the site is static HTML, CSS and a little JavaScript. It loads quickly on patchy mobile data at a crowded stall.
+- **Tết decoration:** the red-paper look is the same all year. The đào blossom, kumquat and falling petals show at Tết by default, and `season` in the config can limit them to the Tết window or turn them off.
+- **No server:** the site is static HTML, CSS and a little JavaScript, so it loads quickly on patchy mobile data at a crowded stall.
+- **Works offline:** pages a visitor has opened, both home pages and both word lists keep working with no signal. A page never opened shows a short note in both languages.
+- **Optional, cookie-free visit counts** (Cloudflare Web Analytics), off until a token is set.
 
 ## Repository layout
 
@@ -149,9 +151,10 @@ The family changes the site in one file, [`site/site.config.ts`](site/site.confi
 
 | Field | Effect |
 |---|---|
-| `calligrapher.name`, `portrait`, `bio` | Shown in "The calligrapher at this table". Left empty until the family provides them; the site never invents them. |
+| `calligrapher.name`, `portrait`, `bio` | Shown in "The calligrapher at this table". Left empty until the family provides them; the site never invents them. The questions to ask him are in [`docs/calligrapher-interview.md`](docs/calligrapher-interview.md). |
 | `payment.enabled`, `bank` (VietQR BIN), `account`, `accountName` | Shows a VietQR bank-transfer code on `/vi/pay/` and `/en/pay/`. Nothing appears until all fields are set. |
 | `season` | `'auto'` (by the Tết calendar, 2025–2035), `'tet'` or `'everyday'`. |
+| `analytics.cloudflareToken` | Turns on [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/): page views and popular words, with no cookies and no personal data. Get the token in the Cloudflare dashboard under Analytics & Logs → Web Analytics → Add a site (`xinchu.htrung.dev`), then copy the `token` from the snippet. Leave the dashboard's automatic setup off, so visits are not counted twice. Empty: off. |
 
 Bank details are public by nature once printed on a QR code, but they are still reviewed by the code owner (see `.github/CODEOWNERS`).
 
@@ -222,11 +225,16 @@ The build output, `site/dist/`, is plain static files, so it can go on any stati
 - **Kubernetes (k3s on Proxmox):** `deploy/k8s/` is a kustomize setup with:
   - a Namespace (Pod Security `restricted`);
   - a Deployment (2 replicas, non-root, read-only filesystem, health probes);
-  - a Service, a PodDisruptionBudget, and a Traefik Ingress for `xinchu.htrung.dev`.
+  - a Service, a PodDisruptionBudget, and a Traefik Ingress for `xinchu.htrung.dev`;
+  - an auto-deploy CronJob (`autodeploy.yaml`). Every 5 minutes it compares the digest Docker Hub has for `:latest` with the one the pods run, and rolls the Deployment when they differ.
+    - **A merge to `main` is live within about 5 minutes of the release workflow finishing**, with no manual step.
+    - The cluster pulls, so no kubeconfig goes into GitHub, and the check doesn't count against Docker Hub's pull limit.
+    - Its service account can only list pods and patch this one Deployment.
 
   ```sh
   kubectl --context tesseract apply -k deploy/k8s/base
-  kubectl --context tesseract -n xin-chu rollout restart deploy/xin-chu   # pick up a new :latest image
+  kubectl --context tesseract -n xin-chu logs -l app.kubernetes.io/name=xin-chu-autodeploy --tail=5   # last check
+  kubectl --context tesseract -n xin-chu rollout restart deploy/xin-chu   # by hand, if you ever need it
   ```
 
   The image `docker.io/dckb9xz/xin-chu` is built and pushed to Docker Hub by `.github/workflows/release.yml` on every push to `main` (tags `latest` and `sha-<short>`), and on `v*` tags. It uses the repository secrets `DOCKER_USERNAME` and `DOCKER_PASSWORD`. The image is public, so the cluster needs no pull secret.
@@ -253,12 +261,15 @@ Pull requests are reviewed by the code owners listed in [`.github/CODEOWNERS`](.
 |---|---|
 | Batch 01 catalog (215 words) | Done and approved by the calligrapher |
 | Website (spec tickets T01–T11) | Done; two rounds of design review fixes applied |
-| Calligrapher's name, portrait and bio | Waiting for the family |
+| Calligrapher's name, portrait and bio | Waiting for the family; interview questions in `docs/calligrapher-interview.md` |
+| Offline use | Done: pages already opened, both home pages and both word lists work with no signal |
+| Visit counts | Built (Cloudflare Web Analytics); waiting for the site token |
+| Deploys | Automatic: live within about 5 minutes of a release |
 | VietQR payment | Built; waiting for bank details |
 | Re-photograph entries A-19, A-20 and A-21 | Needed: the scans are too noisy to cut out |
 | Higher-resolution photos of the whole catalog | Recommended: the crops are 110–720 px wide |
 | Paging the words list | Deferred |
-| Domain and hosting | Not chosen yet |
+| Domain and hosting | `xinchu.htrung.dev`, on the k3s cluster behind a Cloudflare Tunnel |
 
 ## Credits and licensing
 
