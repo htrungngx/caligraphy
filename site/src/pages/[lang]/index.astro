@@ -30,8 +30,8 @@ const stepSeals = ['一', '二', '三', '四'];
 <BaseLayout lang={lang} title={s.siteName} description={s.hero.lede} altPath={`/${otherLang(lang)}/`}>
   <section class="hero" aria-labelledby="hero-title">
     <Petals />
-    <Blossom kind="mai" class="hero__mai" />
-    <Blossom kind="dao" variant="sprig" class="hero__dao" />
+    <Blossom kind="dao" class="hero__branch" />
+    <Blossom kind="quat" variant="sprig" class="hero__sprig" />
     <div class="wrap hero__grid">
       <figure class="hero__art">
         <!-- chữ Phúc hung as a diamond of red paper, the way it is hung at Tết -->
@@ -79,7 +79,7 @@ const stepSeals = ['一', '二', '三', '四'];
     </figure>
   </section>
 
-  <Blossom kind="mai" variant="flower" class="divider" />
+  <Blossom kind="quat" variant="flower" class="divider" />
 
   <section class="steps-band" aria-labelledby="steps-title">
     <div class="wrap section">
@@ -152,8 +152,9 @@ const stepSeals = ['一', '二', '三', '四'];
   .hero__prompt { font: 700 var(--step-1) / 1.2 var(--font-body); color: var(--text); padding-top: var(--s-3); }
   .chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2); }
   /* blossoms grow from behind the paper: they never cover his brushwork */
-  .hero :global(.hero__mai) { position: absolute; z-index: 0; top: -1rem; right: -3rem; width: min(64vw, 22rem); }
-  .hero :global(.hero__dao) { position: absolute; z-index: 0; bottom: -0.5rem; right: -1rem; width: min(30vw, 9rem); transform: rotate(180deg) scaleX(-1); }
+  .hero :global(.hero__branch) { position: absolute; z-index: 0; top: -1rem; right: -3rem; width: min(64vw, 22rem); }
+  /* a kumquat sprig reaching in from the lower right: the fruit hangs, so it is mirrored, never turned upside down */
+  .hero :global(.hero__sprig) { position: absolute; z-index: 0; bottom: -0.75rem; right: -1rem; width: min(38vw, 10rem); transform: scaleX(-1); }
 
   /* a single blossom between sections, instead of a rule */
   :global(.divider) { width: 2.75rem; margin: var(--s-6) auto 0; }
@@ -175,7 +176,7 @@ const stepSeals = ['一', '二', '三', '四'];
 
   .pair { display: grid; gap: var(--s-7); }
   .pair__item > * + * { margin-top: var(--s-4); }
-  .plate-like { align-self: start; background: var(--flecks), var(--paper); box-shadow: var(--hang); border-radius: 3px; padding: var(--s-6); }
+  .plate-like { --head: var(--text); align-self: start; background: var(--flecks), var(--paper); box-shadow: var(--hang); border-radius: 3px; padding: var(--s-6); }
   .pair__who h2 { font-size: var(--step-3); }
   .portrait { width: 100%; max-width: 20rem; height: auto; border-radius: 3px; }
   .name { font: 800 var(--step-2) / 1.1 var(--font-display); color: var(--head); }
@@ -189,8 +190,8 @@ const stepSeals = ['一', '二', '三', '四'];
     .hero__text > .lede { font-size: var(--step-1); }
     .hero__grid { grid-template-columns: 7fr 5fr; align-items: center; gap: var(--s-7); padding-block: var(--s-8) var(--s-9); }
     .hero__art { order: 2; width: min(100%, 30rem); }
-    .hero :global(.hero__mai) { top: -2rem; right: -2rem; width: 30rem; }
-    .hero :global(.hero__dao) { bottom: auto; top: 50%; right: auto; left: -2.5rem; width: 11rem; transform: rotate(-10deg) scaleX(-1); }
+    .hero :global(.hero__branch) { top: -2rem; right: -2rem; width: 30rem; }
+    .hero :global(.hero__sprig) { right: -1.5rem; bottom: -1rem; width: 17rem; }
     .story { grid-template-columns: 7fr 5fr; align-items: start; }
     .pair { grid-template-columns: 5fr 7fr; align-items: start; }
     .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }

@@ -14,6 +14,7 @@ const { as: Tag = 'div', href, class: cls, tone = 'paper', ...rest } = Astro.pro
     border-radius: 3px;
     box-shadow: var(--hang);
     text-decoration: none;
+    --head: var(--text); /* gold on red paper is too faint for text */
   }
   .plate--field { background: var(--flecks), var(--paper); }
   a.plate { transition: transform var(--t-press) var(--ease-out); }

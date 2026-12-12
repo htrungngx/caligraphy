@@ -20,7 +20,7 @@ const back = href(`/vi/words/${word.id}/`);
 ---
 <BaseLayout lang="vi" title={word.reading} bare>
   <div class="show">
-    <Blossom kind="mai" variant="sprig" class="show__mai" />
+    <Blossom kind="dao" variant="sprig" class="show__sprig" />
    <div class="show__inner">
     <p class="show__ask">{s.show.ask}</p>
 
@@ -81,13 +81,13 @@ const back = href(`/vi/words/${word.id}/`);
 </script>
 
 <style>
-  .show :global(.show__mai) { position: absolute; top: -0.5rem; right: -0.5rem; width: clamp(7rem, 30vw, 11rem); }
+  .show :global(.show__sprig) { position: absolute; top: -0.5rem; right: -0.5rem; width: clamp(7rem, 30vw, 11rem); }
   .show {
     position: relative;
     overflow: hidden;
     min-height: 100dvh;
     padding: var(--s-5);
-    background: var(--show-ground);
+    background: var(--show-flecks), var(--show-ground);
     color: var(--show-text);
     /* inside, the primary action is red on gold paper (gold on lacquer at night) */
     --accent: var(--show-accent);
@@ -113,7 +113,7 @@ const back = href(`/vi/words/${word.id}/`);
   .show__word { font: 700 var(--step-2) / 1.1 var(--font-body); }
   .show__word-vi { font: 400 var(--step-2) / 1.1 var(--font-body); color: var(--text-2); }
   .show__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); margin-top: auto;
-    position: sticky; bottom: 0; padding-block: var(--s-3); background: var(--show-ground); }
+    position: sticky; bottom: 0; padding-block: var(--s-3); background: var(--show-flecks), var(--show-ground); }
   .show__inner { gap: var(--s-4); }
 
   @media (prefers-reduced-motion: no-preference) {

@@ -1,23 +1,22 @@
 ---
 /**
- * Tết blossoms, drawn like a Đông Hồ print: flat colour, ink outline.
- *   mai: yellow apricot blossom (the South's Tết flower)
- *   đào: pink peach blossom (the North's)
- * Decorative only (aria-hidden), and shown only in the Tết season (`.tet-only`, base.css).
+ * Northern Tết plants, drawn like a Đông Hồ print: flat colour, ink outline.
+ *   đào:  pink peach blossom, the North's Tết flower
+ *   quất: a kumquat tree, the North's Tết plant (small orange fruit for a full, prosperous year)
+ * (Mai, the yellow apricot blossom, is the South's; the calligrapher is from the North.)
+ * Decorative only (aria-hidden), and shown only when blossoms are on (`.tet-only`, base.css).
  */
 interface Props {
-  kind?: 'mai' | 'dao';
+  kind?: 'dao' | 'quat';
   variant?: 'branch' | 'sprig' | 'flower';
   class?: string;
   flip?: boolean;
 }
-const { kind = 'mai', variant = 'branch', class: cls, flip = false } = Astro.props;
+const { kind = 'dao', variant = 'branch', class: cls, flip = false } = Astro.props;
 
-const petal = kind === 'mai' ? 'var(--blossom-mai)' : 'var(--blossom-dao)';
-const heart = kind === 'mai' ? 'var(--blossom-mai-heart)' : 'var(--blossom-dao-heart)';
 const ink = 'var(--blossom-ink)';
 
-/** A five-petal flower at (x, y), radius r, turned by `rot` degrees. */
+/** A five-petal peach blossom at (x, y), radius r, turned by `rot` degrees. */
 function flower(x: number, y: number, r: number, rot = 0) {
   const petals = Array.from({ length: 5 }, (_, i) => {
     const a = rot + i * 72;
@@ -28,42 +27,83 @@ function flower(x: number, y: number, r: number, rot = 0) {
     return `<circle cx="${(Math.sin(a) * r * 0.32).toFixed(1)}" cy="${(-Math.cos(a) * r * 0.32).toFixed(1)}" r="${(r * 0.06).toFixed(1)}"/>`;
   }).join('');
   return `<g transform="translate(${x} ${y})">
-    <g fill="${petal}" stroke="${ink}" stroke-width="1.6">${petals}</g>
-    <circle r="${r * 0.2}" fill="${heart}" stroke="${ink}" stroke-width="1.2"/>
+    <g fill="var(--blossom-dao)" stroke="${ink}" stroke-width="1.6">${petals}</g>
+    <circle r="${r * 0.2}" fill="var(--blossom-dao-heart)" stroke="${ink}" stroke-width="1.2"/>
     <g fill="${ink}">${stamens}</g>
   </g>`;
 }
-/** A closed bud on a short stem. */
+/** A closed peach bud. */
 function bud(x: number, y: number, r: number, rot = 0) {
   return `<g transform="translate(${x} ${y}) rotate(${rot})">
-    <ellipse cx="0" cy="${-r}" rx="${r * 0.6}" ry="${r}" fill="${petal}" stroke="${ink}" stroke-width="1.4"/>
-    <path d="M${-r * 0.6} ${-r * 0.2} Q0 ${r * 0.5} ${r * 0.6} ${-r * 0.2}" fill="${heart}" stroke="${ink}" stroke-width="1.2"/>
+    <ellipse cx="0" cy="${-r}" rx="${r * 0.6}" ry="${r}" fill="var(--blossom-dao)" stroke="${ink}" stroke-width="1.4"/>
+    <path d="M${-r * 0.6} ${-r * 0.2} Q0 ${r * 0.5} ${r * 0.6} ${-r * 0.2}" fill="var(--blossom-dao-heart)" stroke="${ink}" stroke-width="1.2"/>
   </g>`;
 }
+/** A pointed kumquat leaf from (x, y), length l, pointing `rot` degrees (0 = up). */
+function leaf(x: number, y: number, l: number, rot = 0) {
+  const w = l * 0.34;
+  return `<g transform="translate(${x} ${y}) rotate(${rot})">
+    <path d="M0 0 C${w} ${-l * 0.3} ${w * 0.8} ${-l * 0.75} 0 ${-l} C${-w * 0.8} ${-l * 0.75} ${-w} ${-l * 0.3} 0 0Z" fill="var(--leaf)" stroke="${ink}" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M0 ${-l * 0.08} L0 ${-l * 0.86}" stroke="${ink}" stroke-width="1" opacity="0.55"/>
+  </g>`;
+}
+/** A kumquat fruit: an orange round with a highlight and a tiny calyx. */
+function fruit(x: number, y: number, r: number) {
+  return `<g transform="translate(${x} ${y})">
+    <ellipse rx="${r}" ry="${r * 0.92}" fill="var(--kumquat)" stroke="${ink}" stroke-width="1.6"/>
+    <ellipse cx="${-r * 0.35}" cy="${-r * 0.35}" rx="${r * 0.22}" ry="${r * 0.14}" transform="rotate(-35 ${-r * 0.35} ${-r * 0.35})" fill="var(--kumquat-light)"/>
+    <path d="M${-r * 0.22} ${-r * 0.88} L0 ${-r * 1.05} L${r * 0.22} ${-r * 0.88}" fill="var(--leaf)" stroke="${ink}" stroke-width="1.1" stroke-linejoin="round"/>
+  </g>`;
+}
+const stem = (d: string, w: number) => `<path d="${d}" fill="none" stroke="${ink}" stroke-width="${w}" stroke-linecap="round"/>`;
 
 let body = '';
 let viewBox = '0 0 100 100';
-if (variant === 'flower') {
+if (kind === 'quat') {
+  if (variant === 'flower') {
+    viewBox = '-34 -40 68 70';
+    body = leaf(-4, -12, 28, -58) + leaf(4, -12, 24, 52) + fruit(0, 6, 20);
+  } else if (variant === 'sprig') {
+    viewBox = '0 0 170 130';
+    body =
+      stem('M6 124 C48 96 92 70 164 22', 5) +
+      stem('M88 74 C98 92 100 104 96 116', 2.5) +
+      leaf(60, 92, 34, -20) + leaf(118, 50, 32, 30) + leaf(140, 36, 28, -40) + leaf(36, 108, 26, 60) +
+      fruit(96, 116, 13) + fruit(128, 66, 15) + fruit(70, 70, 12) + fruit(160, 22, 10);
+  } else {
+    viewBox = '0 0 420 260';
+    body =
+      stem('M-6 250 C70 200 130 150 210 120 S350 60 426 10', 9) +
+      stem('M150 140 C160 112 158 88 144 64', 4.5) +
+      stem('M282 92 C300 112 330 120 360 118', 4) +
+      leaf(118, 170, 50, -30) + leaf(190, 130, 46, 20) + leaf(250, 104, 48, -20) + leaf(320, 70, 44, 35) +
+      leaf(144, 64, 40, -15) + leaf(360, 118, 38, 70) + leaf(60, 214, 40, 40) + leaf(395, 30, 36, -10) +
+      fruit(150, 150, 20) + fruit(226, 140, 22) + fruit(300, 112, 18) + fruit(344, 84, 20) +
+      fruit(132, 92, 16) + fruit(368, 138, 16) + fruit(88, 196, 17);
+  }
+} else if (variant === 'flower') {
   viewBox = '-30 -30 60 60';
   body = flower(0, 0, 26, 8);
 } else if (variant === 'sprig') {
   viewBox = '0 0 160 120';
-  body = `<path d="M8 112 C40 90 70 70 150 18" fill="none" stroke="${ink}" stroke-width="5" stroke-linecap="round"/>
-    <path d="M70 72 C78 60 84 50 82 36" fill="none" stroke="${ink}" stroke-width="3" stroke-linecap="round"/>
-    ${flower(82, 34, 22, 10)}${flower(132, 28, 17, 40)}${bud(46, 88, 8, -30)}${bud(150, 14, 6, 50)}`;
+  body =
+    stem('M8 112 C40 90 70 70 150 18', 5) +
+    stem('M70 72 C78 60 84 50 82 36', 3) +
+    flower(82, 34, 22, 10) + flower(132, 28, 17, 40) + bud(46, 88, 8, -30) + bud(150, 14, 6, 50);
 } else {
   viewBox = '0 0 420 260';
-  body = `<path d="M-6 250 C70 200 130 150 210 120 S350 60 426 10" fill="none" stroke="${ink}" stroke-width="9" stroke-linecap="round"/>
-    <path d="M150 140 C160 110 158 86 140 60" fill="none" stroke="${ink}" stroke-width="5" stroke-linecap="round"/>
-    <path d="M280 92 C300 110 330 118 360 116" fill="none" stroke="${ink}" stroke-width="4.5" stroke-linecap="round"/>
-    <path d="M60 210 C52 190 54 172 66 158" fill="none" stroke="${ink}" stroke-width="4" stroke-linecap="round"/>
-    ${flower(140, 56, 30, 12)}${flower(216, 116, 26, 48)}${flower(362, 114, 24, 20)}
-    ${flower(300, 70, 20, 66)}${flower(66, 154, 22, 30)}${flower(404, 22, 18, 5)}
-    ${bud(250, 96, 9, 20)}${bud(108, 186, 8, -40)}${bud(330, 52, 7, 35)}${bud(176, 98, 7, -10)}`;
+  body =
+    stem('M-6 250 C70 200 130 150 210 120 S350 60 426 10', 9) +
+    stem('M150 140 C160 110 158 86 140 60', 5) +
+    stem('M280 92 C300 110 330 118 360 116', 4.5) +
+    stem('M60 210 C52 190 54 172 66 158', 4) +
+    flower(140, 56, 30, 12) + flower(216, 116, 26, 48) + flower(362, 114, 24, 20) +
+    flower(300, 70, 20, 66) + flower(66, 154, 22, 30) + flower(404, 22, 18, 5) +
+    bud(250, 96, 9, 20) + bud(108, 186, 8, -40) + bud(330, 52, 7, 35) + bud(176, 98, 7, -10);
 }
 ---
 <svg
-  class:list={['blossom', `blossom--${variant}`, 'tet-only', cls]}
+  class:list={['blossom', `blossom--${kind}`, `blossom--${variant}`, 'tet-only', cls]}
   viewBox={viewBox}
   aria-hidden="true"
   focusable="false"
