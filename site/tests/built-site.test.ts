@@ -132,11 +132,12 @@ describe.skipIf(!built)(SKIP_MSG, () => {
       }
     });
 
-    it('shows no contact links until contact details are configured', () => {
+    it('offers a call and a Zalo link to the configured number, and no email', () => {
       for (const lang of LANGS) {
         const html = read(`${lang}/about/index.html`);
-        expect(html).not.toMatch(/href="(tel|mailto):/);
-        expect(html).not.toContain('zalo.me');
+        expect(html).toContain('href="tel:+84343591893"');
+        expect(html).toContain('href="https://zalo.me/84343591893"');
+        expect(html).not.toContain('mailto:');
       }
     });
 

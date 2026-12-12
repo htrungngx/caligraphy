@@ -35,7 +35,7 @@ export const config: SiteConfig = {
     name: 'Nguyễn Bá Quý',
     portrait: '/calligrapher/portrait',
     // bio: left unset, so the pages use the draft in src/content/about.ts; set it here to override
-    contact: {},
+    contact: { phone: '+84343591893' }, // Zalo uses the same number
   },
   payment: { enabled: false },
   season: 'tet',

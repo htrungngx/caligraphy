@@ -38,6 +38,5 @@ family with children, who did not agree to appear.
 
 ## Still open
 
-- Contact details (`site.config.ts`, `calligrapher.contact`): none given yet. Anything there is public in the repo.
-  Never publish a home address.
+- Contact: phone and Zalo are set (one number, given by the family on 2026-12-13). No email yet. Never publish a home address.
 - He has not yet read the text. Read it back to him and correct it before treating it as final.
