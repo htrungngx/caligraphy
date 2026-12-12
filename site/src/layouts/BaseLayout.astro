@@ -32,8 +32,8 @@ const fullTitle = title === s.siteName ? title : `${title} · ${s.siteName}`;
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{fullTitle}</title>
     {description && <meta name="description" content={description} />}
-    <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#161310" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#6e2119" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e0b0a" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
     <script is:inline>
       // Before paint: theme (stored choice, else system) and season (config, else Tết window). No flash.
@@ -72,6 +72,15 @@ const fullTitle = title === s.siteName ? title : `${title} · ${s.siteName}`;
         <p class="muted">{s.footer}</p>
       </div>
     </footer>
+    <script>
+      // Offline support (see src/pages/sw.js.ts). Production only: in dev a worker would serve stale pages.
+      if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+        addEventListener('load', () => {
+          const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+          navigator.serviceWorker.register(`${base}sw.js`, { scope: base }).catch(() => {});
+        });
+      }
+    </script>
   </body>
 </html>
 

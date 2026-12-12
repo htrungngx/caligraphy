@@ -49,8 +49,10 @@ A visitor who knows nothing about the custom can learn what it means, pick a wor
 
 - **Two languages:** Vietnamese and English, with a language switch on every page.
 - **Two themes:** light and dark, following the system setting, with a toggle.
-- **Two seasons:** a Tết look (the yellow *hòe* field of Đông Hồ prints) from about 15 days before Tết to 14 days after, and a calm paper look for the rest of the year (weddings, birthdays, exams).
-- **No server and no tracking:** the site is static HTML, CSS and a little JavaScript. It loads quickly on patchy mobile data at a crowded stall.
+- **Tết decoration:** the red-paper look is the same all year. The đào blossom, kumquat and falling petals show at Tết by default, and `season` in the config can limit them to the Tết window or turn them off.
+- **No server:** the site is static HTML, CSS and a little JavaScript, so it loads quickly on patchy mobile data at a crowded stall.
+- **Works offline:** pages a visitor has opened, both home pages and both word lists keep working with no signal. A page never opened shows a short note in both languages.
+- **Optional, cookie-free visit counts:** Cloudflare Web Analytics, added by Cloudflare at its edge, so no token is kept in this repo (see Deployment).
 
 ## Repository layout
 
@@ -222,16 +224,23 @@ The build output, `site/dist/`, is plain static files, so it can go on any stati
 - **Kubernetes (k3s on Proxmox):** `deploy/k8s/` is a kustomize setup with:
   - a Namespace (Pod Security `restricted`);
   - a Deployment (2 replicas, non-root, read-only filesystem, health probes);
-  - a Service, a PodDisruptionBudget, and a Traefik Ingress for `xinchu.htrung.dev`.
+  - a Service, a PodDisruptionBudget, and a Traefik Ingress for `xinchu.htrung.dev`;
+  - an auto-deploy CronJob (`autodeploy.yaml`). Every 5 minutes it compares the digest Docker Hub has for `:latest` with the one the pods run, and rolls the Deployment when they differ.
+    - **A merge to `main` is live within about 5 minutes of the release workflow finishing**, with no manual step.
+    - The cluster pulls, so no kubeconfig goes into GitHub, and the check doesn't count against Docker Hub's pull limit.
+    - Its service account can only list pods and patch this one Deployment.
 
   ```sh
   kubectl --context tesseract apply -k deploy/k8s/base
-  kubectl --context tesseract -n xin-chu rollout restart deploy/xin-chu   # pick up a new :latest image
+  kubectl --context tesseract -n xin-chu logs -l app.kubernetes.io/name=xin-chu-autodeploy --tail=5   # last check
+  kubectl --context tesseract -n xin-chu rollout restart deploy/xin-chu   # by hand, if you ever need it
   ```
 
   The image `docker.io/dckb9xz/xin-chu` is built and pushed to Docker Hub by `.github/workflows/release.yml` on every push to `main` (tags `latest` and `sha-<short>`), and on `v*` tags. It uses the repository secrets `DOCKER_USERNAME` and `DOCKER_PASSWORD`. The image is public, so the cluster needs no pull secret.
 
   The Cloudflare Tunnel runs outside the cluster. Give it a public hostname `xinchu.htrung.dev` → the Traefik service, the same way as the other sites. `deploy/k8s/cloudflared/` is an optional overlay that runs a tunnel connector inside the cluster instead. It needs a `cloudflared-token` secret, which is created by hand and never committed.
+
+**Visit counts.** Cloudflare Web Analytics counts page views and popular words, with no cookies and no personal data. Turn it on in the Cloudflare dashboard (Analytics & Logs → Web Analytics → Add a site → `xinchu.htrung.dev`), and choose **automatic setup**. Cloudflare then adds its script to pages as they pass through, so no token is kept in this repo or in the image. The site's security policy (`deploy/security-headers.conf`) already allows that script.
 
 Print the QR code at the table only after `SITE_URL` points at the final domain.
 
@@ -254,11 +263,14 @@ Pull requests are reviewed by the code owners listed in [`.github/CODEOWNERS`](.
 | Batch 01 catalog (215 words) | Done and approved by the calligrapher |
 | Website (spec tickets T01–T11) | Done; two rounds of design review fixes applied |
 | Calligrapher's name, portrait and bio | Waiting for the family |
+| Offline use | Done: pages already opened, both home pages and both word lists work with no signal |
+| Visit counts | Ready: turn on Cloudflare Web Analytics' automatic setup for `xinchu.htrung.dev` |
+| Deploys | Automatic: live within about 5 minutes of a release |
 | VietQR payment | Built; waiting for bank details |
 | Re-photograph entries A-19, A-20 and A-21 | Needed: the scans are too noisy to cut out |
 | Higher-resolution photos of the whole catalog | Recommended: the crops are 110–720 px wide |
 | Paging the words list | Deferred |
-| Domain and hosting | Not chosen yet |
+| Domain and hosting | `xinchu.htrung.dev`, on the k3s cluster behind a Cloudflare Tunnel |
 
 ## Credits and licensing
 
