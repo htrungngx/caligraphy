@@ -13,7 +13,7 @@
     "lint": "oxlint --deny-warnings",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
-    "ci": "pnpm lint && pnpm format:check && pnpm prepare-data && pnpm check && pnpm build && pnpm test"
+    "verify": "pnpm lint && pnpm format:check && pnpm prepare-data && pnpm check && pnpm build && pnpm test"
   },
   "dependencies": {
     "@fontsource/be-vietnam-pro": "^5.3.1",

@@ -24,6 +24,9 @@ How
 ## Checks before pushing
 
 ```
-cd site && pnpm install && pnpm prepare-data && pnpm check && pnpm test && pnpm build
+cd site && pnpm install && pnpm verify   # lint, format check, data, types, build, tests (same as CI)
+pnpm format                              # fix formatting with oxfmt
 python3 -I tools/test_verify.py && python3 -I tools/test_enphon.py
 ```
+
+CI (`.github/workflows/ci.yml`) runs the same steps on every pull request, plus the Python tests and a Docker build with a smoke test. Tests that need the local reference cache are skipped there.

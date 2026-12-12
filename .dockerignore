@@ -1,0 +1,26 @@
+# Keep the build context small and free of private or third-party material.
+.git
+.github
+.claude
+.impeccable
+.wayfinder
+.DS_Store
+**/node_modules
+**/__pycache__
+site/dist
+site/.astro
+site/public/generated
+source
+markitdown
+reference/*
+!reference/fonts
+reference/fonts/*.otf
+reference/fonts/*.pdf
+output/*/booklet
+output/*/checks
+output/*/draft
+output/*/extract
+output/*/inventory
+docs
+*.md
+!site/README.md
