@@ -1,0 +1,116 @@
+# Auto-deploy: every 5 minutes, compare the digest Docker Hub has for :latest with the digest the pods run,
+# and roll the Deployment when they differ. The cluster pulls; nothing outside it can reach the cluster's API,
+# so no kubeconfig ever goes into GitHub.
+#
+# The check is a registry HEAD request, which does not count against Docker Hub's pull limit. The rollout is a
+# normal rolling restart (maxUnavailable 0), so the site stays up. A rollout already in progress is left alone.
+# Its rights are the least it needs: read pods, read and patch this one Deployment, in this namespace only.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: xin-chu-autodeploy
+  labels: { app.kubernetes.io/name: xin-chu-autodeploy }
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: xin-chu-autodeploy
+  labels: { app.kubernetes.io/name: xin-chu-autodeploy }
+rules:
+  - apiGroups: ['']
+    resources: [pods]
+    verbs: [list]
+  - apiGroups: [apps]
+    resources: [deployments]
+    resourceNames: [xin-chu]
+    verbs: [get, patch]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: xin-chu-autodeploy
+  labels: { app.kubernetes.io/name: xin-chu-autodeploy }
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: xin-chu-autodeploy
+subjects:
+  - kind: ServiceAccount
+    name: xin-chu-autodeploy
+---
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: xin-chu-autodeploy
+  labels: { app.kubernetes.io/name: xin-chu-autodeploy }
+spec:
+  schedule: '*/5 * * * *'
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 1
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 1
+      activeDeadlineSeconds: 120
+      ttlSecondsAfterFinished: 3600
+      template:
+        metadata:
+          labels: { app.kubernetes.io/name: xin-chu-autodeploy }
+        spec:
+          serviceAccountName: xin-chu-autodeploy
+          restartPolicy: Never
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 65534
+            runAsGroup: 65534
+            seccompProfile: { type: RuntimeDefault }
+          containers:
+            - name: check
+              # kubectl, curl and jq; minor version matches the cluster (k3s 1.36). Pinned by digest.
+              image: docker.io/alpine/k8s:1.36.7@sha256:43858221294d9744b8782bd5f7b11da782e9f635d3a7e07738800f8482a5a757
+              env:
+                - { name: REPO, value: dckb9xz/xin-chu }
+                - { name: TAG, value: latest }
+                - { name: DEPLOY, value: xin-chu }
+                - { name: SELECTOR, value: app.kubernetes.io/name=xin-chu }
+                - { name: HOME, value: /tmp }
+              command: [/bin/bash, -c]
+              args:
+                - |
+                  set -euo pipefail
+                  token=$(curl -fsS --max-time 20 \
+                    "https://auth.docker.io/token?service=registry.docker.io&scope=repository:${REPO}:pull" | jq -r .token)
+                  latest=$(curl -fsSI --max-time 20 -H "Authorization: Bearer ${token}" \
+                    -H 'Accept: application/vnd.oci.image.index.v1+json, application/vnd.docker.distribution.manifest.list.v2+json, application/vnd.oci.image.manifest.v1+json, application/vnd.docker.distribution.manifest.v2+json' \
+                    "https://registry-1.docker.io/v2/${REPO}/manifests/${TAG}" \
+                    | tr -d '\r' | awk 'tolower($1) == "docker-content-digest:" { print $2 }')
+                  if [[ ! "${latest}" =~ ^sha256:[0-9a-f]{64}$ ]]; then echo "no digest from Docker Hub: '${latest}'" >&2; exit 1; fi
+
+                  # what the pods run; a pod still starting has no imageID yet
+                  running=$(kubectl get pods -l "${SELECTOR}" \
+                    -o jsonpath='{range .items[*]}{.status.containerStatuses[0].imageID}{"\n"}{end}' | sed 's/.*@//' | sort -u)
+                  echo "hub ${TAG}: ${latest}"; echo "running: ${running//$'\n'/ }"
+
+                  if [[ "${running}" == "${latest}" ]]; then echo "up to date"; exit 0; fi
+
+                  # leave a rollout in progress alone: the next run checks again
+                  read -r want updated ready < <(kubectl get deploy "${DEPLOY}" \
+                    -o jsonpath='{.spec.replicas} {.status.updatedReplicas} {.status.readyReplicas}')
+                  if [[ "${updated:-0}" != "${want}" || "${ready:-0}" != "${want}" || -z "${running}" || "${running}" == *$'\n'* ]]; then
+                    echo "a rollout is in progress; skipping"; exit 0
+                  fi
+
+                  echo "new image on Docker Hub: rolling ${DEPLOY}"
+                  kubectl rollout restart "deploy/${DEPLOY}"
+              resources:
+                requests: { cpu: 10m, memory: 32Mi }
+                limits: { memory: 128Mi }
+              securityContext:
+                allowPrivilegeEscalation: false
+                readOnlyRootFilesystem: true
+                capabilities: { drop: [ALL] }
+              volumeMounts:
+                - { name: tmp, mountPath: /tmp }
+          volumes:
+            - name: tmp
+              emptyDir: { sizeLimit: 16Mi }

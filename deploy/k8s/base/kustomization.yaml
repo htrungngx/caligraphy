@@ -1,4 +1,5 @@
-# The site: Namespace, Deployment, Service, PDB and a Traefik Ingress (host: xinchu.htrung.dev).
+# The site: Namespace, Deployment, Service, PDB, a Traefik Ingress (host: xinchu.htrung.dev), and a CronJob
+# that rolls the Deployment within 5 minutes of a new image on Docker Hub (autodeploy.yaml).
 # Route the Cloudflare Tunnel to Traefik, or apply ../cloudflared to run a connector in-cluster.
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
@@ -9,6 +10,7 @@ resources:
   - service.yaml
   - pdb.yaml
   - ingress.yaml
+  - autodeploy.yaml
 images:
   - name: docker.io/dckb9xz/xin-chu
     newTag: latest
