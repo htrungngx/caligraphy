@@ -109,6 +109,53 @@ describe.skipIf(!built)(SKIP_MSG, () => {
     });
   });
 
+  describe('about the calligrapher', () => {
+    it.each(LANGS)('has a %s about page with his name, the photos and the contact section', (lang) => {
+      const page = parseRel(`${lang}/about/index.html`);
+      const text = page.text;
+      expect(text).toContain('Nguyễn Bá Quý');
+      expect(page.querySelectorAll('figure.photo img').length).toBe(4);
+      expect(page.querySelector('#meet-title')).not.toBeNull();
+    });
+
+    it.each(LANGS)('gives every photo on the %s about page a real alt text', (lang) => {
+      const alts = parseRel(`${lang}/about/index.html`)
+        .querySelectorAll('figure.photo img')
+        .map((i) => i.getAttribute('alt') ?? '');
+      expect(alts.filter((a) => a.length < 20)).toEqual([]);
+    });
+
+    it('links the header and the home panel to the about page, on both languages', () => {
+      for (const lang of LANGS) {
+        expect(read(`${lang}/index.html`)).toContain(`/${lang}/about/`);
+        expect(read(`${lang}/about/index.html`)).toContain(`/${lang}/words/`);
+      }
+    });
+
+    it('offers a call and a Zalo link to the configured number, and no email', () => {
+      for (const lang of LANGS) {
+        const html = read(`${lang}/about/index.html`);
+        expect(html).toContain('href="tel:+84343591893"');
+        expect(html).toContain('href="https://zalo.me/84343591893"');
+        expect(html).not.toContain('mailto:');
+      }
+    });
+
+    it('opens the news links safely in a new tab', () => {
+      const links = parseRel('en/about/index.html').querySelectorAll('.read a');
+      expect(links.length).toBe(2);
+      expect(links.filter((l) => !(l.getAttribute('rel') ?? '').includes('noopener'))).toEqual([]);
+    });
+
+    it('ships the photos as WebP files with no EXIF or GPS data', () => {
+      const dir = join(DIST, 'calligrapher');
+      const files = readdirSync(dir).filter((f) => f.endsWith('.webp'));
+      expect(files.length).toBe(8);
+      const withMetadata = files.filter((f) => /EXIF|XMP |ICCP/.test(readFileSync(join(dir, f)).toString('latin1')));
+      expect(withMetadata).toEqual([]);
+    });
+  });
+
   describe('analytics', () => {
     // Cloudflare adds its Web Analytics beacon at the edge (automatic setup), so no token is ever in the repo.
     it.each(LANGS.map((l) => [l] as const))('%s pages carry no analytics token or beacon of their own', (lang) => {

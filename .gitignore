@@ -30,3 +30,6 @@ site/public/generated/
 .impeccable/questions/
 .impeccable/mocks/
 __pycache__/
+
+# Local MCP server config (per-developer)
+.mcp.json

@@ -5,7 +5,7 @@ export type Lang = (typeof LANGS)[number];
 const vi = {
   siteName: 'Xin chữ',
   skip: 'Bỏ qua, đến nội dung',
-  nav: { home: 'Trang đầu', words: 'Các chữ', pay: 'Gửi lộc' },
+  nav: { home: 'Trang đầu', words: 'Các chữ', about: 'Ông đồ', pay: 'Gửi lộc' },
   theme: { toDark: 'Chuyển sang nền tối', toLight: 'Chuyển sang nền sáng' },
   lang: { switch: 'English', label: 'Đổi ngôn ngữ sang tiếng Anh' },
   hero: {
@@ -43,7 +43,7 @@ const vi = {
 const en: typeof vi = {
   siteName: 'Xin chữ',
   skip: 'Skip to content',
-  nav: { home: 'Home', words: 'Words', pay: 'Give thanks' },
+  nav: { home: 'Home', words: 'Words', about: 'About him', pay: 'Give thanks' },
   theme: { toDark: 'Switch to dark', toLight: 'Switch to light' },
   lang: { switch: 'Tiếng Việt', label: 'Switch language to Vietnamese' },
   hero: {

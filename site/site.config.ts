@@ -6,11 +6,16 @@ export type Season = 'auto' | 'tet' | 'everyday';
 
 export interface SiteConfig {
   calligrapher: {
-    /** e.g. "Ông Nguyễn Văn A". Empty: the page says "the calligrapher" / "ông đồ". */
+    /** His full name, as he likes it shown. Empty: the page says "ông đồ". */
     name?: string;
-    /** Path under /public, e.g. "/calligrapher.jpg". Empty: no portrait is shown. */
+    /** Path stem under /public: "/calligrapher/portrait" means portrait-640.webp and portrait-1200.webp
+     *  (made by scripts/prepare-calligrapher-photos.mjs: no metadata). Empty: no portrait is shown. */
     portrait?: string;
+    /** Overrides the draft bio in src/content/about.ts. */
     bio?: { vi: string; en: string };
+    /** Ways to reach him, for private commissions. Every field is optional; the page shows only what is set.
+     *  Anything here is public: it is in the repository and in every build. Never put a home address here. */
+    contact?: { phone?: string; zalo?: string; email?: string };
   };
   /** VietQR bank transfer, shown on the pay page only when enabled and complete. */
   payment: {
@@ -26,7 +31,12 @@ export interface SiteConfig {
 }
 
 export const config: SiteConfig = {
-  calligrapher: {},
+  calligrapher: {
+    name: 'Nguyễn Bá Quý',
+    portrait: '/calligrapher/portrait',
+    // bio: left unset, so the pages use the draft in src/content/about.ts; set it here to override
+    contact: { phone: '+84343591893' }, // Zalo uses the same number
+  },
   payment: { enabled: false },
   season: 'tet',
 };
