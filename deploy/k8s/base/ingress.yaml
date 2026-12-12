@@ -1,0 +1,17 @@
+# Traefik (k3s default) routes this hostname to the site. Point the Cloudflare Tunnel's public
+# hostname at Traefik (as for docs.htrung.dev); Cloudflare terminates TLS, so plain HTTP is fine here.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: xin-chu
+  labels: { app.kubernetes.io/name: xin-chu }
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: xinchu.htrung.dev
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service: { name: xin-chu, port: { name: http } }

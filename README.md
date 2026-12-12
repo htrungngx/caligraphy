@@ -221,6 +221,20 @@ The build output, `site/dist/`, is plain static files, so it can go on any stati
 - **Container:** the Docker image above, behind any reverse proxy or platform that runs containers.
 - **GitHub Pages / Cloudflare Pages / Netlify:** run `pnpm prepare-data && pnpm build` in `site/`. Set `SITE_URL`, and set `BASE_PATH` if the site is served under a sub-path.
 
+- **Kubernetes (k3s on Proxmox):** `deploy/k8s/` is a kustomize setup with:
+  - a Namespace (Pod Security `restricted`);
+  - a Deployment (2 replicas, non-root, read-only filesystem, health probes);
+  - a Service, a PodDisruptionBudget, and a Traefik Ingress for `xinchu.htrung.dev`.
+
+  ```sh
+  kubectl --context tesseract apply -k deploy/k8s/base
+  kubectl --context tesseract -n xin-chu rollout restart deploy/xin-chu   # pick up a new :latest image
+  ```
+
+  The image `docker.io/dckb9xz/xin-chu` is built and pushed to Docker Hub by `.github/workflows/release.yml` on every push to `main` (tags `latest` and `sha-<short>`), and on `v*` tags. It uses the repository secrets `DOCKER_USERNAME` and `DOCKER_PASSWORD`. The image is public, so the cluster needs no pull secret.
+
+  The Cloudflare Tunnel runs outside the cluster. Give it a public hostname `xinchu.htrung.dev` → the Traefik service, the same way as the other sites. `deploy/k8s/cloudflared/` is an optional overlay that runs a tunnel connector inside the cluster instead. It needs a `cloudflared-token` secret, which is created by hand and never committed.
+
 Print the QR code at the table only after `SITE_URL` points at the final domain.
 
 ## Contributing
