@@ -1,0 +1,28 @@
+---
+/** Language picker. Sends returning visitors to their stored language, others by browser language; links work without JS. */
+import '../styles/base.css';
+import { href } from '../i18n';
+const vi = href('/vi/');
+const en = href('/en/');
+---
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Xin chữ · Ask for a word</title>
+    <link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
+    <script is:inline define:vars={{ vi, en }}>
+      var l = null;
+      try { l = localStorage.getItem('lang'); } catch (e) {}
+      if (!l) l = (navigator.language || 'vi').toLowerCase().indexOf('vi') === 0 ? 'vi' : 'en';
+      location.replace(l === 'vi' ? vi : en);
+    </script>
+  </head>
+  <body>
+    <main class="wrap section">
+      <h1>Xin chữ</h1>
+      <p><a href={vi} hreflang="vi">Tiếng Việt</a> · <a href={en} hreflang="en" lang="en">English</a></p>
+    </main>
+  </body>
+</html>

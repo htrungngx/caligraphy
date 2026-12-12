@@ -1,0 +1,80 @@
+---
+import '@fontsource/be-vietnam-pro/vietnamese-400.css';
+import '@fontsource/be-vietnam-pro/latin-400.css';
+import '@fontsource/be-vietnam-pro/vietnamese-600.css';
+import '@fontsource/be-vietnam-pro/latin-600.css';
+import '@fontsource/bricolage-grotesque/vietnamese-700.css';
+import '@fontsource/bricolage-grotesque/latin-700.css';
+import '../styles/base.css';
+import SiteHeader from '../components/SiteHeader.astro';
+import { config } from '../../site.config';
+import { t, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description?: string;
+  /** Path of the same page in the other language, for the language switch. */
+  altPath?: string;
+  /** Hide header/footer (the show screen). */
+  bare?: boolean;
+}
+const { lang, title, description, altPath, bare = false } = Astro.props;
+const s = t(lang);
+const fullTitle = title === s.siteName ? title : `${title} · ${s.siteName}`;
+---
+<!doctype html>
+<html lang={lang} data-season-setting={config.season}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    {description && <meta name="description" content={description} />}
+    <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#161310" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
+    <script is:inline>
+      // Before paint: theme (stored choice, else system) and season (config, else Tết window). No flash.
+      (function () {
+        var d = document.documentElement;
+        var stored = null;
+        try { stored = localStorage.getItem('theme'); } catch (e) {}
+        var q = new URLSearchParams(location.search);
+        var qt = q.get('theme'), qs = q.get('season');
+        var dark = qt ? qt === 'dark' : stored ? stored === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        d.dataset.theme = dark ? 'dark' : 'light';
+        var setting = (qs === 'tet' || qs === 'everyday') ? qs : (d.dataset.seasonSetting || 'auto');
+        if (setting !== 'auto') { d.dataset.season = setting; return; }
+        // Tết dates (Vietnam, UTC+7); keep in sync with src/lib/season.ts
+        var tet = { 2025: '2025-01-29', 2026: '2026-02-17', 2027: '2027-02-06', 2028: '2028-01-26', 2029: '2029-02-13',
+          2030: '2030-02-03', 2031: '2031-01-23', 2032: '2032-02-11', 2033: '2033-01-31', 2034: '2034-02-19', 2035: '2035-02-08' };
+        var now = Date.now(), y = new Date().getFullYear(), day = 864e5, season = 'everyday';
+        [y, y + 1].forEach(function (yr) {
+          if (!tet[yr]) return;
+          var t0 = new Date(tet[yr] + 'T00:00:00+07:00').getTime();
+          if (now >= t0 - 15 * day && now < t0 + 15 * day) season = 'tet';
+        });
+        d.dataset.season = season;
+      })();
+    </script>
+  </head>
+  <body>
+    {!bare && <a class="skip-link" href="#main">{s.skip}</a>}
+    {!bare && <SiteHeader lang={lang} altPath={altPath} />}
+    <main id="main">
+      <slot />
+    </main>
+    {!bare && (
+      <footer class="site-footer">
+        <div class="wrap">
+          <p class="muted">{s.footer}</p>
+        </div>
+      </footer>
+    )}
+  </body>
+</html>
+
+<style>
+  .site-footer { padding-block: var(--s-7); border-top: var(--rule) solid var(--line); margin-top: var(--s-8); }
+  .site-footer p { font-size: var(--step--1); }
+</style>

@@ -1,0 +1,28 @@
+---
+/** The woodblock frame: 2px ink border + inset hairline, paper inside. Plates never nest. */
+interface Props { as?: 'div' | 'article' | 'section' | 'figure' | 'a'; href?: string; class?: string; tone?: 'paper' | 'field' }
+const { as: Tag = 'div', href, class: cls, tone = 'paper', ...rest } = Astro.props;
+---
+<Tag class:list={['plate', `plate--${tone}`, cls]} href={href} {...rest}><slot /></Tag>
+<style>
+  .plate {
+    position: relative;
+    display: block;
+    background: var(--paper);
+    color: var(--text);
+    border: var(--rule) solid var(--line);
+    padding: calc(var(--inset) + var(--s-4));
+    text-decoration: none;
+  }
+  .plate::after {
+    content: '';
+    position: absolute;
+    inset: var(--inset);
+    border: 1px solid color-mix(in srgb, var(--line) 55%, transparent);
+    pointer-events: none;
+  }
+  .plate--field { background: var(--field); color: var(--field-text); }
+  a.plate:hover { box-shadow: inset 0 0 0 1px var(--line); }
+  a.plate:active { transform: translateY(1px); }
+  @media (prefers-reduced-motion: reduce) { a.plate:active { transform: none; } }
+</style>

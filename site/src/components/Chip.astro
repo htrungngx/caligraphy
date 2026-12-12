@@ -1,0 +1,38 @@
+---
+/** Wish chip: small plate; selection = ink fill + check icon (never colour alone). Works as link or toggle button. */
+import Icon from './Icon.astro';
+interface Props { href?: string; selected?: boolean; value?: string; class?: string }
+const { href, selected = false, value, class: cls } = Astro.props;
+const Tag = href ? 'a' : 'button';
+---
+<Tag
+  class:list={['chip', cls]}
+  href={href}
+  type={href ? undefined : 'button'}
+  data-value={value}
+  aria-pressed={href ? undefined : (selected ? 'true' : 'false')}
+  aria-current={href && selected ? 'page' : undefined}>
+  <Icon name="check" size={18} class="chip__check" />
+  <span><slot /></span>
+</Tag>
+<style>
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-2);
+    min-height: 44px;
+    white-space: nowrap;
+    padding: var(--s-2) var(--s-4);
+    border: var(--rule) solid var(--line);
+    background: var(--paper);
+    color: var(--text);
+    font: 600 var(--step--1) / 1.2 var(--font-body);
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color var(--t-press) ease, color var(--t-press) ease;
+  }
+  .chip :global(.chip__check) { display: none; }
+  .chip[aria-pressed='true'], .chip[aria-current='page'] { background: var(--text); color: var(--ground); }
+  .chip[aria-pressed='true'] :global(.chip__check), .chip[aria-current='page'] :global(.chip__check) { display: block; }
+  .chip:hover { box-shadow: inset 0 0 0 1px var(--line); }
+</style>

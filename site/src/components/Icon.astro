@@ -1,0 +1,32 @@
+---
+/** Authored icon set: 24px grid, 1.75 stroke, square caps (DESIGN.md §4). Decorative unless `label` is given. */
+export type IconName = 'search' | 'sun' | 'moon' | 'lang' | 'back' | 'check' | 'qr' | 'show';
+interface Props { name: IconName; size?: number; label?: string; class?: string }
+const { name, size = 24, label, class: cls } = Astro.props;
+const paths: Record<IconName, string> = {
+  search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>',
+  sun: '<circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/>',
+  moon: '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/>',
+  lang: '<path d="M3 5h10M8 3v2M5 9c1.5 3 4 5 7 6M11 5c-1 4-3.5 7-7 9"/><path d="M13 21l4-10 4 10M14.5 17.5h5"/>',
+  back: '<path d="M15 5 8 12l7 7"/>',
+  check: '<path d="M4.5 12.5 9.5 17.5 19.5 6.5"/>',
+  qr: '<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/>',
+  show: '<path d="M7 3h10v18H7z"/><path d="M10 17.5h4"/><path d="M10 7h4v5h-4z"/>',
+};
+---
+<svg
+  class:list={['icon', cls]}
+  width={size}
+  height={size}
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.75"
+  stroke-linecap="square"
+  stroke-linejoin="miter"
+  role={label ? 'img' : undefined}
+  aria-label={label}
+  aria-hidden={label ? undefined : 'true'}
+  set:html={paths[name]}
+/>
+<style>.icon { flex: none; }</style>

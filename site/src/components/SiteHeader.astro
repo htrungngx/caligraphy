@@ -1,0 +1,69 @@
+---
+import Icon from './Icon.astro';
+import Seal from './Seal.astro';
+import { t, otherLang, href, type Lang } from '../i18n';
+interface Props { lang: Lang; altPath?: string }
+const { lang, altPath } = Astro.props;
+const s = t(lang);
+const other = otherLang(lang);
+const altHref = href(altPath ?? `/${other}/`);
+---
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href={href(`/${lang}/`)}>
+      <Seal text="字" size={36} />
+      <span>{s.siteName}</span>
+    </a>
+    <nav aria-label={lang === 'vi' ? 'Chính' : 'Main'}>
+      <a href={href(`/${lang}/words/`)}>{s.nav.words}</a>
+    </nav>
+    <div class="tools">
+      <a class="tool" href={altHref} hreflang={other} lang={other} aria-label={s.lang.label} data-lang-switch={other}>
+        <Icon name="lang" size={20} />
+        <span>{s.lang.switch}</span>
+      </a>
+      <button class="tool" type="button" data-theme-toggle data-label-dark={s.theme.toDark} data-label-light={s.theme.toLight} aria-label={s.theme.toDark}>
+        <Icon name="moon" size={20} class="i-moon" />
+        <Icon name="sun" size={20} class="i-sun" />
+      </button>
+    </div>
+  </div>
+</header>
+
+<script>
+  const d = document.documentElement;
+  const btn = document.querySelector<HTMLButtonElement>('[data-theme-toggle]');
+  const label = () => {
+    if (!btn) return;
+    btn.setAttribute('aria-label', d.dataset.theme === 'dark' ? btn.dataset.labelLight! : btn.dataset.labelDark!);
+  };
+  label();
+  btn?.addEventListener('click', () => {
+    d.classList.add('theme-anim');
+    d.dataset.theme = d.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', d.dataset.theme); } catch {}
+    label();
+    setTimeout(() => d.classList.remove('theme-anim'), 260);
+  });
+  document.querySelector('[data-lang-switch]')?.addEventListener('click', (e) => {
+    const l = (e.currentTarget as HTMLElement).dataset.langSwitch;
+    try { if (l) localStorage.setItem('lang', l); } catch {}
+  });
+</script>
+
+<style>
+  .site-header { border-bottom: var(--rule) solid var(--line); background: var(--ground); }
+  .bar { display: flex; align-items: center; gap: var(--s-4); min-height: 64px; }
+  .brand { display: inline-flex; align-items: center; gap: var(--s-3); color: var(--text); text-decoration: none;
+    font: 700 var(--step-1) / 1 var(--font-display); }
+  nav { margin-right: auto; }
+  nav a { color: var(--text); font-weight: 600; text-decoration: none; padding: var(--s-2); }
+  nav a:hover { text-decoration: underline; }
+  .tools { display: flex; gap: var(--s-2); }
+  .tool { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; min-width: 44px; justify-content: center;
+    padding: 0 var(--s-3); border: var(--rule) solid var(--line); background: transparent; color: var(--text);
+    font: 600 var(--step--1) / 1 var(--font-body); text-decoration: none; cursor: pointer; }
+  .tool:hover { box-shadow: inset 0 0 0 1px var(--line); }
+  :global(html[data-theme='dark']) .tool :global(.i-moon), :global(html:not([data-theme='dark'])) .tool :global(.i-sun) { display: none; }
+  @media (max-width: 30rem) { .tool span { display: none; } .brand span { display: none; } }
+</style>

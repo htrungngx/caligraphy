@@ -1,0 +1,89 @@
+/* Design tokens: the five Đông Hồ pigments (see DESIGN.md §2). Source of truth for colour, type and space. */
+
+@font-face {
+  font-family: 'Nom Na Tong';
+  src: url('/generated/fonts/nom.woff2') format('woff2');
+  font-display: swap;
+}
+
+:root {
+  /* pigments, light */
+  --ink: #231f1a;
+  --diep: #f6f3ec;
+  --hoe: #e9b83a;
+  --son: #b2341f;
+  --cham: #2c4370;
+
+  /* roles */
+  --ground: var(--diep);            /* page */
+  --paper: #fffdf8;                 /* inside a plate */
+  --text: var(--ink);
+  --text-2: color-mix(in srgb, var(--ink) 74%, transparent);
+  --line: var(--ink);
+  --field: var(--diep);             /* hero / show screen ground, set by season */
+  --field-text: var(--ink);
+  --accent: var(--son);
+  --on-accent: #fffdf8;
+  --link: var(--cham);
+  --focus: var(--cham);
+  --ink-tint: var(--ink);           /* colour of his brushwork */
+
+  /* type */
+  --font-display: 'Bricolage Grotesque', 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-body: 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-han: 'Nom Na Tong', 'Noto Serif TC', 'Songti TC', serif;
+  --step--1: 0.84rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.3rem;
+  --step-2: 1.62rem;
+  --step-3: 2.03rem;
+  --step-4: clamp(2.2rem, 6vw, 2.9rem);
+  --step-5: clamp(2.8rem, 9vw, 5.6rem);
+  --lh-body: 1.6;
+  --lh-tight: 1.05;
+  --measure: 66ch;
+
+  /* space (4 · 8 · 12 · 16 · 24 · 32 · 48 · 72 · 112) */
+  --s-1: 0.25rem; --s-2: 0.5rem; --s-3: 0.75rem; --s-4: 1rem; --s-5: 1.5rem;
+  --s-6: 2rem; --s-7: 3rem; --s-8: 4.5rem; --s-9: 7rem;
+
+  /* print */
+  --rule: 2px;
+  --rule-heavy: 3px;
+  --inset: 6px;
+  --tap: 48px;
+  --max: 72rem;
+
+  /* motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-press: 120ms;
+  --t-theme: 200ms;
+  --t-pull: 520ms;
+
+  color-scheme: light;
+}
+
+/* Tết: the hòe-yellow field owns the hero and the show screen */
+:root[data-season='tet'] {
+  --field: var(--hoe);
+  --field-text: var(--ink);
+}
+
+/* Dark: a night market under lanterns */
+:root[data-theme='dark'] {
+  --ink: #efe9dc;
+  --diep: #1b1815;
+  --son: #e0583f;
+  --cham: #9db3e0;
+  --ground: #161310;
+  --paper: #221e1a;
+  --on-accent: #161310;
+  --field: #1f1b17;
+  --field-text: var(--ink);
+  color-scheme: dark;
+}
+:root[data-theme='dark'][data-season='tet'] {
+  --field: #2a1d12;              /* lantern-lit brown; hòe stays as the light */
+  --field-text: #f3dfa6;
+  --ink-tint: var(--hoe);
+}
