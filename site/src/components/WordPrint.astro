@@ -1,6 +1,5 @@
 ---
-/** One word in the print rack: his ink on a plate, cartouche, reading, one-line meaning. Links to the word page. */
-import Plate from './Plate.astro';
+/** One word as a hanging scroll: a gold rod, a strip of red paper with his ink, then the reading and meaning below. */
 import Ink from './Ink.astro';
 import { shortMeaning, type Word } from '../lib/words';
 import { href, type Lang } from '../i18n';
@@ -8,19 +7,42 @@ interface Props { word: Word; lang: Lang; eager?: boolean }
 const { word, lang, eager = false } = Astro.props;
 const meaning = shortMeaning(word, lang);
 ---
-<Plate as="a" href={href(`/${lang}/words/${word.id}/`)} class="print">
-  <span class="print__body">
-  <span class="print__ink">
-    <Ink id={word.ink} ratio={word.inkRatio} photo={word.inkPhoto} text={word.chars.map((c) => c.char ?? "□").join("")} alt="" sizes="(min-width: 64rem) 16rem, 45vw" eager={eager} />
+<a class="scroll" href={href(`/${lang}/words/${word.id}/`)}>
+  <span class="scroll__rod" aria-hidden="true"></span>
+  <span class="scroll__paper">
+    <Ink id={word.ink} ratio={word.inkRatio} photo={word.inkPhoto} text={word.chars.map((c) => c.char ?? "□").join("")} alt="" sizes="(min-width: 64rem) 14rem, 42vw" eager={eager} />
   </span>
-  <span class="print__reading" lang="vi">{word.reading}</span>
-  <span class="print__meaning">{meaning}</span>
-  </span>
-</Plate>
+  <span class="scroll__reading" lang="vi">{word.reading}</span>
+  <span class="scroll__meaning">{meaning}</span>
+</a>
 <style>
-  .print__body { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; grid-template-rows: auto auto 1fr; gap: var(--s-2); height: 100%; }
-  .print__ink { display: grid; place-items: center; padding-block: var(--s-2); }
-  .print__ink :global(.ink) { height: clamp(7.5rem, 28vw, 11rem); }
-  .print__reading { font: 700 var(--step-2) / 1.05 var(--font-display); }
-  .print__meaning { font-size: var(--step--1); color: var(--text-2); }
+  .scroll { display: grid; grid-template-rows: auto auto auto 1fr; min-width: 0; color: var(--text); text-decoration: none; }
+  /* the rod the strip hangs from: wider than the paper, with round knobs */
+  .scroll__rod {
+    position: relative;
+    z-index: 1;
+    height: 8px;
+    margin-inline: -6px;
+    border-radius: 999px;
+    background: var(--gold);
+    box-shadow: 0 2px 0 rgb(0 0 0 / 0.25);
+  }
+  .scroll__paper {
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    margin-top: -3px;
+    padding: var(--s-5) var(--s-3) var(--s-6);
+    background: var(--flecks), var(--paper);
+    box-shadow: var(--hang);
+    /* the strip's cut bottom edge */
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 10px), 0 100%);
+  }
+  .scroll__paper :global(.ink) { height: clamp(7.5rem, 30vw, 11.5rem); }
+  .scroll__reading { margin-top: var(--s-3); font: 800 var(--step-2) / 1.05 var(--font-display); color: var(--head); }
+  .scroll__meaning { margin-top: var(--s-1); font-size: var(--step--1); color: var(--text-2); }
+  .scroll:hover .scroll__paper { transform: rotate(-0.6deg); }
+  .scroll:hover .scroll__reading { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+  .scroll__paper { transform-origin: 50% 0; transition: transform 260ms var(--ease-out); }
+  @media (prefers-reduced-motion: reduce) { .scroll:hover .scroll__paper { transform: none; } }
 </style>

@@ -7,36 +7,64 @@
 }
 
 :root {
-  /* pigments, light */
-  --ink: #231f1a;
-  --diep: #f6f3ec;
-  --hoe: #e9b83a;
-  --son: #b2341f;
-  --cham: #2c4370;
+  /* materials of a Tết calligraphy stall (DESIGN.md §2) */
+  --lacquer: #9e1c14; /* sơn mài: the ground, the stall's red */
+  --red-paper: #c8301f; /* giấy điều: the paper his words are written on */
+  --gold: #f5c542; /* nhũ vàng: gold leaf, headings, the scroll rods */
+  --cream: #fff1d0; /* rice cream: text on red */
+  --ink: #17100d; /* mực tàu: his ink, text on gold */
+  --leaf: #3f7a3a; /* lá dong: blossom leaves only */
 
-  /* roles */
-  --ground: var(--diep); /* page */
-  --paper: #fffdf8; /* inside a plate */
-  --text: var(--ink);
-  --text-2: color-mix(in srgb, var(--ink) 74%, transparent);
-  --line: var(--ink);
-  --field: var(--diep); /* hero / show screen ground, set by season */
-  --field-text: var(--ink);
-  --accent: var(--son);
-  --on-accent: #fffdf8;
-  --link: var(--cham);
-  --focus: var(--cham);
-  --ink-tint: var(--ink); /* colour of his brushwork */
-  --festive: var(--field); /* home hero ground; Tết turns it to red paper */
+  /* legacy pigment names, kept so older components resolve */
+  --diep: var(--cream);
+  --hoe: var(--gold);
+  --son: var(--lacquer);
+  --cham: var(--gold);
+
+  /* roles. Measured contrast: cream/ground 7.1, text-2/ground 5.2, gold/ground 4.9, cream/paper 4.8,
+     ink/gold 11.6, ink/paper 3.5 (his brushwork, a graphic). Gold on paper (3.3) is for large type only. */
+  --ground: var(--lacquer);
+  --ground-deep: #7d140e; /* header, footer, the filter bar */
+  --paper: var(--red-paper);
+  --text: var(--cream);
+  --text-2: color-mix(in srgb, var(--cream) 82%, var(--lacquer));
+  --head: var(--gold);
+  --line: var(--gold);
+  --field: var(--lacquer); /* home hero */
+  --field-text: var(--cream);
+  --accent: var(--gold); /* the one primary action: gold leaf with ink */
+  --on-accent: var(--ink);
+  --link: var(--gold);
+  --focus: var(--gold);
+  --ink-tint: var(--ink); /* colour of his brushwork on red paper */
+  --tag: color-mix(in srgb, #000 22%, var(--lacquer)); /* wish tags, inputs */
+  --festive: var(--field);
   --festive-text: var(--field-text);
-  --festive-head: var(--field-text);
+  --festive-head: var(--head);
+
+  /* the show screen: gold paper and black ink, the most legible pair for him */
+  --show-ground: var(--gold);
+  --show-text: var(--ink);
+  --show-text-2: color-mix(in srgb, var(--ink) 72%, var(--gold));
+  --show-accent: var(--lacquer);
+  --show-on-accent: var(--cream);
+
+  /* gold flecks in the red paper (giấy điều nhũ vàng) */
+  --flecks:
+    radial-gradient(circle at 23% 31%, color-mix(in srgb, var(--gold) 55%, transparent) 0 0.8px, transparent 1.4px) 0
+      0 / 37px 41px,
+    radial-gradient(circle at 71% 64%, color-mix(in srgb, var(--gold) 45%, transparent) 0 0.6px, transparent 1.2px) 0
+      0 / 53px 29px,
+    radial-gradient(circle at 48% 12%, color-mix(in srgb, var(--gold) 35%, transparent) 0 1px, transparent 1.6px) 0 0 /
+      71px 67px;
+  --hang: 0 1px 0 rgb(0 0 0 / 0.25), 0 14px 28px -14px rgb(0 0 0 / 0.55);
 
   /* Tết blossoms (Blossom.astro): flat print colours, ink outline */
-  --blossom-mai: #f7c531;
+  --blossom-mai: #ffd23f;
   --blossom-mai-heart: #e0583f;
-  --blossom-dao: #f2a3b5;
+  --blossom-dao: #f6b3c2;
   --blossom-dao-heart: #b2341f;
-  --blossom-ink: #3a2418;
+  --blossom-ink: #3a1a10;
 
   /* type */
   --font-display: 'Be Vietnam Pro', system-ui, sans-serif;
@@ -80,36 +108,20 @@
   color-scheme: light;
 }
 
-/* Tết: the hòe-yellow field owns the hero and the show screen */
-:root[data-season='tet'] {
-  --field: var(--hoe);
-  --field-text: var(--ink);
-  /* Red paper (giấy điều) with gold lettering, like the couplets hung at Tết. Contrast: cream 6.7:1, gold 5.1:1. */
-  --festive: #a81f16;
-  --festive-text: #fff4d8;
-  --festive-head: #ffd24a;
-}
-
-/* Dark: a night market under lanterns */
 :root[data-theme='dark'] {
-  --ink: #efe9dc;
-  --diep: #1b1815;
-  --son: #e0583f;
-  --cham: #9db3e0;
-  --ground: #161310;
-  --paper: #221e1a;
-  --on-accent: #161310;
-  --field: #1f1b17;
-  --field-text: var(--ink);
+  /* night stall under lanterns. Measured: cream/ground 14.5, gold/ground 10.7, cream/paper 9.6, gold ink/paper 7.1 */
+  --lacquer: #2a0a07;
+  --red-paper: #6b130d;
+  --gold: #f2be3c;
+  --cream: #f6e3b4;
+  --ground-deep: #1d0705;
+  --ink-tint: var(--gold); /* gold-ink calligraphy on dark red paper */
+  --tag: color-mix(in srgb, #fff 6%, var(--lacquer));
+  --show-ground: var(--lacquer);
+  --show-text: var(--cream);
+  --show-text-2: color-mix(in srgb, var(--cream) 80%, var(--lacquer));
+  --show-accent: var(--gold);
+  --show-on-accent: var(--ink);
+  --blossom-ink: #f6e3b4;
   color-scheme: dark;
-}
-:root[data-theme='dark'][data-season='tet'] {
-  --field: #2a1d12; /* lantern-lit brown; hòe stays as the light */
-  --field-text: #f3dfa6;
-  --ink-tint: var(--hoe);
-  /* Red lacquer at night. Contrast: text 11.4:1, gold 9.2:1. */
-  --festive: #4a1410;
-  --festive-text: #f3dfa6;
-  --festive-head: #f6c445;
-  --blossom-ink: #f3dfa6; /* outlines turn light, like a reversed print */
 }

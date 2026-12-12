@@ -43,7 +43,8 @@ h1,
 h2,
 h3 {
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 800;
+  color: var(--head);
   line-height: var(--lh-tight);
   letter-spacing: -0.025em;
   text-wrap: balance;
@@ -79,8 +80,8 @@ svg {
 }
 
 ::selection {
-  background: var(--hoe);
-  color: #231f1a;
+  background: var(--gold);
+  color: var(--ink);
 }
 :focus-visible {
   outline: 3px solid var(--focus);
@@ -114,10 +115,10 @@ svg {
   left: var(--s-4);
   top: -100px;
   z-index: 10;
-  background: var(--paper);
-  color: var(--text);
+  background: var(--gold);
+  color: var(--ink);
   padding: var(--s-3) var(--s-4);
-  border: var(--rule) solid var(--line);
+  border-radius: 999px;
 }
 .skip-link:focus {
   top: var(--s-4);

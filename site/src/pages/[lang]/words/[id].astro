@@ -26,7 +26,7 @@ const scripts = [...new Set(word.chars.map((c) => s.word.script[c.script]))].joi
     <a class="back" href={href(`/${lang}/words/`)}><Icon name="back" />{s.word.back}</a>
 
     <div class="word__hero">
-      <Plate tone="field">
+      <Plate class="word__sheet">
         <div class="word__grid">
           <div class="word__ink">
             <Ink id={word.ink} ratio={word.inkRatio} photo={word.inkPhoto} text={word.chars.map((c) => c.char ?? "□").join("")} alt={alt} eager />
@@ -72,6 +72,9 @@ const scripts = [...new Set(word.chars.map((c) => s.word.script[c.script]))].joi
 <style>
   .word { display: grid; gap: var(--s-6); padding-block: var(--s-5) var(--s-7); }
   .back { display: inline-flex; align-items: center; gap: var(--s-2); justify-self: start; min-height: var(--tap); text-decoration: none; }
+  /* the sheet hangs from a gold rod, like the scrolls in the rack */
+  .word__hero :global(.word__sheet)::before { content: ''; position: absolute; left: -8px; right: -8px; top: -4px; height: 9px; border-radius: 999px; background: var(--gold); box-shadow: 0 2px 0 rgb(0 0 0 / 0.25); }
+  .word__hero :global(.word__sheet) { padding-top: var(--s-6); }
   .word__grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--s-4); }
   .word__ink { display: grid; place-items: center; min-width: 0; }
   .word__ink { --ink-max: min(60vh, 28rem); width: 100%; }
