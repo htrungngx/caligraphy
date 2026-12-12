@@ -27,6 +27,16 @@
   --link: var(--cham);
   --focus: var(--cham);
   --ink-tint: var(--ink); /* colour of his brushwork */
+  --festive: var(--field); /* home hero ground; Tết turns it to red paper */
+  --festive-text: var(--field-text);
+  --festive-head: var(--field-text);
+
+  /* Tết blossoms (Blossom.astro): flat print colours, ink outline */
+  --blossom-mai: #f7c531;
+  --blossom-mai-heart: #e0583f;
+  --blossom-dao: #f2a3b5;
+  --blossom-dao-heart: #b2341f;
+  --blossom-ink: #3a2418;
 
   /* type */
   --font-display: 'Be Vietnam Pro', system-ui, sans-serif;
@@ -74,6 +84,10 @@
 :root[data-season='tet'] {
   --field: var(--hoe);
   --field-text: var(--ink);
+  /* Red paper (giấy điều) with gold lettering, like the couplets hung at Tết. Contrast: cream 6.7:1, gold 5.1:1. */
+  --festive: #a81f16;
+  --festive-text: #fff4d8;
+  --festive-head: #ffd24a;
 }
 
 /* Dark: a night market under lanterns */
@@ -93,4 +107,9 @@
   --field: #2a1d12; /* lantern-lit brown; hòe stays as the light */
   --field-text: #f3dfa6;
   --ink-tint: var(--hoe);
+  /* Red lacquer at night. Contrast: text 11.4:1, gold 9.2:1. */
+  --festive: #4a1410;
+  --festive-text: #f3dfa6;
+  --festive-head: #f6c445;
+  --blossom-ink: #f3dfa6; /* outlines turn light, like a reversed print */
 }

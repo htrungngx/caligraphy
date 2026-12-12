@@ -7,6 +7,8 @@ import Seal from '../../components/Seal.astro';
 import Chip from '../../components/Chip.astro';
 import Button from '../../components/Button.astro';
 import WordPrint from '../../components/WordPrint.astro';
+import Blossom from '../../components/Blossom.astro';
+import Petals from '../../components/Petals.astro';
 import { LANGS, t, otherLang, href, type Lang } from '../../i18n';
 import { intro } from '../../content/intro';
 import { WISHES, FEATURED } from '../../data/wishes';
@@ -29,6 +31,9 @@ const stepSeals = ['一', '二', '三', '四'];
 ---
 <BaseLayout lang={lang} title={s.siteName} description={s.hero.lede} altPath={`/${otherLang(lang)}/`}>
   <section class="hero" aria-labelledby="hero-title">
+    <Petals />
+    <Blossom kind="mai" class="hero__mai" />
+    <Blossom kind="dao" variant="sprig" class="hero__dao" />
     <div class="wrap hero__grid">
       <Plate class="hero__plate">
         <div class="hero__print">
@@ -123,7 +128,17 @@ const stepSeals = ['一', '二', '三', '四'];
 </BaseLayout>
 
 <style>
-  .hero { background: var(--field); color: var(--field-text); border-bottom: var(--rule) solid var(--line); }
+  .hero { position: relative; overflow: hidden; isolation: isolate; background: var(--festive); color: var(--festive-text); border-bottom: var(--rule) solid var(--line); }
+  .hero__grid { position: relative; z-index: 1; }
+  /* Tết on phones: a little headroom so the mai branch shows above the print. */
+  :global(:root[data-season='tet']) .hero__grid { padding-top: var(--s-7); }
+  .hero__text h1 { color: var(--festive-head); }
+  .hero :global(.btn--secondary) { color: var(--festive-text); border-color: currentColor; }
+  /* On red paper the print itself is a sheet of hòe-yellow paper (light theme). */
+  :global(:root[data-season='tet']:not([data-theme='dark'])) .hero :global(.hero__plate) { --paper: var(--hoe); }
+  /* Branches grow from behind the print, like mai behind a hanging scroll: they never cover his brushwork. */
+  .hero :global(.hero__mai) { position: absolute; z-index: 0; top: -1.5rem; right: -3rem; width: min(62vw, 22rem); }
+  .hero :global(.hero__dao) { position: absolute; z-index: 0; bottom: -0.5rem; right: -1rem; width: min(30vw, 9rem); transform: rotate(180deg) scaleX(-1); }
   .hero__grid > * { min-width: 0; }
   .hero__grid { display: grid; gap: var(--s-4); padding-block: var(--s-4) var(--s-7); }
   .hero__print { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-4); align-items: start; }
@@ -133,7 +148,7 @@ const stepSeals = ['一', '二', '三', '四'];
   .hero__text > * + * { margin-top: var(--s-4); }
   .hero__text h1 { font-size: var(--step-4); max-width: 14ch; }
   .hero__text > .lede { font-size: var(--step-0); }
-  .hero .lede { color: color-mix(in srgb, var(--field-text) 80%, transparent); }
+  .hero .lede { color: color-mix(in srgb, var(--festive-text) 88%, transparent); }
   .hero__prompt { font: 600 var(--step-1) / 1.2 var(--font-body); padding-top: var(--s-3); }
   .chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2); }
 
@@ -153,6 +168,8 @@ const stepSeals = ['一', '二', '三', '四'];
 
   .rack { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
   .rack li { display: grid; }
+  /* Tết: the popular words are printed on hòe-yellow paper, like the hero. */
+  :global(:root[data-season='tet']:not([data-theme='dark'])) .rack :global(.plate) { --paper: var(--hoe); }
 
   .pair { display: grid; gap: var(--s-7); }
   .pair__item > * + * { margin-top: var(--s-4); }
@@ -171,6 +188,9 @@ const stepSeals = ['一', '二', '三', '四'];
     .hero__grid { grid-template-columns: 6fr 6fr; align-items: center; gap: var(--s-7); padding-block: var(--s-7) var(--s-8); }
     .hero__plate { order: 2; }
     .hero__print { --ink-max: min(58vh, 30rem); }
+    .hero :global(.hero__mai) { top: -2.5rem; right: -2rem; width: 30rem; }
+    :global(:root[data-season='tet']) .hero__grid { padding-top: var(--s-7); }
+    .hero :global(.hero__dao) { bottom: auto; top: 46%; right: auto; left: -2.5rem; width: 11rem; transform: rotate(-10deg) scaleX(-1); }
     .story { grid-template-columns: 7fr 5fr; align-items: start; }
     .pair { grid-template-columns: 5fr 7fr; align-items: start; }
     .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }

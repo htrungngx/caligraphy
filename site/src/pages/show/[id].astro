@@ -6,6 +6,7 @@ import Ink from '../../components/Ink.astro';
 import Cartouche from '../../components/Cartouche.astro';
 import Seal from '../../components/Seal.astro';
 import Button from '../../components/Button.astro';
+import Blossom from '../../components/Blossom.astro';
 import { WORDS, type Word } from '../../lib/words';
 import { href, t } from '../../i18n';
 
@@ -19,6 +20,7 @@ const back = href(`/vi/words/${word.id}/`);
 ---
 <BaseLayout lang="vi" title={word.reading} bare>
   <div class="show">
+    <Blossom kind="mai" variant="sprig" class="show__mai" />
    <div class="show__inner">
     <p class="show__ask">{s.show.ask}</p>
 
@@ -79,7 +81,10 @@ const back = href(`/vi/words/${word.id}/`);
 </script>
 
 <style>
+  .show :global(.show__mai) { position: absolute; top: -0.5rem; right: -0.5rem; width: clamp(7rem, 30vw, 11rem); }
   .show {
+    position: relative;
+    overflow: hidden;
     min-height: 100dvh;
     padding: var(--s-5);
     background: var(--field);

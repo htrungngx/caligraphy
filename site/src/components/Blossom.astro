@@ -1,0 +1,75 @@
+---
+/**
+ * Tết blossoms, drawn like a Đông Hồ print: flat colour, ink outline.
+ *   mai: yellow apricot blossom (the South's Tết flower)
+ *   đào: pink peach blossom (the North's)
+ * Decorative only (aria-hidden), and shown only in the Tết season (`.tet-only`, base.css).
+ */
+interface Props {
+  kind?: 'mai' | 'dao';
+  variant?: 'branch' | 'sprig' | 'flower';
+  class?: string;
+  flip?: boolean;
+}
+const { kind = 'mai', variant = 'branch', class: cls, flip = false } = Astro.props;
+
+const petal = kind === 'mai' ? 'var(--blossom-mai)' : 'var(--blossom-dao)';
+const heart = kind === 'mai' ? 'var(--blossom-mai-heart)' : 'var(--blossom-dao-heart)';
+const ink = 'var(--blossom-ink)';
+
+/** A five-petal flower at (x, y), radius r, turned by `rot` degrees. */
+function flower(x: number, y: number, r: number, rot = 0) {
+  const petals = Array.from({ length: 5 }, (_, i) => {
+    const a = rot + i * 72;
+    return `<ellipse cx="0" cy="${-r * 0.55}" rx="${r * 0.42}" ry="${r * 0.55}" transform="rotate(${a})"/>`;
+  }).join('');
+  const stamens = Array.from({ length: 5 }, (_, i) => {
+    const a = ((rot + 36 + i * 72) * Math.PI) / 180;
+    return `<circle cx="${(Math.sin(a) * r * 0.32).toFixed(1)}" cy="${(-Math.cos(a) * r * 0.32).toFixed(1)}" r="${(r * 0.06).toFixed(1)}"/>`;
+  }).join('');
+  return `<g transform="translate(${x} ${y})">
+    <g fill="${petal}" stroke="${ink}" stroke-width="1.6">${petals}</g>
+    <circle r="${r * 0.2}" fill="${heart}" stroke="${ink}" stroke-width="1.2"/>
+    <g fill="${ink}">${stamens}</g>
+  </g>`;
+}
+/** A closed bud on a short stem. */
+function bud(x: number, y: number, r: number, rot = 0) {
+  return `<g transform="translate(${x} ${y}) rotate(${rot})">
+    <ellipse cx="0" cy="${-r}" rx="${r * 0.6}" ry="${r}" fill="${petal}" stroke="${ink}" stroke-width="1.4"/>
+    <path d="M${-r * 0.6} ${-r * 0.2} Q0 ${r * 0.5} ${r * 0.6} ${-r * 0.2}" fill="${heart}" stroke="${ink}" stroke-width="1.2"/>
+  </g>`;
+}
+
+let body = '';
+let viewBox = '0 0 100 100';
+if (variant === 'flower') {
+  viewBox = '-30 -30 60 60';
+  body = flower(0, 0, 26, 8);
+} else if (variant === 'sprig') {
+  viewBox = '0 0 160 120';
+  body = `<path d="M8 112 C40 90 70 70 150 18" fill="none" stroke="${ink}" stroke-width="5" stroke-linecap="round"/>
+    <path d="M70 72 C78 60 84 50 82 36" fill="none" stroke="${ink}" stroke-width="3" stroke-linecap="round"/>
+    ${flower(82, 34, 22, 10)}${flower(132, 28, 17, 40)}${bud(46, 88, 8, -30)}${bud(150, 14, 6, 50)}`;
+} else {
+  viewBox = '0 0 420 260';
+  body = `<path d="M-6 250 C70 200 130 150 210 120 S350 60 426 10" fill="none" stroke="${ink}" stroke-width="9" stroke-linecap="round"/>
+    <path d="M150 140 C160 110 158 86 140 60" fill="none" stroke="${ink}" stroke-width="5" stroke-linecap="round"/>
+    <path d="M280 92 C300 110 330 118 360 116" fill="none" stroke="${ink}" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M60 210 C52 190 54 172 66 158" fill="none" stroke="${ink}" stroke-width="4" stroke-linecap="round"/>
+    ${flower(140, 56, 30, 12)}${flower(216, 116, 26, 48)}${flower(362, 114, 24, 20)}
+    ${flower(300, 70, 20, 66)}${flower(66, 154, 22, 30)}${flower(404, 22, 18, 5)}
+    ${bud(250, 96, 9, 20)}${bud(108, 186, 8, -40)}${bud(330, 52, 7, 35)}${bud(176, 98, 7, -10)}`;
+}
+---
+<svg
+  class:list={['blossom', `blossom--${variant}`, 'tet-only', cls]}
+  viewBox={viewBox}
+  aria-hidden="true"
+  focusable="false"
+  style={flip ? 'transform: scaleX(-1)' : undefined}
+  set:html={body}
+/>
+<style>
+  .blossom { overflow: visible; pointer-events: none; }
+</style>
