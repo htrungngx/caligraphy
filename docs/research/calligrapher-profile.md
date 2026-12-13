@@ -32,9 +32,7 @@ The site links to both pages as "read the news about these occasions", not as pr
 Raw photos stay in `source/images/` (git-ignored). `site/scripts/prepare-calligrapher-photos.mjs` makes the web copies in
 `site/public/calligrapher/`: bystanders cropped out, metadata removed (a test checks that no EXIF/XMP/ICC chunk ships).
 
-Published (family photographs): the portrait beside the đào tree, him writing at the Tết table, two close-ups of his
-hands and the paper. **Not published:** the press photos (watermarked, or of other people), and a photo of a tourist
-family with children, who did not agree to appear.
+Published: every photo in `source/images` (10), each once. The tourist-family photo is cropped to him and the scrolls only. The three press-style photos are used as the family asked: two small 2012 shots with visiting guests (source unknown, guests not named) and a Dân trí photo, kept with its Dân trí credit line and a link to the article.
 
 ## Still open
 

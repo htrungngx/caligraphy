@@ -3,7 +3,9 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { parse, type HTMLElement } from 'node-html-parser';
+import sharp from 'sharp';
 import words from '../src/data/words.json';
+import { PHOTOS } from '../src/content/photos';
 
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const built = existsSync(join(DIST, 'index.html'));
@@ -114,7 +116,7 @@ describe.skipIf(!built)(SKIP_MSG, () => {
       const page = parseRel(`${lang}/about/index.html`);
       const text = page.text;
       expect(text).toContain('Nguyễn Bá Quý');
-      expect(page.querySelectorAll('figure.photo img').length).toBe(4);
+      expect(page.querySelectorAll('figure.photo img').length).toBe(9);
       expect(page.querySelector('#meet-title')).not.toBeNull();
     });
 
@@ -141,6 +143,40 @@ describe.skipIf(!built)(SKIP_MSG, () => {
       }
     });
 
+    it.each(LANGS)('shows every photo exactly once across the %s home and about pages', (lang) => {
+      const srcs = [`${lang}/index.html`, `${lang}/about/index.html`].flatMap((rel) =>
+        parseRel(rel)
+          .querySelectorAll('figure.photo img')
+          .map((i) => i.getAttribute('src') ?? ''),
+      );
+      const keys = srcs.map((s) => /calligrapher\/(.+?)-(640|1200)\.webp/.exec(s)?.[1]);
+      expect(keys.toSorted()).toEqual(Object.keys(PHOTOS).toSorted());
+    });
+
+    it('declares the real size of every photo', async () => {
+      const wrong: string[] = [];
+      for (const [key, size] of Object.entries(PHOTOS)) {
+        const file = join(DIST, 'calligrapher', `${key}-${size.w <= 640 ? 640 : 1200}.webp`);
+        const meta = await sharp(file).metadata();
+        if (meta.width !== size.w || meta.height !== size.h) wrong.push(`${key}: ${meta.width}x${meta.height}`);
+      }
+      expect(wrong).toEqual([]);
+    });
+
+    it('labels the buttons Call and Zalo, with no message wording', () => {
+      expect(parseRel('en/index.html').text).toMatch(/Call: \+84343591893/);
+      expect(parseRel('en/about/index.html').text).toMatch(/Zalo: \+84343591893/);
+      expect(parseRel('vi/about/index.html').text).not.toMatch(/Nhắn/);
+      expect(parseRel('en/about/index.html').text).not.toMatch(/Message on/);
+    });
+
+    it('puts the introduction before the story on the home page, with the call link', () => {
+      const html = read('vi/index.html');
+      expect(html.indexOf('id="meet-title"')).toBeGreaterThan(-1);
+      expect(html.indexOf('id="meet-title"')).toBeLessThan(html.indexOf('id="story-title"'));
+      expect(html).toContain('href="tel:+84343591893"');
+    });
+
     it('opens the news links safely in a new tab', () => {
       const links = parseRel('en/about/index.html').querySelectorAll('.read a');
       expect(links.length).toBe(2);
@@ -150,7 +186,7 @@ describe.skipIf(!built)(SKIP_MSG, () => {
     it('ships the photos as WebP files with no EXIF or GPS data', () => {
       const dir = join(DIST, 'calligrapher');
       const files = readdirSync(dir).filter((f) => f.endsWith('.webp'));
-      expect(files.length).toBe(8);
+      expect(files.length).toBe(20);
       const withMetadata = files.filter((f) => /EXIF|XMP |ICCP/.test(readFileSync(join(dir, f)).toString('latin1')));
       expect(withMetadata).toEqual([]);
     });

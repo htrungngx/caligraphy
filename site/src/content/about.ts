@@ -5,6 +5,7 @@
  * read back to him, and to correct, before it is treated as final.
  */
 import type { Lang } from '../i18n';
+import type { PhotoKey } from './photos';
 
 export interface About {
   title: string;
@@ -23,9 +24,9 @@ export interface About {
     zalo: string;
     email: string;
   };
-  photos: { portrait: string; writing: string; hands1: string; hands2: string };
-  /** Alt texts: what is in the picture, for someone who cannot see it. */
-  alts: { portrait: string; writing: string; hands1: string; hands2: string };
+  /** Caption and alt text (what is in the picture, for someone who cannot see it) for each photo. */
+  pics: Record<PhotoKey, { caption: string; alt: string }>;
+  credit: string;
   /** Two or three sentences for the home page panel. */
   bio: string;
   readStory: string;
@@ -72,22 +73,46 @@ const vi: About = {
     contactLead: 'Xin liên hệ ông:',
     contactSoon: 'Cách liên hệ sẽ sớm có ở đây. Bây giờ, xin hỏi trực tiếp ông ở bàn viết.',
     call: 'Gọi',
-    zalo: 'Nhắn Zalo',
+    zalo: 'Zalo',
     email: 'Gửi thư',
   },
-  photos: {
-    portrait: 'Ông đồ Quý, bên cây đào.',
-    writing: 'Ông đồ Quý viết chữ ở bàn.',
-    hands1: 'Ông viết chữ lên giấy đỏ.',
-    hands2: 'Bút lông trên giấy đỏ.',
+  pics: {
+    portrait: {
+      caption: 'Ông đồ Quý, bên cây đào.',
+      alt: 'Ông Nguyễn Bá Quý đứng bên một cây đào đang nở hoa, mặc vest tối màu và cà vạt.',
+    },
+    writing: {
+      caption: 'Ông đồ Quý viết chữ ở bàn.',
+      alt: 'Ông Nguyễn Bá Quý, đội khăn đóng và đeo kính, viết chữ lên giấy đỏ ở bàn phủ khăn đỏ. Bên cạnh là nghiên mực và giá bút.',
+    },
+    'writing-2': {
+      caption: 'Ông viết chữ dưới tán ô đỏ.',
+      alt: 'Ông Nguyễn Bá Quý cúi xuống viết chữ lên giấy đỏ, ngồi dưới chiếc ô đỏ, sau lưng là chậu cúc vàng.',
+    },
+    'hands-1': { caption: 'Ông viết chữ lên giấy đỏ.', alt: 'Bàn tay ông đặt trên tờ giấy đỏ có chữ viết mực đen.' },
+    'hands-2': { caption: 'Bút lông trên giấy đỏ.', alt: 'Ông cầm bút lông viết một chữ lên giấy đỏ.' },
+    flag: {
+      caption: 'Mái ngói cong và lá cờ đỏ sao vàng.',
+      alt: 'Lá cờ đỏ sao vàng bay bên một mái ngói cong, dưới tán cây lớn.',
+    },
+    scrolls: {
+      caption: 'Ông bên bức chữ vừa viết, sau lưng là những bức chữ treo tường.',
+      alt: 'Ông Nguyễn Bá Quý mặc áo xanh, đứng sau bàn phủ khăn đỏ, cầm một bức chữ trên giấy đỏ viền vàng. Trên tường treo hai bức chữ khác.',
+    },
+    'visit-1': {
+      caption: 'Ông viết chữ trước các vị khách quý.',
+      alt: 'Ông cúi xuống viết chữ ở bàn, vài vị khách đứng xem.',
+    },
+    'visit-2': {
+      caption: 'Ông viết chữ, các vị khách đứng xem.',
+      alt: 'Ông ngồi viết chữ lên giấy đỏ, nhiều vị khách đứng quanh nhìn.',
+    },
+    'czech-pm': {
+      caption: 'Ông trao chữ cho Thủ tướng Séc, tháng 12 năm 2026.',
+      alt: 'Ông Nguyễn Bá Quý và Thủ tướng Séc cùng cầm hai bức chữ trên giấy đỏ viền vàng.',
+    },
   },
-  alts: {
-    portrait: 'Ông Nguyễn Bá Quý đứng bên một cây đào đang nở hoa, mặc vest tối màu và cà vạt.',
-    writing:
-      'Ông Nguyễn Bá Quý, đội khăn đóng và đeo kính, viết chữ lên giấy đỏ ở bàn phủ khăn đỏ. Bên cạnh là nghiên mực và giá bút.',
-    hands1: 'Bàn tay ông đặt trên tờ giấy đỏ có chữ viết mực đen.',
-    hands2: 'Ông cầm bút lông viết một chữ lên giấy đỏ.',
-  },
+  credit: 'Ảnh: Dân trí',
   bio: 'Ông đồ Nguyễn Bá Quý viết thư pháp hơn mười lăm năm nay. Từ một sở thích riêng, ông đặt tâm huyết vào từng con chữ và gửi trong đó lời chúc cho người nhận. Trước đây ông viết ở Văn Miếu – Quốc Tử Giám; mấy năm gần đây, ông viết ở Đền Ngọc Sơn, bên Hồ Gươm.',
   readStory: 'Câu chuyện của ông',
 };
@@ -129,22 +154,49 @@ const en: About = {
     contactLead: 'Please contact him:',
     contactSoon: 'Ways to contact him will appear here soon. For now, please ask him in person at his table.',
     call: 'Call',
-    zalo: 'Message on Zalo',
+    zalo: 'Zalo',
     email: 'Send an email',
   },
-  photos: {
-    portrait: 'Ông đồ Quý beside a peach tree.',
-    writing: 'Ông đồ Quý writing at his table.',
-    hands1: 'Writing on red paper.',
-    hands2: 'Brush on red paper.',
+  pics: {
+    portrait: {
+      caption: 'Ông đồ Quý beside a peach tree.',
+      alt: 'Nguyễn Bá Quý standing beside a peach tree in blossom, in a dark suit and tie.',
+    },
+    writing: {
+      caption: 'Ông đồ Quý writing at his table.',
+      alt: 'Nguyễn Bá Quý, wearing a traditional black headdress and glasses, writes on red paper at a table covered in red cloth, with an ink dish and a brush stand beside him.',
+    },
+    'writing-2': {
+      caption: 'Writing under the red umbrella.',
+      alt: 'Nguyễn Bá Quý bends over red paper, writing, seated under a red umbrella with yellow chrysanthemums behind him.',
+    },
+    'hands-1': {
+      caption: 'Writing on red paper.',
+      alt: 'His hand resting on a sheet of red paper with characters in black ink.',
+    },
+    'hands-2': { caption: 'Brush on red paper.', alt: 'He holds a brush and writes a character on red paper.' },
+    flag: {
+      caption: 'A curved tiled roof and the national flag.',
+      alt: 'The red flag with a yellow star flying beside a curved tiled roof, under a large tree.',
+    },
+    scrolls: {
+      caption: 'With a piece he has just written; more of his work hangs on the wall behind him.',
+      alt: 'Nguyễn Bá Quý in a teal tunic stands behind a table with a red cloth, holding a calligraphy piece on red paper with a gold border. Two more pieces hang on the wall.',
+    },
+    'visit-1': {
+      caption: 'Writing in front of distinguished guests.',
+      alt: 'He bends over his table writing while several guests stand and watch.',
+    },
+    'visit-2': {
+      caption: 'Writing while guests look on.',
+      alt: 'He sits writing on red paper with many guests standing around him.',
+    },
+    'czech-pm': {
+      caption: 'Presenting calligraphy to the Czech Prime Minister, December 2026.',
+      alt: 'Nguyễn Bá Quý and the Czech Prime Minister hold up two pieces of calligraphy on red paper with gold borders.',
+    },
   },
-  alts: {
-    portrait: 'Nguyễn Bá Quý standing beside a peach tree in blossom, in a dark suit and tie.',
-    writing:
-      'Nguyễn Bá Quý, wearing a traditional black headdress and glasses, writes on red paper at a table covered in red cloth, with an ink dish and a brush stand beside him.',
-    hands1: 'His hand resting on a sheet of red paper with characters in black ink.',
-    hands2: 'He holds a brush and writes a character on red paper.',
-  },
+  credit: 'Photo: Dân trí',
   bio: 'Nguyễn Bá Quý has been writing calligraphy for more than fifteen years. It began as a personal passion, and he puts great care into every character and the wish it carries. He once wrote at Văn Miếu – Quốc Tử Giám, the Temple of Literature; in recent years he writes at Ngọc Sơn Temple, beside Hồ Gươm (Hoàn Kiếm Lake).',
   readStory: 'His story',
 };

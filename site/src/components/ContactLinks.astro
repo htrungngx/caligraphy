@@ -1,0 +1,21 @@
+---
+/** Call and Zalo buttons. `tel:` opens the phone app; the Zalo link opens his Zalo (same number). Nothing renders without links. */
+import Button from './Button.astro';
+import type { ContactLink } from '../lib/contact';
+interface Props { links: ContactLink[]; labels: Record<ContactLink['kind'], string>; class?: string }
+const { links, labels, class: cls } = Astro.props;
+---
+{links.length > 0 && (
+  <ul class:list={['contact-links', cls]}>
+    {links.map((l) => (
+      <li>
+        <Button variant={l.kind === 'phone' ? 'primary' : 'secondary'} href={l.href} {...(l.kind === 'zalo' ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
+          {labels[l.kind]}: {l.text}
+        </Button>
+      </li>
+    ))}
+  </ul>
+)}
+<style>
+  .contact-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-3); }
+</style>
