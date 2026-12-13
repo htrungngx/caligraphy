@@ -7,9 +7,10 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Photo from '../../components/Photo.astro';
 import Plate from '../../components/Plate.astro';
-import Button from '../../components/Button.astro';
+import ContactLinks from '../../components/ContactLinks.astro';
 import { LANGS, t, otherLang, href, type Lang } from '../../i18n';
 import { about } from '../../content/about';
+import { PHOTOS, photoStem, type PhotoKey } from '../../content/photos';
 import { contactLinks } from '../../lib/contact';
 import { config } from '../../../site.config';
 
@@ -20,9 +21,11 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang;
 const a = about[lang];
 const s = t(lang);
-const portrait = config.calligrapher.portrait;
 const links = contactLinks(config.calligrapher.contact);
 const labels = { phone: a.meet.call, zalo: a.meet.zalo, email: a.meet.email };
+const pic = (key: PhotoKey) => ({ stem: photoStem(key), width: PHOTOS[key].w, height: PHOTOS[key].h, alt: a.pics[key].alt, caption: a.pics[key].caption });
+// Every photo appears once across the site: the portrait is on the home page; the rest are here. Similar shots sit in different columns.
+const gallery: PhotoKey[] = ['writing-2', 'hands-1', 'scrolls', 'flag', 'visit-1', 'hands-2', 'visit-2'];
 ---
 <BaseLayout lang={lang} title={a.title} description={a.lede} altPath={`/${otherLang(lang)}/about/`}>
   <div class="wrap about">
@@ -33,14 +36,14 @@ const labels = { phone: a.meet.call, zalo: a.meet.zalo, email: a.meet.email };
     </header>
 
     <div class="about__grid">
-      {portrait && <Photo class="about__portrait" stem={portrait} alt={a.alts.portrait} caption={a.photos.portrait} width={1200} height={1800} sizes="(min-width: 64rem) 28rem, 90vw" eager />}
+      <Photo class="about__portrait" {...pic('writing')} sizes="(min-width: 64rem) 28rem, 90vw" eager />
       <div class="about__text">
         <h2>{a.story.title}</h2>
         {a.story.paras.map((p) => <p>{p}</p>)}
-        <Photo class="about__writing" stem="/calligrapher/writing" alt={a.alts.writing} caption={a.photos.writing} width={1200} height={1565} sizes="(min-width: 64rem) 26rem, 90vw" />
 
         <h2>{a.moments.title}</h2>
         {a.moments.paras.map((p) => <p>{p}</p>)}
+        <Photo class="about__pm" {...pic('czech-pm')} credit={{ text: a.credit, href: a.moments.read[0].href }} sizes="(min-width: 64rem) 36rem, 90vw" />
         <h3>{a.moments.readTitle}</h3>
         <ul class="read">
           {a.moments.read.map((r) => <li><a href={r.href} target="_blank" rel="noopener noreferrer" lang="vi">{r.label}</a></li>)}
@@ -51,8 +54,7 @@ const labels = { phone: a.meet.call, zalo: a.meet.zalo, email: a.meet.email };
     <section class="gallery" aria-labelledby="gallery-title">
       <h2 id="gallery-title">{a.gallery.title}</h2>
       <div class="gallery__grid">
-        <Photo stem="/calligrapher/hands-1" alt={a.alts.hands1} caption={a.photos.hands1} width={1200} height={990} sizes="(min-width: 48rem) 30rem, 90vw" />
-        <Photo stem="/calligrapher/hands-2" alt={a.alts.hands2} caption={a.photos.hands2} width={1200} height={900} sizes="(min-width: 48rem) 30rem, 90vw" />
+        {gallery.map((key) => <Photo {...pic(key)} sizes="(min-width: 48rem) 30rem, 90vw" />)}
       </div>
     </section>
 
@@ -63,15 +65,7 @@ const labels = { phone: a.meet.call, zalo: a.meet.zalo, email: a.meet.email };
       {links.length > 0 ? (
         <>
           <p>{a.meet.contactLead}</p>
-          <ul class="meet__links">
-            {links.map((l) => (
-              <li>
-                <Button variant={l.kind === 'phone' ? 'primary' : 'secondary'} href={l.href} {...(l.kind === 'zalo' ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
-                  {labels[l.kind]}: {l.text}
-                </Button>
-              </li>
-            ))}
-          </ul>
+          <ContactLinks links={links} labels={labels} />
         </>
       ) : (
         <p class="meet__soon">{a.meet.contactSoon}</p>
@@ -98,18 +92,16 @@ const labels = { phone: a.meet.call, zalo: a.meet.zalo, email: a.meet.email };
   .read a { display: inline-block; padding-block: var(--s-1); }
   .gallery { display: grid; gap: var(--s-4); }
   .gallery h2 { font-size: var(--step-2); }
-  .gallery__grid { display: grid; gap: var(--s-5); align-items: start; }
-  /* the two hands photos are cropped to one shape, so the pair sits level */
-  .gallery :global(.photo img) { aspect-ratio: 4 / 3; object-fit: cover; }
-  .about__text :global(.about__writing) { max-width: 26rem; margin-top: var(--s-5); }
+  .gallery__grid { display: block; columns: 1; column-gap: var(--s-5); }
+  .gallery__grid :global(.photo) { break-inside: avoid; margin-bottom: var(--s-5); }
+  .about__text :global(.about__pm) { max-width: 36rem; margin-top: var(--s-5); }
   .meet { display: grid; gap: var(--s-4); padding: var(--s-6); max-width: 44rem; }
   .meet h2 { font-size: var(--step-3); }
   .meet p { max-width: var(--measure); }
-  .meet__links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-3); }
   .meet__soon { font-weight: 600; }
 
   @media (min-width: 48rem) {
-    .gallery__grid { grid-template-columns: 1fr 1fr; }
+    .gallery__grid { columns: 2; }
   }
   @media (min-width: 64rem) {
     .about__grid { grid-template-columns: 5fr 7fr; column-gap: var(--s-7); }

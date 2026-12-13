@@ -4,6 +4,7 @@ import Ink from '../../components/Ink.astro';
 import Seal from '../../components/Seal.astro';
 import Chip from '../../components/Chip.astro';
 import Button from '../../components/Button.astro';
+import ContactLinks from '../../components/ContactLinks.astro';
 import WordPrint from '../../components/WordPrint.astro';
 import Blossom from '../../components/Blossom.astro';
 import Petals from '../../components/Petals.astro';
@@ -13,6 +14,8 @@ import { intro } from '../../content/intro';
 import { about } from '../../content/about';
 import { WISHES, FEATURED } from '../../data/wishes';
 import { getWord } from '../../lib/words';
+import { PHOTOS } from '../../content/photos';
+import { contactLinks } from '../../lib/contact';
 import { config } from '../../../site.config';
 
 export function getStaticPaths() {
@@ -27,6 +30,8 @@ const featured = FEATURED.map(getWord);
 const name = config.calligrapher.name || c.calligrapher.fallbackName;
 const bio = config.calligrapher.bio?.[lang] ?? about[lang].bio;
 const portrait = config.calligrapher.portrait;
+const links = contactLinks(config.calligrapher.contact);
+const labels = { phone: about[lang].meet.call, zalo: about[lang].meet.zalo, email: about[lang].meet.email };
 const stepSeals = ['一', '二', '三', '四'];
 ---
 <BaseLayout lang={lang} title={s.siteName} description={s.hero.lede} altPath={`/${otherLang(lang)}/`}>
@@ -54,6 +59,21 @@ const stepSeals = ['一', '二', '三', '四'];
         </ul>
         <Button href={href(`/${lang}/words/`)} variant="secondary">{s.hero.all}</Button>
       </div>
+    </div>
+  </section>
+
+  <section class="wrap section meet" aria-labelledby="meet-title">
+    <div class="meet__grid">
+      {portrait && <Photo class="meet__photo" stem={portrait} alt={about[lang].pics.portrait.alt} width={PHOTOS.portrait.w} height={PHOTOS.portrait.h} sizes="(min-width: 64rem) 22rem, 80vw" />}
+      <article class="meet__text plate-like">
+        <Seal text="字" size={44} />
+        <h2 id="meet-title">{c.calligrapher.title}</h2>
+        {config.calligrapher.name && <p class="name" lang="vi">{name}</p>}
+        {bio && <p>{bio}</p>}
+        <p>{c.calligrapher.body}</p>
+        <ContactLinks links={links} labels={labels} />
+        <Button href={href(`/${lang}/about/`)} variant="secondary">{about[lang].readStory}</Button>
+      </article>
     </div>
   </section>
 
@@ -112,18 +132,9 @@ const stepSeals = ['一', '二', '三', '四'];
 
   <Blossom kind="dao" variant="flower" class="divider" />
 
-  <section class="wrap section pair" aria-label={`${c.calligrapher.title}, ${c.craft.title}`}>
-    <article class="pair__item pair__who plate-like">
-      <Seal text="字" size={44} />
-      <h2>{c.calligrapher.title}</h2>
-      {portrait && <Photo class="portrait" stem={portrait} alt={about[lang].alts.portrait} width={1200} height={1800} sizes="(min-width: 64rem) 20rem, 80vw" />}
-      {config.calligrapher.name && <p class="name" lang="vi">{name}</p>}
-      {bio && <p>{bio}</p>}
-      <p>{c.calligrapher.body}</p>
-      <Button href={href(`/${lang}/about/`)} variant="secondary">{about[lang].readStory}</Button>
-    </article>
-    <article class="pair__item">
-      <h2>{c.craft.title}</h2>
+  <section class="wrap section craft" aria-labelledby="craft-title">
+    <article class="craft__body">
+      <h2 id="craft-title">{c.craft.title}</h2>
       {c.craft.paras.map((p) => <p>{p}</p>)}
       <h3>{c.after.title}</h3>
       <p>{c.after.body}</p>
@@ -177,11 +188,12 @@ const stepSeals = ['一', '二', '三', '四'];
   .rack { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-7) var(--s-5); padding-top: var(--s-4); }
   .rack li { display: grid; max-width: none; }
 
-  .pair { display: grid; gap: var(--s-7); }
-  .pair__item > * + * { margin-top: var(--s-4); }
+  .meet__grid { display: grid; gap: var(--s-6); align-items: start; }
+  .meet__text > :global(* + *), .craft__body > * + * { margin-top: var(--s-4); }
   .plate-like { --head: var(--text); align-self: start; background: var(--flecks), var(--paper); box-shadow: var(--hang); border-radius: 3px; padding: var(--s-6); }
-  .pair__who h2 { font-size: var(--step-3); }
-  .pair__who :global(.portrait) { max-width: 20rem; margin-top: var(--s-4); }
+  .meet__text h2 { font-size: var(--step-3); }
+  .meet :global(.meet__photo) { max-width: 22rem; }
+  .craft__body { max-width: var(--measure); }
   .name { font: 800 var(--step-2) / 1.1 var(--font-display); color: var(--head); }
 
   @media (min-width: 48rem) {
@@ -196,7 +208,7 @@ const stepSeals = ['一', '二', '三', '四'];
     .hero :global(.hero__branch) { top: -2rem; right: -2rem; width: 30rem; }
     .hero :global(.hero__sprig) { right: -1.5rem; bottom: -1rem; width: 17rem; }
     .story { grid-template-columns: 7fr 5fr; align-items: start; }
-    .pair { grid-template-columns: 5fr 7fr; align-items: start; }
+    .meet__grid { grid-template-columns: 5fr 7fr; gap: var(--s-7); }
     .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .steps li { grid-template-columns: 1fr; }
     .rack { grid-template-columns: repeat(6, minmax(0, 1fr)); }

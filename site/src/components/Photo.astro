@@ -3,6 +3,7 @@
  * A photograph of the calligrapher, as a print on a cream mat (like the cartouche): ink on rice paper reads on
  * both the day and night grounds. `stem` is a path under /public without size or extension: "/calligrapher/portrait"
  * means portrait-640.webp and portrait-1200.webp, made by scripts/prepare-calligrapher-photos.mjs.
+ * A photo whose original is small (width <= 640) has one size and is never stretched past its own width.
  */
 import { href } from '../i18n';
 interface Props {
@@ -12,19 +13,37 @@ interface Props {
   width: number;
   height: number;
   caption?: string;
+  /** A credit line, shown under the caption. */
+  credit?: { text: string; href: string };
   sizes?: string;
   eager?: boolean;
   class?: string;
 }
-const { stem, alt, width, height, caption, sizes = '(min-width: 64rem) 30vw, 90vw', eager = false, class: cls } = Astro.props;
+const { stem, alt, width, height, caption, credit, sizes = '(min-width: 64rem) 30vw, 90vw', eager = false, class: cls } = Astro.props;
+const small = width <= 640;
 const src = (w: number) => href(`${stem}-${w}.webp`);
 ---
-<figure class:list={['photo', cls]}>
-  <img src={src(1200)} srcset={`${src(640)} 640w, ${src(1200)} 1200w`} sizes={sizes} width={width} height={height} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
-  {caption && <figcaption>{caption}</figcaption>}
+<figure class:list={['photo', cls]} style={small ? `max-width: calc(${width}px + 1rem)` : undefined}>
+  <img
+    src={small ? src(640) : src(1200)}
+    srcset={small ? undefined : `${src(640)} 640w, ${src(1200)} 1200w`}
+    sizes={small ? undefined : sizes}
+    width={width}
+    height={height}
+    alt={alt}
+    loading={eager ? 'eager' : 'lazy'}
+    decoding="async"
+  />
+  {(caption || credit) && (
+    <figcaption>
+      {caption}
+      {credit && <> <a href={credit.href} target="_blank" rel="noopener noreferrer" lang="vi">{credit.text}</a></>}
+    </figcaption>
+  )}
 </figure>
 <style>
   .photo { margin: 0; background: var(--cream); color: var(--ink); padding: var(--s-2); border-radius: 2px; box-shadow: var(--hang); }
   .photo img { display: block; width: 100%; height: auto; }
   .photo figcaption { font-size: var(--step--1); padding: var(--s-2) var(--s-1) var(--s-1); }
+  .photo figcaption a { color: inherit; }
 </style>
