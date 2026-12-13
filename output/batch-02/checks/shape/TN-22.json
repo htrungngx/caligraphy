@@ -1,0 +1,49 @@
+{
+ "id": "TN-22",
+ "chars": [
+  {
+   "order": 1,
+   "char": "我",
+   "codepoint": "U+6211",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  },
+  {
+   "order": 2,
+   "char": "愛",
+   "codepoint": "U+611B",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "traditional 愛 (not 爱)"
+  },
+  {
+   "order": 3,
+   "char": "我",
+   "codepoint": "U+6211",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  },
+  {
+   "order": 4,
+   "char": "家",
+   "codepoint": "U+5BB6",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  },
+  {
+   "order": 5,
+   "char": "人",
+   "codepoint": "U+4EBA",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "sonnet",
+ "images": [
+  "1797129994659_4177010543789007041_4177010543789007041_f6d8b8a5834767b06c36f787c15cf0d1.jpg"
+ ]
+}

@@ -1,0 +1,190 @@
+[
+ {
+  "id": "TN-19",
+  "page": "b2-05",
+  "number": 19,
+  "reading": "Trừng tâm tĩnh khí",
+  "characters": [
+   {
+    "char": "澄",
+    "codepoint": "U+6F84",
+    "reading": "trừng",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "心",
+    "codepoint": "U+5FC3",
+    "reading": "tâm",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "静",
+    "codepoint": "U+9759",
+    "reading": "tĩnh",
+    "script": "han",
+    "lookup_char": "靜",
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "氣",
+    "codepoint": "U+6C23",
+    "reading": "khí",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Trừng tâm tĩnh khí",
+   "gloss_vi": "Tâm trong sáng tinh thần bình an",
+   "english": "CLIEAR MIND PEACEFUL SPIRY",
+   "english_pass_a": "CLIEAR MIND PEACEFUL SPIRY",
+   "gloss_vi_pass_a": "Tâm trong sáng tinh thần bình an"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "box": [
+     300,
+     606,
+     340,
+     82
+    ],
+    "kind": "catalog",
+    "page": "b2-05"
+   }
+  ],
+  "notes": [
+   "Four characters read left to right; order matches the quốc ngữ syllable by syllable.",
+   "Third character is the variant 静 (U+9759), as in the next line; traditional 靜 is U+975C. Printed English has typos (CLIEAR, SPIRY)."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Printed form is 静 U+9759 (single ⺈ shape on top of the right component, no separate 爫 dots), identical to the approved DT-24 and visible in two lines of this page. Pass A normalised it to 靜 U+975C; pass B read 静. Glyph compared side by side with DT-24's crop. Stored as printed with lookup_char 靜 (3 sources: hvdic, vnpf, wiktionary; 静 itself: hvdic, vnpf)."
+ },
+ {
+  "id": "TN-20",
+  "page": "b2-05",
+  "number": 20,
+  "reading": "Tâm tĩnh sự thành",
+  "characters": [
+   {
+    "char": "心",
+    "codepoint": "U+5FC3",
+    "reading": "tâm",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "静",
+    "codepoint": "U+9759",
+    "reading": "tĩnh",
+    "script": "han",
+    "lookup_char": "靜",
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "事",
+    "codepoint": "U+4E8B",
+    "reading": "sự",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "成",
+    "codepoint": "U+6210",
+    "reading": "thành",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Tâm tĩnh sự thành",
+   "gloss_vi": "Tâm bình tĩnh thì mọi việc sẽ thành công",
+   "english": "WITH A CALM MIND, EVETHING WILL SUCCEED",
+   "english_pass_a": "WITH A CALM MIND, EVETHING WILL SUCCEED",
+   "gloss_vi_pass_a": "Tâm bình tĩnh thì mọi việc sẽ thành công"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "box": [
+     300,
+     846,
+     360,
+     98
+    ],
+    "kind": "catalog",
+    "page": "b2-05"
+   }
+  ],
+  "notes": [
+   "Four characters read left to right; order matches the quốc ngữ syllable by syllable.",
+   "Second character is the variant 静 (U+9759); traditional 靜 is U+975C. Printed English has a typo (EVETHING)."
+  ],
+  "flags": [],
+  "resolved": true,
+  "resolution": "Printed form is 静 U+9759 (single ⺈ shape on top of the right component, no separate 爫 dots), identical to the approved DT-24 and visible in two lines of this page. Pass A normalised it to 靜 U+975C; pass B read 静. Glyph compared side by side with DT-24's crop. Stored as printed with lookup_char 靜 (3 sources: hvdic, vnpf, wiktionary; 静 itself: hvdic, vnpf)."
+ }
+]

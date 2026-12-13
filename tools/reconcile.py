@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import verify  # noqa: E402
 
-B = os.path.join(ROOT, "output", "batch-01")
+B = os.path.join(ROOT, "output", os.environ.get("BATCH", "batch-01"))  # BATCH=batch-02 selects another batch
 LIST = {}
 with open(os.path.join(B, "pages.csv"), encoding="utf-8") as f:
     for r in csv.DictReader(f):

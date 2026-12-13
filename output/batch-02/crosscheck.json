@@ -1,0 +1,109 @@
+{
+ "_note": "Batch 02 sightings of entries that already exist (approved in batch 01). Nothing here changes an approved entry; differences are questions for the family. Two independent readings (pass A on Sonnet, pass B by the orchestrator) agree on every item below except where stated.",
+ "index_page": {
+  "page": "b2-01",
+  "image": "1797129994542_4177010543789007041_4177010543789007041_ab66a6a2e1c9c1d71c4f19db407291fc.jpg",
+  "title": "MỤC LỤC — Chữ tốt đẹp cầu mong may mắn an lành",
+  "what": "An index listing the 72 single characters in the same order as batch 01's DT-01…DT-72.",
+  "compared": 72,
+  "identical": 65,
+  "differences": [
+   {
+    "id": "DT-12",
+    "batch01": "幸 Hạnh",
+    "index": "亨 labelled Hạnh",
+    "question": "The index prints 亨 (hanh, as in hanh thông) with the label Hạnh; the approved catalog has 幸 (hạnh, as in hạnh phúc). Which does he intend?",
+    "pass_a_agrees": true
+   },
+   {
+    "id": "DT-58",
+    "batch01": "誠 Thành",
+    "index": "成 Thành (the same character as #31)",
+    "question": "The index repeats 成 at #58, where the approved catalog has 誠. Is the index a misprint?"
+   },
+   {
+    "id": "DT-24",
+    "batch01": "静 Tĩnh",
+    "index": "靜 Tĩnh",
+    "note": "Same character, two forms: the catalog and the brush lines print the variant 静, the index prints 靜. No action."
+   },
+   {
+    "id": "DT-43",
+    "batch01": "缘 Duyên",
+    "index": "緣 Duyên",
+    "note": "Simplified 缘 in the catalog and on the Phúc/Duyên page; traditional 緣 in the index. No action."
+   },
+   {
+    "id": "DT-25",
+    "batch01": "Tài",
+    "index": "Tiền tài",
+    "note": "The index adds a word to tell the two 'Tài' characters apart (財 = money, wealth). No action."
+   },
+   {
+    "id": "DT-26",
+    "batch01": "Tài",
+    "index": "Tài năng",
+    "note": "As above (才 = talent). No action."
+   },
+   {
+    "id": "DT-68",
+    "batch01": "Hỉ",
+    "index": "Hi",
+    "note": "The index prints Hi with no tone mark (checked by zooming in). Hỉ is the standard Sino-Vietnamese reading of 喜. No action."
+   }
+  ]
+ },
+ "sightings": [
+  {
+   "id": "DT-01",
+   "page": "b2-03",
+   "image": "1797129994725_4177010543789007041_4177010543789007041_e80b0bc6327269701131f36b07087a63.jpg",
+   "printed_vi": "Những sự tốt lành, số may",
+   "note": "Large 福 with the phrase 福滿堂 under it (TN-21)."
+  },
+  {
+   "id": "DT-43",
+   "page": "b2-03",
+   "image": "1797129994725_4177010543789007041_4177010543789007041_e80b0bc6327269701131f36b07087a63.jpg",
+   "printed_vi": "Nhân duyên",
+   "printed_en": "DESTINY; KARMIC CONNECTION",
+   "note": "Large 缘 (simplified), printed as a separate sheet."
+  },
+  {
+   "id": "BR-02-01",
+   "page": "b2-02",
+   "image": "1797129994659_4177010543789007041_4177010543789007041_f6d8b8a5834767b06c36f787c15cf0d1.jpg",
+   "printed_vi": "Gia đình",
+   "note": "Large 家 with the phrase 我愛我家人 under it (TN-22)."
+  },
+  {
+   "id": "DT-39",
+   "page": "b2-02",
+   "image": "1797129994659_4177010543789007041_4177010543789007041_f6d8b8a5834767b06c36f787c15cf0d1.jpg",
+   "printed_vi": "Ái (yêu)",
+   "printed_en": "LOVE"
+  },
+  {
+   "id": "TN-13",
+   "page": "b2-04",
+   "image": "1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+   "printed_vi": "Đạo trời đền đáp người cần cù chăm chỉ",
+   "printed_en": "NATURE HATES THE NEEDY",
+   "note": "This printing gives a different, mistaken English caption than the approved one ('HEAVEN REWARDS DILIGENT PEOPLE…'): see the question about 'thù' = 酬 on ND-02…ND-05."
+  },
+  {
+   "id": "BR-03-01",
+   "page": "b2-05",
+   "image": "1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+   "printed_vi": "Nhẫn nhịn trăm điều thì sự nghiệp thành",
+   "printed_en": "PATIENCE MAKESALL THINGS SUCC FUL"
+  },
+  {
+   "id": "BR-03-02",
+   "page": "b2-05",
+   "image": "1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+   "printed_vi": "Gia đình hòa thuận thì muôn điều đều tốt đẹp",
+   "printed_en": "FAMILY HARMONY PROSPERITY"
+  }
+ ]
+}

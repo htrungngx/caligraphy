@@ -1,0 +1,1693 @@
+[
+ {
+  "id": "TN-22",
+  "reading": "Ngã ái ngã gia nhân",
+  "characters": [
+   {
+    "char": "我",
+    "codepoint": "U+6211",
+    "script": "han",
+    "reading": "ngã",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "愛",
+    "codepoint": "U+611B",
+    "script": "han",
+    "reading": "ái",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "我",
+    "codepoint": "U+6211",
+    "script": "han",
+    "reading": "ngã",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "家",
+    "codepoint": "U+5BB6",
+    "script": "han",
+    "reading": "gia",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "人",
+    "codepoint": "U+4EBA",
+    "script": "han",
+    "reading": "nhân",
+    "lookup_char": null,
+    "ids": null
+   }
+  ],
+  "meaning_vi": "Tôi yêu gia đình.",
+  "meaning_en": "I love my family.",
+  "literal_en": "ngã (I) + ái (to love) + ngã (my) + gia (family) + nhân (people)",
+  "pronunciation": {
+   "dialect": "Hà Nội",
+   "respelling": "ngah ai ngah zah nyuhn",
+   "syllables": [
+    {
+     "syllable": "Ngã",
+     "respelling": "ngah",
+     "tone": "nga",
+     "tone_icon": "↗ˀ",
+     "tone_hint": "rising with a catch in the throat",
+     "notes": [
+      "ng as in \"sing\", but at the start"
+     ]
+    },
+    {
+     "syllable": "ái",
+     "respelling": "ai",
+     "tone": "sac",
+     "tone_icon": "↗",
+     "tone_hint": "rising, like a surprised \"what?\"",
+     "notes": []
+    },
+    {
+     "syllable": "ngã",
+     "respelling": "ngah",
+     "tone": "nga",
+     "tone_icon": "↗ˀ",
+     "tone_hint": "rising with a catch in the throat",
+     "notes": [
+      "ng as in \"sing\", but at the start"
+     ]
+    },
+    {
+     "syllable": "gia",
+     "respelling": "zah",
+     "tone": "ngang",
+     "tone_icon": "→",
+     "tone_hint": "flat, steady, mid voice",
+     "notes": []
+    },
+    {
+     "syllable": "nhân",
+     "respelling": "nyuhn",
+     "tone": "ngang",
+     "tone_icon": "→",
+     "tone_hint": "flat, steady, mid voice",
+     "notes": [
+      "ny as in \"canyon\""
+     ]
+    }
+   ]
+  },
+  "tourist_explanation": "A plain sentence in five characters: \"I love my family.\" It is printed small beneath the large character 家 (gia, family).",
+  "cultural_note": {
+   "en": "The five characters read as a plain sentence, in the order I, love, my, family, people. The last two together, 家人 (gia nhân), mean \"one's family or family members\" in English Wiktionary, and \"people in one household\" in the Vietnamese dictionary Hán Việt Từ Điển. In older texts 家人 can also mean a domestic servant, but here the printed Vietnamese gloss reads \"Tôi yêu gia đình\" (I love my family). On the catalog page it stands under the large character 家, which is captioned \"Gia đình\" (family, household). Every character is Hán (Sino-Vietnamese): ngã 我, ái 愛, gia 家, nhân 人.",
+   "vi": "Năm chữ này đọc thành một câu đơn giản theo thứ tự: tôi, yêu, của tôi, gia, người. Hai chữ cuối 家人 (gia nhân) được từ điển Hán Việt Từ Điển ghi là \"người trong một nhà\", còn Wiktionary tiếng Anh giải là \"one's family or family members\" (gia đình hoặc các thành viên trong gia đình). Trong văn cổ, 家人 còn có nghĩa là đầy tớ trong nhà, nhưng ở đây lời dịch in trên thẻ là \"Tôi yêu gia đình\". Trên trang danh mục, câu này nằm dưới chữ 家 lớn, ghi chú \"Gia đình\". Cả năm chữ đều là chữ Hán (âm Hán Việt): ngã 我, ái 愛, gia 家, nhân 人."
+  },
+  "topics": [
+   "TN"
+  ],
+  "appearances": [
+   {
+    "image": "1797129994659_4177010543789007041_4177010543789007041_f6d8b8a5834767b06c36f787c15cf0d1.jpg",
+    "box": [
+     405,
+     476,
+     200,
+     46
+    ],
+    "kind": "catalog",
+    "page": "b2-02"
+   }
+  ],
+  "as_printed": {
+   "reading": "Ngã ái ngã gia nhân",
+   "gloss_vi": "Tôi yêu gia đình",
+   "english": "I LOVE MY FAMILY",
+   "english_pass_a": "I LOVE MY FAMILY",
+   "gloss_vi_pass_a": "Tôi yêu gia đình"
+  },
+  "calligrapher_gloss": {
+   "vi": "Tôi yêu gia đình",
+   "en": "I LOVE MY FAMILY"
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BB6-4EBA.json",
+    "quote": "1. Người trong một nhà."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# one's [[family]] or family [[member]]s"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994659_4177010543789007041_4177010543789007041_f6d8b8a5834767b06c36f787c15cf0d1.jpg",
+    "quote": "Tôi yêu gia đình (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# one's [[family]] or family [[member]]s"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994659_4177010543789007041_4177010543789007041_f6d8b8a5834767b06c36f787c15cf0d1.jpg",
+    "quote": "I LOVE MY FAMILY (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6211.json",
+    "quote": "1. (Đại) Ta, tôi, tao (đại từ ngôi thứ nhất)."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6211.json",
+    "quote": "3. (Tính) Của ta, của tôi (tỏ ý thân mật)."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/611B.json",
+    "quote": "1. yêu, thích, quý"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5BB6.json",
+    "quote": "\"context\": \"gia đình; gia dụng\", \"source\": \"vhn\", \"english\": \"family; household appliannces\""
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/4EBA.json",
+    "quote": "1. (Danh) Người, giống khôn nhất trong loài động vật."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BB6-4EBA.json",
+    "quote": "1. Người trong một nhà."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# one's [[family]] or family [[member]]s"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# {{lb|zh|Classical}} [[domestic]] [[servant]]"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994659_4177010543789007041_4177010543789007041_f6d8b8a5834767b06c36f787c15cf0d1.jpg",
+    "quote": "Gia đình (printed caption of the large character 家)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "family sense: the five-character sentence 我愛我家人 is not attested in hvdic (no matching entry), in English Wiktionary (no page), or in zh.wiktionary; the sense rests on the word 家人 (hvdic, English Wiktionary), the individual characters, and the printed gloss. It is a plain sentence, not a set idiom, and no origin is claimed.",
+   "The Sino-Vietnamese reading 'Ngã ái ngã gia nhân' is not printed on the card; the card prints only 'Tôi yêu gia đình' and 'I LOVE MY FAMILY'.",
+   "needs family knowledge: is this sentence something people ask him to brush, and is it usually paired with the large character 家 as on the card?"
+  ],
+  "status": "needs-human",
+  "approval": null,
+  "say_en": "Love family",
+  "say_en_vi": "LẮP PHEM-mơ-li",
+  "usage": {
+   "vi": "Câu nói tình yêu dành cho gia đình mình, viết ngắn gọn bằng năm chữ.",
+   "en": "Says \"I love my family\" in five characters."
+  }
+ },
+ {
+  "id": "TN-21",
+  "reading": "Phúc mãn đường",
+  "characters": [
+   {
+    "char": "福",
+    "codepoint": "U+798F",
+    "script": "han",
+    "reading": "phúc",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "滿",
+    "codepoint": "U+6EFF",
+    "script": "han",
+    "reading": "mãn",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "堂",
+    "codepoint": "U+5802",
+    "script": "han",
+    "reading": "đường",
+    "lookup_char": null,
+    "ids": null
+   }
+  ],
+  "meaning_vi": "Phúc lành, hạnh phúc đầy nhà.",
+  "meaning_en": "Happiness filling the home.",
+  "literal_en": "phúc (blessing, happiness) + mãn (to fill) + đường (hall, house)",
+  "pronunciation": {
+   "dialect": "Hà Nội",
+   "respelling": "fook mahn doouhng",
+   "syllables": [
+    {
+     "syllable": "Phúc",
+     "respelling": "fook",
+     "tone": "sac",
+     "tone_icon": "↗",
+     "tone_hint": "rising, like a surprised \"what?\"",
+     "notes": [
+      "stop the last sound, don't pop it",
+      "rhymes with \"book\""
+     ]
+    },
+    {
+     "syllable": "mãn",
+     "respelling": "mahn",
+     "tone": "nga",
+     "tone_icon": "↗ˀ",
+     "tone_hint": "rising with a catch in the throat",
+     "notes": []
+    },
+    {
+     "syllable": "đường",
+     "respelling": "doouhng",
+     "tone": "huyen",
+     "tone_icon": "↘",
+     "tone_hint": "low and falling, relaxed, like a disappointed \"oh\"",
+     "notes": [
+      "smile while saying the \"oo\", then glide to \"uh\""
+     ]
+    }
+   ]
+  },
+  "tourist_explanation": "The large character 福 (phúc, blessing) is shown with the three-character line 福滿堂 (phúc mãn đường) beneath it. The calligrapher's catalog glosses the line as happiness filling the home; its last two characters, 滿堂 (mãn đường), mean \"the whole hall or house\" in English Wiktionary.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary says that 福 (phúc) is the word for all good things. The Hồng Phạm (\"The Great Plan\") chapter of the Shangshu (Book of Documents, a collection of ancient Chinese texts) lists five blessings (ngũ phúc): long life, wealth, health and peace, love of virtue, and a natural end to life. The word 滿堂 (mãn đường) means \"the whole hall or house\" in English Wiktionary and \"fills the house; crowds the house\" in the Nguyễn Quốc Hùng dictionary. 福滿堂 is the printed phrase in the catalog: its three characters are all Hán (Sino-Vietnamese), and the English caption reads \"HAPPINESS FILLNG THE HOME\".",
+   "vi": "Từ điển Thiều Chửu ghi chữ 福 (phúc) chỉ những điều tốt lành. Thiên Hồng Phạm trong Thượng Thư (Kinh Thư, bộ sách cổ của Trung Hoa) kể năm phúc (ngũ phúc): thọ, giàu, khang ninh (mạnh khỏe, yên ổn), thích làm điều đức, và chết già yên lành. Từ 滿堂 (mãn đường) được từ điển Nguyễn Quốc Hùng ghi là \"đầy nhà, chật nhà\", còn Wiktionary tiếng Anh giải là \"the whole hall or house\" (cả gian nhà, cả nhà). 福滿堂 là cụm in trên thẻ; cả ba chữ đều là chữ Hán (âm Hán Việt), phần tiếng Anh in trên thẻ là \"HAPPINESS FILLNG THE HOME\"."
+  },
+  "topics": [
+   "TN"
+  ],
+  "appearances": [
+   {
+    "image": "1797129994725_4177010543789007041_4177010543789007041_e80b0bc6327269701131f36b07087a63.jpg",
+    "box": [
+     432,
+     512,
+     156,
+     38
+    ],
+    "kind": "catalog",
+    "page": "b2-03"
+   }
+  ],
+  "as_printed": {
+   "reading": "Phúc mãn đường",
+   "gloss_vi": null,
+   "english": "HAPPINESS FILLNG THE HOME",
+   "english_pass_a": "HAPPINESS FILLNG THE HOME",
+   "gloss_vi_pass_a": null
+  },
+  "calligrapher_gloss": {
+   "en": "HAPPINESS FILLNG THE HOME"
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6EFF-5802.json",
+    "quote": "Đầy nhà. Chật nhà."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994725_4177010543789007041_4177010543789007041_e80b0bc6327269701131f36b07087a63.jpg",
+    "quote": "HAPPINESS FILLNG THE HOME (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# the [[whole]] [[hall]] or [[house]]; [[all]] the [[audience]]; the whole [[assemblage]]"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# to [[fill]] a [[hall]]; {{lb|zh|figurative}} to be [[numerous]]"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994725_4177010543789007041_4177010543789007041_e80b0bc6327269701131f36b07087a63.jpg",
+    "quote": "HAPPINESS FILLNG THE HOME (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/798F.json",
+    "quote": "\"context\": \"phúc đức, làm phúc\", \"source\": \"vhn\", \"english\": \"blessing, to practice charity\""
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6EFF.json",
+    "quote": "1. (Động) Đầy, đầy tràn, thừa."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5802.json",
+    "quote": "1. (Danh) Gian nhà chính (ở giữa), nhà lớn."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/798F.json",
+    "quote": "① Phúc, những sự tốt lành đều gọi là phúc."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wikisource-zh",
+    "ref": "reference/web/wikisource-shangshu-hongfan-wufu.md",
+    "quote": "九、五福：一曰壽，二曰富[14]，三曰康寧，四曰攸好德，五曰考終命[15]。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6EFF-5802.json",
+    "quote": "Đầy nhà. Chật nhà."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# the [[whole]] [[hall]] or [[house]]; [[all]] the [[audience]]; the whole [[assemblage]]"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "family sense: compound 福滿堂 not attested in hvdic (no matching entry for 福滿堂 or 福滿), English Wiktionary (no page), zh.wiktionary (no page), or the Chinese-language web search; the sense rests on 滿堂 (hvdic, English Wiktionary), the characters, and the printed English. No origin, age or custom is claimed for it.",
+   "Printed English \"HAPPINESS FILLNG THE HOME\" has a typo; meaning_en reads \"Happiness filling the home.\" (FILLNG corrected to FILLING).",
+   "The Sino-Vietnamese reading 'Phúc mãn đường' is not printed on the card, and the card has no printed Vietnamese gloss; meaning_vi is composed from 滿堂 and the printed English.",
+   "needs family knowledge: is 福滿堂 something people ask him to brush for a home, and does he know where the phrase comes from?"
+  ],
+  "status": "needs-human",
+  "approval": null,
+  "say_en": "Happy home",
+  "say_en_vi": "HÉP-pi HÔM",
+  "usage": {
+   "en": "Happiness filling the home.",
+   "vi": "Phúc lành, hạnh phúc đầy nhà."
+  }
+ },
+ {
+  "id": "ND-02",
+  "reading": "Địa đạo thù thiện",
+  "characters": [
+   {
+    "char": "地",
+    "codepoint": "U+5730",
+    "script": "han",
+    "reading": "địa",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "道",
+    "codepoint": "U+9053",
+    "script": "han",
+    "reading": "đạo",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "酬",
+    "codepoint": "U+916C",
+    "script": "han",
+    "reading": "thù",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "善",
+    "codepoint": "U+5584",
+    "script": "han",
+    "reading": "thiện",
+    "lookup_char": null,
+    "ids": null
+   }
+  ],
+  "meaning_vi": "Đạo của đất đền đáp người lương thiện.",
+  "meaning_en": "The way of the earth rewards the kind-hearted.",
+  "literal_en": "địa (earth) + đạo (way) + thù (to repay, to reward) + thiện (good, kind)",
+  "pronunciation": {
+   "dialect": "Hà Nội",
+   "respelling": "deeuh dow too tyen",
+   "syllables": [
+    {
+     "syllable": "Địa",
+     "respelling": "deeuh",
+     "tone": "nang",
+     "tone_icon": "↓•",
+     "tone_hint": "short and low, cut off sharply",
+     "notes": []
+    },
+    {
+     "syllable": "đạo",
+     "respelling": "dow",
+     "tone": "nang",
+     "tone_icon": "↓•",
+     "tone_hint": "short and low, cut off sharply",
+     "notes": []
+    },
+    {
+     "syllable": "thù",
+     "respelling": "too",
+     "tone": "huyen",
+     "tone_icon": "↘",
+     "tone_hint": "low and falling, relaxed, like a disappointed \"oh\"",
+     "notes": [
+      "t with a puff of air"
+     ]
+    },
+    {
+     "syllable": "thiện",
+     "respelling": "tyen",
+     "tone": "nang",
+     "tone_icon": "↓•",
+     "tone_hint": "short and low, cut off sharply",
+     "notes": [
+      "t with a puff of air"
+     ]
+    }
+   ]
+  },
+  "tourist_explanation": "A saying that goodness is repaid: the way of the earth rewards kind people. The syllable thù here means to repay or reward, and is unrelated to the Vietnamese word thù, enmity.",
+  "cultural_note": {
+   "en": "This is one of five sayings printed together under the heading 'Năm đạo thế gian' (five ways of the world); the first, 天道酬勤 (Thiên đạo thù cần, 'the way of heaven rewards diligence'), is a separate entry. The set 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 appears in modern Chinese popular writing, and its original source is not established here. In 酬 (thù) the meaning is 'to repay, to reward' (Thiều Chửu's dictionary also gives 'to offer wine'), a different word from the Vietnamese thù, 'enmity'. Source note: Chu Dịch, the Book of Changes (an ancient Chinese classic), line 'Địa thế khôn, quân tử dĩ hậu đức tải vật' (our English rendering: the earth's nature is to yield; the noble person bears all things with generous virtue). A 2018 article on the Chinese site Sohu, by a travel agency, says 地道酬善 'comes from' that line, which is the article's own attribution and is not verified here. A 2026 Sina News essay says that what the saying rewards is the generous virtue that embraces all things and a compassionate heart that turns toward goodness.",
+   "vi": "Đây là một trong năm câu in chung dưới đề mục “Năm đạo thế gian”; câu đầu, 天道酬勤 (Thiên đạo thù cần, “đạo trời đền đáp người chăm chỉ”), là một mục riêng. Bộ câu 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 xuất hiện trong các bài viết phổ thông tiếng Trung hiện đại, chưa xác định được nguồn gốc ban đầu. Chữ 酬 (thù) nghĩa là đền đáp, báo đáp, khác với từ “thù” trong tiếng Việt nghĩa là oán thù. Ghi chú nguồn: Chu Dịch (Kinh Dịch, một kinh điển cổ của Trung Quốc), câu “Địa thế khôn, quân tử dĩ hậu đức tải vật” (bản dịch của chúng tôi: đất có tính nhu thuận; người quân tử lấy đức dày mà chở vạn vật). Một bài năm 2018 của một công ty du lịch đăng trên trang Sohu (Trung Quốc) nói 地道酬善 “xuất phát từ” câu này; đó là cách gán của riêng bài báo, chưa được kiểm chứng ở đây. Một bài trên Sina News năm 2026 nói điều được đền đáp là đức rộng lượng bao dung muôn vật và tấm lòng thương người hướng thiện."
+  },
+  "topics": [
+   "ND"
+  ],
+  "appearances": [
+   {
+    "image": "1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "box": [
+     290,
+     402,
+     420,
+     62
+    ],
+    "kind": "catalog",
+    "page": "b2-04"
+   }
+  ],
+  "as_printed": {
+   "reading": "Địa đạo thù thiện",
+   "gloss_vi": "Đạo của đất đền đáp người lương thiện",
+   "english": "HOSTILE UNDEGROUND",
+   "english_pass_a": "HOSTILE UNDEGROUND",
+   "gloss_vi_pass_a": "Đạo của đất đền đáp người lương thiện"
+  },
+  "calligrapher_gloss": {
+   "vi": "Đạo của đất đền đáp người lương thiện",
+   "en": "HOSTILE UNDEGROUND"
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo của đất đền đáp người lương thiện (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "地道酬善，酬的是包容万物的宽厚之德，是心怀怜悯的向善之心。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "‘地道酬善’出自《周易》卦辞‘地势坤，君子以厚德载物’，寓意助人行善，逢凶化吉。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "地道酬善，酬的是包容万物的宽厚之德，是心怀怜悯的向善之心。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo của đất đền đáp người lương thiện"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/916C.json",
+    "quote": "2. đền đáp lại"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9053.json",
+    "quote": "(Danh) Cái lẽ nhất định ai cũng phải noi theo"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5730.json",
+    "quote": "1. đất"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5584.json",
+    "quote": "thiện, lành"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "‘地道酬善’出自《周易》卦辞‘地势坤，君子以厚德载物’，寓意助人行善，逢凶化吉。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "地道酬善，酬的是包容万物的宽厚之德，是心怀怜悯的向善之心。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "NĂM ĐẠO THẾ GIAN (printed section heading above the first line)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'HOSTILE UNDEGROUND' mistranslates 酬 (thù, to repay or reward; hvdic: đền đáp) as enmity; replaced by 'The way of the earth rewards the kind-hearted.' to match his printed Vietnamese gloss 'Đạo của đất đền đáp người lương thiện'.",
+   "needs family knowledge: please confirm the printed English 'HOSTILE UNDEGROUND' was meant as 'rewards' (thù 酬, đền đáp) and not 'enmity' (thù 仇).",
+   "origin of the five-dao set not established: only popular articles (Sohu 2018, Sina 2026) were found; they attribute individual lines to classics, which are not verified and are not stated as fact.",
+   "compound 地道酬善 not attested in hvdic (no matching entry) or English Wiktionary (no page); sense rests on the catalog gloss and two popular Chinese web articles.",
+   "needs family knowledge: any custom of giving or hanging this saying (who, when, where) is not sourced."
+  ],
+  "status": "needs-human",
+  "approval": null,
+  "say_en": "Kindness",
+  "say_en_vi": "CAI-nẹt",
+  "usage": {
+   "vi": "Câu nói rằng lòng lương thiện sẽ được đền đáp.",
+   "en": "Says that kindness will be repaid."
+  }
+ },
+ {
+  "id": "ND-03",
+  "reading": "Nhân đạo thù thành",
+  "characters": [
+   {
+    "char": "人",
+    "codepoint": "U+4EBA",
+    "script": "han",
+    "reading": "nhân",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "道",
+    "codepoint": "U+9053",
+    "script": "han",
+    "reading": "đạo",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "酬",
+    "codepoint": "U+916C",
+    "script": "han",
+    "reading": "thù",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "誠",
+    "codepoint": "U+8AA0",
+    "script": "han",
+    "reading": "thành",
+    "lookup_char": null,
+    "ids": null
+   }
+  ],
+  "meaning_vi": "Đạo làm người đền đáp người chân thành.",
+  "meaning_en": "The way of people rewards the sincere.",
+  "literal_en": "nhân (person) + đạo (way) + thù (to repay, to reward) + thành (sincere, honest)",
+  "pronunciation": {
+   "dialect": "Hà Nội",
+   "respelling": "nyuhn dow too taing",
+   "syllables": [
+    {
+     "syllable": "Nhân",
+     "respelling": "nyuhn",
+     "tone": "ngang",
+     "tone_icon": "→",
+     "tone_hint": "flat, steady, mid voice",
+     "notes": [
+      "ny as in \"canyon\""
+     ]
+    },
+    {
+     "syllable": "đạo",
+     "respelling": "dow",
+     "tone": "nang",
+     "tone_icon": "↓•",
+     "tone_hint": "short and low, cut off sharply",
+     "notes": []
+    },
+    {
+     "syllable": "thù",
+     "respelling": "too",
+     "tone": "huyen",
+     "tone_icon": "↘",
+     "tone_hint": "low and falling, relaxed, like a disappointed \"oh\"",
+     "notes": [
+      "t with a puff of air"
+     ]
+    },
+    {
+     "syllable": "thành",
+     "respelling": "taing",
+     "tone": "huyen",
+     "tone_icon": "↘",
+     "tone_hint": "low and falling, relaxed, like a disappointed \"oh\"",
+     "notes": [
+      "t with a puff of air"
+     ]
+    }
+   ]
+  },
+  "tourist_explanation": "A saying that sincerity is repaid: the way of people rewards the sincere. The syllable thù here means to repay or reward, and is unrelated to the Vietnamese word thù, enmity.",
+  "cultural_note": {
+   "en": "This is one of five sayings printed together under the heading 'Năm đạo thế gian' (five ways of the world); the first, 天道酬勤 (Thiên đạo thù cần, 'the way of heaven rewards diligence'), is a separate entry. The set 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 appears in modern Chinese popular writing, and its original source is not established here. In 酬 (thù) the meaning is 'to repay, to reward' (Thiều Chửu's dictionary also gives 'to offer wine'), a different word from the Vietnamese thù, 'enmity'. Source note: A 2018 article on the Chinese site Sohu, by a travel agency, says of it: 'be sincere; learn to be a person first, then learn to do the work'. A 2026 Sina News essay describes this sincerity as being the same inside and out, with words matching deeds.",
+   "vi": "Đây là một trong năm câu in chung dưới đề mục “Năm đạo thế gian”; câu đầu, 天道酬勤 (Thiên đạo thù cần, “đạo trời đền đáp người chăm chỉ”), là một mục riêng. Bộ câu 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 xuất hiện trong các bài viết phổ thông tiếng Trung hiện đại, chưa xác định được nguồn gốc ban đầu. Chữ 酬 (thù) nghĩa là đền đáp, báo đáp, khác với từ “thù” trong tiếng Việt nghĩa là oán thù. Ghi chú nguồn: Một bài năm 2018 của một công ty du lịch đăng trên trang Sohu (Trung Quốc) nói về câu này: “người phải chân thành; học làm người trước, rồi mới học làm việc”. Một bài trên Sina News năm 2026 mô tả sự chân thành này là trong ngoài như một, lời nói đi đôi với việc làm."
+  },
+  "topics": [
+   "ND"
+  ],
+  "appearances": [
+   {
+    "image": "1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "box": [
+     290,
+     580,
+     420,
+     58
+    ],
+    "kind": "catalog",
+    "page": "b2-04"
+   }
+  ],
+  "as_printed": {
+   "reading": "Nhân đạo thù thành",
+   "gloss_vi": "Đạo con người đền đáp người chân thành",
+   "english": "HUMANE ENEMY",
+   "english_pass_a": "HUMANE ENEMY",
+   "gloss_vi_pass_a": "Đạo con người đền đáp người chân thành"
+  },
+  "calligrapher_gloss": {
+   "vi": "Đạo con người đền đáp người chân thành",
+   "en": "HUMANE ENEMY"
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo con người đền đáp người chân thành (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "人道，酬的是表里如一的纯粹之本，是言行一致的立身之基，是坦荡无私的光明磊落；是不欺瞒、不虚伪、不做作的真诚。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "人要真诚,做事如做人,先学做人、后学做事。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "人道，酬的是表里如一的纯粹之本，是言行一致的立身之基，是坦荡无私的光明磊落；是不欺瞒、不虚伪、不做作的真诚。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo con người đền đáp người chân thành"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/916C.json",
+    "quote": "2. đền đáp lại"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9053.json",
+    "quote": "(Danh) Cái lẽ nhất định ai cũng phải noi theo"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/4EBA.json",
+    "quote": "người"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/8AA0.json",
+    "quote": "thật thà, thành thật"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "人要真诚,做事如做人,先学做人、后学做事。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "人道，酬的是表里如一的纯粹之本，是言行一致的立身之基，是坦荡无私的光明磊落；是不欺瞒、不虚伪、不做作的真诚。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "NĂM ĐẠO THẾ GIAN (printed section heading above the first line)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'HUMANE ENEMY' mistranslates 酬 (thù, to repay or reward; hvdic: đền đáp) as enmity; replaced by 'The way of people rewards the sincere.' to match his printed Vietnamese gloss 'Đạo con người đền đáp người chân thành'.",
+   "needs family knowledge: please confirm the printed English 'HUMANE ENEMY' was meant as 'rewards' (thù 酬, đền đáp) and not 'enmity' (thù 仇).",
+   "origin of the five-dao set not established: only popular articles (Sohu 2018, Sina 2026) were found; they attribute individual lines to classics, which are not verified and are not stated as fact.",
+   "compound 人道酬誠 not attested in hvdic (no matching entry) or English Wiktionary (no page); sense rests on the catalog gloss and two popular Chinese web articles.",
+   "needs family knowledge: any custom of giving or hanging this saying (who, when, where) is not sourced."
+  ],
+  "status": "needs-human",
+  "approval": null,
+  "say_en": "Sincerity",
+  "say_en_vi": "xin-XE-rơ-ti",
+  "usage": {
+   "vi": "Câu nói rằng sự chân thành sẽ được đền đáp.",
+   "en": "Says that sincerity will be repaid."
+  }
+ },
+ {
+  "id": "ND-04",
+  "reading": "Thương đạo thù tín",
+  "characters": [
+   {
+    "char": "商",
+    "codepoint": "U+5546",
+    "script": "han",
+    "reading": "thương",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "道",
+    "codepoint": "U+9053",
+    "script": "han",
+    "reading": "đạo",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "酬",
+    "codepoint": "U+916C",
+    "script": "han",
+    "reading": "thù",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "信",
+    "codepoint": "U+4FE1",
+    "script": "han",
+    "reading": "tín",
+    "lookup_char": null,
+    "ids": null
+   }
+  ],
+  "meaning_vi": "Đạo kinh doanh đền đáp người giữ chữ tín.",
+  "meaning_en": "The way of business rewards those who keep their word.",
+  "literal_en": "thương (trade, commerce) + đạo (way) + thù (to repay, to reward) + tín (trust, good faith)",
+  "pronunciation": {
+   "dialect": "Hà Nội",
+   "respelling": "toouhng dow too tin",
+   "syllables": [
+    {
+     "syllable": "Thương",
+     "respelling": "toouhng",
+     "tone": "ngang",
+     "tone_icon": "→",
+     "tone_hint": "flat, steady, mid voice",
+     "notes": [
+      "smile while saying the \"oo\", then glide to \"uh\"",
+      "t with a puff of air"
+     ]
+    },
+    {
+     "syllable": "đạo",
+     "respelling": "dow",
+     "tone": "nang",
+     "tone_icon": "↓•",
+     "tone_hint": "short and low, cut off sharply",
+     "notes": []
+    },
+    {
+     "syllable": "thù",
+     "respelling": "too",
+     "tone": "huyen",
+     "tone_icon": "↘",
+     "tone_hint": "low and falling, relaxed, like a disappointed \"oh\"",
+     "notes": [
+      "t with a puff of air"
+     ]
+    },
+    {
+     "syllable": "tín",
+     "respelling": "tin",
+     "tone": "sac",
+     "tone_icon": "↗",
+     "tone_hint": "rising, like a surprised \"what?\"",
+     "notes": [
+      "t without a puff of air"
+     ]
+    }
+   ]
+  },
+  "tourist_explanation": "A saying that trustworthiness in trade is repaid: the way of business rewards those who keep their word. The syllable thù here means to repay or reward, and is unrelated to the Vietnamese word thù, enmity.",
+  "cultural_note": {
+   "en": "This is one of five sayings printed together under the heading 'Năm đạo thế gian' (five ways of the world); the first, 天道酬勤 (Thiên đạo thù cần, 'the way of heaven rewards diligence'), is a separate entry. The set 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 appears in modern Chinese popular writing, and its original source is not established here. In 酬 (thù) the meaning is 'to repay, to reward' (Thiều Chửu's dictionary also gives 'to offer wine'), a different word from the Vietnamese thù, 'enmity'. Source note: A 2018 article on the Chinese site Sohu, by a travel agency, says the saying 'comes from' the Analects (Luận Ngữ, the sayings of Confucius), 'Dân vô tín bất lập' (our English rendering: a people without trust cannot stand); this is the article's own attribution and is not verified here. A 2026 Sina News essay says it rewards good faith as the foundation of trade and genuine goods at honest prices.",
+   "vi": "Đây là một trong năm câu in chung dưới đề mục “Năm đạo thế gian”; câu đầu, 天道酬勤 (Thiên đạo thù cần, “đạo trời đền đáp người chăm chỉ”), là một mục riêng. Bộ câu 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 xuất hiện trong các bài viết phổ thông tiếng Trung hiện đại, chưa xác định được nguồn gốc ban đầu. Chữ 酬 (thù) nghĩa là đền đáp, báo đáp, khác với từ “thù” trong tiếng Việt nghĩa là oán thù. Ghi chú nguồn: Một bài năm 2018 của một công ty du lịch đăng trên trang Sohu (Trung Quốc) nói câu này “xuất phát từ” Luận Ngữ (lời dạy của Khổng Tử), câu “Dân vô tín bất lập” (bản dịch của chúng tôi: dân không có lòng tin thì không đứng vững); đó là cách gán của riêng bài báo, chưa được kiểm chứng ở đây. Một bài trên Sina News năm 2026 nói câu này đền đáp lòng thành tín làm gốc và hàng thật giá thật."
+  },
+  "topics": [
+   "ND"
+  ],
+  "appearances": [
+   {
+    "image": "1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "box": [
+     290,
+     762,
+     420,
+     62
+    ],
+    "kind": "catalog",
+    "page": "b2-04"
+   }
+  ],
+  "as_printed": {
+   "reading": "Thương đạo thù tín",
+   "gloss_vi": "Đạo kinh doanh đền đáp người giữ chữ tín",
+   "english": "BUSINESS ETHICS ENMITY TRUST",
+   "english_pass_a": "BUSINESS ETHICS ENMITY TRUST",
+   "gloss_vi_pass_a": "Đạo kinh doanh đền đáp người giữ chữ tín"
+  },
+  "calligrapher_gloss": {
+   "vi": "Đạo kinh doanh đền đáp người giữ chữ tín",
+   "en": "BUSINESS ETHICS ENMITY TRUST"
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo kinh doanh đền đáp người giữ chữ tín (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "商道酬信，酬的是诚信为本，是货真价实。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "‘商道酬信’出自《论语》‘民无信不立’，反映诚信经商，无往不利。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "商道酬信，酬的是诚信为本，是货真价实。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo kinh doanh đền đáp người giữ chữ tín"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/916C.json",
+    "quote": "2. đền đáp lại"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9053.json",
+    "quote": "(Danh) Cái lẽ nhất định ai cũng phải noi theo"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5546.json",
+    "quote": "buôn bán"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/4FE1.json",
+    "quote": "2. lòng tin, đức tin"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "‘商道酬信’出自《论语》‘民无信不立’，反映诚信经商，无往不利。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "商道酬信，酬的是诚信为本，是货真价实。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "NĂM ĐẠO THẾ GIAN (printed section heading above the first line)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'BUSINESS ETHICS ENMITY TRUST' mistranslates 酬 (thù, to repay or reward; hvdic: đền đáp) as enmity; replaced by 'The way of business rewards those who keep their word.' to match his printed Vietnamese gloss 'Đạo kinh doanh đền đáp người giữ chữ tín'.",
+   "needs family knowledge: please confirm the printed English 'BUSINESS ETHICS ENMITY TRUST' was meant as 'rewards' (thù 酬, đền đáp) and not 'enmity' (thù 仇).",
+   "origin of the five-dao set not established: only popular articles (Sohu 2018, Sina 2026) were found; they attribute individual lines to classics, which are not verified and are not stated as fact.",
+   "compound 商道酬信 not attested in hvdic (no matching entry) or English Wiktionary (no page); sense rests on the catalog gloss and two popular Chinese web articles.",
+   "needs family knowledge: any custom of giving or hanging this saying (who, when, where) is not sourced."
+  ],
+  "status": "needs-human",
+  "approval": null,
+  "say_en": "Trust",
+  "say_en_vi": "TRẮT",
+  "usage": {
+   "vi": "Câu nói rằng chữ tín trong kinh doanh sẽ được đền đáp.",
+   "en": "Says that trustworthiness in business will be repaid."
+  }
+ },
+ {
+  "id": "ND-05",
+  "reading": "Nghiệp đạo thù tinh",
+  "characters": [
+   {
+    "char": "業",
+    "codepoint": "U+696D",
+    "script": "han",
+    "reading": "nghiệp",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "道",
+    "codepoint": "U+9053",
+    "script": "han",
+    "reading": "đạo",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "酬",
+    "codepoint": "U+916C",
+    "script": "han",
+    "reading": "thù",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "精",
+    "codepoint": "U+7CBE",
+    "script": "han",
+    "reading": "tinh",
+    "lookup_char": null,
+    "ids": null
+   }
+  ],
+  "meaning_vi": "Đạo nghề nghiệp đền đáp người tinh thông.",
+  "meaning_en": "The way of one's trade or profession rewards those who master it.",
+  "literal_en": "nghiệp (trade, profession) + đạo (way) + thù (to repay, to reward) + tinh (expert, masterly)",
+  "pronunciation": {
+   "dialect": "Hà Nội",
+   "respelling": "ngyep dow too ting",
+   "syllables": [
+    {
+     "syllable": "Nghiệp",
+     "respelling": "ngyep",
+     "tone": "nang",
+     "tone_icon": "↓•",
+     "tone_hint": "short and low, cut off sharply",
+     "notes": [
+      "ng as in \"sing\", but at the start",
+      "stop the last sound, don't pop it"
+     ]
+    },
+    {
+     "syllable": "đạo",
+     "respelling": "dow",
+     "tone": "nang",
+     "tone_icon": "↓•",
+     "tone_hint": "short and low, cut off sharply",
+     "notes": []
+    },
+    {
+     "syllable": "thù",
+     "respelling": "too",
+     "tone": "huyen",
+     "tone_icon": "↘",
+     "tone_hint": "low and falling, relaxed, like a disappointed \"oh\"",
+     "notes": [
+      "t with a puff of air"
+     ]
+    },
+    {
+     "syllable": "tinh",
+     "respelling": "ting",
+     "tone": "ngang",
+     "tone_icon": "→",
+     "tone_hint": "flat, steady, mid voice",
+     "notes": [
+      "t without a puff of air"
+     ]
+    }
+   ]
+  },
+  "tourist_explanation": "A saying that skill is repaid: the way of one's trade rewards those who master it. The syllable thù here means to repay or reward, and is unrelated to the Vietnamese word thù, enmity.",
+  "cultural_note": {
+   "en": "This is one of five sayings printed together under the heading 'Năm đạo thế gian' (five ways of the world); the first, 天道酬勤 (Thiên đạo thù cần, 'the way of heaven rewards diligence'), is a separate entry. The set 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 appears in modern Chinese popular writing, and its original source is not established here. In 酬 (thù) the meaning is 'to repay, to reward' (Thiều Chửu's dictionary also gives 'to offer wine'), a different word from the Vietnamese thù, 'enmity'. Source note: A 2018 article on the Chinese site Sohu, by a travel agency, says it is drawn from 'Tiến học giải' (our English title: Explaining the Advance in Learning), an essay by the Tang-dynasty writer Hàn Dũ, in the line '(our English rendering) work is perfected through diligence and ruined by play'; this is the article's own attribution and is not verified here. A 2026 Sina News essay explains it as striving for ever finer craft and deep focus on one trade.",
+   "vi": "Đây là một trong năm câu in chung dưới đề mục “Năm đạo thế gian”; câu đầu, 天道酬勤 (Thiên đạo thù cần, “đạo trời đền đáp người chăm chỉ”), là một mục riêng. Bộ câu 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 xuất hiện trong các bài viết phổ thông tiếng Trung hiện đại, chưa xác định được nguồn gốc ban đầu. Chữ 酬 (thù) nghĩa là đền đáp, báo đáp, khác với từ “thù” trong tiếng Việt nghĩa là oán thù. Ghi chú nguồn: Một bài năm 2018 của một công ty du lịch đăng trên trang Sohu (Trung Quốc) nói câu này lấy ý từ “Tiến học giải” (tên dịch của chúng tôi: bài giải thích về việc tiến bộ trong học tập) của nhà văn đời Đường Hàn Dũ, ở câu “nghiệp tinh ư cần, hoang ư hi” (bản dịch của chúng tôi: nghề giỏi nhờ chăm chỉ, hỏng vì ham chơi); đó là cách gán của riêng bài báo, chưa được kiểm chứng ở đây. Một bài trên Sina News năm 2026 giải thích câu này là chí theo đuổi sự tinh xảo và sự chuyên tâm sâu vào một nghề."
+  },
+  "topics": [
+   "ND"
+  ],
+  "appearances": [
+   {
+    "image": "1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "box": [
+     290,
+     960,
+     420,
+     74
+    ],
+    "kind": "catalog",
+    "page": "b2-04"
+   }
+  ],
+  "as_printed": {
+   "reading": "Nghiệp đạo thù tinh",
+   "gloss_vi": "Đạo nghề nghiệp đền đáp người tinh thông",
+   "english": "KARMA ENEMY",
+   "english_pass_a": "KARMA ENEMY",
+   "gloss_vi_pass_a": "Đạo nghề nghiệp đền đáp người tinh thông"
+  },
+  "calligrapher_gloss": {
+   "vi": "Đạo nghề nghiệp đền đáp người tinh thông",
+   "en": "KARMA ENEMY"
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo nghề nghiệp đền đáp người tinh thông (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "业道酬精，酬的是精益求精的匠心之志，是深耕一行的专注之心。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "‘业道酬精’典出韩愈《进学解》‘业精于勤，荒于嬉’。揭示勤学苦练、术业精进。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "业道酬精，酬的是精益求精的匠心之志，是深耕一行的专注之心。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo nghề nghiệp đền đáp người tinh thông"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/916C.json",
+    "quote": "2. đền đáp lại"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9053.json",
+    "quote": "(Danh) Cái lẽ nhất định ai cũng phải noi theo"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/696D.json",
+    "quote": "nghề nghiệp, sự nghiệp"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/7CBE.json",
+    "quote": "(Động) Thông thạo, biết rành"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "‘业道酬精’典出韩愈《进学解》‘业精于勤，荒于嬉’。揭示勤学苦练、术业精进。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "业道酬精，酬的是精益求精的匠心之志，是深耕一行的专注之心。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "NĂM ĐẠO THẾ GIAN (printed section heading above the first line)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'KARMA ENEMY' mistranslates 酬 (thù, to repay or reward; hvdic: đền đáp) as enmity; replaced by 'The way of one's trade or profession rewards those who master it.' to match his printed Vietnamese gloss 'Đạo nghề nghiệp đền đáp người tinh thông'.",
+   "needs family knowledge: please confirm the printed English 'KARMA ENEMY' was meant as 'rewards' (thù 酬, đền đáp) and not 'enmity' (thù 仇).",
+   "origin of the five-dao set not established: only popular articles (Sohu 2018, Sina 2026) were found; they attribute individual lines to classics, which are not verified and are not stated as fact.",
+   "compound 業道酬精 not attested in hvdic (no matching entry) or English Wiktionary (no page); sense rests on the catalog gloss and two popular Chinese web articles.",
+   "needs family knowledge: any custom of giving or hanging this saying (who, when, where) is not sourced."
+  ],
+  "status": "needs-human",
+  "approval": null,
+  "say_en": "Mastery",
+  "say_en_vi": "MÉT-xơ-tơ-ri",
+  "usage": {
+   "vi": "Câu nói rằng sự tinh thông nghề nghiệp sẽ được đền đáp.",
+   "en": "Says that mastery of one's trade will be repaid."
+  }
+ },
+ {
+  "id": "TN-19",
+  "reading": "Trừng tâm tĩnh khí",
+  "characters": [
+   {
+    "char": "澄",
+    "codepoint": "U+6F84",
+    "script": "han",
+    "reading": "trừng",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "心",
+    "codepoint": "U+5FC3",
+    "script": "han",
+    "reading": "tâm",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "静",
+    "codepoint": "U+9759",
+    "script": "han",
+    "reading": "tĩnh",
+    "lookup_char": "靜",
+    "ids": null
+   },
+   {
+    "char": "氣",
+    "codepoint": "U+6C23",
+    "script": "han",
+    "reading": "khí",
+    "lookup_char": null,
+    "ids": null
+   }
+  ],
+  "meaning_vi": "Tâm trong sáng, tinh thần bình an.",
+  "meaning_en": "A clear mind and a peaceful spirit.",
+  "literal_en": "trừng (clear, to settle) + tâm (mind, heart) + tĩnh (still, quiet) + khí (spirit, breath)",
+  "pronunciation": {
+   "dialect": "Hà Nội",
+   "respelling": "choong tuhm ting khee",
+   "syllables": [
+    {
+     "syllable": "Trừng",
+     "respelling": "choong",
+     "tone": "huyen",
+     "tone_icon": "↘",
+     "tone_hint": "low and falling, relaxed, like a disappointed \"oh\"",
+     "notes": [
+      "smile while saying the \"oo\""
+     ]
+    },
+    {
+     "syllable": "tâm",
+     "respelling": "tuhm",
+     "tone": "ngang",
+     "tone_icon": "→",
+     "tone_hint": "flat, steady, mid voice",
+     "notes": [
+      "t without a puff of air"
+     ]
+    },
+    {
+     "syllable": "tĩnh",
+     "respelling": "ting",
+     "tone": "nga",
+     "tone_icon": "↗ˀ",
+     "tone_hint": "rising with a catch in the throat",
+     "notes": [
+      "t without a puff of air"
+     ]
+    },
+    {
+     "syllable": "khí",
+     "respelling": "khee",
+     "tone": "sac",
+     "tone_icon": "↗",
+     "tone_hint": "rising, like a surprised \"what?\"",
+     "notes": [
+      "kh like the \"ch\" in Scottish \"loch\""
+     ]
+    }
+   ]
+  },
+  "tourist_explanation": "A clear mind and a peaceful spirit. The first two characters, 澄心, make a word meaning a settled, quiet mind; the last two add stillness and spirit.",
+  "cultural_note": {
+   "en": "The first two characters, 澄心 (trừng tâm), are a word in the Nguyễn Quốc Hùng dictionary (\"a heart and mind that are quiet and pure\") and in English Wiktionary (\"to have peace of mind; to meditate\"). Thiều Chửu's dictionary gives one sense of tĩnh (靜) as \"yên tĩnh, không có tiếng động\" (quiet, without any noise). The character tĩnh is printed in the form 静; the dictionary lists 静 as the same as the traditional form 靜. All four characters are Hán (Sino-Vietnamese). On the catalog page this line is printed together with 百忍萬事成, 家和萬事興 and 心静事成.",
+   "vi": "Hai chữ đầu 澄心 (trừng tâm) là một từ trong từ điển Nguyễn Quốc Hùng (\"lòng dạ yên lắng trong sạch\") và trong Wiktionary tiếng Anh (\"to have peace of mind; to meditate\", tức có tâm bình an; thiền định). Từ điển Thiều Chửu ghi một nghĩa của tĩnh (靜) là \"yên tĩnh, không có tiếng động\". Chữ tĩnh in dạng 静; từ điển ghi 静 là chữ \"cũng như\" dạng phồn thể 靜. Cả bốn chữ đều là chữ Hán (âm Hán Việt). Trên trang danh mục, dòng này in cùng với 百忍萬事成, 家和萬事興 và 心静事成."
+  },
+  "topics": [
+   "TN"
+  ],
+  "appearances": [
+   {
+    "image": "1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "box": [
+     300,
+     606,
+     340,
+     82
+    ],
+    "kind": "catalog",
+    "page": "b2-05"
+   }
+  ],
+  "as_printed": {
+   "reading": "Trừng tâm tĩnh khí",
+   "gloss_vi": "Tâm trong sáng tinh thần bình an",
+   "english": "CLIEAR MIND PEACEFUL SPIRY",
+   "english_pass_a": "CLIEAR MIND PEACEFUL SPIRY",
+   "gloss_vi_pass_a": "Tâm trong sáng tinh thần bình an"
+  },
+  "calligrapher_gloss": {
+   "vi": "Tâm trong sáng tinh thần bình an",
+   "en": "CLIEAR MIND PEACEFUL SPIRY"
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6F84-5FC3.json",
+    "quote": "Lòng dạ yên lắng trong sạch."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "quote": "Tâm trong sáng tinh thần bình an (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# {{lb|zh|literary}} to have [[peace]] of [[mind]]; to [[meditate]]"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "quote": "CLIEAR MIND PEACEFUL SPIRY (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6F84.json",
+    "quote": "2. (Tính) Trong sáng."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6F84.json",
+    "quote": "5. (Động) Yên định."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FC3.json",
+    "quote": "2. (Danh) Tư tưởng, ý niệm, cảm tình, lòng dạ."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/975C.json",
+    "quote": "② Yên tĩnh, không có tiếng động."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9759.json",
+    "quote": "§ Cũng như “tĩnh” 靜."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6C23.json",
+    "quote": "5. (Danh) Trạng thái tinh thần, tình tự."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/6C23.json",
+    "quote": "khí (gas; air; spirit)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6F84-5FC3.json",
+    "quote": "Lòng dạ yên lắng trong sạch."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# {{lb|zh|literary}} to have [[peace]] of [[mind]]; to [[meditate]]"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/975C.json",
+    "quote": "② Yên tĩnh, không có tiếng động."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9759.json",
+    "quote": "§ Cũng như “tĩnh” 靜."
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "quote": "(printed page: the four lines 百忍萬事成, 家和萬事興, 澄心靜氣, 心靜事成)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "family sense: the four-character phrase 澄心靜氣 / 澄心静氣 is not attested in hvdic (no matching entry), English Wiktionary (no page), zh.wiktionary (澄心 and 靜氣 have no Chinese definition) or the Chinese-language web search, and 靜氣 / 静气 has no entry in hvdic or English Wiktionary; the sense rests on 澄心 (hvdic, English Wiktionary), the characters, and the printed gloss and English. No origin is claimed.",
+   "Printed English \"CLIEAR MIND PEACEFUL SPIRY\" has typos; meaning_en reads \"A clear mind and a peaceful spirit.\" (CLIEAR corrected to CLEAR, SPIRY to SPIRIT; 'and' and 'a' added).",
+   "The character 静 is printed in the variant form (U+9759); hvdic gives it as the same as 靜 (U+975C) and the Nôm Preservation Foundation lookup lists the same reading tĩnh for both. Word lookups were made with both forms.",
+   "needs family knowledge: is 澄心靜氣 a phrase he knows from a particular source, and on what occasions is it asked for?"
+  ],
+  "status": "needs-human",
+  "approval": null,
+  "resolution": "Printed form is 静 U+9759 (single ⺈ shape on top of the right component, no separate 爫 dots), identical to the approved DT-24 and visible in two lines of this page. Pass A normalised it to 靜 U+975C; pass B read 静. Glyph compared side by side with DT-24's crop. Stored as printed with lookup_char 靜 (3 sources: hvdic, vnpf, wiktionary; 静 itself: hvdic, vnpf).",
+  "say_en": "Calm mind",
+  "say_en_vi": "CAM MAI",
+  "usage": {
+   "vi": "Tâm trong sáng, tinh thần bình an.",
+   "en": "A clear mind and a peaceful spirit."
+  }
+ },
+ {
+  "id": "TN-20",
+  "reading": "Tâm tĩnh sự thành",
+  "characters": [
+   {
+    "char": "心",
+    "codepoint": "U+5FC3",
+    "script": "han",
+    "reading": "tâm",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "静",
+    "codepoint": "U+9759",
+    "script": "han",
+    "reading": "tĩnh",
+    "lookup_char": "靜",
+    "ids": null
+   },
+   {
+    "char": "事",
+    "codepoint": "U+4E8B",
+    "script": "han",
+    "reading": "sự",
+    "lookup_char": null,
+    "ids": null
+   },
+   {
+    "char": "成",
+    "codepoint": "U+6210",
+    "script": "han",
+    "reading": "thành",
+    "lookup_char": null,
+    "ids": null
+   }
+  ],
+  "meaning_vi": "Tâm bình tĩnh thì mọi việc sẽ thành công.",
+  "meaning_en": "With a calm mind, everything will succeed.",
+  "literal_en": "tâm (mind, heart) + tĩnh (still, calm) + sự (matter, affair) + thành (to be accomplished)",
+  "pronunciation": {
+   "dialect": "Hà Nội",
+   "respelling": "tuhm ting soo taing",
+   "syllables": [
+    {
+     "syllable": "Tâm",
+     "respelling": "tuhm",
+     "tone": "ngang",
+     "tone_icon": "→",
+     "tone_hint": "flat, steady, mid voice",
+     "notes": [
+      "t without a puff of air"
+     ]
+    },
+    {
+     "syllable": "tĩnh",
+     "respelling": "ting",
+     "tone": "nga",
+     "tone_icon": "↗ˀ",
+     "tone_hint": "rising with a catch in the throat",
+     "notes": [
+      "t without a puff of air"
+     ]
+    },
+    {
+     "syllable": "sự",
+     "respelling": "soo",
+     "tone": "nang",
+     "tone_icon": "↓•",
+     "tone_hint": "short and low, cut off sharply",
+     "notes": [
+      "smile while saying the \"oo\""
+     ]
+    },
+    {
+     "syllable": "thành",
+     "respelling": "taing",
+     "tone": "huyen",
+     "tone_icon": "↘",
+     "tone_hint": "low and falling, relaxed, like a disappointed \"oh\"",
+     "notes": [
+      "t with a puff of air"
+     ]
+    }
+   ]
+  },
+  "tourist_explanation": "A saying that when the mind is calm, everything succeeds. In the four characters, 心 is the mind, 靜 is stillness, 事 is a matter or affair, and 成 means accomplished.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary gives one sense of tĩnh (靜) as \"yên tĩnh, không có tiếng động\" (quiet, without any noise). The character tĩnh is printed in the form 静; the dictionary lists 静 as the same as the traditional form 靜. English Wiktionary gives 靜心 (tĩnh tâm, the same two characters in reverse order) as \"to have peace of mind; to meditate\". All four characters are Hán (Sino-Vietnamese). On the catalog page this line is printed together with 百忍萬事成, 家和萬事興 and 澄心靜氣.",
+   "vi": "Từ điển Thiều Chửu ghi một nghĩa của tĩnh (靜) là \"yên tĩnh, không có tiếng động\". Chữ tĩnh in dạng 静; từ điển ghi 静 là chữ \"cũng như\" dạng phồn thể 靜. Wiktionary tiếng Anh giải 靜心 (tĩnh tâm, cũng hai chữ ấy nhưng đảo thứ tự) là \"to have peace of mind; to meditate\" (có tâm bình an; thiền định). Cả bốn chữ đều là chữ Hán (âm Hán Việt). Trên trang danh mục, dòng này in cùng với 百忍萬事成, 家和萬事興 và 澄心靜氣."
+  },
+  "topics": [
+   "TN"
+  ],
+  "appearances": [
+   {
+    "image": "1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "box": [
+     300,
+     846,
+     360,
+     98
+    ],
+    "kind": "catalog",
+    "page": "b2-05"
+   }
+  ],
+  "as_printed": {
+   "reading": "Tâm tĩnh sự thành",
+   "gloss_vi": "Tâm bình tĩnh thì mọi việc sẽ thành công",
+   "english": "WITH A CALM MIND, EVETHING WILL SUCCEED",
+   "english_pass_a": "WITH A CALM MIND, EVETHING WILL SUCCEED",
+   "gloss_vi_pass_a": "Tâm bình tĩnh thì mọi việc sẽ thành công"
+  },
+  "calligrapher_gloss": {
+   "vi": "Tâm bình tĩnh thì mọi việc sẽ thành công",
+   "en": "WITH A CALM MIND, EVETHING WILL SUCCEED"
+  },
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "quote": "Tâm bình tĩnh thì mọi việc sẽ thành công (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "quote": "WITH A CALM MIND, EVETHING WILL SUCCEED (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FC3.json",
+    "quote": "2. (Danh) Tư tưởng, ý niệm, cảm tình, lòng dạ."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/975C.json",
+    "quote": "② Yên tĩnh, không có tiếng động."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9759.json",
+    "quote": "§ Cũng như “tĩnh” 靜."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/4E8B.json",
+    "quote": "1. (Danh) Việc, công việc, chức vụ."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6210.json",
+    "quote": "① Nên, thành tựu, phàm làm công việc gì đến lúc xong đều gọi là thành."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/975C.json",
+    "quote": "② Yên tĩnh, không có tiếng động."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9759.json",
+    "quote": "§ Cũng như “tĩnh” 靜."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# to have [[peace]] of [[mind]]; to [[meditate]]"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "quote": "(printed page: the four lines 百忍萬事成, 家和萬事興, 澄心靜氣, 心靜事成)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "family sense: compound 心靜事成 / 心静事成 not attested in hvdic (no matching entry for either form, nor for 事成 or 靜心), English Wiktionary (no page for the phrase or for 事成; 靜心 exists), zh.wiktionary (no page) or the Chinese-language web search; the sense rests on the characters and his printed gloss and English. No origin is claimed.",
+   "Printed English \"WITH A CALM MIND, EVETHING WILL SUCCEED\" has a typo; meaning_en reads \"With a calm mind, everything will succeed.\" (EVETHING corrected to EVERYTHING).",
+   "The character 靜 is printed in the variant form 静 (U+9759); hvdic gives it as the same as 靜 (U+975C). Word lookups were made with both forms.",
+   "needs family knowledge: is 心靜事成 a phrase he knows from a particular source, and on what occasions is it asked for?"
+  ],
+  "status": "needs-human",
+  "approval": null,
+  "resolution": "Printed form is 静 U+9759 (single ⺈ shape on top of the right component, no separate 爫 dots), identical to the approved DT-24 and visible in two lines of this page. Pass A normalised it to 靜 U+975C; pass B read 静. Glyph compared side by side with DT-24's crop. Stored as printed with lookup_char 靜 (3 sources: hvdic, vnpf, wiktionary; 静 itself: hvdic, vnpf).",
+  "say_en": "Calm mind, success",
+  "say_en_vi": "CAM MAI xặc-XÉT",
+  "usage": {
+   "vi": "Giữ lòng bình tĩnh thì mọi việc dễ thành công.",
+   "en": "A calm mind brings success in everything."
+  }
+ }
+]

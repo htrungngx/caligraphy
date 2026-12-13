@@ -98,7 +98,7 @@ describe.skipIf(!built)(SKIP_MSG, () => {
       expect(sw()).toContain('You are offline');
     });
 
-    it('never stores a whole word list of ink at once (215 words, hundreds of files)', () => {
+    it('never stores a whole word list of ink at once (hundreds of words, hundreds of files)', () => {
       const limit = Number(/const MAX_INK_PER_PAGE = (\d+)/.exec(sw())?.[1]);
       const inkOn = (rel: string) => new Set(read(rel).match(/\/generated\/[^"'\s)>,]+/g) ?? []).size;
       expect(inkOn('vi/index.html')).toBeLessThanOrEqual(limit);

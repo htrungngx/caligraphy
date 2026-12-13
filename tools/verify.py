@@ -13,7 +13,7 @@ import vnphon  # noqa: E402
 REF = os.path.join(ROOT, "reference")
 STATUSES = {"drafted", "verified", "needs-human", "approved"}
 SCRIPTS = {"han", "nom"}
-TOPICS = {"DT", "A", "B", "C", "D", "E", "TN", "BR"}
+TOPICS = {"DT", "A", "B", "C", "D", "E", "TN", "BR", "ND"}
 REQUIRED = ["id", "characters", "reading", "meaning_vi", "meaning_en", "literal_en", "pronunciation",
             "tourist_explanation", "cultural_note", "topics", "appearances", "as_printed", "evidence",
             "confidence", "flags", "status"]
@@ -95,7 +95,7 @@ def check_schema(e):
     errs = [f"missing field {k}" for k in REQUIRED if k not in e]
     if errs:
         return errs
-    if not re.fullmatch(r"(DT|A|B|C|D|E|TN)-\d{2}|BR-\d{2}-\d{2}", e["id"]):
+    if not re.fullmatch(r"(DT|A|B|C|D|E|TN|ND)-\d{2}|BR-\d{2}-\d{2}", e["id"]):
         errs.append(f"bad id {e['id']}")
     if e["status"] not in STATUSES:
         errs.append(f"bad status {e['status']}")

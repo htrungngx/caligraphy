@@ -1,0 +1,33 @@
+{
+ "id": "TN-21",
+ "chars": [
+  {
+   "order": 1,
+   "char": "福",
+   "codepoint": "U+798F",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  },
+  {
+   "order": 2,
+   "char": "滿",
+   "codepoint": "U+6EFF",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "traditional form printed (not simplified 满)"
+  },
+  {
+   "order": 3,
+   "char": "堂",
+   "codepoint": "U+5802",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "sonnet",
+ "images": [
+  "1797129994725_4177010543789007041_4177010543789007041_e80b0bc6327269701131f36b07087a63.jpg"
+ ]
+}

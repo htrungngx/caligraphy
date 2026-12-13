@@ -1,0 +1,270 @@
+{
+ "page_id": "b2-04",
+ "pass": "A",
+ "images_used": [
+  "1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg"
+ ],
+ "section_heading": "NĂM ĐẠO THẾ GIAN",
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Thiên đạo thù cần",
+   "gloss_vi": "Đạo trời đền đáp người cần cù chăm chỉ",
+   "english_printed": "NATURE HATES THE NEEDY",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "天",
+     "codepoint": "U+5929",
+     "components": "⿱一大",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "道",
+     "codepoint": "U+9053",
+     "components": "⿺辶首",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "酬",
+     "codepoint": "U+916C",
+     "components": "⿰酉州",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "勤",
+     "codepoint": "U+52E4",
+     "components": "⿰堇力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    325,
+    228,
+    285,
+    60
+   ],
+   "notes": "Four characters read left to right; order matches the quốc ngữ syllable by syllable."
+  },
+  {
+   "number": 2,
+   "reading": "Địa đạo thù thiện",
+   "gloss_vi": "Đạo của đất đền đáp người lương thiện",
+   "english_printed": "HOSTILE UNDEGROUND",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "地",
+     "codepoint": "U+5730",
+     "components": "⿰土也",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "道",
+     "codepoint": "U+9053",
+     "components": "⿺辶首",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "酬",
+     "codepoint": "U+916C",
+     "components": "⿰酉州",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "善",
+     "codepoint": "U+5584",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    328,
+    412,
+    290,
+    60
+   ],
+   "notes": "Four characters read left to right; order matches the quốc ngữ syllable by syllable."
+  },
+  {
+   "number": 3,
+   "reading": "Nhân đạo thù thành",
+   "gloss_vi": "Đạo con người đền đáp người chân thành",
+   "english_printed": "HUMANE ENEMY",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "人",
+     "codepoint": "U+4EBA",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "道",
+     "codepoint": "U+9053",
+     "components": "⿺辶首",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "酬",
+     "codepoint": "U+916C",
+     "components": "⿰酉州",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "誠",
+     "codepoint": "U+8AA0",
+     "components": "⿰言成",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    330,
+    585,
+    295,
+    60
+   ],
+   "notes": "Four characters read left to right; order matches the quốc ngữ syllable by syllable."
+  },
+  {
+   "number": 4,
+   "reading": "Thương đạo thù tín",
+   "gloss_vi": "Đạo kinh doanh đền đáp người giữ chữ tín",
+   "english_printed": "BUSINESS ETHICS ENMITY TRUST",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "商",
+     "codepoint": "U+5546",
+     "components": "⿱⿱亠冂⿱⿰丷丷口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "道",
+     "codepoint": "U+9053",
+     "components": "⿺辶首",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "酬",
+     "codepoint": "U+916C",
+     "components": "⿰酉州",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "信",
+     "codepoint": "U+4FE1",
+     "components": "⿰亻言",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    340,
+    765,
+    290,
+    65
+   ],
+   "notes": "Four characters read left to right; order matches the quốc ngữ syllable by syllable."
+  },
+  {
+   "number": 5,
+   "reading": "Nghiệp đạo thù tinh",
+   "gloss_vi": "Đạo nghề nghiệp đền đáp người tinh thông",
+   "english_printed": "KARMA ENEMY",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "業",
+     "codepoint": "U+696D",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "道",
+     "codepoint": "U+9053",
+     "components": "⿺辶首",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "酬",
+     "codepoint": "U+916C",
+     "components": "⿰酉州",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "精",
+     "codepoint": "U+7CBE",
+     "components": "⿰米青",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    335,
+    950,
+    300,
+    65
+   ],
+   "notes": "Four characters read left to right; order matches the quốc ngữ syllable by syllable."
+  }
+ ]
+}

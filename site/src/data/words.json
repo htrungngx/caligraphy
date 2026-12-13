@@ -8412,6 +8412,470 @@
     "inkRatio": 1.13
   },
   {
+    "id": "TN-19",
+    "section": "TN",
+    "reading": "Trừng tâm tĩnh khí",
+    "chars": [
+      {
+        "char": "澄",
+        "script": "han"
+      },
+      {
+        "char": "心",
+        "script": "han"
+      },
+      {
+        "char": "静",
+        "script": "han"
+      },
+      {
+        "char": "氣",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tâm trong sáng, tinh thần bình an.",
+      "en": "A clear mind and a peaceful spirit."
+    },
+    "usage": {
+      "vi": "Tâm trong sáng, tinh thần bình an.",
+      "en": "A clear mind and a peaceful spirit."
+    },
+    "say": {
+      "respelling": "choong tuhm ting khee",
+      "tones": [
+        {
+          "syllable": "Trừng",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "tâm",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "tĩnh",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "khí",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Calm mind",
+      "vi": "CAM MAI"
+    },
+    "ink": "TN-19",
+    "inkRatio": 3.83
+  },
+  {
+    "id": "TN-20",
+    "section": "TN",
+    "reading": "Tâm tĩnh sự thành",
+    "chars": [
+      {
+        "char": "心",
+        "script": "han"
+      },
+      {
+        "char": "静",
+        "script": "han"
+      },
+      {
+        "char": "事",
+        "script": "han"
+      },
+      {
+        "char": "成",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tâm bình tĩnh thì mọi việc sẽ thành công.",
+      "en": "With a calm mind, everything will succeed."
+    },
+    "usage": {
+      "vi": "Giữ lòng bình tĩnh thì mọi việc dễ thành công.",
+      "en": "A calm mind brings success in everything."
+    },
+    "say": {
+      "respelling": "tuhm ting soo taing",
+      "tones": [
+        {
+          "syllable": "Tâm",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "tĩnh",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "sự",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "thành",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Calm mind, success",
+      "vi": "CAM MAI xặc-XÉT"
+    },
+    "ink": "TN-20",
+    "inkRatio": 3.27
+  },
+  {
+    "id": "TN-21",
+    "section": "TN",
+    "reading": "Phúc mãn đường",
+    "chars": [
+      {
+        "char": "福",
+        "script": "han"
+      },
+      {
+        "char": "滿",
+        "script": "han"
+      },
+      {
+        "char": "堂",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Phúc lành, hạnh phúc đầy nhà.",
+      "en": "Happiness filling the home."
+    },
+    "usage": {
+      "vi": "Phúc lành, hạnh phúc đầy nhà.",
+      "en": "Happiness filling the home."
+    },
+    "say": {
+      "respelling": "fook mahn doouhng",
+      "tones": [
+        {
+          "syllable": "Phúc",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "mãn",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "đường",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Happy home",
+      "vi": "HÉP-pi HÔM"
+    },
+    "ink": "TN-21",
+    "inkRatio": 3.358
+  },
+  {
+    "id": "TN-22",
+    "section": "TN",
+    "reading": "Ngã ái ngã gia nhân",
+    "chars": [
+      {
+        "char": "我",
+        "script": "han"
+      },
+      {
+        "char": "愛",
+        "script": "han"
+      },
+      {
+        "char": "我",
+        "script": "han"
+      },
+      {
+        "char": "家",
+        "script": "han"
+      },
+      {
+        "char": "人",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Tôi yêu gia đình.",
+      "en": "I love my family."
+    },
+    "usage": {
+      "vi": "Câu nói tình yêu dành cho gia đình mình, viết ngắn gọn bằng năm chữ.",
+      "en": "Says \"I love my family\" in five characters."
+    },
+    "say": {
+      "respelling": "ngah ai ngah zah nyuhn",
+      "tones": [
+        {
+          "syllable": "Ngã",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "ái",
+          "hint": "rising, like a surprised \"what?\""
+        },
+        {
+          "syllable": "ngã",
+          "hint": "rising with a catch in the throat"
+        },
+        {
+          "syllable": "gia",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "nhân",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Love family",
+      "vi": "LẮP PHEM-mơ-li"
+    },
+    "ink": "TN-22",
+    "inkRatio": 4.446
+  },
+  {
+    "id": "ND-02",
+    "section": "ND",
+    "reading": "Địa đạo thù thiện",
+    "chars": [
+      {
+        "char": "地",
+        "script": "han"
+      },
+      {
+        "char": "道",
+        "script": "han"
+      },
+      {
+        "char": "酬",
+        "script": "han"
+      },
+      {
+        "char": "善",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Đạo của đất đền đáp người lương thiện.",
+      "en": "The way of the earth rewards the kind-hearted."
+    },
+    "usage": {
+      "vi": "Câu nói rằng lòng lương thiện sẽ được đền đáp.",
+      "en": "Says that kindness will be repaid."
+    },
+    "say": {
+      "respelling": "deeuh dow too tyen",
+      "tones": [
+        {
+          "syllable": "Địa",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "đạo",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "thù",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "thiện",
+          "hint": "short and low, cut off sharply"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Kindness",
+      "vi": "CAI-nẹt"
+    },
+    "ink": "ND-02",
+    "inkRatio": 4.393
+  },
+  {
+    "id": "ND-03",
+    "section": "ND",
+    "reading": "Nhân đạo thù thành",
+    "chars": [
+      {
+        "char": "人",
+        "script": "han"
+      },
+      {
+        "char": "道",
+        "script": "han"
+      },
+      {
+        "char": "酬",
+        "script": "han"
+      },
+      {
+        "char": "誠",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Đạo làm người đền đáp người chân thành.",
+      "en": "The way of people rewards the sincere."
+    },
+    "usage": {
+      "vi": "Câu nói rằng sự chân thành sẽ được đền đáp.",
+      "en": "Says that sincerity will be repaid."
+    },
+    "say": {
+      "respelling": "nyuhn dow too taing",
+      "tones": [
+        {
+          "syllable": "Nhân",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "đạo",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "thù",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "thành",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Sincerity",
+      "vi": "xin-XE-rơ-ti"
+    },
+    "ink": "ND-03",
+    "inkRatio": 4.945
+  },
+  {
+    "id": "ND-04",
+    "section": "ND",
+    "reading": "Thương đạo thù tín",
+    "chars": [
+      {
+        "char": "商",
+        "script": "han"
+      },
+      {
+        "char": "道",
+        "script": "han"
+      },
+      {
+        "char": "酬",
+        "script": "han"
+      },
+      {
+        "char": "信",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Đạo kinh doanh đền đáp người giữ chữ tín.",
+      "en": "The way of business rewards those who keep their word."
+    },
+    "usage": {
+      "vi": "Câu nói rằng chữ tín trong kinh doanh sẽ được đền đáp.",
+      "en": "Says that trustworthiness in business will be repaid."
+    },
+    "say": {
+      "respelling": "toouhng dow too tin",
+      "tones": [
+        {
+          "syllable": "Thương",
+          "hint": "flat, steady, mid voice"
+        },
+        {
+          "syllable": "đạo",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "thù",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "tín",
+          "hint": "rising, like a surprised \"what?\""
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Trust",
+      "vi": "TRẮT"
+    },
+    "ink": "ND-04",
+    "inkRatio": 4.486
+  },
+  {
+    "id": "ND-05",
+    "section": "ND",
+    "reading": "Nghiệp đạo thù tinh",
+    "chars": [
+      {
+        "char": "業",
+        "script": "han"
+      },
+      {
+        "char": "道",
+        "script": "han"
+      },
+      {
+        "char": "酬",
+        "script": "han"
+      },
+      {
+        "char": "精",
+        "script": "han"
+      }
+    ],
+    "meaning": {
+      "vi": "Đạo nghề nghiệp đền đáp người tinh thông.",
+      "en": "The way of one's trade or profession rewards those who master it."
+    },
+    "usage": {
+      "vi": "Câu nói rằng sự tinh thông nghề nghiệp sẽ được đền đáp.",
+      "en": "Says that mastery of one's trade will be repaid."
+    },
+    "say": {
+      "respelling": "ngyep dow too ting",
+      "tones": [
+        {
+          "syllable": "Nghiệp",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "đạo",
+          "hint": "short and low, cut off sharply"
+        },
+        {
+          "syllable": "thù",
+          "hint": "low and falling, relaxed, like a disappointed \"oh\""
+        },
+        {
+          "syllable": "tinh",
+          "hint": "flat, steady, mid voice"
+        }
+      ]
+    },
+    "sayEn": {
+      "word": "Mastery",
+      "vi": "MÉT-xơ-tơ-ri"
+    },
+    "ink": "ND-05",
+    "inkRatio": 3.988
+  },
+  {
     "id": "BR-01-03",
     "section": "BR",
     "reading": "Thủ khoa",

@@ -1,0 +1,128 @@
+{
+ "page_id": "b2-05",
+ "pass": "B",
+ "images_used": [],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 19,
+   "reading": "Trừng tâm tĩnh khí",
+   "gloss_vi": "Tâm trong sáng tinh thần bình an",
+   "english_printed": "CLIEAR MIND PEACEFUL SPIRY",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "澄",
+     "codepoint": "U+6F84",
+     "components": null,
+     "confidence": "high",
+     "candidates": [
+      "U+975C"
+     ],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "心",
+     "codepoint": "U+5FC3",
+     "components": null,
+     "confidence": "high",
+     "candidates": [
+      "U+975C"
+     ],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "静",
+     "codepoint": "U+9759",
+     "components": null,
+     "confidence": "high",
+     "candidates": [
+      "U+975C"
+     ],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "氣",
+     "codepoint": "U+6C23",
+     "components": null,
+     "confidence": "high",
+     "candidates": [
+      "U+975C"
+     ],
+     "note": null
+    }
+   ],
+   "box": [
+    300,
+    606,
+    340,
+    82
+   ],
+   "notes": "Third character is the variant 静 (U+9759), as in the next line; traditional 靜 is U+975C. Printed English has typos (CLIEAR, SPIRY)."
+  },
+  {
+   "number": 20,
+   "reading": "Tâm tĩnh sự thành",
+   "gloss_vi": "Tâm bình tĩnh thì mọi việc sẽ thành công",
+   "english_printed": "WITH A CALM MIND, EVETHING WILL SUCCEED",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "心",
+     "codepoint": "U+5FC3",
+     "components": null,
+     "confidence": "high",
+     "candidates": [
+      "U+975C"
+     ],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "静",
+     "codepoint": "U+9759",
+     "components": null,
+     "confidence": "high",
+     "candidates": [
+      "U+975C"
+     ],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "事",
+     "codepoint": "U+4E8B",
+     "components": null,
+     "confidence": "high",
+     "candidates": [
+      "U+975C"
+     ],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "成",
+     "codepoint": "U+6210",
+     "components": null,
+     "confidence": "high",
+     "candidates": [
+      "U+975C"
+     ],
+     "note": null
+    }
+   ],
+   "box": [
+    300,
+    846,
+    360,
+    98
+   ],
+   "notes": "Second character is the variant 静 (U+9759); traditional 靜 is U+975C. Printed English has a typo (EVETHING)."
+  }
+ ]
+}

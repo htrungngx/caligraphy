@@ -1,0 +1,381 @@
+[
+ {
+  "id": "ND-02",
+  "page": "b2-04",
+  "number": 2,
+  "reading": "Địa đạo thù thiện",
+  "characters": [
+   {
+    "char": "地",
+    "codepoint": "U+5730",
+    "reading": "địa",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "道",
+    "codepoint": "U+9053",
+    "reading": "đạo",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "酬",
+    "codepoint": "U+916C",
+    "reading": "thù",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "善",
+    "codepoint": "U+5584",
+    "reading": "thiện",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Địa đạo thù thiện",
+   "gloss_vi": "Đạo của đất đền đáp người lương thiện",
+   "english": "HOSTILE UNDEGROUND",
+   "english_pass_a": "HOSTILE UNDEGROUND",
+   "gloss_vi_pass_a": "Đạo của đất đền đáp người lương thiện"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "box": [
+     290,
+     402,
+     420,
+     62
+    ],
+    "kind": "catalog",
+    "page": "b2-04"
+   }
+  ],
+  "notes": [
+   "Four characters read left to right; order matches the quốc ngữ syllable by syllable.",
+   "Printed English is a mistranslation."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "ND-03",
+  "page": "b2-04",
+  "number": 3,
+  "reading": "Nhân đạo thù thành",
+  "characters": [
+   {
+    "char": "人",
+    "codepoint": "U+4EBA",
+    "reading": "nhân",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "道",
+    "codepoint": "U+9053",
+    "reading": "đạo",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "酬",
+    "codepoint": "U+916C",
+    "reading": "thù",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "誠",
+    "codepoint": "U+8AA0",
+    "reading": "thành",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Nhân đạo thù thành",
+   "gloss_vi": "Đạo con người đền đáp người chân thành",
+   "english": "HUMANE ENEMY",
+   "english_pass_a": "HUMANE ENEMY",
+   "gloss_vi_pass_a": "Đạo con người đền đáp người chân thành"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "box": [
+     290,
+     580,
+     420,
+     58
+    ],
+    "kind": "catalog",
+    "page": "b2-04"
+   }
+  ],
+  "notes": [
+   "Four characters read left to right; order matches the quốc ngữ syllable by syllable.",
+   "Printed English is a mistranslation."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "ND-04",
+  "page": "b2-04",
+  "number": 4,
+  "reading": "Thương đạo thù tín",
+  "characters": [
+   {
+    "char": "商",
+    "codepoint": "U+5546",
+    "reading": "thương",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "道",
+    "codepoint": "U+9053",
+    "reading": "đạo",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "酬",
+    "codepoint": "U+916C",
+    "reading": "thù",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "信",
+    "codepoint": "U+4FE1",
+    "reading": "tín",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Thương đạo thù tín",
+   "gloss_vi": "Đạo kinh doanh đền đáp người giữ chữ tín",
+   "english": "BUSINESS ETHICS ENMITY TRUST",
+   "english_pass_a": "BUSINESS ETHICS ENMITY TRUST",
+   "gloss_vi_pass_a": "Đạo kinh doanh đền đáp người giữ chữ tín"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "box": [
+     290,
+     762,
+     420,
+     62
+    ],
+    "kind": "catalog",
+    "page": "b2-04"
+   }
+  ],
+  "notes": [
+   "Four characters read left to right; order matches the quốc ngữ syllable by syllable.",
+   "Printed English is a mistranslation."
+  ],
+  "flags": [],
+  "resolved": true
+ },
+ {
+  "id": "ND-05",
+  "page": "b2-04",
+  "number": 5,
+  "reading": "Nghiệp đạo thù tinh",
+  "characters": [
+   {
+    "char": "業",
+    "codepoint": "U+696D",
+    "reading": "nghiệp",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "道",
+    "codepoint": "U+9053",
+    "reading": "đạo",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "酬",
+    "codepoint": "U+916C",
+    "reading": "thù",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "精",
+    "codepoint": "U+7CBE",
+    "reading": "tinh",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Nghiệp đạo thù tinh",
+   "gloss_vi": "Đạo nghề nghiệp đền đáp người tinh thông",
+   "english": "KARMA ENEMY",
+   "english_pass_a": "KARMA ENEMY",
+   "gloss_vi_pass_a": "Đạo nghề nghiệp đền đáp người tinh thông"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "box": [
+     290,
+     960,
+     420,
+     74
+    ],
+    "kind": "catalog",
+    "page": "b2-04"
+   }
+  ],
+  "notes": [
+   "Four characters read left to right; order matches the quốc ngữ syllable by syllable.",
+   "Printed English is a mistranslation."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

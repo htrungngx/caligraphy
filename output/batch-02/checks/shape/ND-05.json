@@ -1,0 +1,41 @@
+{
+ "id": "ND-05",
+ "chars": [
+  {
+   "order": 1,
+   "char": "業",
+   "codepoint": "U+696D",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "traditional 業 (not 业)"
+  },
+  {
+   "order": 2,
+   "char": "道",
+   "codepoint": "U+9053",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  },
+  {
+   "order": 3,
+   "char": "酬",
+   "codepoint": "U+916C",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "酬 (not 醻 variant)"
+  },
+  {
+   "order": 4,
+   "char": "精",
+   "codepoint": "U+7CBE",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  }
+ ],
+ "checked_by": "sonnet",
+ "images": [
+  "1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg"
+ ]
+}

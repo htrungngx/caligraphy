@@ -1,0 +1,111 @@
+[
+ {
+  "id": "TN-22",
+  "page": "b2-02",
+  "number": 22,
+  "reading": "Ngã ái ngã gia nhân",
+  "characters": [
+   {
+    "char": "我",
+    "codepoint": "U+6211",
+    "reading": "ngã",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "愛",
+    "codepoint": "U+611B",
+    "reading": "ái",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "我",
+    "codepoint": "U+6211",
+    "reading": "ngã",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "家",
+    "codepoint": "U+5BB6",
+    "reading": "gia",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "人",
+    "codepoint": "U+4EBA",
+    "reading": "nhân",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Ngã ái ngã gia nhân",
+   "gloss_vi": "Tôi yêu gia đình",
+   "english": "I LOVE MY FAMILY",
+   "english_pass_a": "I LOVE MY FAMILY",
+   "gloss_vi_pass_a": "Tôi yêu gia đình"
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1797129994659_4177010543789007041_4177010543789007041_f6d8b8a5834767b06c36f787c15cf0d1.jpg",
+    "box": [
+     405,
+     476,
+     200,
+     46
+    ],
+    "kind": "catalog",
+    "page": "b2-02"
+   }
+  ],
+  "notes": [
+   "Small five-character phrase under 家; order left to right. Italic Vietnamese gloss printed under the English. Reading not printed on the page; Sino-Vietnamese reading derived by the orchestrator (not extracted).",
+   "Reading is NOT printed: the printed Vietnamese 'Tôi yêu gia đình' is a translation. Sino-Vietnamese reading derived by the orchestrator. Reading not printed on the page; Sino-Vietnamese reading derived by the orchestrator (not extracted)."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

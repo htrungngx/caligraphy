@@ -19,7 +19,7 @@ import os
 import shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-B = os.path.join(ROOT, "output", "batch-01")
+B = os.path.join(ROOT, "output", os.environ.get("BATCH", "batch-01"))  # BATCH=batch-02 selects another batch
 SECTION = {
     "DT": ("Chữ đơn", "Single characters"),
     "A": ("Kinh doanh – Thương mại", "Business and trade"),

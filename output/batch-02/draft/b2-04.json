@@ -1,0 +1,398 @@
+[
+ {
+  "id": "ND-02",
+  "meaning_vi": "Đạo của đất đền đáp người lương thiện.",
+  "meaning_en": "The way of the earth rewards the kind-hearted.",
+  "literal_en": "địa (earth) + đạo (way) + thù (to repay, to reward) + thiện (good, kind)",
+  "tourist_explanation": "A saying that goodness is repaid: the way of the earth rewards kind people. The syllable thù here means to repay or reward, and is unrelated to the Vietnamese word thù, enmity.",
+  "cultural_note": {
+   "en": "This is one of five sayings printed together under the heading 'Năm đạo thế gian' (five ways of the world); the first, 天道酬勤 (Thiên đạo thù cần, 'the way of heaven rewards diligence'), is a separate entry. The set 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 appears in modern Chinese popular writing, and its original source is not established here. In 酬 (thù) the meaning is 'to repay, to reward' (Thiều Chửu's dictionary also gives 'to offer wine'), a different word from the Vietnamese thù, 'enmity'. Source note: Chu Dịch, the Book of Changes (an ancient Chinese classic), line 'Địa thế khôn, quân tử dĩ hậu đức tải vật' (our English rendering: the earth's nature is to yield; the noble person bears all things with generous virtue). A 2018 article on the Chinese site Sohu, by a travel agency, says 地道酬善 'comes from' that line, which is the article's own attribution and is not verified here. A 2026 Sina News essay says that what the saying rewards is the generous virtue that embraces all things and a compassionate heart that turns toward goodness.",
+   "vi": "Đây là một trong năm câu in chung dưới đề mục “Năm đạo thế gian”; câu đầu, 天道酬勤 (Thiên đạo thù cần, “đạo trời đền đáp người chăm chỉ”), là một mục riêng. Bộ câu 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 xuất hiện trong các bài viết phổ thông tiếng Trung hiện đại, chưa xác định được nguồn gốc ban đầu. Chữ 酬 (thù) nghĩa là đền đáp, báo đáp, khác với từ “thù” trong tiếng Việt nghĩa là oán thù. Ghi chú nguồn: Chu Dịch (Kinh Dịch, một kinh điển cổ của Trung Quốc), câu “Địa thế khôn, quân tử dĩ hậu đức tải vật” (bản dịch của chúng tôi: đất có tính nhu thuận; người quân tử lấy đức dày mà chở vạn vật). Một bài năm 2018 của một công ty du lịch đăng trên trang Sohu (Trung Quốc) nói 地道酬善 “xuất phát từ” câu này; đó là cách gán của riêng bài báo, chưa được kiểm chứng ở đây. Một bài trên Sina News năm 2026 nói điều được đền đáp là đức rộng lượng bao dung muôn vật và tấm lòng thương người hướng thiện."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo của đất đền đáp người lương thiện (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "地道酬善，酬的是包容万物的宽厚之德，是心怀怜悯的向善之心。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "‘地道酬善’出自《周易》卦辞‘地势坤，君子以厚德载物’，寓意助人行善，逢凶化吉。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "地道酬善，酬的是包容万物的宽厚之德，是心怀怜悯的向善之心。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo của đất đền đáp người lương thiện"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/916C.json",
+    "quote": "2. đền đáp lại"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9053.json",
+    "quote": "(Danh) Cái lẽ nhất định ai cũng phải noi theo"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5730.json",
+    "quote": "1. đất"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5584.json",
+    "quote": "thiện, lành"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "‘地道酬善’出自《周易》卦辞‘地势坤，君子以厚德载物’，寓意助人行善，逢凶化吉。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "地道酬善，酬的是包容万物的宽厚之德，是心怀怜悯的向善之心。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "NĂM ĐẠO THẾ GIAN (printed section heading above the first line)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'HOSTILE UNDEGROUND' mistranslates 酬 (thù, to repay or reward; hvdic: đền đáp) as enmity; replaced by 'The way of the earth rewards the kind-hearted.' to match his printed Vietnamese gloss 'Đạo của đất đền đáp người lương thiện'.",
+   "needs family knowledge: please confirm the printed English 'HOSTILE UNDEGROUND' was meant as 'rewards' (thù 酬, đền đáp) and not 'enmity' (thù 仇).",
+   "origin of the five-dao set not established: only popular articles (Sohu 2018, Sina 2026) were found; they attribute individual lines to classics, which are not verified and are not stated as fact.",
+   "compound 地道酬善 not attested in hvdic (no matching entry) or English Wiktionary (no page); sense rests on the catalog gloss and two popular Chinese web articles.",
+   "needs family knowledge: any custom of giving or hanging this saying (who, when, where) is not sourced."
+  ],
+  "say_en": "Kindness",
+  "usage": {
+   "vi": "Câu nói rằng lòng lương thiện sẽ được đền đáp.",
+   "en": "Says that kindness will be repaid."
+  }
+ },
+ {
+  "id": "ND-03",
+  "meaning_vi": "Đạo làm người đền đáp người chân thành.",
+  "meaning_en": "The way of people rewards the sincere.",
+  "literal_en": "nhân (person) + đạo (way) + thù (to repay, to reward) + thành (sincere, honest)",
+  "tourist_explanation": "A saying that sincerity is repaid: the way of people rewards the sincere. The syllable thù here means to repay or reward, and is unrelated to the Vietnamese word thù, enmity.",
+  "cultural_note": {
+   "en": "This is one of five sayings printed together under the heading 'Năm đạo thế gian' (five ways of the world); the first, 天道酬勤 (Thiên đạo thù cần, 'the way of heaven rewards diligence'), is a separate entry. The set 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 appears in modern Chinese popular writing, and its original source is not established here. In 酬 (thù) the meaning is 'to repay, to reward' (Thiều Chửu's dictionary also gives 'to offer wine'), a different word from the Vietnamese thù, 'enmity'. Source note: A 2018 article on the Chinese site Sohu, by a travel agency, says of it: 'be sincere; learn to be a person first, then learn to do the work'. A 2026 Sina News essay describes this sincerity as being the same inside and out, with words matching deeds.",
+   "vi": "Đây là một trong năm câu in chung dưới đề mục “Năm đạo thế gian”; câu đầu, 天道酬勤 (Thiên đạo thù cần, “đạo trời đền đáp người chăm chỉ”), là một mục riêng. Bộ câu 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 xuất hiện trong các bài viết phổ thông tiếng Trung hiện đại, chưa xác định được nguồn gốc ban đầu. Chữ 酬 (thù) nghĩa là đền đáp, báo đáp, khác với từ “thù” trong tiếng Việt nghĩa là oán thù. Ghi chú nguồn: Một bài năm 2018 của một công ty du lịch đăng trên trang Sohu (Trung Quốc) nói về câu này: “người phải chân thành; học làm người trước, rồi mới học làm việc”. Một bài trên Sina News năm 2026 mô tả sự chân thành này là trong ngoài như một, lời nói đi đôi với việc làm."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo con người đền đáp người chân thành (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "人道，酬的是表里如一的纯粹之本，是言行一致的立身之基，是坦荡无私的光明磊落；是不欺瞒、不虚伪、不做作的真诚。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "人要真诚,做事如做人,先学做人、后学做事。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "人道，酬的是表里如一的纯粹之本，是言行一致的立身之基，是坦荡无私的光明磊落；是不欺瞒、不虚伪、不做作的真诚。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo con người đền đáp người chân thành"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/916C.json",
+    "quote": "2. đền đáp lại"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9053.json",
+    "quote": "(Danh) Cái lẽ nhất định ai cũng phải noi theo"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/4EBA.json",
+    "quote": "người"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/8AA0.json",
+    "quote": "thật thà, thành thật"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "人要真诚,做事如做人,先学做人、后学做事。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "人道，酬的是表里如一的纯粹之本，是言行一致的立身之基，是坦荡无私的光明磊落；是不欺瞒、不虚伪、不做作的真诚。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "NĂM ĐẠO THẾ GIAN (printed section heading above the first line)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'HUMANE ENEMY' mistranslates 酬 (thù, to repay or reward; hvdic: đền đáp) as enmity; replaced by 'The way of people rewards the sincere.' to match his printed Vietnamese gloss 'Đạo con người đền đáp người chân thành'.",
+   "needs family knowledge: please confirm the printed English 'HUMANE ENEMY' was meant as 'rewards' (thù 酬, đền đáp) and not 'enmity' (thù 仇).",
+   "origin of the five-dao set not established: only popular articles (Sohu 2018, Sina 2026) were found; they attribute individual lines to classics, which are not verified and are not stated as fact.",
+   "compound 人道酬誠 not attested in hvdic (no matching entry) or English Wiktionary (no page); sense rests on the catalog gloss and two popular Chinese web articles.",
+   "needs family knowledge: any custom of giving or hanging this saying (who, when, where) is not sourced."
+  ],
+  "say_en": "Sincerity",
+  "usage": {
+   "vi": "Câu nói rằng sự chân thành sẽ được đền đáp.",
+   "en": "Says that sincerity will be repaid."
+  }
+ },
+ {
+  "id": "ND-04",
+  "meaning_vi": "Đạo kinh doanh đền đáp người giữ chữ tín.",
+  "meaning_en": "The way of business rewards those who keep their word.",
+  "literal_en": "thương (trade, commerce) + đạo (way) + thù (to repay, to reward) + tín (trust, good faith)",
+  "tourist_explanation": "A saying that trustworthiness in trade is repaid: the way of business rewards those who keep their word. The syllable thù here means to repay or reward, and is unrelated to the Vietnamese word thù, enmity.",
+  "cultural_note": {
+   "en": "This is one of five sayings printed together under the heading 'Năm đạo thế gian' (five ways of the world); the first, 天道酬勤 (Thiên đạo thù cần, 'the way of heaven rewards diligence'), is a separate entry. The set 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 appears in modern Chinese popular writing, and its original source is not established here. In 酬 (thù) the meaning is 'to repay, to reward' (Thiều Chửu's dictionary also gives 'to offer wine'), a different word from the Vietnamese thù, 'enmity'. Source note: A 2018 article on the Chinese site Sohu, by a travel agency, says the saying 'comes from' the Analects (Luận Ngữ, the sayings of Confucius), 'Dân vô tín bất lập' (our English rendering: a people without trust cannot stand); this is the article's own attribution and is not verified here. A 2026 Sina News essay says it rewards good faith as the foundation of trade and genuine goods at honest prices.",
+   "vi": "Đây là một trong năm câu in chung dưới đề mục “Năm đạo thế gian”; câu đầu, 天道酬勤 (Thiên đạo thù cần, “đạo trời đền đáp người chăm chỉ”), là một mục riêng. Bộ câu 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 xuất hiện trong các bài viết phổ thông tiếng Trung hiện đại, chưa xác định được nguồn gốc ban đầu. Chữ 酬 (thù) nghĩa là đền đáp, báo đáp, khác với từ “thù” trong tiếng Việt nghĩa là oán thù. Ghi chú nguồn: Một bài năm 2018 của một công ty du lịch đăng trên trang Sohu (Trung Quốc) nói câu này “xuất phát từ” Luận Ngữ (lời dạy của Khổng Tử), câu “Dân vô tín bất lập” (bản dịch của chúng tôi: dân không có lòng tin thì không đứng vững); đó là cách gán của riêng bài báo, chưa được kiểm chứng ở đây. Một bài trên Sina News năm 2026 nói câu này đền đáp lòng thành tín làm gốc và hàng thật giá thật."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo kinh doanh đền đáp người giữ chữ tín (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "商道酬信，酬的是诚信为本，是货真价实。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "‘商道酬信’出自《论语》‘民无信不立’，反映诚信经商，无往不利。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "商道酬信，酬的是诚信为本，是货真价实。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo kinh doanh đền đáp người giữ chữ tín"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/916C.json",
+    "quote": "2. đền đáp lại"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9053.json",
+    "quote": "(Danh) Cái lẽ nhất định ai cũng phải noi theo"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5546.json",
+    "quote": "buôn bán"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/4FE1.json",
+    "quote": "2. lòng tin, đức tin"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "‘商道酬信’出自《论语》‘民无信不立’，反映诚信经商，无往不利。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "商道酬信，酬的是诚信为本，是货真价实。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "NĂM ĐẠO THẾ GIAN (printed section heading above the first line)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'BUSINESS ETHICS ENMITY TRUST' mistranslates 酬 (thù, to repay or reward; hvdic: đền đáp) as enmity; replaced by 'The way of business rewards those who keep their word.' to match his printed Vietnamese gloss 'Đạo kinh doanh đền đáp người giữ chữ tín'.",
+   "needs family knowledge: please confirm the printed English 'BUSINESS ETHICS ENMITY TRUST' was meant as 'rewards' (thù 酬, đền đáp) and not 'enmity' (thù 仇).",
+   "origin of the five-dao set not established: only popular articles (Sohu 2018, Sina 2026) were found; they attribute individual lines to classics, which are not verified and are not stated as fact.",
+   "compound 商道酬信 not attested in hvdic (no matching entry) or English Wiktionary (no page); sense rests on the catalog gloss and two popular Chinese web articles.",
+   "needs family knowledge: any custom of giving or hanging this saying (who, when, where) is not sourced."
+  ],
+  "say_en": "Trust",
+  "usage": {
+   "vi": "Câu nói rằng chữ tín trong kinh doanh sẽ được đền đáp.",
+   "en": "Says that trustworthiness in business will be repaid."
+  }
+ },
+ {
+  "id": "ND-05",
+  "meaning_vi": "Đạo nghề nghiệp đền đáp người tinh thông.",
+  "meaning_en": "The way of one's trade or profession rewards those who master it.",
+  "literal_en": "nghiệp (trade, profession) + đạo (way) + thù (to repay, to reward) + tinh (expert, masterly)",
+  "tourist_explanation": "A saying that skill is repaid: the way of one's trade rewards those who master it. The syllable thù here means to repay or reward, and is unrelated to the Vietnamese word thù, enmity.",
+  "cultural_note": {
+   "en": "This is one of five sayings printed together under the heading 'Năm đạo thế gian' (five ways of the world); the first, 天道酬勤 (Thiên đạo thù cần, 'the way of heaven rewards diligence'), is a separate entry. The set 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 appears in modern Chinese popular writing, and its original source is not established here. In 酬 (thù) the meaning is 'to repay, to reward' (Thiều Chửu's dictionary also gives 'to offer wine'), a different word from the Vietnamese thù, 'enmity'. Source note: A 2018 article on the Chinese site Sohu, by a travel agency, says it is drawn from 'Tiến học giải' (our English title: Explaining the Advance in Learning), an essay by the Tang-dynasty writer Hàn Dũ, in the line '(our English rendering) work is perfected through diligence and ruined by play'; this is the article's own attribution and is not verified here. A 2026 Sina News essay explains it as striving for ever finer craft and deep focus on one trade.",
+   "vi": "Đây là một trong năm câu in chung dưới đề mục “Năm đạo thế gian”; câu đầu, 天道酬勤 (Thiên đạo thù cần, “đạo trời đền đáp người chăm chỉ”), là một mục riêng. Bộ câu 天道酬勤, 地道酬善, 人道酬誠, 商道酬信, 業道酬精 xuất hiện trong các bài viết phổ thông tiếng Trung hiện đại, chưa xác định được nguồn gốc ban đầu. Chữ 酬 (thù) nghĩa là đền đáp, báo đáp, khác với từ “thù” trong tiếng Việt nghĩa là oán thù. Ghi chú nguồn: Một bài năm 2018 của một công ty du lịch đăng trên trang Sohu (Trung Quốc) nói câu này lấy ý từ “Tiến học giải” (tên dịch của chúng tôi: bài giải thích về việc tiến bộ trong học tập) của nhà văn đời Đường Hàn Dũ, ở câu “nghiệp tinh ư cần, hoang ư hi” (bản dịch của chúng tôi: nghề giỏi nhờ chăm chỉ, hỏng vì ham chơi); đó là cách gán của riêng bài báo, chưa được kiểm chứng ở đây. Một bài trên Sina News năm 2026 giải thích câu này là chí theo đuổi sự tinh xảo và sự chuyên tâm sâu vào một nghề."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo nghề nghiệp đền đáp người tinh thông (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "业道酬精，酬的是精益求精的匠心之志，是深耕一行的专注之心。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "‘业道酬精’典出韩愈《进学解》‘业精于勤，荒于嬉’。揭示勤学苦练、术业精进。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "业道酬精，酬的是精益求精的匠心之志，是深耕一行的专注之心。"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "Đạo nghề nghiệp đền đáp người tinh thông"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/916C.json",
+    "quote": "2. đền đáp lại"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9053.json",
+    "quote": "(Danh) Cái lẽ nhất định ai cũng phải noi theo"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/696D.json",
+    "quote": "nghề nghiệp, sự nghiệp"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/7CBE.json",
+    "quote": "(Động) Thông thạo, biết rành"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sohu",
+    "ref": "reference/web/sohu-nam-dao-chou-2018.md",
+    "quote": "‘业道酬精’典出韩愈《进学解》‘业精于勤，荒于嬉’。揭示勤学苦练、术业精进。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:sina",
+    "ref": "reference/web/sina-cheng-shi-jiu-dao-chou-yu-2026.md",
+    "quote": "业道酬精，酬的是精益求精的匠心之志，是深耕一行的专注之心。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994782_4177010543789007041_4177010543789007041_13889953307813b6b509bd9c63f11941.jpg",
+    "quote": "NĂM ĐẠO THẾ GIAN (printed section heading above the first line)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "Printed English 'KARMA ENEMY' mistranslates 酬 (thù, to repay or reward; hvdic: đền đáp) as enmity; replaced by 'The way of one's trade or profession rewards those who master it.' to match his printed Vietnamese gloss 'Đạo nghề nghiệp đền đáp người tinh thông'.",
+   "needs family knowledge: please confirm the printed English 'KARMA ENEMY' was meant as 'rewards' (thù 酬, đền đáp) and not 'enmity' (thù 仇).",
+   "origin of the five-dao set not established: only popular articles (Sohu 2018, Sina 2026) were found; they attribute individual lines to classics, which are not verified and are not stated as fact.",
+   "compound 業道酬精 not attested in hvdic (no matching entry) or English Wiktionary (no page); sense rests on the catalog gloss and two popular Chinese web articles.",
+   "needs family knowledge: any custom of giving or hanging this saying (who, when, where) is not sourced."
+  ],
+  "say_en": "Mastery",
+  "usage": {
+   "vi": "Câu nói rằng sự tinh thông nghề nghiệp sẽ được đền đáp.",
+   "en": "Says that mastery of one's trade will be repaid."
+  }
+ }
+]

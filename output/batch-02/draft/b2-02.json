@@ -1,0 +1,111 @@
+[
+ {
+  "id": "TN-22",
+  "meaning_vi": "Tôi yêu gia đình.",
+  "meaning_en": "I love my family.",
+  "literal_en": "ngã (I) + ái (to love) + ngã (my) + gia (family) + nhân (people)",
+  "tourist_explanation": "A plain sentence in five characters: \"I love my family.\" It is printed small beneath the large character 家 (gia, family).",
+  "cultural_note": {
+   "en": "The five characters read as a plain sentence, in the order I, love, my, family, people. The last two together, 家人 (gia nhân), mean \"one's family or family members\" in English Wiktionary, and \"people in one household\" in the Vietnamese dictionary Hán Việt Từ Điển. In older texts 家人 can also mean a domestic servant, but here the printed Vietnamese gloss reads \"Tôi yêu gia đình\" (I love my family). On the catalog page it stands under the large character 家, which is captioned \"Gia đình\" (family, household). Every character is Hán (Sino-Vietnamese): ngã 我, ái 愛, gia 家, nhân 人.",
+   "vi": "Năm chữ này đọc thành một câu đơn giản theo thứ tự: tôi, yêu, của tôi, gia, người. Hai chữ cuối 家人 (gia nhân) được từ điển Hán Việt Từ Điển ghi là \"người trong một nhà\", còn Wiktionary tiếng Anh giải là \"one's family or family members\" (gia đình hoặc các thành viên trong gia đình). Trong văn cổ, 家人 còn có nghĩa là đầy tớ trong nhà, nhưng ở đây lời dịch in trên thẻ là \"Tôi yêu gia đình\". Trên trang danh mục, câu này nằm dưới chữ 家 lớn, ghi chú \"Gia đình\". Cả năm chữ đều là chữ Hán (âm Hán Việt): ngã 我, ái 愛, gia 家, nhân 人."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BB6-4EBA.json",
+    "quote": "1. Người trong một nhà."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# one's [[family]] or family [[member]]s"
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994659_4177010543789007041_4177010543789007041_f6d8b8a5834767b06c36f787c15cf0d1.jpg",
+    "quote": "Tôi yêu gia đình (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# one's [[family]] or family [[member]]s"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994659_4177010543789007041_4177010543789007041_f6d8b8a5834767b06c36f787c15cf0d1.jpg",
+    "quote": "I LOVE MY FAMILY (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6211.json",
+    "quote": "1. (Đại) Ta, tôi, tao (đại từ ngôi thứ nhất)."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6211.json",
+    "quote": "3. (Tính) Của ta, của tôi (tỏ ý thân mật)."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/611B.json",
+    "quote": "1. yêu, thích, quý"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/5BB6.json",
+    "quote": "\"context\": \"gia đình; gia dụng\", \"source\": \"vhn\", \"english\": \"family; household appliannces\""
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/4EBA.json",
+    "quote": "1. (Danh) Người, giống khôn nhất trong loài động vật."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-5BB6-4EBA.json",
+    "quote": "1. Người trong một nhà."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# one's [[family]] or family [[member]]s"
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# {{lb|zh|Classical}} [[domestic]] [[servant]]"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994659_4177010543789007041_4177010543789007041_f6d8b8a5834767b06c36f787c15cf0d1.jpg",
+    "quote": "Gia đình (printed caption of the large character 家)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "family sense: the five-character sentence 我愛我家人 is not attested in hvdic (no matching entry), in English Wiktionary (no page), or in zh.wiktionary; the sense rests on the word 家人 (hvdic, English Wiktionary), the individual characters, and the printed gloss. It is a plain sentence, not a set idiom, and no origin is claimed.",
+   "The Sino-Vietnamese reading 'Ngã ái ngã gia nhân' is not printed on the card; the card prints only 'Tôi yêu gia đình' and 'I LOVE MY FAMILY'.",
+   "needs family knowledge: is this sentence something people ask him to brush, and is it usually paired with the large character 家 as on the card?"
+  ],
+  "say_en": "Love family",
+  "usage": {
+   "vi": "Câu nói tình yêu dành cho gia đình mình, viết ngắn gọn bằng năm chữ.",
+   "en": "Says \"I love my family\" in five characters."
+  }
+ }
+]

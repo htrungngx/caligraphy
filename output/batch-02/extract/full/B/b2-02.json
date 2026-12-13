@@ -1,0 +1,119 @@
+{
+ "page_id": "b2-02",
+ "pass": "B",
+ "images_used": [],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Gia đình",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "家",
+     "codepoint": "U+5BB6",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    340,
+    260,
+    330,
+    330
+   ],
+   "notes": "Large single character; captioned 'Gia đình'. Under it a small Chinese phrase with English 'I LOVE MY FAMILY' and Vietnamese 'Tôi yêu gia đình' (see item 2)."
+  },
+  {
+   "number": 2,
+   "reading": "Ngã ái ngã gia nhân",
+   "gloss_vi": "Tôi yêu gia đình",
+   "english_printed": "I LOVE MY FAMILY",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "我",
+     "codepoint": "U+6211",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "愛",
+     "codepoint": "U+611B",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "我",
+     "codepoint": "U+6211",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "家",
+     "codepoint": "U+5BB6",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 5,
+     "char": "人",
+     "codepoint": "U+4EBA",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    380,
+    470,
+    230,
+    60
+   ],
+   "notes": "Reading is NOT printed: the printed Vietnamese 'Tôi yêu gia đình' is a translation. Sino-Vietnamese reading derived by the orchestrator."
+  },
+  {
+   "number": 3,
+   "reading": "Ái (yêu)",
+   "gloss_vi": null,
+   "english_printed": "LOVE",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "愛",
+     "codepoint": "U+611B",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    380,
+    740,
+    260,
+    300
+   ],
+   "notes": "Large single character; captioned 'Ái (yêu)'."
+  }
+ ]
+}

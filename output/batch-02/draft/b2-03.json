@@ -1,0 +1,106 @@
+[
+ {
+  "id": "TN-21",
+  "meaning_vi": "Phúc lành, hạnh phúc đầy nhà.",
+  "meaning_en": "Happiness filling the home.",
+  "literal_en": "phúc (blessing, happiness) + mãn (to fill) + đường (hall, house)",
+  "tourist_explanation": "The large character 福 (phúc, blessing) is shown with the three-character line 福滿堂 (phúc mãn đường) beneath it. The calligrapher's catalog glosses the line as happiness filling the home; its last two characters, 滿堂 (mãn đường), mean \"the whole hall or house\" in English Wiktionary.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary says that 福 (phúc) is the word for all good things. The Hồng Phạm (\"The Great Plan\") chapter of the Shangshu (Book of Documents, a collection of ancient Chinese texts) lists five blessings (ngũ phúc): long life, wealth, health and peace, love of virtue, and a natural end to life. The word 滿堂 (mãn đường) means \"the whole hall or house\" in English Wiktionary and \"fills the house; crowds the house\" in the Nguyễn Quốc Hùng dictionary. 福滿堂 is the printed phrase in the catalog: its three characters are all Hán (Sino-Vietnamese), and the English caption reads \"HAPPINESS FILLNG THE HOME\".",
+   "vi": "Từ điển Thiều Chửu ghi chữ 福 (phúc) chỉ những điều tốt lành. Thiên Hồng Phạm trong Thượng Thư (Kinh Thư, bộ sách cổ của Trung Hoa) kể năm phúc (ngũ phúc): thọ, giàu, khang ninh (mạnh khỏe, yên ổn), thích làm điều đức, và chết già yên lành. Từ 滿堂 (mãn đường) được từ điển Nguyễn Quốc Hùng ghi là \"đầy nhà, chật nhà\", còn Wiktionary tiếng Anh giải là \"the whole hall or house\" (cả gian nhà, cả nhà). 福滿堂 là cụm in trên thẻ; cả ba chữ đều là chữ Hán (âm Hán Việt), phần tiếng Anh in trên thẻ là \"HAPPINESS FILLNG THE HOME\"."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6EFF-5802.json",
+    "quote": "Đầy nhà. Chật nhà."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994725_4177010543789007041_4177010543789007041_e80b0bc6327269701131f36b07087a63.jpg",
+    "quote": "HAPPINESS FILLNG THE HOME (printed English)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# the [[whole]] [[hall]] or [[house]]; [[all]] the [[audience]]; the whole [[assemblage]]"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# to [[fill]] a [[hall]]; {{lb|zh|figurative}} to be [[numerous]]"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994725_4177010543789007041_4177010543789007041_e80b0bc6327269701131f36b07087a63.jpg",
+    "quote": "HAPPINESS FILLNG THE HOME (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "vnpf",
+    "ref": "reference/vnpf/parsed/798F.json",
+    "quote": "\"context\": \"phúc đức, làm phúc\", \"source\": \"vhn\", \"english\": \"blessing, to practice charity\""
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/798F.json",
+    "quote": "good fortune; good luck; happiness"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6EFF.json",
+    "quote": "1. (Động) Đầy, đầy tràn, thừa."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5802.json",
+    "quote": "1. (Danh) Gian nhà chính (ở giữa), nhà lớn."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/798F.json",
+    "quote": "① Phúc, những sự tốt lành đều gọi là phúc."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wikisource-zh",
+    "ref": "reference/web/wikisource-shangshu-hongfan-wufu.md",
+    "quote": "九、五福：一曰壽，二曰富[14]，三曰康寧，四曰攸好德，五曰考終命[15]。"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6EFF-5802.json",
+    "quote": "Đầy nhà. Chật nhà."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# the [[whole]] [[hall]] or [[house]]; [[all]] the [[audience]]; the whole [[assemblage]]"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "family sense: compound 福滿堂 not attested in hvdic (no matching entry for 福滿堂 or 福滿), English Wiktionary (no page), zh.wiktionary (no page), or the Chinese-language web search; the sense rests on 滿堂 (hvdic, English Wiktionary), the characters, and the printed English. No origin, age or custom is claimed for it.",
+   "Printed English \"HAPPINESS FILLNG THE HOME\" has a typo; meaning_en reads \"Happiness filling the home.\" (FILLNG corrected to FILLING).",
+   "The Sino-Vietnamese reading 'Phúc mãn đường' is not printed on the card, and the card has no printed Vietnamese gloss; meaning_vi is composed from 滿堂 and the printed English.",
+   "needs family knowledge: is 福滿堂 something people ask him to brush for a home, and does he know where the phrase comes from?"
+  ],
+  "say_en": "Happy home",
+  "usage": {
+   "en": "Happiness filling the home.",
+   "vi": "Phúc lành, hạnh phúc đầy nhà."
+  }
+ }
+]
