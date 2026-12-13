@@ -1,0 +1,1816 @@
+{
+ "page_id": "b2-01",
+ "pass": "A",
+ "images_used": [
+  "1797129994542_4177010543789007041_4177010543789007041_ab66a6a2e1c9c1d71c4f19db407291fc.jpg",
+  "(rotated 90 deg copy in scratch)"
+ ],
+ "section_heading": "MỤC LỤC (subtitle: CHỮ TỐT ĐẸP CẦU MONG MAY MẮN AN LÀNH)",
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Phúc",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": "⿰礻畐",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    219,
+    219,
+    52,
+    52
+   ],
+   "notes": "Coordinates are in the 90-degree-rotated upright image (960x1280), not the raw file."
+  },
+  {
+   "number": 2,
+   "reading": "Lộc",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "祿",
+     "codepoint": "U+797F",
+     "components": "⿰礻彔",
+     "confidence": "medium",
+     "candidates": [
+      "綠 U+7DA0"
+     ],
+     "note": "Left part looks like 礻 (so 祿); a variant/old form of 祿 is possible; checked at zoom."
+    }
+   ],
+   "box": [
+    218,
+    272,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 3,
+   "reading": "Thọ",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "壽",
+     "codepoint": "U+58FD",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    217,
+    325,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 4,
+   "reading": "Khang",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "康",
+     "codepoint": "U+5EB7",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    216,
+    378,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 5,
+   "reading": "Ninh",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "寧",
+     "codepoint": "U+5BE7",
+     "components": "⿱宀⿱心⿱皿丁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    215,
+    431,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 6,
+   "reading": "Đức",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "德",
+     "codepoint": "U+5FB7",
+     "components": "⿰彳⿱十⿱罒⿱一心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    214,
+    485,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 7,
+   "reading": "Phú",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "富",
+     "codepoint": "U+5BCC",
+     "components": "⿱宀畐",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    213,
+    538,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 8,
+   "reading": "Quý",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "貴",
+     "codepoint": "U+8CB4",
+     "components": "⿱⿰丨一貝",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    212,
+    591,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 9,
+   "reading": "An",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "安",
+     "codepoint": "U+5B89",
+     "components": "⿱宀女",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    211,
+    644,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 10,
+   "reading": "Chí",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "志",
+     "codepoint": "U+5FD7",
+     "components": "⿱士心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    210,
+    698,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 11,
+   "reading": "Dũng",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "勇",
+     "codepoint": "U+52C7",
+     "components": "⿰甬力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    209,
+    751,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 12,
+   "reading": "Hạnh",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "亨",
+     "codepoint": "U+4EA8",
+     "components": "⿱⿱亠口了",
+     "confidence": "medium",
+     "candidates": [
+      "幸 U+5E78",
+      "享 U+4EAB"
+     ],
+     "note": "Shape is 亨 (not 享 with the 口 over 子 and not 幸). Printed reading Hạnh does not equal the usual reading of 亨 (hanh/hưng); flag for reconciliation."
+    }
+   ],
+   "box": [
+    208,
+    804,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 13,
+   "reading": "Lễ",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "禮",
+     "codepoint": "U+79AE",
+     "components": "⿰礻豊",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    207,
+    857,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 14,
+   "reading": "Nghĩa",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "義",
+     "codepoint": "U+7FA9",
+     "components": "⿱⿰䒑丿我",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    206,
+    911,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 15,
+   "reading": "Nhân",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "仁",
+     "codepoint": "U+4EC1",
+     "components": "⿰亻二",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    205,
+    964,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 16,
+   "reading": "Trí",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "智",
+     "codepoint": "U+667A",
+     "components": "⿱知日",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    204,
+    1017,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 17,
+   "reading": "Tín",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "信",
+     "codepoint": "U+4FE1",
+     "components": "⿰亻言",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    203,
+    1070,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 18,
+   "reading": "Trung",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "忠",
+     "codepoint": "U+5FE0",
+     "components": "⿱中心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    202,
+    1124,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 19,
+   "reading": "Hiền",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "賢",
+     "codepoint": "U+8CE2",
+     "components": "⿱⿰臣又貝",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    399,
+    217,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 20,
+   "reading": "Thiện",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "善",
+     "codepoint": "U+5584",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    398,
+    270,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 21,
+   "reading": "Hiếu",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "孝",
+     "codepoint": "U+5B5D",
+     "components": "⿱耂子",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    397,
+    323,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 22,
+   "reading": "Nhẫn",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "忍",
+     "codepoint": "U+5FCD",
+     "components": "⿱刃心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    397,
+    376,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 23,
+   "reading": "Cần",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "勤",
+     "codepoint": "U+52E4",
+     "components": "⿰堇力",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    396,
+    429,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 24,
+   "reading": "Tĩnh",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "靜",
+     "codepoint": "U+975C",
+     "components": "⿰青爭",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    396,
+    483,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 25,
+   "reading": "Tiền tài",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "財",
+     "codepoint": "U+8CA1",
+     "components": "⿰貝才",
+     "confidence": "high",
+     "candidates": [],
+     "note": "Reading printed \"Tiền tài\" (two syllables) but the entry shows the single character 財 (tài)."
+    }
+   ],
+   "box": [
+    395,
+    536,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 26,
+   "reading": "Tài năng",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "才",
+     "codepoint": "U+624D",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": "Reading printed \"Tài năng\" (two syllables) but the entry shows the single character 才 (tài)."
+    }
+   ],
+   "box": [
+    394,
+    589,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 27,
+   "reading": "Thuận",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "順",
+     "codepoint": "U+9806",
+     "components": "⿰川頁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    394,
+    642,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 28,
+   "reading": "Vinh",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "榮",
+     "codepoint": "U+69AE",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    393,
+    696,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 29,
+   "reading": "Quang",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "光",
+     "codepoint": "U+5149",
+     "components": "⿱⺌兀",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    393,
+    749,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 30,
+   "reading": "Thịnh",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "盛",
+     "codepoint": "U+76DB",
+     "components": "⿱成皿",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    392,
+    802,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 31,
+   "reading": "Thành",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "成",
+     "codepoint": "U+6210",
+     "components": "⿹戊丁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    391,
+    855,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 32,
+   "reading": "Đạt",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "達",
+     "codepoint": "U+9054",
+     "components": "⿺辶⿱土羊",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    391,
+    909,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 33,
+   "reading": "Phát",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "發",
+     "codepoint": "U+767C",
+     "components": "⿱癶⿰弓殳",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    390,
+    962,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 34,
+   "reading": "Hưng",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "興",
+     "codepoint": "U+8208",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    390,
+    1015,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 35,
+   "reading": "Huy",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "輝",
+     "codepoint": "U+8F1D",
+     "components": "⿰光軍",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    389,
+    1068,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 36,
+   "reading": "Hoàng",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "煌",
+     "codepoint": "U+714C",
+     "components": "⿰火皇",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    389,
+    1122,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 37,
+   "reading": "Tâm",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "心",
+     "codepoint": "U+5FC3",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    586,
+    214,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 38,
+   "reading": "Lạc",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "樂",
+     "codepoint": "U+6A02",
+     "components": "⿱⿲白幺幺木",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    587,
+    267,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 39,
+   "reading": "Ái",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "愛",
+     "codepoint": "U+611B",
+     "components": "⿱爫⿱冖⿱心夂",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    589,
+    320,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 40,
+   "reading": "Tình",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "情",
+     "codepoint": "U+60C5",
+     "components": "⿰忄青",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    590,
+    374,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 41,
+   "reading": "Chân",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "真",
+     "codepoint": "U+771F",
+     "components": "⿱𠤎具",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    592,
+    427,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 42,
+   "reading": "Đạo",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "道",
+     "codepoint": "U+9053",
+     "components": "⿺辶首",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    594,
+    481,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 43,
+   "reading": "Duyên",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "緣",
+     "codepoint": "U+7DE3",
+     "components": "⿰糹彖",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    595,
+    534,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 44,
+   "reading": "Cát",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "吉",
+     "codepoint": "U+5409",
+     "components": "⿱士口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    597,
+    587,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 45,
+   "reading": "Tường",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "祥",
+     "codepoint": "U+7965",
+     "components": "⿰礻羊",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    599,
+    641,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 46,
+   "reading": "Tuệ",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "慧",
+     "codepoint": "U+6167",
+     "components": "⿱彗心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    600,
+    694,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 47,
+   "reading": "Hòa",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "和",
+     "codepoint": "U+548C",
+     "components": "⿰禾口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    602,
+    748,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 48,
+   "reading": "Minh",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "明",
+     "codepoint": "U+660E",
+     "components": "⿰日月",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    604,
+    801,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 49,
+   "reading": "Phật",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "佛",
+     "codepoint": "U+4F5B",
+     "components": "⿰亻弗",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    605,
+    854,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 50,
+   "reading": "Thần",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "神",
+     "codepoint": "U+795E",
+     "components": "⿰礻申",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    607,
+    908,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 51,
+   "reading": "Long",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "龍",
+     "codepoint": "U+9F8D",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    609,
+    961,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 52,
+   "reading": "Bảo",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "寶",
+     "codepoint": "U+5BF6",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    610,
+    1015,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 53,
+   "reading": "Yến",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "燕",
+     "codepoint": "U+71D5",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    612,
+    1068,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 54,
+   "reading": "Thông",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "通",
+     "codepoint": "U+901A",
+     "components": "⿺辶甬",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    614,
+    1122,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 55,
+   "reading": "Học",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "學",
+     "codepoint": "U+5B78",
+     "components": "⿱⿱𦥑冖子",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    754,
+    212,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 56,
+   "reading": "Thanh",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "青",
+     "codepoint": "U+9752",
+     "components": "⿱生月",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    757,
+    265,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 57,
+   "reading": "Thanh",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "清",
+     "codepoint": "U+6E05",
+     "components": "⿰氵青",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    761,
+    318,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 58,
+   "reading": "Thành",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "成",
+     "codepoint": "U+6210",
+     "components": "⿹戊丁",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    765,
+    372,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 59,
+   "reading": "Hậu",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "厚",
+     "codepoint": "U+539A",
+     "components": "⿸厂⿱日子",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    769,
+    425,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 60,
+   "reading": "Mỹ",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "美",
+     "codepoint": "U+7F8E",
+     "components": "⿱羊大",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    773,
+    478,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 61,
+   "reading": "Cường",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "強",
+     "codepoint": "U+5F37",
+     "components": "⿰弘虫",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    776,
+    532,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 62,
+   "reading": "Thái",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "泰",
+     "codepoint": "U+6CF0",
+     "components": "⿱⿱三人水",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    780,
+    585,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 63,
+   "reading": "Khánh",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "慶",
+     "codepoint": "U+6176",
+     "components": "⿸广⿱⿱心夂",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    784,
+    638,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 64,
+   "reading": "Huệ",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "惠",
+     "codepoint": "U+60E0",
+     "components": "⿱叀心",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    788,
+    692,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 65,
+   "reading": "Vĩ",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "偉",
+     "codepoint": "U+5049",
+     "components": "⿰亻韋",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    792,
+    745,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 66,
+   "reading": "Mẫn",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "敏",
+     "codepoint": "U+654F",
+     "components": "⿰每攵",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    796,
+    798,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 67,
+   "reading": "Hoa",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "華",
+     "codepoint": "U+83EF",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    799,
+    852,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 68,
+   "reading": "Hỉ",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "喜",
+     "codepoint": "U+559C",
+     "components": "⿱⿱士口⿱口",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    803,
+    905,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 69,
+   "reading": "Hinh",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "馨",
+     "codepoint": "U+99A8",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    807,
+    958,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 70,
+   "reading": "Khôi",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "魁",
+     "codepoint": "U+9B41",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    811,
+    1012,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 71,
+   "reading": "Gia",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "嘉",
+     "codepoint": "U+5609",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    815,
+    1065,
+    52,
+    52
+   ],
+   "notes": null
+  },
+  {
+   "number": 72,
+   "reading": "Nhã",
+   "gloss_vi": null,
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "雅",
+     "codepoint": "U+96C5",
+     "components": "⿰牙隹",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    819,
+    1119,
+    52,
+    52
+   ],
+   "notes": null
+  }
+ ]
+}

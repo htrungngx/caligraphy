@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import vnphon  # noqa: E402
 import enphon  # noqa: E402
 
-B = os.path.join(ROOT, "output", "batch-01")
+B = os.path.join(ROOT, "output", os.environ.get("BATCH", "batch-01"))  # BATCH=batch-02 selects another batch
 ENTRIES = os.path.join(B, "entries.json")
 LEGIBILITY = {
     "catalog": {"vi": "Có chữ trong bản in chưa đọc rõ trên ảnh; chờ gia đình xác nhận.",

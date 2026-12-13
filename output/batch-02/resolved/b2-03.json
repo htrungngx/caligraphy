@@ -1,0 +1,82 @@
+[
+ {
+  "id": "TN-21",
+  "page": "b2-03",
+  "number": 21,
+  "reading": "Phúc mãn đường",
+  "characters": [
+   {
+    "char": "福",
+    "codepoint": "U+798F",
+    "reading": "phúc",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "滿",
+    "codepoint": "U+6EFF",
+    "reading": "mãn",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   },
+   {
+    "char": "堂",
+    "codepoint": "U+5802",
+    "reading": "đường",
+    "script": "han",
+    "lookup_char": null,
+    "ids": null,
+    "status": "settled",
+    "support": [
+     "hvdic",
+     "unihan",
+     "vnpf",
+     "wiktionary"
+    ]
+   }
+  ],
+  "as_printed": {
+   "reading": "Phúc mãn đường",
+   "gloss_vi": null,
+   "english": "HAPPINESS FILLNG THE HOME",
+   "english_pass_a": "HAPPINESS FILLNG THE HOME",
+   "gloss_vi_pass_a": null
+  },
+  "layout": "horizontal",
+  "appearances": [
+   {
+    "image": "1797129994725_4177010543789007041_4177010543789007041_e80b0bc6327269701131f36b07087a63.jpg",
+    "box": [
+     432,
+     512,
+     156,
+     38
+    ],
+    "kind": "catalog",
+    "page": "b2-03"
+   }
+  ],
+  "notes": [
+   "Small three-character phrase under 福, left to right. Reading not printed on the page; Sino-Vietnamese reading derived by the orchestrator (not extracted).",
+   "Reading is NOT printed; Sino-Vietnamese reading derived by the orchestrator. Printed English has a typo (FILLNG). Reading not printed on the page; Sino-Vietnamese reading derived by the orchestrator (not extracted)."
+  ],
+  "flags": [],
+  "resolved": true
+ }
+]

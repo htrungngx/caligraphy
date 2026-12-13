@@ -1,0 +1,51 @@
+{
+ "page_id": "b2-03",
+ "pass": "B",
+ "images_used": [],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 21,
+   "reading": "Phúc mãn đường",
+   "gloss_vi": null,
+   "english_printed": "HAPPINESS FILLNG THE HOME",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "滿",
+     "codepoint": "U+6EFF",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "堂",
+     "codepoint": "U+5802",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    432,
+    512,
+    156,
+    38
+   ],
+   "notes": "Reading is NOT printed; Sino-Vietnamese reading derived by the orchestrator. Printed English has a typo (FILLNG). Reading not printed on the page; Sino-Vietnamese reading derived by the orchestrator (not extracted)."
+  }
+ ]
+}

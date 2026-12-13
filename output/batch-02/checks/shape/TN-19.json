@@ -1,0 +1,41 @@
+{
+ "id": "TN-19",
+ "chars": [
+  {
+   "order": 1,
+   "char": "澄",
+   "codepoint": "U+6F84",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  },
+  {
+   "order": 2,
+   "char": "心",
+   "codepoint": "U+5FC3",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": null
+  },
+  {
+   "order": 3,
+   "char": "静",
+   "codepoint": "U+9759",
+   "confidence": "medium",
+   "matches_ids": null,
+   "note": "Right component top is a single slanted blob stroke (one mass, like 争 top), not two separate dots/strokes as in 爭; so simplified-top variant 静."
+  },
+  {
+   "order": 4,
+   "char": "氣",
+   "codepoint": "U+6C23",
+   "confidence": "high",
+   "matches_ids": null,
+   "note": "Printed with 米 inside, not 气 simplified."
+  }
+ ],
+ "checked_by": "sonnet",
+ "images": [
+  "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg"
+ ]
+}

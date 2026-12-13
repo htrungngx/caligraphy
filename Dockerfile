@@ -20,6 +20,8 @@ RUN --mount=type=cache,id=pnpm,target=/pnpm/store pnpm install --frozen-lockfile
 # Inputs the data step reads from outside site/: the approved catalog and the Nôm font.
 COPY output/batch-01/entries.json /app/output/batch-01/entries.json
 COPY output/batch-01/crops /app/output/batch-01/crops
+COPY output/batch-02/entries.json /app/output/batch-02/entries.json
+COPY output/batch-02/crops /app/output/batch-02/crops
 COPY reference/fonts/NomNaTong-Regular.ttf reference/fonts/LICENSE /app/reference/fonts/
 COPY site/ ./
 

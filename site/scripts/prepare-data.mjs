@@ -1,18 +1,24 @@
-// Builds site data and generated assets from ../output/batch-01.
+// Builds site data and generated assets from ../output/batch-01 and ../output/batch-02 (each has entries.json + crops/).
 //   1. src/data/words.json            validated, trimmed word records (sorted)
 //   2. public/generated/ink/*.webp    transparent "ink only" cut-outs
 //   3. public/generated/fonts/nom.woff2  Nôm glyph subset
 // Run from site/: pnpm prepare-data
 
-import { promises as fs } from 'node:fs';
+import { promises as fs, existsSync } from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 import subsetFont from 'subset-font';
 
 const SITE = path.resolve(import.meta.dirname, '..');
-const BATCH = path.resolve(SITE, '../output/batch-01');
-const ENTRIES = path.join(BATCH, 'entries.json');
-const CROPS = path.join(BATCH, 'crops');
+const BATCHES = ['batch-01', 'batch-02'].map((name) => path.resolve(SITE, '../output', name));
+// An entry's crop lives in the batch that digitized it: crops/<id>.jpg.
+const cropPath = (id) => {
+  for (const dir of BATCHES) {
+    const file = path.join(dir, 'crops', `${id}.jpg`);
+    if (existsSync(file)) return file;
+  }
+  throw new Error(`no crop for ${id} in ${BATCHES.join(', ')}`);
+};
 const WORDS_OUT = path.join(SITE, 'src/data/words.json');
 const INK_DIR = path.join(SITE, 'public/generated/ink');
 const FONT_IN = path.resolve(SITE, '../reference/fonts/NomNaTong-Regular.ttf');
@@ -29,7 +35,7 @@ const DARK = 0.2;
 const PAD_RATIO = 0.04;
 const ALPHA_BBOX_MIN = 16; // alpha needed for a pixel to count toward the trim box
 
-const SECTION_ORDER = ['DT', 'A', 'B', 'C', 'D', 'E', 'TN', 'BR'];
+const SECTION_ORDER = ['DT', 'A', 'B', 'C', 'D', 'E', 'TN', 'ND', 'BR'];
 const UI_CHARS = '福祿壽書字';
 
 const exists = (p) =>
@@ -140,7 +146,7 @@ async function inkFromCrop(file) {
 // These are listed in the build summary for re-photographing.
 const NOISE_LIMIT = 0.5;
 async function makePhoto(id) {
-  const input = path.join(CROPS, `${id}.jpg`);
+  const input = cropPath(id);
   const meta = await sharp(input).metadata();
   for (const w of INK_WIDTHS) {
     await sharp(input)
@@ -233,7 +239,7 @@ function trimBox({ rgba, width, height }) {
 }
 
 async function makeInk(id, crop) {
-  const input = path.join(CROPS, `${id}.jpg`);
+  const input = cropPath(id);
   stripEdgeBands(crop, 'y');
   stripEdgeBands(crop, 'x');
   const box = trimBox(crop);
@@ -266,8 +272,12 @@ async function subsetNom(text) {
 // ---------- main ----------
 
 async function main() {
-  const entries = JSON.parse(await fs.readFile(ENTRIES, 'utf8'));
-  if (!Array.isArray(entries)) throw new Error('entries.json is not an array');
+  const entries = [];
+  for (const dir of BATCHES) {
+    const batchEntries = JSON.parse(await fs.readFile(path.join(dir, 'entries.json'), 'utf8'));
+    if (!Array.isArray(batchEntries)) throw new Error(`${dir}/entries.json is not an array`);
+    entries.push(...batchEntries);
+  }
 
   const errors = validate(entries);
   if (errors.length) {
@@ -288,7 +298,7 @@ async function main() {
   let inksSkipped = 0;
   const photos = [];
   for (const word of words) {
-    const input = path.join(CROPS, `${word.id}.jpg`);
+    const input = cropPath(word.id);
     const ink = await inkFromCrop(input);
     if (ink.noise > NOISE_LIMIT) {
       word.inkRatio = await makePhoto(word.id);

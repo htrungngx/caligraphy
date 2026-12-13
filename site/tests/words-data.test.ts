@@ -15,9 +15,18 @@ const list = words as Entry[];
 const FORBIDDEN = ['evidence', 'flags', 'cultural_note', 'calligrapher_gloss', 'appearances', 'questions', 'approval'];
 
 describe('words.json', () => {
-  it('has 215 words with unique ids', () => {
-    expect(list).toHaveLength(215);
-    expect(new Set(list.map((w) => w.id)).size).toBe(215);
+  // batch 01 = 215 approved words; batch 02 adds 8 (see output/batch-02).
+  it('has 223 words with unique ids (215 from batch 01, 8 from batch 02)', () => {
+    expect(list).toHaveLength(223);
+    expect(new Set(list.map((w) => w.id)).size).toBe(223);
+  });
+
+  it('includes the batch 02 words', () => {
+    const ids = new Set(list.map((w) => w.id));
+    const missing = ['TN-19', 'TN-20', 'TN-21', 'TN-22', 'ND-02', 'ND-03', 'ND-04', 'ND-05'].filter(
+      (id) => !ids.has(id),
+    );
+    expect(missing).toEqual([]);
   });
 
   it.each(list.map((w) => [w.id, w] as const))('%s has all required text fields', (_id, w) => {

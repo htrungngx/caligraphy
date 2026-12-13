@@ -1,0 +1,69 @@
+{
+ "page_id": "b2-02",
+ "pass": "B",
+ "images_used": [],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 22,
+   "reading": "Ngã ái ngã gia nhân",
+   "gloss_vi": "Tôi yêu gia đình",
+   "english_printed": "I LOVE MY FAMILY",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "我",
+     "codepoint": "U+6211",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "愛",
+     "codepoint": "U+611B",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "我",
+     "codepoint": "U+6211",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "家",
+     "codepoint": "U+5BB6",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 5,
+     "char": "人",
+     "codepoint": "U+4EBA",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    405,
+    476,
+    200,
+    46
+   ],
+   "notes": "Reading is NOT printed: the printed Vietnamese 'Tôi yêu gia đình' is a translation. Sino-Vietnamese reading derived by the orchestrator. Reading not printed on the page; Sino-Vietnamese reading derived by the orchestrator (not extracted)."
+  }
+ ]
+}

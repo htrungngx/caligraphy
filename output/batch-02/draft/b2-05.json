@@ -1,0 +1,216 @@
+[
+ {
+  "id": "TN-19",
+  "meaning_vi": "Tâm trong sáng, tinh thần bình an.",
+  "meaning_en": "A clear mind and a peaceful spirit.",
+  "literal_en": "trừng (clear, to settle) + tâm (mind, heart) + tĩnh (still, quiet) + khí (spirit, breath)",
+  "tourist_explanation": "A clear mind and a peaceful spirit. The first two characters, 澄心, make a word meaning a settled, quiet mind; the last two add stillness and spirit.",
+  "cultural_note": {
+   "en": "The first two characters, 澄心 (trừng tâm), are a word in the Nguyễn Quốc Hùng dictionary (\"a heart and mind that are quiet and pure\") and in English Wiktionary (\"to have peace of mind; to meditate\"). Thiều Chửu's dictionary gives one sense of tĩnh (靜) as \"yên tĩnh, không có tiếng động\" (quiet, without any noise). The character tĩnh is printed in the form 静; the dictionary lists 静 as the same as the traditional form 靜. All four characters are Hán (Sino-Vietnamese). On the catalog page this line is printed together with 百忍萬事成, 家和萬事興 and 心静事成.",
+   "vi": "Hai chữ đầu 澄心 (trừng tâm) là một từ trong từ điển Nguyễn Quốc Hùng (\"lòng dạ yên lắng trong sạch\") và trong Wiktionary tiếng Anh (\"to have peace of mind; to meditate\", tức có tâm bình an; thiền định). Từ điển Thiều Chửu ghi một nghĩa của tĩnh (靜) là \"yên tĩnh, không có tiếng động\". Chữ tĩnh in dạng 静; từ điển ghi 静 là chữ \"cũng như\" dạng phồn thể 靜. Cả bốn chữ đều là chữ Hán (âm Hán Việt). Trên trang danh mục, dòng này in cùng với 百忍萬事成, 家和萬事興 và 心静事成."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6F84-5FC3.json",
+    "quote": "Lòng dạ yên lắng trong sạch."
+   },
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "quote": "Tâm trong sáng tinh thần bình an (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# {{lb|zh|literary}} to have [[peace]] of [[mind]]; to [[meditate]]"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "quote": "CLIEAR MIND PEACEFUL SPIRY (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6F84.json",
+    "quote": "2. (Tính) Trong sáng."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6F84.json",
+    "quote": "5. (Động) Yên định."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FC3.json",
+    "quote": "2. (Danh) Tư tưởng, ý niệm, cảm tình, lòng dạ."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/975C.json",
+    "quote": "② Yên tĩnh, không có tiếng động."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9759.json",
+    "quote": "§ Cũng như “tĩnh” 靜."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6C23.json",
+    "quote": "5. (Danh) Trạng thái tinh thần, tình tự."
+   },
+   {
+    "field": "literal_en",
+    "source": "wiktionary",
+    "ref": "reference/wiktionary/parsed/6C23.json",
+    "quote": "khí (gas; air; spirit)"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/w-6F84-5FC3.json",
+    "quote": "Lòng dạ yên lắng trong sạch."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# {{lb|zh|literary}} to have [[peace]] of [[mind]]; to [[meditate]]"
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/975C.json",
+    "quote": "② Yên tĩnh, không có tiếng động."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9759.json",
+    "quote": "§ Cũng như “tĩnh” 靜."
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "quote": "(printed page: the four lines 百忍萬事成, 家和萬事興, 澄心靜氣, 心靜事成)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "family sense: the four-character phrase 澄心靜氣 / 澄心静氣 is not attested in hvdic (no matching entry), English Wiktionary (no page), zh.wiktionary (澄心 and 靜氣 have no Chinese definition) or the Chinese-language web search, and 靜氣 / 静气 has no entry in hvdic or English Wiktionary; the sense rests on 澄心 (hvdic, English Wiktionary), the characters, and the printed gloss and English. No origin is claimed.",
+   "Printed English \"CLIEAR MIND PEACEFUL SPIRY\" has typos; meaning_en reads \"A clear mind and a peaceful spirit.\" (CLIEAR corrected to CLEAR, SPIRY to SPIRIT; 'and' and 'a' added).",
+   "The character 静 is printed in the variant form (U+9759); hvdic gives it as the same as 靜 (U+975C) and the Nôm Preservation Foundation lookup lists the same reading tĩnh for both. Word lookups were made with both forms.",
+   "needs family knowledge: is 澄心靜氣 a phrase he knows from a particular source, and on what occasions is it asked for?"
+  ],
+  "say_en": "Calm mind",
+  "usage": {
+   "vi": "Tâm trong sáng, tinh thần bình an.",
+   "en": "A clear mind and a peaceful spirit."
+  }
+ },
+ {
+  "id": "TN-20",
+  "meaning_vi": "Tâm bình tĩnh thì mọi việc sẽ thành công.",
+  "meaning_en": "With a calm mind, everything will succeed.",
+  "literal_en": "tâm (mind, heart) + tĩnh (still, calm) + sự (matter, affair) + thành (to be accomplished)",
+  "tourist_explanation": "A saying that when the mind is calm, everything succeeds. In the four characters, 心 is the mind, 靜 is stillness, 事 is a matter or affair, and 成 means accomplished.",
+  "cultural_note": {
+   "en": "Thiều Chửu's dictionary gives one sense of tĩnh (靜) as \"yên tĩnh, không có tiếng động\" (quiet, without any noise). The character tĩnh is printed in the form 静; the dictionary lists 静 as the same as the traditional form 靜. English Wiktionary gives 靜心 (tĩnh tâm, the same two characters in reverse order) as \"to have peace of mind; to meditate\". All four characters are Hán (Sino-Vietnamese). On the catalog page this line is printed together with 百忍萬事成, 家和萬事興 and 澄心靜氣.",
+   "vi": "Từ điển Thiều Chửu ghi một nghĩa của tĩnh (靜) là \"yên tĩnh, không có tiếng động\". Chữ tĩnh in dạng 静; từ điển ghi 静 là chữ \"cũng như\" dạng phồn thể 靜. Wiktionary tiếng Anh giải 靜心 (tĩnh tâm, cũng hai chữ ấy nhưng đảo thứ tự) là \"to have peace of mind; to meditate\" (có tâm bình an; thiền định). Cả bốn chữ đều là chữ Hán (âm Hán Việt). Trên trang danh mục, dòng này in cùng với 百忍萬事成, 家和萬事興 và 澄心靜氣."
+  },
+  "extra_topics": [],
+  "evidence": [
+   {
+    "field": "meaning_vi",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "quote": "Tâm bình tĩnh thì mọi việc sẽ thành công (printed Vietnamese gloss)"
+   },
+   {
+    "field": "meaning_en",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "quote": "WITH A CALM MIND, EVETHING WILL SUCCEED (printed English)"
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/5FC3.json",
+    "quote": "2. (Danh) Tư tưởng, ý niệm, cảm tình, lòng dạ."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/975C.json",
+    "quote": "② Yên tĩnh, không có tiếng động."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9759.json",
+    "quote": "§ Cũng như “tĩnh” 靜."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/4E8B.json",
+    "quote": "1. (Danh) Việc, công việc, chức vụ."
+   },
+   {
+    "field": "literal_en",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/6210.json",
+    "quote": "① Nên, thành tựu, phàm làm công việc gì đến lúc xong đều gọi là thành."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/975C.json",
+    "quote": "② Yên tĩnh, không có tiếng động."
+   },
+   {
+    "field": "cultural_note",
+    "source": "hvdic",
+    "ref": "reference/hvdic/parsed/9759.json",
+    "quote": "§ Cũng như “tĩnh” 靜."
+   },
+   {
+    "field": "cultural_note",
+    "source": "web:wiktionary",
+    "ref": "reference/web/wiktionary-en-zh-b2-family-fullhall-calmmind-2026-12-13.md",
+    "quote": "# to have [[peace]] of [[mind]]; to [[meditate]]"
+   },
+   {
+    "field": "cultural_note",
+    "source": "catalog",
+    "ref": "source/batch-02/1797129994848_4177010543789007041_4177010543789007041_12e3bf8b59b730e1a4160e277eb46c16.jpg",
+    "quote": "(printed page: the four lines 百忍萬事成, 家和萬事興, 澄心靜氣, 心靜事成)"
+   }
+  ],
+  "confidence": "medium",
+  "flags": [
+   "family sense: compound 心靜事成 / 心静事成 not attested in hvdic (no matching entry for either form, nor for 事成 or 靜心), English Wiktionary (no page for the phrase or for 事成; 靜心 exists), zh.wiktionary (no page) or the Chinese-language web search; the sense rests on the characters and his printed gloss and English. No origin is claimed.",
+   "Printed English \"WITH A CALM MIND, EVETHING WILL SUCCEED\" has a typo; meaning_en reads \"With a calm mind, everything will succeed.\" (EVETHING corrected to EVERYTHING).",
+   "The character 靜 is printed in the variant form 静 (U+9759); hvdic gives it as the same as 靜 (U+975C). Word lookups were made with both forms.",
+   "needs family knowledge: is 心靜事成 a phrase he knows from a particular source, and on what occasions is it asked for?"
+  ],
+  "say_en": "Calm mind, success",
+  "usage": {
+   "vi": "Giữ lòng bình tĩnh thì mọi việc dễ thành công.",
+   "en": "A calm mind brings success in everything."
+  }
+ }
+]

@@ -1,0 +1,105 @@
+{
+ "page_id": "b2-03",
+ "pass": "A",
+ "images_used": [
+  "1797129994725_4177010543789007041_4177010543789007041_e80b0bc6327269701131f36b07087a63.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Phúc",
+   "gloss_vi": "Những sự tốt lành, số may",
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": "⿰礻畐",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    375,
+    255,
+    240,
+    240
+   ],
+   "notes": "Large single character 福 with small phrase 福滿堂 beneath; English caption \"HAPPINESS FILLNG THE HOME\" (printed). Phrase is entry 2."
+  },
+  {
+   "number": 2,
+   "reading": "(none printed separately)",
+   "gloss_vi": null,
+   "english_printed": "HAPPINESS FILLNG THE HOME",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": "⿰礻畐",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "滿",
+     "codepoint": "U+6EFF",
+     "components": "⿰氵㒼",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "堂",
+     "codepoint": "U+5802",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    440,
+    508,
+    110,
+    35
+   ],
+   "notes": "Small three-character phrase under 福, left to right."
+  },
+  {
+   "number": 3,
+   "reading": "Duyên",
+   "gloss_vi": "Nhân duyên",
+   "english_printed": "DESTINY; KARMIC CONNECTION",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "缘",
+     "codepoint": "U+7F18",
+     "components": "⿰纟彖",
+     "confidence": "medium",
+     "candidates": [
+      "緣 U+7DE3"
+     ],
+     "note": "Looks like the SIMPLIFIED form 缘 (left part 纟, three-stroke twist), not traditional 緣 (糹). Zoomed to check."
+    }
+   ],
+   "box": [
+    375,
+    765,
+    265,
+    290
+   ],
+   "notes": "Simplified form 缘 appears on this page, while the index (b2-01 no. 43) shows traditional 緣."
+  }
+ ]
+}

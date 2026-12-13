@@ -1,0 +1,71 @@
+{
+ "page_id": "b2-02",
+ "pass": "A",
+ "images_used": [
+  "1797129994659_4177010543789007041_4177010543789007041_f6d8b8a5834767b06c36f787c15cf0d1.jpg"
+ ],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 22,
+   "reading": "Ngã ái ngã gia nhân",
+   "gloss_vi": "Tôi yêu gia đình",
+   "english_printed": "I LOVE MY FAMILY",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "我",
+     "codepoint": "U+6211",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "愛",
+     "codepoint": "U+611B",
+     "components": "⿱爫⿱冖⿱心夂",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "我",
+     "codepoint": "U+6211",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 4,
+     "char": "家",
+     "codepoint": "U+5BB6",
+     "components": "⿱宀豕",
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 5,
+     "char": "人",
+     "codepoint": "U+4EBA",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    410,
+    478,
+    200,
+    35
+   ],
+   "notes": "Small five-character phrase under 家; order left to right. Italic Vietnamese gloss printed under the English. Reading not printed on the page; Sino-Vietnamese reading derived by the orchestrator (not extracted)."
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "page_id": "b2-03",
+ "pass": "B",
+ "images_used": [],
+ "section_heading": null,
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Phúc",
+   "gloss_vi": "Những sự tốt lành, số may",
+   "english_printed": null,
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    370,
+    260,
+    260,
+    290
+   ],
+   "notes": "Large single character; the English under it belongs to the small phrase (item 2)."
+  },
+  {
+   "number": 2,
+   "reading": "Phúc mãn đường",
+   "gloss_vi": null,
+   "english_printed": "HAPPINESS FILLNG THE HOME",
+   "layout": "horizontal",
+   "chars": [
+    {
+     "order": 1,
+     "char": "福",
+     "codepoint": "U+798F",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 2,
+     "char": "滿",
+     "codepoint": "U+6EFF",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    },
+    {
+     "order": 3,
+     "char": "堂",
+     "codepoint": "U+5802",
+     "components": null,
+     "confidence": "high",
+     "candidates": [],
+     "note": null
+    }
+   ],
+   "box": [
+    440,
+    515,
+    140,
+    40
+   ],
+   "notes": "Reading is NOT printed; Sino-Vietnamese reading derived by the orchestrator. Printed English has a typo (FILLNG)."
+  },
+  {
+   "number": 3,
+   "reading": "Duyên",
+   "gloss_vi": "Nhân duyên",
+   "english_printed": "DESTINY; KARMIC CONNECTION",
+   "layout": "single",
+   "chars": [
+    {
+     "order": 1,
+     "char": "缘",
+     "codepoint": "U+7F18",
+     "components": null,
+     "confidence": "high",
+     "candidates": [
+      "U+7DE3"
+     ],
+     "note": null
+    }
+   ],
+   "box": [
+    390,
+    770,
+    290,
+    260
+   ],
+   "notes": "Large character is the simplified form 缘 (U+7F18); traditional is 緣."
+  }
+ ]
+}

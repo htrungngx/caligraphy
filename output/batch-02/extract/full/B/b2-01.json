@@ -1,0 +1,367 @@
+{
+ "page_id": "b2-01",
+ "pass": "B",
+ "note": "index page (Mục lục); transcribed by orchestrator from the rotated photo",
+ "entries": [
+  {
+   "number": 1,
+   "reading": "Phúc",
+   "char": "福"
+  },
+  {
+   "number": 2,
+   "reading": "Lộc",
+   "char": "祿"
+  },
+  {
+   "number": 3,
+   "reading": "Thọ",
+   "char": "壽"
+  },
+  {
+   "number": 4,
+   "reading": "Khang",
+   "char": "康"
+  },
+  {
+   "number": 5,
+   "reading": "Ninh",
+   "char": "寧"
+  },
+  {
+   "number": 6,
+   "reading": "Đức",
+   "char": "德"
+  },
+  {
+   "number": 7,
+   "reading": "Phú",
+   "char": "富"
+  },
+  {
+   "number": 8,
+   "reading": "Quý",
+   "char": "貴"
+  },
+  {
+   "number": 9,
+   "reading": "An",
+   "char": "安"
+  },
+  {
+   "number": 10,
+   "reading": "Chí",
+   "char": "志"
+  },
+  {
+   "number": 11,
+   "reading": "Dũng",
+   "char": "勇"
+  },
+  {
+   "number": 12,
+   "reading": "Hạnh",
+   "char": "亨"
+  },
+  {
+   "number": 13,
+   "reading": "Lễ",
+   "char": "禮"
+  },
+  {
+   "number": 14,
+   "reading": "Nghĩa",
+   "char": "義"
+  },
+  {
+   "number": 15,
+   "reading": "Nhân",
+   "char": "仁"
+  },
+  {
+   "number": 16,
+   "reading": "Trí",
+   "char": "智"
+  },
+  {
+   "number": 17,
+   "reading": "Tín",
+   "char": "信"
+  },
+  {
+   "number": 18,
+   "reading": "Trung",
+   "char": "忠"
+  },
+  {
+   "number": 19,
+   "reading": "Hiền",
+   "char": "賢"
+  },
+  {
+   "number": 20,
+   "reading": "Thiện",
+   "char": "善"
+  },
+  {
+   "number": 21,
+   "reading": "Hiếu",
+   "char": "孝"
+  },
+  {
+   "number": 22,
+   "reading": "Nhẫn",
+   "char": "忍"
+  },
+  {
+   "number": 23,
+   "reading": "Cần",
+   "char": "勤"
+  },
+  {
+   "number": 24,
+   "reading": "Tĩnh",
+   "char": "靜"
+  },
+  {
+   "number": 25,
+   "reading": "Tiền tài",
+   "char": "財"
+  },
+  {
+   "number": 26,
+   "reading": "Tài năng",
+   "char": "才"
+  },
+  {
+   "number": 27,
+   "reading": "Thuận",
+   "char": "順"
+  },
+  {
+   "number": 28,
+   "reading": "Vinh",
+   "char": "榮"
+  },
+  {
+   "number": 29,
+   "reading": "Quang",
+   "char": "光"
+  },
+  {
+   "number": 30,
+   "reading": "Thịnh",
+   "char": "盛"
+  },
+  {
+   "number": 31,
+   "reading": "Thành",
+   "char": "成"
+  },
+  {
+   "number": 32,
+   "reading": "Đạt",
+   "char": "達"
+  },
+  {
+   "number": 33,
+   "reading": "Phát",
+   "char": "發"
+  },
+  {
+   "number": 34,
+   "reading": "Hưng",
+   "char": "興"
+  },
+  {
+   "number": 35,
+   "reading": "Huy",
+   "char": "輝"
+  },
+  {
+   "number": 36,
+   "reading": "Hoàng",
+   "char": "煌"
+  },
+  {
+   "number": 37,
+   "reading": "Tâm",
+   "char": "心"
+  },
+  {
+   "number": 38,
+   "reading": "Lạc",
+   "char": "樂"
+  },
+  {
+   "number": 39,
+   "reading": "Ái",
+   "char": "愛"
+  },
+  {
+   "number": 40,
+   "reading": "Tình",
+   "char": "情"
+  },
+  {
+   "number": 41,
+   "reading": "Chân",
+   "char": "真"
+  },
+  {
+   "number": 42,
+   "reading": "Đạo",
+   "char": "道"
+  },
+  {
+   "number": 43,
+   "reading": "Duyên",
+   "char": "緣"
+  },
+  {
+   "number": 44,
+   "reading": "Cát",
+   "char": "吉"
+  },
+  {
+   "number": 45,
+   "reading": "Tường",
+   "char": "祥"
+  },
+  {
+   "number": 46,
+   "reading": "Tuệ",
+   "char": "慧"
+  },
+  {
+   "number": 47,
+   "reading": "Hòa",
+   "char": "和"
+  },
+  {
+   "number": 48,
+   "reading": "Minh",
+   "char": "明"
+  },
+  {
+   "number": 49,
+   "reading": "Phật",
+   "char": "佛"
+  },
+  {
+   "number": 50,
+   "reading": "Thần",
+   "char": "神"
+  },
+  {
+   "number": 51,
+   "reading": "Long",
+   "char": "龍"
+  },
+  {
+   "number": 52,
+   "reading": "Bảo",
+   "char": "寶"
+  },
+  {
+   "number": 53,
+   "reading": "Yến",
+   "char": "燕"
+  },
+  {
+   "number": 54,
+   "reading": "Thông",
+   "char": "通"
+  },
+  {
+   "number": 55,
+   "reading": "Học",
+   "char": "學"
+  },
+  {
+   "number": 56,
+   "reading": "Thanh",
+   "char": "青"
+  },
+  {
+   "number": 57,
+   "reading": "Thanh",
+   "char": "清"
+  },
+  {
+   "number": 58,
+   "reading": "Thành",
+   "char": "成"
+  },
+  {
+   "number": 59,
+   "reading": "Hậu",
+   "char": "厚"
+  },
+  {
+   "number": 60,
+   "reading": "Mỹ",
+   "char": "美"
+  },
+  {
+   "number": 61,
+   "reading": "Cường",
+   "char": "強"
+  },
+  {
+   "number": 62,
+   "reading": "Thái",
+   "char": "泰"
+  },
+  {
+   "number": 63,
+   "reading": "Khánh",
+   "char": "慶"
+  },
+  {
+   "number": 64,
+   "reading": "Huệ",
+   "char": "惠"
+  },
+  {
+   "number": 65,
+   "reading": "Vĩ",
+   "char": "偉"
+  },
+  {
+   "number": 66,
+   "reading": "Mẫn",
+   "char": "敏"
+  },
+  {
+   "number": 67,
+   "reading": "Hoa",
+   "char": "華"
+  },
+  {
+   "number": 68,
+   "reading": "Hi",
+   "char": "喜"
+  },
+  {
+   "number": 69,
+   "reading": "Hinh",
+   "char": "馨"
+  },
+  {
+   "number": 70,
+   "reading": "Khôi",
+   "char": "魁"
+  },
+  {
+   "number": 71,
+   "reading": "Gia",
+   "char": "嘉"
+  },
+  {
+   "number": 72,
+   "reading": "Nhã",
+   "char": "雅"
+  }
+ ]
+}
